@@ -1,0 +1,498 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="204mm" height="164.05mm" viewBox="0 0 2400 1930" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Fig. 4. Responsibilities and working mechanisms of the specialized agents</title>
+<desc id="desc">APO delegates local evidence subtasks to three specialized agents. KRA resolves existing component identities and retrieves typed knowledge paths with source pointers. PFA combines single-part multiview rendering and geometric statistics to propose features, interfaces, symmetry, orientation and tooling capabilities. VES routes a stated claim to an observation strategy and checks the quality of candidate views; insufficient evidence returns an empty result with recapture advice. No direct connections join the specialized agents. APO alone maintains the global constraint graph, planning state and candidate assembly sequence. Mechanical drawings are illustrative, not product-specific results.</desc>
+<metadata>Content checked against Section 3.4.1 and 3.4.4 and existing agent/tool contracts on 2026-10-06. SVG-first vector master: editable text, reusable vector models, no embedded raster assets. PFA formula follows the manuscript five-component definition. Transparency and hidden-context views are display configurations, not new planning algorithms. Motion previews are visual observations only.</metadata>
+<defs><style>
+text{font-family:Arial,Helvetica,'Microsoft YaHei',sans-serif}
+.math{font-family:'Cambria Math','Times New Roman',serif;font-style:italic}
+text[fill="#fff"]{fill:#fff}text[fill="#526773"]{fill:#526773}
+</style>
+<marker id="arrow" markerWidth="13" markerHeight="13" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L12 6L1 11Z" fill="#536b7b"/></marker>
+<marker id="arrow-light" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#abbcc8"/></marker>
+<pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="9" height="9" fill="#e9dbc7"/><path d="M0 0V9" stroke="#9c805e" stroke-width="1.3"/></pattern>
+<g id="agent" fill="none" stroke="#537185" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8V2M14 2H22"/><rect x="3" y="8" width="30" height="24" rx="7"/><circle cx="12" cy="18" r="2" fill="#537185"/><circle cx="24" cy="18" r="2" fill="#537185"/><path d="M11 26H25M0 18H3M33 18H36M9 32V38M27 32V38"/></g>
+<g id="agent-white" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"><path d="M18 8V2M14 2H22"/><rect x="3" y="8" width="30" height="24" rx="7"/><circle cx="12" cy="18" r="2" fill="#fff"/><circle cx="24" cy="18" r="2" fill="#fff"/><path d="M11 26H25M0 18H3M33 18H36M9 32V38M27 32V38"/></g>
+<g id="document" fill="none" stroke="#537185" stroke-width="2"><path d="M2 0H21L29 8V35H2Z M21 0V8H29M7 14H23M7 21H23M7 28H19"/></g>
+<g id="kg-mark" fill="none" stroke="#79638f" stroke-width="2.2"><path d="M3 12L24 3L34 28L10 34ZM3 12L34 28M24 3L10 34"/><circle cx="3" cy="12" r="4" fill="#e7deed"/><circle cx="24" cy="3" r="4" fill="#e7deed"/><circle cx="34" cy="28" r="4" fill="#e7deed"/><circle cx="10" cy="34" r="4" fill="#e7deed"/></g>
+<g id="cad-mark" fill="none" stroke="#547c97" stroke-width="2.2"><path d="M2 10L21 1L38 10V31L21 40L2 31ZM2 10L21 20L38 10M21 20V40"/><circle cx="21" cy="13" r="4"/></g>
+<g id="eye-mark" fill="none" stroke="#96734b" stroke-width="2.2"><path d="M0 18Q20 -4 40 18Q20 40 0 18Z"/><circle cx="20" cy="18" r="8"/><circle cx="20" cy="18" r="2" fill="#96734b"/></g>
+<g id="quality-eye" fill="none" stroke="#537185" stroke-width="2"><path d="M0 13Q15 -3 30 13Q15 29 0 13Z"/><circle cx="15" cy="13" r="6"/></g>
+<g id="quality-direction" fill="none" stroke="#537185" stroke-width="2"><path d="M4 25V2M4 2L0 8M4 2L8 8M4 25H29M29 25L23 21M29 25L23 29"/></g>
+<g id="quality-occlusion" fill="none" stroke="#537185" stroke-width="2"><rect x="0" y="0" width="20" height="20" rx="2"/><rect x="11" y="10" width="20" height="20" rx="2" fill="#dbe7f0"/></g>
+<g id="quality-claim" fill="none" stroke="#537185" stroke-width="2"><rect x="0" y="0" width="30" height="29" rx="3"/><path d="M7 15L12 21L24 7"/></g>
+</defs>
+<rect x="0" y="0" width="2400" height="1930" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<g id="apo_dispatch">
+<rect x="50" y="30" width="2300" height="98" rx="16" fill="#315773" stroke="#315773" stroke-width="0" />
+<use href="#agent-white" transform="translate(83 55) scale(1.15)"/>
+<text x="140" y="88" font-size="37" font-weight="bold" fill="#fff" text-anchor="start" >APO</text>
+<path d="M235 52V105" fill="none" stroke="#92acbe" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="270" y="89" font-size="32" font-weight="bold" fill="#fff" text-anchor="start" >APO dispatches evidence-oriented subtasks according to the current planning state</text>
+<path d="M420 128V170" fill="none" stroke="#536b7b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M1200 128V170" fill="none" stroke="#536b7b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M1980 128V170" fill="none" stroke="#536b7b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+</g>
+<g id="kra_panel" transform="translate(50 170)">
+<rect x="0" y="0" width="740" height="1460" rx="22" fill="#f4eff8" stroke="#ad96bd" stroke-width="2.3" />
+<path d="M1 129H739" fill="none" stroke="#ad96bd" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<use href="#agent" transform="translate(28 27) scale(1.25)"/>
+<text x="98" y="55" font-size="37" font-weight="bold" fill="#243744" text-anchor="start" >(a) KRA</text>
+<text x="28" y="94" font-size="30" font-weight="bold" fill="#243744" text-anchor="start" >Knowledge Retrieval Agent</text>
+<text x="28" y="119" font-size="24" font-weight="normal" fill="#526773" text-anchor="start" >Traceable retrieval from the product-specific KG</text>
+<g id="kra_panel_content" transform="translate(0 -170)">
+<use href="#kg-mark" transform="translate(667 198) scale(1.1)"/>
+<g id="kra_input">
+<rect x="26" y="330" width="688" height="139" rx="13" fill="#fff" stroke="#ad96bd" stroke-width="1.8" />
+<text x="44" y="361" font-size="23" font-weight="bold" fill="#79638f" text-anchor="start" >INPUT</text>
+<text x="143" y="362" class="math" font-size="31" text-anchor="start">q<tspan baseline-shift="sub" font-size="21">KRA</tspan> = {target entity, relation, field need}</text>
+<rect x="45" y="378" width="184" height="37" rx="8" fill="#f4eff8" stroke="#ad96bd" stroke-width="1.3" />
+<text x="137.0" y="405" font-size="24" font-weight="normal" fill="#243744" text-anchor="middle" >Target component</text>
+<rect x="240" y="378" width="190" height="37" rx="8" fill="#f4eff8" stroke="#ad96bd" stroke-width="1.3" />
+<text x="335.0" y="405" font-size="24" font-weight="normal" fill="#243744" text-anchor="middle" >Required relation</text>
+<rect x="441" y="378" width="250" height="37" rx="8" fill="#f4eff8" stroke="#ad96bd" stroke-width="1.3" />
+<text x="566.0" y="405" font-size="24" font-weight="normal" fill="#243744" text-anchor="middle" >Field / planning need</text>
+<text x="45" y="446" font-size="25" font-weight="normal" fill="#526773" text-anchor="start" >Need: connection / precedence / tooling information</text>
+</g>
+<path d="M370 469V496" fill="none" stroke="#536b7b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<g id="kra_core_operation">
+<circle cx="40" cy="519" r="17" fill="#79638f" stroke="#79638f" stroke-width="0"/>
+<text x="40" y="528" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle" >1</text>
+<text x="70" y="528" font-size="30" font-weight="bold" fill="#243744" text-anchor="start" >Interpret delegated query</text>
+<rect x="26" y="548" width="688" height="71" rx="13" fill="#fff" stroke="#ad96bd" stroke-width="1.8" />
+<text x="47" y="593" font-size="28" font-weight="normal" fill="#243744" text-anchor="start" >Target entity · target relation · source requirement</text>
+<path d="M370 619V646" fill="none" stroke="#536b7b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<circle cx="40" cy="666" r="17" fill="#79638f" stroke="#79638f" stroke-width="0"/>
+<text x="40" y="675" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle" >2</text>
+<text x="70" y="675" font-size="30" font-weight="bold" fill="#243744" text-anchor="start" >Schema-aware query planning</text>
+<rect x="26" y="695" width="688" height="99" rx="13" fill="#fff" stroke="#ad96bd" stroke-width="1.8" />
+<rect x="46" y="718" width="127" height="42" rx="8" fill="#f4eff8" stroke="#ad96bd" stroke-width="1.4" />
+<text x="109.5" y="748" font-size="28" font-weight="normal" fill="#243744" text-anchor="middle" >Part</text>
+<rect x="201" y="718" width="146" height="42" rx="8" fill="#f4eff8" stroke="#ad96bd" stroke-width="1.4" />
+<text x="274.0" y="748" font-size="28" font-weight="normal" fill="#243744" text-anchor="middle" >Relation</text>
+<rect x="375" y="718" width="133" height="42" rx="8" fill="#f4eff8" stroke="#ad96bd" stroke-width="1.4" />
+<text x="441.5" y="748" font-size="28" font-weight="normal" fill="#243744" text-anchor="middle" >Process</text>
+<rect x="536" y="718" width="154" height="42" rx="8" fill="#f4eff8" stroke="#ad96bd" stroke-width="1.4" />
+<text x="613.0" y="748" font-size="28" font-weight="normal" fill="#243744" text-anchor="middle" >Source</text>
+<path d="M173 739H201" fill="none" stroke="#536b7b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M347 739H375" fill="none" stroke="#536b7b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M508 739H536" fill="none" stroke="#536b7b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="370" y="781" font-size="24" font-weight="normal" fill="#526773" text-anchor="middle" >Schema-guided typed paths</text>
+<path d="M370 794V821" fill="none" stroke="#536b7b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<circle cx="40" cy="841" r="17" fill="#79638f" stroke="#79638f" stroke-width="0"/>
+<text x="40" y="850" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle" >3</text>
+<text x="70" y="850" font-size="30" font-weight="bold" fill="#243744" text-anchor="start" >Resolve existing component identities</text>
+</g>
+<g id="kra_visual_example">
+<rect x="26" y="870" width="688" height="218" rx="13" fill="#fff" stroke="#ad96bd" stroke-width="1.8" />
+<use href="#document" transform="translate(47 898) scale(0.85)"/>
+<text x="87" y="922" font-size="27" font-weight="normal" fill="#243744" text-anchor="start" >Document: “shaft”</text>
+<path d="M48 943H75V972H48Z M48 957H75M61 943V972" fill="none" stroke="#536b7b" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<text x="87" y="968" font-size="27" font-weight="normal" fill="#243744" text-anchor="start" >Drawing: “Item 4”</text>
+<path d="M330 914H352V949H385" fill="none" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M330 960H352V949" fill="none" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="385" y="907" width="299" height="82" rx="10" fill="#e7deed" stroke="#ad96bd" stroke-width="1.6" />
+<text x="534" y="941" font-size="25" font-weight="normal" fill="#526773" text-anchor="middle" >Canonical identity</text>
+<text x="534" y="975" font-size="30" font-weight="bold" fill="#243744" text-anchor="middle" >Part_A</text>
+<path d="M534 989V1044" fill="none" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="413" y="1011" width="241" height="28" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="534" y="1033" font-size="23" font-weight="bold" fill="#79638f" text-anchor="middle" >MAPS_TO</text>
+<text x="534" y="1073" font-size="27" font-weight="normal" fill="#243744" text-anchor="middle" >CAD: “Part_07”</text>
+<text x="49" y="1068" font-size="23" font-weight="normal" fill="#526773" text-anchor="start" >Existing cross-source links</text>
+<path d="M370 1088V1111" fill="none" stroke="#536b7b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<circle cx="40" cy="1135" r="17" fill="#79638f" stroke="#79638f" stroke-width="0"/>
+<text x="40" y="1144" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle" >4</text>
+<text x="70" y="1144" font-size="30" font-weight="bold" fill="#243744" text-anchor="start" >Typed relation / path retrieval</text>
+<rect x="26" y="1165" width="688" height="210" rx="13" fill="#fff" stroke="#ad96bd" stroke-width="1.8" />
+<rect x="45" y="1177" width="131" height="43" rx="9" fill="#f4eff8" stroke="#ad96bd" stroke-width="1.4" />
+<text x="110" y="1208" font-size="25" font-weight="normal" fill="#243744" text-anchor="middle" >Part_A</text>
+<rect x="560" y="1177" width="132" height="43" rx="9" fill="#f4eff8" stroke="#ad96bd" stroke-width="1.4" />
+<text x="626" y="1208" font-size="25" font-weight="normal" fill="#243744" text-anchor="middle" >Hole_1</text>
+<path d="M176 1199H560" fill="none" stroke="#536b7b" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="184" y="1177" width="367" height="31" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="369" y="1201" font-size="23" font-weight="bold" fill="#79638f" text-anchor="middle" >HAS_MATING_FEATURE</text>
+<rect x="45" y="1245" width="131" height="43" rx="9" fill="#f4eff8" stroke="#ad96bd" stroke-width="1.4" />
+<text x="110" y="1276" font-size="25" font-weight="normal" fill="#243744" text-anchor="middle" >Step_03</text>
+<rect x="560" y="1245" width="132" height="43" rx="9" fill="#f4eff8" stroke="#ad96bd" stroke-width="1.4" />
+<text x="626" y="1276" font-size="25" font-weight="normal" fill="#243744" text-anchor="middle" >Step_04</text>
+<path d="M176 1267H560" fill="none" stroke="#536b7b" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="184" y="1245" width="367" height="31" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="369" y="1269" font-size="23" font-weight="bold" fill="#79638f" text-anchor="middle" >PRECEDES</text>
+<rect x="45" y="1313" width="131" height="43" rx="9" fill="#f4eff8" stroke="#ad96bd" stroke-width="1.4" />
+<text x="110" y="1344" font-size="25" font-weight="normal" fill="#243744" text-anchor="middle" >Step_03</text>
+<rect x="560" y="1313" width="132" height="43" rx="9" fill="#f4eff8" stroke="#ad96bd" stroke-width="1.4" />
+<text x="626" y="1344" font-size="25" font-weight="normal" fill="#243744" text-anchor="middle" >Tool_X</text>
+<path d="M176 1335H560" fill="none" stroke="#536b7b" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="184" y="1313" width="367" height="31" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="369" y="1337" font-size="23" font-weight="bold" fill="#79638f" text-anchor="middle" >USES_TOOL</text>
+</g>
+<path d="M370 1375V1410" fill="none" stroke="#536b7b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<g id="kra_output">
+<rect x="26" y="1410" width="688" height="188" rx="13" fill="#e7deed" stroke="#ad96bd" stroke-width="1.8" />
+<text x="47" y="1448" font-size="25" font-weight="bold" fill="#79638f" text-anchor="start" >RETURNED TO APO</text>
+<circle cx="53" cy="1478" r="3.2" fill="#79638f" stroke="#79638f" stroke-width="0"/>
+<text x="68" y="1486" font-size="27" font-weight="normal" fill="#243744" text-anchor="start" >Traceable assertion · canonical entities</text>
+<circle cx="53" cy="1515" r="3.2" fill="#79638f" stroke="#79638f" stroke-width="0"/>
+<text x="68" y="1523" font-size="27" font-weight="normal" fill="#243744" text-anchor="start" >Source pointer · query status / gap reason</text>
+<text x="370" y="1580" class="math" font-size="33" text-anchor="middle">t̂ = (h, r, t, σ)</text>
+<text x="28" y="1621" font-size="26" font-weight="normal" fill="#526773" text-anchor="start" >Provides evidence for: prim, F, Γ, precedence</text>
+</g>
+</g>
+</g>
+<g id="pfa_panel" transform="translate(830 170)">
+<rect x="0" y="0" width="740" height="1460" rx="22" fill="#f0f5fa" stroke="#7f9db9" stroke-width="2.3" />
+<path d="M1 129H739" fill="none" stroke="#7f9db9" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<use href="#agent" transform="translate(28 27) scale(1.25)"/>
+<text x="98" y="55" font-size="37" font-weight="bold" fill="#243744" text-anchor="start" >(b) PFA</text>
+<text x="28" y="94" font-size="30" font-weight="bold" fill="#243744" text-anchor="start" >Part Feature Analysis Agent</text>
+<text x="28" y="119" font-size="24" font-weight="normal" fill="#526773" text-anchor="start" >CAD-based geometric and assembly-feature analysis</text>
+<g id="pfa_panel_content" transform="translate(0 -170)">
+<use href="#cad-mark" transform="translate(667 196) scale(1.1)"/>
+<g id="pfa_input">
+<rect x="26" y="330" width="688" height="139" rx="13" fill="#fff" stroke="#7f9db9" stroke-width="1.8" />
+<text x="44" y="361" font-size="23" font-weight="bold" fill="#547c97" text-anchor="start" >INPUT</text>
+<text x="143" y="362" class="math" font-size="31" text-anchor="start">q<tspan baseline-shift="sub" font-size="21">PFA</tspan> = {component ID, G<tspan baseline-shift="sub" font-size="21">cad</tspan>}</text>
+<rect x="45" y="378" width="283" height="37" rx="8" fill="#f0f5fa" stroke="#7f9db9" stroke-width="1.3" />
+<text x="186.5" y="405" font-size="24" font-weight="normal" fill="#243744" text-anchor="middle" >Target component</text>
+<rect x="341" y="378" width="350" height="37" rx="8" fill="#f0f5fa" stroke="#7f9db9" stroke-width="1.3" />
+<text x="516.0" y="405" font-size="24" font-weight="normal" fill="#243744" text-anchor="middle" >CAD geometry</text>
+<text x="45" y="446" font-size="25" font-weight="normal" fill="#526773" text-anchor="start" >Single-part multiview images + geometric statistics</text>
+</g>
+<path d="M370 469V496" fill="none" stroke="#536b7b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<g id="pfa_core_operation">
+<circle cx="40" cy="519" r="17" fill="#547c97" stroke="#547c97" stroke-width="0"/>
+<text x="40" y="528" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle" >1</text>
+<text x="70" y="528" font-size="30" font-weight="bold" fill="#243744" text-anchor="start" >Acquire multiview and geometric cues</text>
+<text x="370" y="570" font-size="25" font-weight="normal" fill="#526773" text-anchor="middle" >One part · 8-view CAD rendering · geometric statistics</text>
+</g>
+<g id="pfa_visual_example">
+<rect x="26" y="590" width="688" height="507" rx="13" fill="#fff" stroke="#7f9db9" stroke-width="1.8" />
+<text x="370" y="626" font-size="23" font-weight="bold" fill="#547c97" text-anchor="middle" >MULTIVIEW FEATURE OBSERVATION</text>
+<rect x="45" y="654" width="186" height="130" rx="9" fill="#f7fafc" stroke="#ccd8e0" stroke-width="1.3" />
+<g transform="translate(89 668) scale(0.83)">
+<rect x="0" y="0" width="105" height="76" rx="0" fill="#edf3f7" stroke="#536b7b" stroke-width="2" />
+<circle cx="53" cy="35" r="19" fill="#fff" stroke="#536b7b" stroke-width="2"/>
+<path d="M-7 35H112M53 -8V84" fill="none" stroke="#536b7b" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 4"/>
+<rect x="-4" y="76" width="113" height="12" rx="0" fill="#cfdee8" stroke="#536b7b" stroke-width="2" />
+</g>
+<text x="138.0" y="772" font-size="24" font-weight="normal" fill="#526773" text-anchor="middle" >Front view</text>
+<rect x="511" y="654" width="184" height="130" rx="9" fill="#f7fafc" stroke="#ccd8e0" stroke-width="1.3" />
+<g transform="translate(555 668) scale(0.83)">
+<rect x="0" y="0" width="108" height="82" rx="0" fill="#e7eef3" stroke="#536b7b" stroke-width="2" />
+<rect x="0" y="0" width="108" height="12" rx="0" fill="#bbcdd9" stroke="#536b7b" stroke-width="1.6" />
+<circle cx="50" cy="50" r="17" fill="#fff" stroke="#536b7b" stroke-width="2"/>
+<circle cx="85" cy="25" r="6" fill="#fff" stroke="#536b7b" stroke-width="1.6"/>
+<path d="M23 50H77M50 23V77" fill="none" stroke="#536b7b" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+</g>
+<text x="603.0" y="772" font-size="24" font-weight="normal" fill="#526773" text-anchor="middle" >Top view</text>
+<rect x="45" y="802" width="186" height="130" rx="9" fill="#f7fafc" stroke="#ccd8e0" stroke-width="1.3" />
+<g transform="translate(89 816) scale(0.83)">
+<path d="M0 0H13V67H108V81H0Z" fill="#dce8ef" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-6 34H19M58 62V88M72 62V88" fill="none" stroke="#536b7b" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+</g>
+<text x="138.0" y="920" font-size="24" font-weight="normal" fill="#526773" text-anchor="middle" >Side view</text>
+<rect x="511" y="802" width="184" height="130" rx="9" fill="#f7fafc" stroke="#ccd8e0" stroke-width="1.3" />
+<g transform="translate(554 824) scale(0.47)" stroke-linejoin="round">
+<path d="M0 86L122 28L202 72L80 132Z" fill="#e7eef3" stroke="#536b7b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 86L80 132V147L0 101Z" fill="#bacbd8" stroke="#536b7b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M80 132L202 72V87L80 147Z" fill="#cfdee8" stroke="#536b7b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 86V-33L18 -43L18 77Z" fill="#9eb6c8" stroke="#536b7b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M18 -43L98 2L98 121L18 77Z" fill="#d3e2ec" stroke="#536b7b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 -33L18 -43L98 2L80 12Z" fill="#e9f0f5" stroke="#536b7b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M80 12L98 2V121L80 132Z" fill="#a8c0d1" stroke="#536b7b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="56" cy="42" rx="20" ry="27" fill="#fff" stroke="#536b7b" stroke-width="2.4" transform="rotate(-20 56 42)"/>
+<path d="M47 18Q63 16 69 36Q76 61 61 66" fill="none" stroke="#536b7b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="106" cy="87" rx="22" ry="11" fill="#fff" stroke="#536b7b" stroke-width="2.2" transform="rotate(-25 106 87)"/>
+<path d="M85 90Q106 78 125 82" fill="none" stroke="#536b7b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="156" cy="62" rx="9" ry="4.6" fill="#fff" stroke="#536b7b" stroke-width="1.8" transform="rotate(-25 156 62)"/>
+<path d="M27 108L178 35" fill="none" stroke="#536b7b" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+</g>
+<text x="603.0" y="920" font-size="24" font-weight="normal" fill="#526773" text-anchor="middle" >Isometric view</text>
+<rect x="45" y="950" width="186" height="130" rx="9" fill="#f7fafc" stroke="#ccd8e0" stroke-width="1.3" />
+<g transform="translate(89 964) scale(0.83)">
+<circle cx="53" cy="41" r="36" fill="#e1edf4" stroke="#536b7b" stroke-width="2"/>
+<circle cx="53" cy="41" r="23" fill="#fff" stroke="#6c96af" stroke-width="3"/>
+<path d="M7 41H99M53 -3V84" fill="none" stroke="#536b7b" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+</g>
+<text x="138.0" y="1068" font-size="24" font-weight="normal" fill="#526773" text-anchor="middle" >Local hole</text>
+<rect x="511" y="950" width="184" height="130" rx="9" fill="#f7fafc" stroke="#ccd8e0" stroke-width="1.3" />
+<g transform="translate(555 964) scale(0.83)">
+<path d="M0 0H13V66H108V80H0Z" fill="#ccdce7" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-6 -6H116V88H-6Z" fill="none" stroke="#536b7b" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+</g>
+<text x="603.0" y="1068" font-size="24" font-weight="normal" fill="#526773" text-anchor="middle" >Silhouette</text>
+<text x="370" y="703" font-size="24" font-weight="normal" fill="#526773" text-anchor="middle" >Single component</text>
+<g transform="translate(257 813) scale(1.14)" stroke-linejoin="round">
+<path d="M0 86L122 28L202 72L80 132Z" fill="#e7eef3" stroke="#536b7b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 86L80 132V147L0 101Z" fill="#bacbd8" stroke="#536b7b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M80 132L202 72V87L80 147Z" fill="#cfdee8" stroke="#536b7b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 86V-33L18 -43L18 77Z" fill="#9eb6c8" stroke="#536b7b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M18 -43L98 2L98 121L18 77Z" fill="#d3e2ec" stroke="#536b7b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 -33L18 -43L98 2L80 12Z" fill="#e9f0f5" stroke="#536b7b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M80 12L98 2V121L80 132Z" fill="#a8c0d1" stroke="#536b7b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="56" cy="42" rx="20" ry="27" fill="#fff" stroke="#536b7b" stroke-width="2.4" transform="rotate(-20 56 42)"/>
+<path d="M47 18Q63 16 69 36Q76 61 61 66" fill="none" stroke="#536b7b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="106" cy="87" rx="22" ry="11" fill="#fff" stroke="#536b7b" stroke-width="2.2" transform="rotate(-25 106 87)"/>
+<path d="M85 90Q106 78 125 82" fill="none" stroke="#536b7b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="156" cy="62" rx="9" ry="4.6" fill="#fff" stroke="#536b7b" stroke-width="1.8" transform="rotate(-25 156 62)"/>
+<ellipse cx="56" cy="42" rx="24" ry="31" fill="none" stroke="#6c96af" stroke-width="3" transform="rotate(-20 56 42)"/>
+<path d="M98 115L195 69" fill="none" stroke="#6c96af" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M27 108L178 35" fill="none" stroke="#536b7b" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+</g>
+<path d="M315 788L231 756M395 808L511 756M273 864H231M474 864H511M326 970L231 1008M466 940L511 998" fill="none" stroke="#abbcc8" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<path d="M387 827L428 812V828L387 843Z" fill="#d5e5ee" stroke="#536b7b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="428" cy="820" rx="6.5" ry="10" fill="#b1cbdb" stroke="#536b7b" stroke-width="1.7" transform="rotate(-18 428 820)"/>
+<path d="M388 848L351 861" fill="none" stroke="#536b7b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="370" y="1038" font-size="23" font-weight="normal" fill="#526773" text-anchor="middle" >Shaft–hole / direction cue</text>
+<text x="370" y="1069" font-size="25" font-weight="bold" fill="#547c97" text-anchor="middle" >Candidate features</text>
+</g>
+<g id="pfa_feature_analysis">
+<circle cx="40" cy="1133" r="17" fill="#547c97" stroke="#547c97" stroke-width="0"/>
+<text x="40" y="1142" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle" >2</text>
+<text x="70" y="1142" font-size="30" font-weight="bold" fill="#243744" text-anchor="start" >Multimodal feature interpretation</text>
+<rect x="26" y="1164" width="688" height="211" rx="13" fill="#fff" stroke="#7f9db9" stroke-width="1.8" />
+<text x="49" y="1200" font-size="26" font-weight="bold" fill="#547c97" text-anchor="start" >Geometry</text>
+<text x="242" y="1200" font-size="27" font-weight="normal" fill="#243744" text-anchor="start" >Hole · plane · cylindrical surface</text>
+<text x="49" y="1239" font-size="26" font-weight="bold" fill="#547c97" text-anchor="start" >Symmetry / axis</text>
+<path d="M258 1230H314" fill="none" stroke="#536b7b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<path d="M275 1240V1219" fill="none" stroke="#536b7b" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="333" y="1239" font-size="27" font-weight="normal" fill="#243744" text-anchor="start" >Symmetry and orientation cues</text>
+<text x="49" y="1278" font-size="26" font-weight="bold" fill="#547c97" text-anchor="start" >Candidate interface</text>
+<text x="313" y="1278" font-size="27" font-weight="normal" fill="#243744" text-anchor="start" >Shaft–hole / plane–plane</text>
+<text x="49" y="1317" font-size="26" font-weight="bold" fill="#547c97" text-anchor="start" >Candidate capability</text>
+<text x="335" y="1317" font-size="27" font-weight="normal" fill="#243744" text-anchor="start" >Grasp / fixture requirements</text>
+<path d="M47 1333H694" fill="none" stroke="#cfdae2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="370" y="1360" font-size="25" font-weight="normal" fill="#526773" text-anchor="middle" >Candidates require further semantic evidence</text>
+</g>
+<path d="M370 1375V1410" fill="none" stroke="#536b7b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<g id="pfa_output">
+<rect x="26" y="1410" width="688" height="188" rx="13" fill="#dce9f1" stroke="#7f9db9" stroke-width="1.8" />
+<text x="47" y="1448" font-size="25" font-weight="bold" fill="#547c97" text-anchor="start" >RETURNED TO APO</text>
+<circle cx="53" cy="1478" r="3.2" fill="#547c97" stroke="#547c97" stroke-width="0"/>
+<text x="68" y="1486" font-size="27" font-weight="normal" fill="#243744" text-anchor="start" >Geometric features · candidate interfaces</text>
+<circle cx="53" cy="1515" r="3.2" fill="#547c97" stroke="#547c97" stroke-width="0"/>
+<text x="68" y="1523" font-size="27" font-weight="normal" fill="#243744" text-anchor="start" >Symmetry / direction · candidate tooling</text>
+<text x="370" y="1580" class="math" font-size="33" text-anchor="middle">φ<tspan baseline-shift="sub" font-size="22">i</tspan> = (φ<tspan baseline-shift="sub" font-size="22">i</tspan><tspan baseline-shift="super" font-size="22">geo</tspan>, φ<tspan baseline-shift="sub" font-size="22">i</tspan><tspan baseline-shift="super" font-size="22">feat</tspan>, φ<tspan baseline-shift="sub" font-size="22">i</tspan><tspan baseline-shift="super" font-size="22">sym</tspan>, φ<tspan baseline-shift="sub" font-size="22">i</tspan><tspan baseline-shift="super" font-size="22">F</tspan>, φ<tspan baseline-shift="sub" font-size="22">i</tspan><tspan baseline-shift="super" font-size="22">Γ</tspan>)</text>
+<text x="28" y="1621" font-size="26" font-weight="normal" fill="#526773" text-anchor="start" >Provides evidence for: (B, M), F, Θ; candidate Γ</text>
+</g>
+</g>
+</g>
+<g id="ves_panel" transform="translate(1610 170)">
+<rect x="0" y="0" width="740" height="1460" rx="22" fill="#faf3e9" stroke="#b59b78" stroke-width="2.3" />
+<path d="M1 129H739" fill="none" stroke="#b59b78" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<use href="#agent" transform="translate(28 27) scale(1.25)"/>
+<text x="98" y="55" font-size="37" font-weight="bold" fill="#243744" text-anchor="start" >(c) VES</text>
+<text x="28" y="94" font-size="30" font-weight="bold" fill="#243744" text-anchor="start" >Visual Evidence Selection Agent</text>
+<text x="28" y="119" font-size="24" font-weight="normal" fill="#526773" text-anchor="start" >Claim-oriented CAD view selection and generation</text>
+<g id="ves_panel_content" transform="translate(0 -170)">
+<use href="#eye-mark" transform="translate(667 200) scale(1.1)"/>
+<g id="ves_input">
+<rect x="26" y="330" width="688" height="139" rx="13" fill="#fff" stroke="#b59b78" stroke-width="1.8" />
+<text x="44" y="361" font-size="23" font-weight="bold" fill="#96734b" text-anchor="start" >INPUT</text>
+<text x="143" y="362" class="math" font-size="31" text-anchor="start">q<tspan baseline-shift="sub" font-size="21">VES</tspan> = {claim, involved parts, G<tspan baseline-shift="sub" font-size="21">cad</tspan>}</text>
+<rect x="45" y="378" width="222" height="37" rx="8" fill="#faf3e9" stroke="#b59b78" stroke-width="1.3" />
+<text x="156.0" y="405" font-size="24" font-weight="normal" fill="#243744" text-anchor="middle" >Claim to inspect</text>
+<rect x="280" y="378" width="190" height="37" rx="8" fill="#faf3e9" stroke="#b59b78" stroke-width="1.3" />
+<text x="375.0" y="405" font-size="24" font-weight="normal" fill="#243744" text-anchor="middle" >Involved parts</text>
+<rect x="483" y="378" width="208" height="37" rx="8" fill="#faf3e9" stroke="#b59b78" stroke-width="1.3" />
+<text x="587.0" y="405" font-size="24" font-weight="normal" fill="#243744" text-anchor="middle" >CAD model</text>
+<text x="45" y="446" font-size="25" font-weight="normal" fill="#526773" text-anchor="start" >Example claim: Is Part_A inserted along +Z?</text>
+</g>
+<path d="M370 469V496" fill="none" stroke="#536b7b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<g id="ves_core_operation">
+<circle cx="40" cy="519" r="17" fill="#96734b" stroke="#96734b" stroke-width="0"/>
+<text x="40" y="528" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle" >1</text>
+<text x="70" y="528" font-size="30" font-weight="bold" fill="#243744" text-anchor="start" >Translate claim into observation strategy</text>
+<path d="M370 548L663 584L370 620L77 584Z" fill="#fff" stroke="#b59b78" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<text x="370" y="594" font-size="28" font-weight="bold" fill="#243744" text-anchor="middle" >What needs to be observed?</text>
+<path d="M370 620V643" fill="none" stroke="#536b7b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M192 643H548" fill="none" stroke="#536b7b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M192 643V661" fill="none" stroke="#536b7b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M548 643V661" fill="none" stroke="#536b7b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+</g>
+<g id="ves_visual_example">
+<g id="ves_strategy_overview">
+<rect x="26" y="662" width="314" height="173" rx="10" fill="#fff" stroke="#b59b78" stroke-width="1.4" />
+<text x="42" y="694" font-size="27" font-weight="bold" fill="#243744" text-anchor="start" >Overview</text>
+<g transform="translate(92 705) scale(0.64)">
+<path d="M0 73L122 34L211 67L91 108Z" fill="#e8edf1" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 73V83L91 120V108Z" fill="#b8cad7" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M91 108L211 67V79L91 120Z" fill="#d3dfe8" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<g opacity="1">
+<path d="M30 21L72 7L159 40L117 56Z" fill="#e4edf3" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M30 21V72L117 104V56Z" fill="#b3c8d8" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M117 56L159 40V89L117 104Z" fill="#ccdde8" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<ellipse cx="119" cy="79" rx="16" ry="21" fill="#fff" stroke="#536b7b" stroke-width="2" transform="rotate(-18 119 79)"/>
+<path d="M114 62Q128 67 128 87" fill="none" stroke="#536b7b" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M118 75L187 49V66L118 92Z" fill="#dfbf99" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="187" cy="58" rx="10" ry="15" fill="#c79f73" stroke="#536b7b" stroke-width="2" transform="rotate(-18 187 58)"/>
+<ellipse cx="49" cy="80" rx="5" ry="2.4" fill="#fff" stroke="#536b7b" stroke-width="1.4" />
+<ellipse cx="175" cy="76" rx="5" ry="2.4" fill="#fff" stroke="#536b7b" stroke-width="1.4" />
+</g>
+<text x="183" y="820" font-size="22" font-weight="normal" fill="#526773" text-anchor="middle" >Global layout / relative position</text>
+</g>
+<g id="ves_strategy_pair">
+<rect x="384" y="662" width="314" height="173" rx="10" fill="#fff" stroke="#b59b78" stroke-width="1.4" />
+<text x="400" y="694" font-size="27" font-weight="bold" fill="#243744" text-anchor="start" >Pairwise isolation</text>
+<g transform="translate(452 708) scale(0.64)">
+<path d="M0 73L122 34L211 67L91 108Z" fill="#e8edf1" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 73V83L91 120V108Z" fill="#b8cad7" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M91 108L211 67V79L91 120Z" fill="#d3dfe8" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M30 21L72 7L159 40L117 56L30 21V72L117 104L159 89V40M117 56V104" fill="none" stroke="#bbc6cc" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M53 39L122 65V92L53 66Z" fill="#c9dbe7" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="112" cy="77" rx="15" ry="20" fill="#fff" stroke="#536b7b" stroke-width="2" transform="rotate(-18 112 77)"/>
+<path d="M118 75L187 49V66L118 92Z" fill="#dfbf99" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="187" cy="58" rx="10" ry="15" fill="#c79f73" stroke="#536b7b" stroke-width="2" transform="rotate(-18 187 58)"/>
+</g>
+<ellipse cx="524" cy="757" rx="11" ry="15" fill="none" stroke="#ad8959" stroke-width="2.7" transform="rotate(-18 524 757)"/>
+<text x="541" y="820" font-size="22" font-weight="normal" fill="#526773" text-anchor="middle" >Contact / mating observation</text>
+</g>
+<g id="ves_strategy_hidden">
+<rect x="26" y="850" width="314" height="173" rx="10" fill="#fff" stroke="#b59b78" stroke-width="1.4" />
+<text x="42" y="882" font-size="27" font-weight="bold" fill="#243744" text-anchor="start" >Removed-part view</text>
+<g transform="translate(39 909) scale(0.43)">
+<path d="M0 73L122 34L211 67L91 108Z" fill="#e8edf1" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 73V83L91 120V108Z" fill="#b8cad7" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M91 108L211 67V79L91 120Z" fill="#d3dfe8" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<g opacity="1">
+<path d="M30 21L72 7L159 40L117 56Z" fill="#e4edf3" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M30 21V72L117 104V56Z" fill="#b3c8d8" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M117 56L159 40V89L117 104Z" fill="#ccdde8" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<ellipse cx="119" cy="79" rx="16" ry="21" fill="#fff" stroke="#536b7b" stroke-width="2" transform="rotate(-18 119 79)"/>
+<path d="M114 62Q128 67 128 87" fill="none" stroke="#536b7b" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M118 75L187 49V66L118 92Z" fill="#dfbf99" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="187" cy="58" rx="10" ry="15" fill="#c79f73" stroke="#536b7b" stroke-width="2" transform="rotate(-18 187 58)"/>
+<ellipse cx="49" cy="80" rx="5" ry="2.4" fill="#fff" stroke="#536b7b" stroke-width="1.4" />
+<ellipse cx="175" cy="76" rx="5" ry="2.4" fill="#fff" stroke="#536b7b" stroke-width="1.4" />
+</g>
+<path d="M137 941H196" fill="none" stroke="#536b7b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<g transform="translate(206 909) scale(0.43)">
+<path d="M0 73L122 34L211 67L91 108Z" fill="#e8edf1" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 73V83L91 120V108Z" fill="#b8cad7" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M91 108L211 67V79L91 120Z" fill="#d3dfe8" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M30 21L72 7L159 40L117 56L30 21V72L117 104L159 89V40M117 56V104" fill="none" stroke="#bbc6cc" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M53 39L122 65V92L53 66Z" fill="#c9dbe7" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="112" cy="77" rx="15" ry="20" fill="#fff" stroke="#536b7b" stroke-width="2" transform="rotate(-18 112 77)"/>
+<path d="M118 75L187 49V66L118 92Z" fill="#dfbf99" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="187" cy="58" rx="10" ry="15" fill="#c79f73" stroke="#536b7b" stroke-width="2" transform="rotate(-18 187 58)"/>
+</g>
+<text x="89" y="980" font-size="21" font-weight="normal" fill="#526773" text-anchor="middle" >Original</text>
+<text x="256" y="980" font-size="21" font-weight="normal" fill="#526773" text-anchor="middle" >Hidden context</text>
+<text x="183" y="1008" font-size="22" font-weight="normal" fill="#526773" text-anchor="middle" >Context hidden · display only</text>
+</g>
+<g id="ves_strategy_transparent">
+<rect x="384" y="850" width="314" height="173" rx="10" fill="#fff" stroke="#b59b78" stroke-width="1.4" />
+<text x="400" y="882" font-size="27" font-weight="bold" fill="#243744" text-anchor="start" >Transparent view</text>
+<g transform="translate(450 893) scale(0.64)">
+<path d="M0 73L122 34L211 67L91 108Z" fill="#e8edf1" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 73V83L91 120V108Z" fill="#b8cad7" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M91 108L211 67V79L91 120Z" fill="#d3dfe8" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M26 53L127 90L171 75V62L127 77L26 40Z" fill="#d6b18a" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="171" cy="68" rx="10" ry="16" fill="#c69f72" stroke="#536b7b" stroke-width="2" transform="rotate(-18 171 68)"/>
+<g opacity=".30">
+<path d="M30 21L72 7L159 40L117 56Z" fill="#e4edf3" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M30 21V72L117 104V56Z" fill="#b3c8d8" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M117 56L159 40V89L117 104Z" fill="#ccdde8" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</g>
+<text x="541" y="1008" font-size="22" font-weight="normal" fill="#526773" text-anchor="middle" >Enclosure / internal relation</text>
+</g>
+<g id="ves_strategy_section">
+<rect x="26" y="1038" width="314" height="173" rx="10" fill="#fff" stroke="#b59b78" stroke-width="1.4" />
+<text x="42" y="1070" font-size="27" font-weight="bold" fill="#243744" text-anchor="start" >Section sweep</text>
+<g transform="translate(92 1081) scale(0.64)">
+<path d="M0 73L122 34L211 67L91 108Z" fill="#e8edf1" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 73V83L91 120V108Z" fill="#b8cad7" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M91 108L211 67V79L91 120Z" fill="#d3dfe8" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M32 35L68 23L151 54L116 67Z" fill="url(#hatch)" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M32 35V69L116 100V67Z" fill="url(#hatch)" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M116 67L151 54V88L116 100Z" fill="#d7e3eb" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M41 47L118 75L118 87L41 59Z" fill="#c59e71" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M118 75L175 56V68L118 87Z" fill="#dfbf99" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M22 32L158 85" fill="none" stroke="#9f825f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 4"/>
+</g>
+<text x="183" y="1196" font-size="22" font-weight="normal" fill="#526773" text-anchor="middle" >Internal interface / clearance</text>
+</g>
+<g id="ves_strategy_motion">
+<rect x="384" y="1038" width="314" height="173" rx="10" fill="#fff" stroke="#b59b78" stroke-width="1.4" />
+<text x="400" y="1070" font-size="27" font-weight="bold" fill="#243744" text-anchor="start" >Motion preview</text>
+<g transform="translate(450 1081) scale(0.64)">
+<path d="M0 73L122 34L211 67L91 108Z" fill="#e8edf1" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 73V83L91 120V108Z" fill="#b8cad7" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M91 108L211 67V79L91 120Z" fill="#d3dfe8" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<g opacity="1">
+<path d="M30 21L72 7L159 40L117 56Z" fill="#e4edf3" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M30 21V72L117 104V56Z" fill="#b3c8d8" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M117 56L159 40V89L117 104Z" fill="#ccdde8" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<ellipse cx="119" cy="79" rx="16" ry="21" fill="#fff" stroke="#536b7b" stroke-width="2" transform="rotate(-18 119 79)"/>
+<path d="M114 62Q128 67 128 87" fill="none" stroke="#536b7b" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M118 75L187 49V66L118 92Z" fill="#dfbf99" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="187" cy="58" rx="10" ry="15" fill="#c79f73" stroke="#536b7b" stroke-width="2" transform="rotate(-18 187 58)"/>
+<path d="M160 37L199 23V39L160 54Z" fill="none" stroke="#536b7b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<ellipse cx="199" cy="31" rx="9" ry="14" fill="none" stroke="#536b7b" stroke-width="1.3" stroke-dasharray="5 4" transform="rotate(-18 199 31)"/>
+<path d="M210 28L160 47" fill="none" stroke="#536b7b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" stroke-dasharray="7 6"/>
+</g>
+<text x="541" y="1196" font-size="22" font-weight="normal" fill="#526773" text-anchor="middle" >visual observation only</text>
+</g>
+<path d="M192 1221V1231H548V1221" fill="none" stroke="#536b7b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M370 1231V1245" fill="none" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+</g>
+<g id="ves_view_selection">
+<rect x="73" y="1245" width="594" height="46" rx="9" fill="#fff" stroke="#b59b78" stroke-width="1.5" />
+<text x="370" y="1277" font-size="29" font-weight="bold" fill="#243744" text-anchor="middle" >Select informative view(s)</text>
+<path d="M370 1291V1306" fill="none" stroke="#536b7b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="73" y="1306" width="594" height="78" rx="10" fill="#fff" stroke="#b59b78" stroke-width="1.5" />
+<text x="370" y="1334" font-size="27" font-weight="bold" fill="#243744" text-anchor="middle" >Evidence quality / view-state check</text>
+<use href="#quality-eye" transform="translate(91 1346) scale(0.75)"/>
+<text x="122" y="1365" font-size="23" font-weight="normal" fill="#526773" text-anchor="start" >Visibility</text>
+<use href="#quality-direction" transform="translate(233 1346) scale(0.75)"/>
+<text x="264" y="1365" font-size="23" font-weight="normal" fill="#526773" text-anchor="start" >Direction</text>
+<use href="#quality-occlusion" transform="translate(376 1346) scale(0.75)"/>
+<text x="407" y="1365" font-size="23" font-weight="normal" fill="#526773" text-anchor="start" >Occlusion</text>
+<use href="#quality-claim" transform="translate(523 1346) scale(0.75)"/>
+<text x="554" y="1365" font-size="23" font-weight="normal" fill="#526773" text-anchor="start" >Relevance</text>
+<path d="M667 1346H719V584H663" fill="none" stroke="#536b7b" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="734" y="984" font-size="22" font-weight="normal" fill="#526773" text-anchor="middle" transform="rotate(-90 734 984)">Reselect if insufficient</text>
+<path d="M370 1384V1410" fill="none" stroke="#536b7b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="391" y="1403" font-size="23" font-weight="normal" fill="#526773" text-anchor="start" >or ∅ + recapture advice</text>
+</g>
+<g id="ves_output">
+<rect x="26" y="1410" width="688" height="188" rx="13" fill="#eee0cb" stroke="#b59b78" stroke-width="1.8" />
+<text x="47" y="1448" font-size="25" font-weight="bold" fill="#96734b" text-anchor="start" >RETURNED TO APO</text>
+<circle cx="53" cy="1478" r="3.2" fill="#96734b" stroke="#96734b" stroke-width="0"/>
+<text x="68" y="1486" font-size="27" font-weight="normal" fill="#243744" text-anchor="start" >Evidence view · capture metadata / rationale</text>
+<circle cx="53" cy="1515" r="3.2" fill="#96734b" stroke="#96734b" stroke-width="0"/>
+<text x="68" y="1523" font-size="27" font-weight="normal" fill="#243744" text-anchor="start" >Quality status · insufficiency / recapture advice</text>
+<text x="370" y="1580" class="math" font-size="33" text-anchor="middle">VES(c, G<tspan baseline-shift="sub" font-size="22">cad</tspan>) → e<tspan baseline-shift="sub" font-size="22">vis</tspan> or ∅</text>
+<text x="28" y="1621" font-size="26" font-weight="normal" fill="#526773" text-anchor="start" >Provides evidence for: F, Θ, spatial claims</text>
+</g>
+</g>
+</g>
+<g id="evidence_return">
+<path d="M420 1630V1662" fill="none" stroke="#536b7b" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M1200 1630V1662" fill="none" stroke="#536b7b" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M1980 1630V1662" fill="none" stroke="#536b7b" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="50" y="1662" width="2300" height="200" rx="15" fill="#f1f5f7" stroke="#a2b4c0" stroke-width="1.8" />
+<text x="1200" y="1692" font-size="29" font-weight="bold" fill="#243744" text-anchor="middle" >Local evidence and analysis results returned to APO</text>
+<text x="420" y="1729" font-size="24" font-weight="normal" fill="#526773" text-anchor="middle" >Knowledge space</text>
+<path d="M420 1738V1748" fill="none" stroke="#abbcc8" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-light)"/>
+<text x="1200" y="1729" font-size="24" font-weight="normal" fill="#526773" text-anchor="middle" >Geometric feature space</text>
+<path d="M1200 1738V1748" fill="none" stroke="#abbcc8" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-light)"/>
+<text x="1980" y="1729" font-size="24" font-weight="normal" fill="#526773" text-anchor="middle" >Visual observation space</text>
+<path d="M1980 1738V1748" fill="none" stroke="#abbcc8" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-light)"/>
+<text x="420" y="1770" font-size="28" font-weight="bold" fill="#243744" text-anchor="middle" >Knowledge evidence</text>
+<text x="1200" y="1770" font-size="28" font-weight="bold" fill="#243744" text-anchor="middle" >Geometric analysis</text>
+<text x="1980" y="1770" font-size="28" font-weight="bold" fill="#243744" text-anchor="middle" >Visual evidence</text>
+<path d="M420 1781V1805H1168" fill="none" stroke="#abbcc8" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-light)"/>
+<path d="M1980 1781V1805H1232" fill="none" stroke="#abbcc8" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-light)"/>
+<path d="M1200 1781V1790" fill="none" stroke="#abbcc8" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-light)"/>
+<text x="1200" y="1816" class="math" font-size="31" text-anchor="middle">ℰ<tspan baseline-shift="super" font-size="20">(k)</tspan></text>
+<path d="M1200 1826V1842H1445" fill="none" stroke="#536b7b" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="1470" y="1853" font-size="30" font-weight="bold" fill="#243744" text-anchor="start" >APO planning state</text>
+<text x="1170" y="1851" font-size="25" font-weight="normal" fill="#526773" text-anchor="end" >Evidence for current planning state</text>
+<text x="50" y="1904" font-size="29" font-weight="normal" fill="#243744" text-anchor="start" >Local evidence / analysis only. Agents do not update the global graph or produce final sequences; APO maintains the planning state.</text>
+</g>
+</svg>

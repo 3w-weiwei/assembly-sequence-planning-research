@@ -1,0 +1,50 @@
+{
+  "total_files": 1,
+  "success_count": 1,
+  "error_count": 0,
+  "neo4j_exported": false,
+  "validation_summary": {
+    "fixed_triples": {
+      "accepted": 835,
+      "rejected": 0,
+      "merged_count": 260,
+      "generated_count": 0
+    },
+    "open_knowledge": {
+      "accepted": 0,
+      "rejected": 0,
+      "merged_count": 0
+    }
+  },
+  "started_at": "2026-07-29T00:57:38.697345",
+  "finished_at": "2026-07-29T00:57:39.466811",
+  "artifacts_summary": [
+    {
+      "source_file": "D:\\文档\\论文备份\\0726补充案例与图\\案例原始资料\\02锂电池-产线组装资料\\zongzhuang.STEP",
+      "doc_id": "4196d0eb018c1a64f5388e300da62470",
+      "num_chunks": 0,
+      "num_images": 0,
+      "num_components": 19,
+      "num_extractions": 0,
+      "num_workflow_steps": 0,
+      "num_triples": 835,
+      "num_open_knowledge": 0,
+      "validation_report": {
+        "fixed_triples": {
+          "accepted": 835,
+          "rejected": 0,
+          "merged_count": 260,
+          "generated_count": 0,
+          "issues": []
+        },
+        "open_knowledge": {
+          "accepted": 0,
+          "rejected": 0,
+          "merged_count": 0,
+          "issues": []
+        }
+      },
+      "errors": 0
+    }
+  ]
+}

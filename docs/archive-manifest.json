@@ -1,0 +1,2632 @@
+[
+  {
+    "path": ".gitattributes",
+    "bytes": 71,
+    "sha256": "272fb727f32bb836447734e4cddcd457568025f09c323b0ff8805b957534a998"
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 107,
+    "sha256": "ff5ae6ee803d9600c253a0a6922c933a5a7cc55f31c3073db6e530e91a938eda"
+  },
+  {
+    "path": "AGENTS.md",
+    "bytes": 1237,
+    "sha256": "24720db0f10bbc181c0b81b00cb57e9f5653c6cf82df2ef0b523ac161f8666d3"
+  },
+  {
+    "path": "data/processed/battery/neo4j/graph-for-illustrations.json",
+    "bytes": 3140197,
+    "sha256": "2b140184271603af38f1053e550269a584bb7abbb15257eb4d3820fe147f4ced"
+  },
+  {
+    "path": "data/processed/battery/neo4j/graph-summary.json",
+    "bytes": 824,
+    "sha256": "795e4c2cab4777a776a0d9690d30a0544eac46b47e103008d940ff8fd43d260b"
+  },
+  {
+    "path": "data/processed/battery/neo4j/graph.json",
+    "bytes": 3776183,
+    "sha256": "472dbc64117a75091b82077a2130171359c6b8f8ceb66a39e494a93fb516ee0d"
+  },
+  {
+    "path": "data/processed/README.md",
+    "bytes": 1007,
+    "sha256": "131a39e7af159889326ceb32889931284ff615de983d2a199a482c6ae3d751af"
+  },
+  {
+    "path": "data/processed/vise/neo4j/graph-summary.json",
+    "bytes": 859,
+    "sha256": "17a12872554492db981081d5c89a8841c254e62eaf1940338cbfe8ffdc711e2e"
+  },
+  {
+    "path": "data/processed/vise/neo4j/graph.json",
+    "bytes": 3469489,
+    "sha256": "16075f3b9ccc5ec4b0548d0675ca46fedb0e04e6636bf09e1b0db335f2d62fd5"
+  },
+  {
+    "path": "data/processed/vise/neo4j/historical/neo4j_before_complete_model_20260728.cypher",
+    "bytes": 2207036,
+    "sha256": "f2322817d719225f19633435241fcd5f0a088f3f74677469671d62f581ab2f58"
+  },
+  {
+    "path": "data/processed/vise/neo4j/historical/neo4j_before_complete_model_20260728.meta.json",
+    "bytes": 367,
+    "sha256": "c6e8d3119a2fe795b0d765f2ea0b2f6d824916c2426b85e9c75585bf59c63a5a"
+  },
+  {
+    "path": "data/raw/battery/zongzhuang.STEP",
+    "bytes": 631674,
+    "sha256": "131ec2b6b905e78949f0533cc6f819cfed259f00d5feadc583ac1684a7f5cc8e"
+  },
+  {
+    "path": "data/raw/battery/作业指导书/step1.png",
+    "bytes": 307026,
+    "sha256": "afb3947fbdd1f108e7210df1f75dad49807f9184d8ca4d5dfa2343047c1aaad7"
+  },
+  {
+    "path": "data/raw/battery/作业指导书/step10.png",
+    "bytes": 452357,
+    "sha256": "6d66986c8900494075ded77585b6a55f1f99ae581f128b0c6941fe8e26f7fa5c"
+  },
+  {
+    "path": "data/raw/battery/作业指导书/step11.png",
+    "bytes": 153663,
+    "sha256": "65b7afa6825b3fe2316e9d2e6d10f1c8c840cdcb19e3cb5c310020f729e85dcb"
+  },
+  {
+    "path": "data/raw/battery/作业指导书/step12.png",
+    "bytes": 388196,
+    "sha256": "611cb6bb564046006768a60e3728c5d9f98104a17f6b3b9304a14d2204bbf783"
+  },
+  {
+    "path": "data/raw/battery/作业指导书/step2.png",
+    "bytes": 236991,
+    "sha256": "23a885429b0fe8ef0801ad6896e8fb878857d94e9c050164ca25b0a3da354861"
+  },
+  {
+    "path": "data/raw/battery/作业指导书/step3.png",
+    "bytes": 177615,
+    "sha256": "6b9bca3c357731eeac0f8ccb856623719c396a0851bc493bb00d1af7a7cecb09"
+  },
+  {
+    "path": "data/raw/battery/作业指导书/step4.png",
+    "bytes": 238393,
+    "sha256": "a5ee3ba68c46844c7fdcb05badf6a8603b8a1267de6b53f5a50070230b9a9437"
+  },
+  {
+    "path": "data/raw/battery/作业指导书/step5.png",
+    "bytes": 217936,
+    "sha256": "b3cabad799d183c9139cfdd316d746ce5541bf200c7c476f2f6de827f6626f56"
+  },
+  {
+    "path": "data/raw/battery/作业指导书/step6.png",
+    "bytes": 445991,
+    "sha256": "3a368f193dbdc27b6ad4def8ae26b3dbe680ec468089e7dedec3092c6d5065af"
+  },
+  {
+    "path": "data/raw/battery/作业指导书/step7.png",
+    "bytes": 144104,
+    "sha256": "4f2b7cfadc52efaad4cdad336864f94d5e0a2dee0426d83149daa243966a0f92"
+  },
+  {
+    "path": "data/raw/battery/作业指导书/step8.png",
+    "bytes": 300979,
+    "sha256": "b52a31dc6bd8b230d9510d807171667c6493fd8d6760e8b4475990634a3a5ebb"
+  },
+  {
+    "path": "data/raw/battery/作业指导书/step9.png",
+    "bytes": 344604,
+    "sha256": "4550968595a009434ba7028f3b96f3c3e0c9f18907f2862eb487d719384adf66"
+  },
+  {
+    "path": "data/raw/battery/作业指导书/作业指导书.html",
+    "bytes": 8683,
+    "sha256": "d8cb3d9bf66a959d65bb331a778f830b5a4d7b046219062461ac3e303e618c20"
+  },
+  {
+    "path": "data/raw/battery/工艺文档.pdf",
+    "bytes": 107016,
+    "sha256": "1707e3aea71220d9e506c272a712cdd734125b4216b960289d82249b46889c8f"
+  },
+  {
+    "path": "data/raw/vise/机用虎钳整套图纸/固定钳座零件工作图.png",
+    "bytes": 33534,
+    "sha256": "8c578599c8bdfb5a2c86011624bdc1b6a46878a4eea794115f1cdda74fb1b583"
+  },
+  {
+    "path": "data/raw/vise/机用虎钳整套图纸/小零件图.png",
+    "bytes": 88589,
+    "sha256": "dda580930d6b4abe43463c238e6291d6f2726cf35ca36342a41eed6ee5a94df2"
+  },
+  {
+    "path": "data/raw/vise/机用虎钳整套图纸/机用虎钳装配图.png",
+    "bytes": 46361,
+    "sha256": "ba7b96545089ac4a7f162cfff5479a6cd697003c9735d641aaf2a46a8b1ddb95"
+  },
+  {
+    "path": "data/raw/vise/机用虎钳整套图纸/活动钳身零件图.PNG",
+    "bytes": 38809,
+    "sha256": "fb8efc3110cdf060d26a70a5b64c370aacdb47ed42839fccb8c97da9643e6621"
+  },
+  {
+    "path": "data/raw/vise/机用虎钳整套图纸/螺杆零件工作图.png",
+    "bytes": 30573,
+    "sha256": "dfa9a2dc56399b6c11e02c59bcbf6b322d52b025011618037a0769cc8e321d19"
+  },
+  {
+    "path": "data/raw/vise/机用虎钳整套图纸/螺母块零件图.png",
+    "bytes": 27593,
+    "sha256": "3431010d086c9ee72b232331d0508b0ee46e8c6b26f023d5a830a3ed3e914051"
+  },
+  {
+    "path": "data/raw/vise/机用虎钳整套图纸/钳口板零件工作图.png",
+    "bytes": 28281,
+    "sha256": "ca6a7821ffefcb29e0554d4c2ac6189106e061fd42284328f13713c97eaaadb3"
+  },
+  {
+    "path": "data/raw/vise/虎钳装配体_complete.STEP",
+    "bytes": 6598811,
+    "sha256": "b34293b60f71b9a9109d7fd783d3dc783dc6d238570a29592bbb96f81fe28879"
+  },
+  {
+    "path": "data/raw/vise/装配图.STEP",
+    "bytes": 6534741,
+    "sha256": "111665663b14171884bfcf3ab995a1deaf36adfa70038e91cfa69715baf86e50"
+  },
+  {
+    "path": "data/raw/vise/设计说明书正文.pdf",
+    "bytes": 3009807,
+    "sha256": "3e03c9b03a2dd70f91c90b053454be5e03906f35d586140312bd72e56d03dfd6"
+  },
+  {
+    "path": "docs/HANDOFF.md",
+    "bytes": 2570,
+    "sha256": "60d821a7e5c56ba55c0a8a85267338a4cb716c0a89b0fa85e457b05c28dff26d"
+  },
+  {
+    "path": "docs/history/2026-10-09-author-decisions.md",
+    "bytes": 5738,
+    "sha256": "dcf0e171ba2b6b93b2bc76cac26398478001c28717429c6eac32fcb867979182"
+  },
+  {
+    "path": "docs/METHOD-AND-EVIDENCE.md",
+    "bytes": 3150,
+    "sha256": "18011dac57864c308451002bf62e801d14b90cc1d81d848e1579c3508124ccfa"
+  },
+  {
+    "path": "docs/REPRODUCE.md",
+    "bytes": 2302,
+    "sha256": "5da503bc1033606854b20ebbde8d6b4b334db8716fad65b98d7b6e4838f4424f"
+  },
+  {
+    "path": "docs/source-files.json",
+    "bytes": 97384,
+    "sha256": "637b75b4ddf74a0ac7c95bef86e982d80774f8a657d6f2cf7cb2e8bf8cc57dcf"
+  },
+  {
+    "path": "figures/fig-01/manuscript.png",
+    "bytes": 437680,
+    "sha256": "eea1b364f7fb6f05988c87e02b27560e9b6f2276ff7c4055a2349f5e39dd86b4"
+  },
+  {
+    "path": "figures/fig-01/october-high-resolution.png",
+    "bytes": 631633,
+    "sha256": "85c64d13d4aff82d9f73a1fbdc82f7dbb51c83c4208a7f03f829bc6613b0b052"
+  },
+  {
+    "path": "figures/fig-01/source/export_figure_zh_v4.ps1",
+    "bytes": 3031,
+    "sha256": "c2c6b059340a5655372bb33652552df5773b1df8a6dec3f58140eef788a5eff4"
+  },
+  {
+    "path": "figures/fig-01/source/two_stage_framework_zh_v4.pdf",
+    "bytes": 340508,
+    "sha256": "1a9610dc5ce56b0423d91ba663eb7b738e11f20730f0c75377614ac171390bfd"
+  },
+  {
+    "path": "figures/fig-01/source/two_stage_framework_zh_v4.svg",
+    "bytes": 54171,
+    "sha256": "27cd923b126b738c517d8ad84bcd6e24c8bbfc499996a61ba3d40a2687e910ca"
+  },
+  {
+    "path": "figures/fig-01/source/two_stage_framework_zh_v4_600dpi.png",
+    "bytes": 1234917,
+    "sha256": "12d5b84572cf8cba74c29f49f6470bbde86f62decfc04d167a9db5637cc9869c"
+  },
+  {
+    "path": "figures/fig-02/manuscript.png",
+    "bytes": 529877,
+    "sha256": "b9f82023d22613195b308728858eda8ee39c44923e4a685b827e10d975f3e13e"
+  },
+  {
+    "path": "figures/fig-02/october-high-resolution.png",
+    "bytes": 12698318,
+    "sha256": "784a467e5da133d2846082da1b8070ae204cb54fe25aefa1ab89e143ebd30109"
+  },
+  {
+    "path": "figures/fig-02/source/cuboid_geometry.json",
+    "bytes": 922228,
+    "sha256": "7173078fdb13c7f48331e92ef576021bf6fc507751050e0795ceecba158a4642"
+  },
+  {
+    "path": "figures/fig-02/source/Fig2_KG_three_layers.pdf",
+    "bytes": 2322289,
+    "sha256": "cc0b88ff03ea34a5509d260f5f8ce18a5f3830c9d975205a68bcb50613645e7d"
+  },
+  {
+    "path": "figures/fig-02/source/Fig2_KG_three_layers_notes.md",
+    "bytes": 6960,
+    "sha256": "e14cd1ae42616625280ebe76437bec4bbc80d26356d3a2311d6c519a66150107"
+  },
+  {
+    "path": "figures/fig-02/source/Fig2_KG_three_layers_source.svg",
+    "bytes": 2934656,
+    "sha256": "ed256d788f46d902da805391450a198b729da4c7bbf21515b6ad69942c5f1cc6"
+  },
+  {
+    "path": "figures/fig-02/source/render_cuboid.cjs",
+    "bytes": 1725,
+    "sha256": "b8cdb01af3f2aa90d7b5c197eb4d741cf8cf43ff390b2cf5d3fef3547613509d"
+  },
+  {
+    "path": "figures/fig-02/source/render_layout.cjs",
+    "bytes": 642,
+    "sha256": "3b3cb65e51e40b0a1fafdf6f2f12823b6846693f6d6ddf45281f0584a1537d03"
+  },
+  {
+    "path": "figures/fig-02/source/render_reference_layout.cjs",
+    "bytes": 564,
+    "sha256": "cfc34aad4be4b87d136404b351faad8fd0b8bc4afeed09622baf5f795b6333e9"
+  },
+  {
+    "path": "figures/fig-02/source/test_renderer.cjs",
+    "bytes": 615,
+    "sha256": "758915c0bea7af49d4d7f2a2dfd667f113903bb96cb5102ba6ddd3fc1ae68e31"
+  },
+  {
+    "path": "figures/fig-02/source/图2_来源候选.svg",
+    "bytes": 6941184,
+    "sha256": "fa363473183e549245edb71d18d13baa433f5671a0699721289ecc03bcfb8e4b"
+  },
+  {
+    "path": "figures/fig-02/source/装配知识图谱_长方体交互预览.html",
+    "bytes": 6193824,
+    "sha256": "ae7cf6f0b95453c5cb6d3e8d65ab052152e282586016e87de28c04d9db09e10b"
+  },
+  {
+    "path": "figures/fig-03/manuscript.png",
+    "bytes": 319208,
+    "sha256": "1c73aade21e51f33bde7769629919ab6c7f1e8a8bb95334c232116ea8f137721"
+  },
+  {
+    "path": "figures/fig-03/october-high-resolution.png",
+    "bytes": 487325,
+    "sha256": "61f52be853463b7553d64f4b77073fdf0f86867bb2a94e755b36b9c5af07755f"
+  },
+  {
+    "path": "figures/fig-03/source/Fig3_online_planning_workflow_zh.pdf",
+    "bytes": 300327,
+    "sha256": "a5c31d6b0fdfc105671a6bd2999529cfad6eca155e17bc87aef6951afd69faef"
+  },
+  {
+    "path": "figures/fig-03/source/Fig3_online_planning_workflow_zh.svg",
+    "bytes": 28684,
+    "sha256": "638bbcaa5cb3362a8f1644879477fd1740fa1b218049449b7a54289526c56d25"
+  },
+  {
+    "path": "figures/fig-03/source/图3_SVG处理说明.txt",
+    "bytes": 1032,
+    "sha256": "cad0548c37929085352df49f561ce92d791fa691e6df29a34ef74058a078a034"
+  },
+  {
+    "path": "figures/fig-03/source/图3_多智能体证据闭环_高度还原.svg",
+    "bytes": 199170,
+    "sha256": "2c857c81da15e3fc9bf013772f42533edec67f870ca0f049a91fd70ddb103e78"
+  },
+  {
+    "path": "figures/fig-03/source/图3_审阅修订候选.png",
+    "bytes": 1188438,
+    "sha256": "664f693dba993ed26a482a9bf98a8d34181b4df128cdd198f4237f891f3fffbc"
+  },
+  {
+    "path": "figures/fig-03/source/图3_审阅修订候选.svg",
+    "bytes": 199845,
+    "sha256": "53f5d94eae197ac779f9f64aaad50557eb06dfda3f50567069419b02ce5bb31e"
+  },
+  {
+    "path": "figures/fig-04/manuscript.png",
+    "bytes": 482654,
+    "sha256": "5fd5f409a0689902efed215ed8fae6d83404b13d315db036745d818558401bc3"
+  },
+  {
+    "path": "figures/fig-04/october-high-resolution.png",
+    "bytes": 693565,
+    "sha256": "702e7c3c9644d12c9d573acbca440aec6d8eebbf6988b3213408844c4be6b38d"
+  },
+  {
+    "path": "figures/fig-04/source/Fig4_design_notes.md",
+    "bytes": 9087,
+    "sha256": "c6175bf149b71488ad23fa5136355341eee39a3b53e3d30d50235ca07275098d"
+  },
+  {
+    "path": "figures/fig-04/source/Fig4_specialized_agents.pdf",
+    "bytes": 236704,
+    "sha256": "5c0cc6c76b5a4ba37daa8d3904756093403d0e14283478405e851ef5b24a8d1d"
+  },
+  {
+    "path": "figures/fig-04/source/Fig4_specialized_agents_source.svg",
+    "bytes": 54483,
+    "sha256": "28cf20979e2fc54f08a6c7e94e906893f277bcd82b6de4a7062ef326325b9db9"
+  },
+  {
+    "path": "figures/fig-04/source/图4_SVG处理说明.txt",
+    "bytes": 1288,
+    "sha256": "fbf6d9e850165df331671b62edf2d341d20321d7040ed0ae0dc1191f8dda158f"
+  },
+  {
+    "path": "figures/fig-04/source/图4_三个专业智能体_高度还原.svg",
+    "bytes": 600324,
+    "sha256": "a67ebdf724661cbc203f2732545cc019e9e6324ed2b42909d81b4714713e7c06"
+  },
+  {
+    "path": "figures/fig-05/manuscript.png",
+    "bytes": 193465,
+    "sha256": "f3f9f60324049effa735094d4829e73484b3d9258e08bcef152a714c3d120c9c"
+  },
+  {
+    "path": "figures/fig-05/october-high-resolution.png",
+    "bytes": 1454881,
+    "sha256": "43357e1b9428d3e7ecf39f43f95b468ab0d64f962ca84df1c8167704d2cc3463"
+  },
+  {
+    "path": "figures/fig-05/source/案例一_虎钳原始材料.pdf",
+    "bytes": 2184826,
+    "sha256": "b74fbbbd0230ede7db0555b6d9ef014598d7a029358ee79639dfde022b776626"
+  },
+  {
+    "path": "figures/fig-05/source/案例一_虎钳原始材料.svg",
+    "bytes": 2118947,
+    "sha256": "1cbdaf846285556037a3785fbc836ea11f252740a7daeab503e6be3fd2f59bff"
+  },
+  {
+    "path": "figures/fig-06/manuscript.png",
+    "bytes": 421984,
+    "sha256": "a00cef2ab4409d0c9e3283f15009965d40a139578ee5971a3333a4ba333ca67e"
+  },
+  {
+    "path": "figures/fig-06/october-high-resolution.png",
+    "bytes": 4206508,
+    "sha256": "47c89dc804ec702dc81cad80e5122a05b613e24b6ba12ae8c0a0f2adc2d1d1b5"
+  },
+  {
+    "path": "figures/fig-06/source/放大窗重新布局核对.json",
+    "bytes": 22685,
+    "sha256": "30f7ce15dda12d2cffb23e940609a8a759556c2500ce5485542ad2ce05a76cdb"
+  },
+  {
+    "path": "figures/fig-06/source/素材与放大区核对.json",
+    "bytes": 8044,
+    "sha256": "77123c96752aa6e90fac2fca79e8f6723bb06a1b85d0b633bd87ee1d5ce5e9b9"
+  },
+  {
+    "path": "figures/fig-06/source/虎钳知识图谱_全局与四处局部放大.pdf",
+    "bytes": 1209595,
+    "sha256": "86e872eb60a334730cc46d09917769a2a52d6fe8aea49f5d2083225ebad88d90"
+  },
+  {
+    "path": "figures/fig-06/source/虎钳知识图谱_全局与四处局部放大.svg",
+    "bytes": 1272414,
+    "sha256": "90c58a12e62363bead3c72b24170d0e4dea6517deb7e0962baaf15ea85101e96"
+  },
+  {
+    "path": "figures/fig-06/source/说明.txt",
+    "bytes": 651,
+    "sha256": "c17a5b34ab2270c0e73616beb8f31975a025cb9f66262c3181cc128cc8e733af"
+  },
+  {
+    "path": "figures/fig-07/manuscript.png",
+    "bytes": 465671,
+    "sha256": "4e1ebcc25d2ac0ce35cbfc92e6b246c77db4eaaf7a8c5a6385ce8f5d5d439272"
+  },
+  {
+    "path": "figures/fig-07/october-high-resolution.png",
+    "bytes": 817853,
+    "sha256": "090702f2ea907b053c8472bcc64ca3fa3bda0abc29f4ca2e507fc40d2317d074"
+  },
+  {
+    "path": "figures/fig-07/source/图6_图题与正文说明.md",
+    "bytes": 4801,
+    "sha256": "e54703d10461571072b7de32100dd156777b68a771d95dc1d295acea7ace39ff"
+  },
+  {
+    "path": "figures/fig-07/source/图6_审阅修订候选.png",
+    "bytes": 868875,
+    "sha256": "be1c9d9eb162f052a70bea3b38d1413da9f21e116d10330e442556b00852ad33"
+  },
+  {
+    "path": "figures/fig-07/source/图6_审阅修订候选.svg",
+    "bytes": 217922,
+    "sha256": "b11a7b9fb5ace950e1f8dd4c4cfa89df91a4921c6451f22fb08dfbf46d209a7a"
+  },
+  {
+    "path": "figures/fig-07/source/图6_虎钳案例执行轨迹.pdf",
+    "bytes": 400755,
+    "sha256": "ad1bf264ed5e6a1377464131057226235601ff59df620a5c9d69d64af64bbf10"
+  },
+  {
+    "path": "figures/fig-07/source/图6_虎钳案例运行路线.svg",
+    "bytes": 2027467,
+    "sha256": "a4a8930ac8bd73f538d6d48445a7703feb24049a6065128508c89ed73b860997"
+  },
+  {
+    "path": "figures/fig-07/source/案例一-机用虎钳执行轨迹流程图_微调优化_可编辑文字.svg",
+    "bytes": 239736,
+    "sha256": "9fafba6d45647c65646ab6ea2e9feabbc576070a5f478878ca59c9b33a2880aa"
+  },
+  {
+    "path": "figures/fig-08/manuscript.png",
+    "bytes": 277467,
+    "sha256": "3535c5de03f3a6e4bb0da699cc5d4dd4e2bc096bd358ca01bbaeaa1b36cb305a"
+  },
+  {
+    "path": "figures/fig-08/october-high-resolution.png",
+    "bytes": 4683559,
+    "sha256": "75c189144179307ce0a874b7ed122fe6ca6e6f479ee93f04f4ce89ffc9710322"
+  },
+  {
+    "path": "figures/fig-08/source/S3_钳口板侧紧固.png",
+    "bytes": 1593440,
+    "sha256": "c0c12c2cb38307b8ffa7438a69cb40f3405908e7984cc404b94a151e8ce76371"
+  },
+  {
+    "path": "figures/fig-08/source/图注.txt",
+    "bytes": 740,
+    "sha256": "7fd539a705f0f173ea3078db1922483632e4b647423a47635e455e6fb0e634bb"
+  },
+  {
+    "path": "figures/fig-08/source/机用虎钳候选装配结果_S3修正版.pdf",
+    "bytes": 6027675,
+    "sha256": "d418e4ca8e66d2c2ce24e3da014f2988c4f616cb5e4fa91d9c9f837fe0be72ab"
+  },
+  {
+    "path": "figures/fig-08/source/机用虎钳候选装配结果_S3修正版.svg",
+    "bytes": 6977633,
+    "sha256": "8de014056375e9aae94df4eddab306a99a215aa102748b46e909780b7b601a9f"
+  },
+  {
+    "path": "figures/fig-08/source/步骤语义与标签.json",
+    "bytes": 3375,
+    "sha256": "166985213fe171cd2c27cfe333cc98b312cd1b4219298e2a6b38cb208d239ca4"
+  },
+  {
+    "path": "figures/fig-08/source/约束核对.json",
+    "bytes": 819,
+    "sha256": "2a68300f25d57eef47db4e93cc976be53b32f3108f5d71af4438dcaa9494e236"
+  },
+  {
+    "path": "figures/fig-09/manuscript.png",
+    "bytes": 309239,
+    "sha256": "5db2a2c161e5255239baf85fdacd7dfec2fae43519d60b35f4e143c305e753c9"
+  },
+  {
+    "path": "figures/fig-09/october-high-resolution.png",
+    "bytes": 2696861,
+    "sha256": "68cc485c8f5dc48ec2a86ba643aebebac4aea9984112ff0238fdd6cd27de079f"
+  },
+  {
+    "path": "figures/fig-09/source/材料来源与使用说明.txt",
+    "bytes": 673,
+    "sha256": "e94dc13de5bc2b148586793a4161a75d3405b20418d05ccc49475f8c3d27818e"
+  },
+  {
+    "path": "figures/fig-09/source/案例二_锂电池原始材料.pdf",
+    "bytes": 3026933,
+    "sha256": "7d3793c4b20e2fc785ec33fc7fe802280487f6229b489e0d3fe1d4f0eefe4983"
+  },
+  {
+    "path": "figures/fig-09/source/案例二_锂电池原始材料.svg",
+    "bytes": 3592974,
+    "sha256": "399d8b5a86928e3bbed0684273236005b19a3abab4a7dba3bffa993ead81a5cb"
+  },
+  {
+    "path": "figures/fig-10/manuscript.png",
+    "bytes": 441665,
+    "sha256": "025431cc14d07f5dfff9c94c4fac07cef2065eb096311717f14b70b72d9b6cc1"
+  },
+  {
+    "path": "figures/fig-10/october-high-resolution.png",
+    "bytes": 14263036,
+    "sha256": "64355fcd521aa7354f94f492e6c85ca55209fa6c8d9e9073518f876c99aa9fa1"
+  },
+  {
+    "path": "figures/fig-10/source/放大窗重新布局核对.json",
+    "bytes": 18482,
+    "sha256": "e19d7655bbefa541df6e49f6b7f6c8e5262bc3e061ab9ddf91562223344a00a9"
+  },
+  {
+    "path": "figures/fig-10/source/锂电池知识图谱_全局与关键子图.pdf",
+    "bytes": 1860778,
+    "sha256": "b64ee365736fa172918670088caff399f3403e476fe5e1007c207389db37299f"
+  },
+  {
+    "path": "figures/fig-10/source/锂电池知识图谱_全局与关键子图.svg",
+    "bytes": 2636780,
+    "sha256": "a1110f5aeb69e926c19e9b121c8966f61688564bebf916e1f5930a6729f5c7ff"
+  },
+  {
+    "path": "figures/fig-11/manuscript.png",
+    "bytes": 476287,
+    "sha256": "d36d5bdacc10384a4ac85d28e53f8754aade046197fb3f9621fe4cabc054c81e"
+  },
+  {
+    "path": "figures/fig-11/october-high-resolution.png",
+    "bytes": 850591,
+    "sha256": "fc10c7f3d8baa6e4fe86c2e4adb6498729d9ccebcf19044ab43cfaf58b9a3966"
+  },
+  {
+    "path": "figures/fig-11/source/图8_审阅修订候选.png",
+    "bytes": 981662,
+    "sha256": "6fd65fb36df83502162eb275b53a420525ed401f0ae40a24728ef49e77a4bb7f"
+  },
+  {
+    "path": "figures/fig-11/source/图8_审阅修订候选.svg",
+    "bytes": 261731,
+    "sha256": "e02d7f891a1e0860d2574156527b35c72185773dcef086767d04f570c811934a"
+  },
+  {
+    "path": "figures/fig-11/source/锂电池执行轨迹_整理与图注.md",
+    "bytes": 9422,
+    "sha256": "03161d7e26c672d1569a50fd14dba434f6bf88125222a8d092f1a7f81024e801"
+  },
+  {
+    "path": "figures/fig-11/source/锂电池案例执行轨迹.pdf",
+    "bytes": 408645,
+    "sha256": "6a56ff41d9e393643b1b79ed0648e5ca03e1f413a44d5085d4b49d3b1d3c5da0"
+  },
+  {
+    "path": "figures/fig-11/source/锂电池案例执行轨迹.svg",
+    "bytes": 1371203,
+    "sha256": "f38e2cf9ef7ac314abcdb5acd84581f5d27a8e870db8b7ddc09355bb2d304e4e"
+  },
+  {
+    "path": "figures/fig-11/source/锂电池模组装配规划流程图_微调优化_可编辑文字.svg",
+    "bytes": 270379,
+    "sha256": "b1cb86fb31c76ea67348f9dee79dfc618da6ca068151b46fe86b8e7e24b0e8f0"
+  },
+  {
+    "path": "figures/index.json",
+    "bytes": 7477,
+    "sha256": "7bc876bbb3d1b4cbf247ab4e9fd918c8dcb0696303d0965e25b818b07a4d0dfd"
+  },
+  {
+    "path": "figures/README.md",
+    "bytes": 1217,
+    "sha256": "6a543718426cd5a6c068165271be9fd22882ac8a349704805f360455b6d26f4c"
+  },
+  {
+    "path": "figures/supplement-battery-sequence/CAD阶段素材/S1_完成位姿.png",
+    "bytes": 125879,
+    "sha256": "3208e080069a304f5186e98ed379e6262ab36216561859c826d9a1284b698073"
+  },
+  {
+    "path": "figures/supplement-battery-sequence/CAD阶段素材/S2_完成位姿.png",
+    "bytes": 138739,
+    "sha256": "60893202a5a2c5f0de94388e648c3e2d155eb4b536babaa30eed3c83996c73e6"
+  },
+  {
+    "path": "figures/supplement-battery-sequence/CAD阶段素材/S3_完成位姿.png",
+    "bytes": 158056,
+    "sha256": "dc4bea6b0935d9c60326108e84cd82f3a7d410944774b11a695bfdd7d9ca10ac"
+  },
+  {
+    "path": "figures/supplement-battery-sequence/CAD阶段素材/S4_完成位姿.png",
+    "bytes": 160204,
+    "sha256": "dc5ac83471a872a0c01a49e24e2049ddd2d444e263880eb367ccf50174a02b3b"
+  },
+  {
+    "path": "figures/supplement-battery-sequence/CAD阶段素材/S5_完成位姿.png",
+    "bytes": 166700,
+    "sha256": "5d45ca3ca4b5cd8dabc27f7127b335c5a33b645ec7720b37bc150a386aac189b"
+  },
+  {
+    "path": "figures/supplement-battery-sequence/CAD阶段素材/S6_完成位姿.png",
+    "bytes": 162543,
+    "sha256": "6e6bceddf146e101ad94596458a2acd258b0c6a160979ae7795bdc5337e9a567"
+  },
+  {
+    "path": "figures/supplement-battery-sequence/数据核查说明.txt",
+    "bytes": 2034,
+    "sha256": "d36ac1c09c601150ce95315d55cb206e847e1dad6ffa44d29dc7a1c9adf49283"
+  },
+  {
+    "path": "figures/supplement-battery-sequence/锂电池模组_结构化候选装配结果.pdf",
+    "bytes": 635108,
+    "sha256": "b9135286b8b2ac15c1622712d3912eb0e886d7af81bcd6cd34b77a0932cf2dee"
+  },
+  {
+    "path": "figures/supplement-battery-sequence/锂电池模组_结构化候选装配结果.svg",
+    "bytes": 1224927,
+    "sha256": "22beba3274ffde8d4a7d5918b798e50d90a7e2fb40e194c012a27757318492be"
+  },
+  {
+    "path": "figures/supplement-battery-sequence/锂电池模组_结构化候选装配结果_600dpi.png",
+    "bytes": 2002991,
+    "sha256": "0f1a2446115eae8c2c81c1d2f0fde246546304df539be55337f9e8251897dd07"
+  },
+  {
+    "path": "figures/tooling/battery-graph/build_compositor.py",
+    "bytes": 2954,
+    "sha256": "e3eda6aead26b544eb6c8f019430e55e9f1b2c6ec6a427b8d0668b04eb26fd0d"
+  },
+  {
+    "path": "figures/tooling/battery-graph/build_renderer.py",
+    "bytes": 1431,
+    "sha256": "c22bdfa45bd1b7d093dde98ce7bc5365d890e0fccf798d6a978e85997fd95f9b"
+  },
+  {
+    "path": "figures/tooling/battery-graph/circular_positions.json",
+    "bytes": 2425,
+    "sha256": "c52a210a327b602704478256b20f2192098e7c8f7683e28422063306976c0eec"
+  },
+  {
+    "path": "figures/tooling/battery-graph/compose_battery.py",
+    "bytes": 8442,
+    "sha256": "cd4bcea2f4ad36b2c9331993a0f5eb6ab037c147d1d688efb30efee84aca1f6d"
+  },
+  {
+    "path": "figures/tooling/battery-graph/composition_base.py",
+    "bytes": 4774,
+    "sha256": "de3c1e64e577539269fb3addbd265b4babdfa5bcf053d4f6cd31ccf6ac68300f"
+  },
+  {
+    "path": "figures/tooling/battery-graph/d3.v7.min.js",
+    "bytes": 279706,
+    "sha256": "f2094bbf6141b359722c4fe454eb6c4b0f0e42cc10cc7af921fc158fceb86539"
+  },
+  {
+    "path": "figures/tooling/battery-graph/finalize_assets.py",
+    "bytes": 4276,
+    "sha256": "e73376435c2550f8ce152a62f6ff80488e24b9c4ba44a8bf4d62f601d61e1a17"
+  },
+  {
+    "path": "figures/tooling/battery-graph/global_layout.json",
+    "bytes": 3107778,
+    "sha256": "1ab86a08f4d8e2a7b428df77cf09234eacf2c58817285f612d84376fa49bb97a"
+  },
+  {
+    "path": "figures/tooling/battery-graph/inspect_graph.py",
+    "bytes": 1565,
+    "sha256": "dc032463c40470442261d02495139eeaafab23b92edcb0b06725ef5c3e927560"
+  },
+  {
+    "path": "figures/tooling/battery-graph/layout_global.cjs",
+    "bytes": 4028,
+    "sha256": "5c48be8faae9e72e2e6d9b2340983279afce1d3c62d6a3b89f80f96d40036388"
+  },
+  {
+    "path": "figures/tooling/battery-graph/prepare_graphs.py",
+    "bytes": 8129,
+    "sha256": "fce2bea64012b57fc8dddea1d8884b92199a33a043429ca7f661db157c1c9c52"
+  },
+  {
+    "path": "figures/tooling/battery-graph/read_graph.py",
+    "bytes": 2368,
+    "sha256": "554fc2feb80eaacaf44d3d662fd8d1c3612d71fb86aec314828b6369faa7ec82"
+  },
+  {
+    "path": "figures/tooling/battery-graph/render_global.py",
+    "bytes": 8741,
+    "sha256": "cbf40c3fa482d3c1ace6ffc461d285cde6b902c37b0de1fcec39f5480d5411e3"
+  },
+  {
+    "path": "figures/tooling/battery-graph/selected_subgraphs.json",
+    "bytes": 530965,
+    "sha256": "3f9173dd9cd7bbb55ec844c358f8abeb279f3fc9570af8647f0ff230209648e4"
+  },
+  {
+    "path": "figures/tooling/battery-sequence/cad_audit.json",
+    "bytes": 8617,
+    "sha256": "a3c91c365573713906af2faddf3503a65d23d66143936f04f3ba76224068549c"
+  },
+  {
+    "path": "figures/tooling/battery-sequence/cad_renderer.html",
+    "bytes": 3110,
+    "sha256": "2fa651aa2eed91231ff6974ec9786056c8349f030d3cb40546b0cb62a5a29417"
+  },
+  {
+    "path": "figures/tooling/battery-sequence/compose_result.py",
+    "bytes": 10686,
+    "sha256": "b8e0e6de5e15e2d645269e4028351b5eb479acbe9fed9b19b2edc866e2104e75"
+  },
+  {
+    "path": "figures/tooling/battery-sequence/launch_render.cjs",
+    "bytes": 454,
+    "sha256": "65ec31d57c7c7f61583956599d08c42b677e34cc681a56a7fb0fea248c292e21"
+  },
+  {
+    "path": "figures/tooling/battery-sequence/plan_steps_raw.json",
+    "bytes": 39195,
+    "sha256": "d31ce8cc9fb9442af885c1d6f0d3e6ac1065f8ca9ec3765a92942ff6739f0d04"
+  },
+  {
+    "path": "figures/tooling/battery-sequence/prepare_cad.py",
+    "bytes": 3799,
+    "sha256": "525c7afb06090434ecaeab6b61372a5fa05c6887f190d1acf5bb5b79b46be513"
+  },
+  {
+    "path": "figures/tooling/battery-sequence/render_data.json",
+    "bytes": 1255812,
+    "sha256": "9ec7c4a662a40ce25487d1886ce7cb56df36ff0ade037c1b2ac78c87a6a0f232"
+  },
+  {
+    "path": "figures/tooling/battery-sequence/render_electron.cjs",
+    "bytes": 1638,
+    "sha256": "b4f885bcbceca24872252944e1044ee9a44d549f5b5839bcfe955b5942e51741"
+  },
+  {
+    "path": "figures/tooling/battery-sequence/render_metadata.json",
+    "bytes": 8092,
+    "sha256": "df68555e84b75be6b2606775c8ccb10d279cc80bb202e9548a1f6800ae732e3d"
+  },
+  {
+    "path": "figures/tooling/battery-sequence/verify_result.py",
+    "bytes": 2286,
+    "sha256": "651a52c52fc728c4fa1ea05edc2ee6d637450ae238a04f37c8d8dbdc72bb82ec"
+  },
+  {
+    "path": "figures/tooling/raw-material-figures/battery_doc-1.png",
+    "bytes": 678991,
+    "sha256": "d8520bb16e55d5a4ba9f9545ce5ce1bffdcc1ed964142bad7b7cd5bcb0e0c533"
+  },
+  {
+    "path": "figures/tooling/raw-material-figures/battery_doc-2.png",
+    "bytes": 710456,
+    "sha256": "6eba345a5ef43454bc170c06bc161d5e4e00f92f3999a339b98bbe601733621a"
+  },
+  {
+    "path": "figures/tooling/raw-material-figures/battery_doc-3.png",
+    "bytes": 504222,
+    "sha256": "557848e2ebac3842cce772ecd3b26ca92538a40088034833e73f12f6a0e1e055"
+  },
+  {
+    "path": "figures/tooling/raw-material-figures/build_layout.py",
+    "bytes": 9491,
+    "sha256": "3fde1be734fa93b91fcefc49f0dd0b6cc255b58868defee70b38cb1df9954076"
+  },
+  {
+    "path": "figures/tooling/raw-material-figures/inspect_sources.py",
+    "bytes": 841,
+    "sha256": "3f72b55ff5387ecf5c868570cadb9006971e67b2a9baacc33e6c1517f6cf7676"
+  },
+  {
+    "path": "figures/tooling/raw-material-figures/vise_doc-27.png",
+    "bytes": 1023331,
+    "sha256": "841a1a486052ef17784ee88c9cfe92623bd2c0a5287be5659042b83b339b11c9"
+  },
+  {
+    "path": "figures/tooling/raw-material-figures/vise_doc-28.png",
+    "bytes": 377361,
+    "sha256": "49ccc2ea10d1bad3f8d2cc241983550fa4dd96d23656d4820637a7abf11881e7"
+  },
+  {
+    "path": "figures/tooling/raw-material-figures/案例一_虎钳原始材料_sources.json",
+    "bytes": 2206,
+    "sha256": "3743376ef8c7d019941be589da6aae281e9f95e51c9bf419b360b75c6ac0b0de"
+  },
+  {
+    "path": "figures/tooling/raw-material-figures/案例二_锂电池原始材料_sources.json",
+    "bytes": 1896,
+    "sha256": "743011ec4693bf731e2d18eb287c08f721e61f52dd7e80cc38fd36fa7037f4f6"
+  },
+  {
+    "path": "figures/tooling/vise-graph/build_kg_figure.py",
+    "bytes": 16991,
+    "sha256": "1aff02db9031fcbe3284d74540437d42f399a65c06631ed81686242226e057b1"
+  },
+  {
+    "path": "figures/tooling/vise-graph/build_source_zoom_figure.py",
+    "bytes": 12422,
+    "sha256": "f5c716844f80a679523e114054b30a1ad8b58a928e0a872fb30d7b93b08ce396"
+  },
+  {
+    "path": "figures/tooling/vise-graph/compose_global_zooms.py",
+    "bytes": 9688,
+    "sha256": "999442d49d3b1564ea14b4fab2b048c868b2a6c46bcbe001b0caca0eb6e8a230"
+  },
+  {
+    "path": "figures/tooling/vise-graph/compose_reflowed_zooms.py",
+    "bytes": 10242,
+    "sha256": "4a4ab2c350789313999ae25970f80f9ca4a2d4571c5a32e95689774ab605cc4b"
+  },
+  {
+    "path": "figures/tooling/vise-graph/d3.v7.min.js",
+    "bytes": 279706,
+    "sha256": "f2094bbf6141b359722c4fe454eb6c4b0f0e42cc10cc7af921fc158fceb86539"
+  },
+  {
+    "path": "figures/tooling/vise-graph/finalize_subgraphs.py",
+    "bytes": 1618,
+    "sha256": "9230a6262e99c553e1f498a27a87a7a6afee1775f1cab48c83d67d89e930eaba"
+  },
+  {
+    "path": "figures/tooling/vise-graph/full_d3_layout.json",
+    "bytes": 2605107,
+    "sha256": "156e4f04d3dd9f8c9eddcd1e5f30c43efaf1fd771c1ad98b773db752dfc50064"
+  },
+  {
+    "path": "figures/tooling/vise-graph/global_positions.json",
+    "bytes": 98908,
+    "sha256": "1fe595d994736fd2ba6fc4dee16bed4e2fcd19d04ee3316fd4958f919db3c499"
+  },
+  {
+    "path": "figures/tooling/vise-graph/layout_full_d3.cjs",
+    "bytes": 5336,
+    "sha256": "60fa84bb19ddb215e9b6bd767019298cca62c8ea7ff745419ec2c9a7939a677f"
+  },
+  {
+    "path": "figures/tooling/vise-graph/layout_subgraphs.cjs",
+    "bytes": 4479,
+    "sha256": "97eb7ea02050697cf20c47da813a720d3d96b85dc16a71c7fbdac73f8271e4cd"
+  },
+  {
+    "path": "figures/tooling/vise-graph/read_graph.py",
+    "bytes": 2335,
+    "sha256": "aaa173b3b563c11e8820c946ab47af8a9f9ffab4a55c1de6db9f22f67db2e5b4"
+  },
+  {
+    "path": "figures/tooling/vise-graph/render_full_d3.py",
+    "bytes": 9288,
+    "sha256": "0e8ed99a77269096b0e7ed2e96bde8963eb77333c14c4819aac08be675efdc05"
+  },
+  {
+    "path": "figures/tooling/vise-graph/render_subgraphs.py",
+    "bytes": 12941,
+    "sha256": "7c5d89f0db43a135f11d07fe5ae9af9f4caaad9b3f125e587871b1b299b139e2"
+  },
+  {
+    "path": "figures/tooling/vise-graph/select_subgraphs.py",
+    "bytes": 3122,
+    "sha256": "06f5f411b61b9dc1b9494582134475de3011b1dfb90b9805409127156b9544eb"
+  },
+  {
+    "path": "figures/tooling/vise-graph/selected_subgraphs.json",
+    "bytes": 124888,
+    "sha256": "4d73e3c320f02b1e73ad3926ada3c30c68d3b4b8466bb5bf5b6942de5983f095"
+  },
+  {
+    "path": "figures/tooling/vise-graph/subgraphs_layout.json",
+    "bytes": 86565,
+    "sha256": "e03428500b01f0377218cdd0d8a57390854b31f98e90eba5759a542ce3fda5b6"
+  },
+  {
+    "path": "figures/tooling/vise-sequence/build_paper_tree.py",
+    "bytes": 6114,
+    "sha256": "2ee94de10713c6110f3845142457639e2a55680e740ca412a8e710113a5d8095"
+  },
+  {
+    "path": "figures/tooling/vise-sequence/build_result_semantics.py",
+    "bytes": 4770,
+    "sha256": "8ed14f2750ad05cd1c48a58701a375ddb789e9b2475a7bb05bad4041f5163953"
+  },
+  {
+    "path": "figures/tooling/vise-sequence/build_s3_side_fix.py",
+    "bytes": 2196,
+    "sha256": "f3d7bd23d75f1ea04c010480f87ae9e73321eae6822bf715bb6f8b9c58aea7a1"
+  },
+  {
+    "path": "figures/tooling/vise-sequence/build_sequence.py",
+    "bytes": 9532,
+    "sha256": "83e824ce3c3de8ec3da26fd7150c076af062b99cda900b0c4e8d593ca09d4356"
+  },
+  {
+    "path": "manuscript/current/2026-11-03-annotated.docx",
+    "bytes": 4361894,
+    "sha256": "5419bff3c96215d66d3190e9d61a6980b9fb4d8723f143a6257df106faafbd6f"
+  },
+  {
+    "path": "manuscript/previous/2026-10-10-reference-draft.md",
+    "bytes": 92702,
+    "sha256": "52e875534670456d459c58f5ba883838c940a4e39556f8648ba692cac691669a"
+  },
+  {
+    "path": "manuscript/previous/2026-10-11-checks/合并核对记录.json",
+    "bytes": 74326,
+    "sha256": "47e7d4e1f6fddb6bddcd9bd5e4edfdc45d155624b28a738bab46a25534a8845d"
+  },
+  {
+    "path": "manuscript/previous/2026-10-11-checks/嵌入图片清单.json",
+    "bytes": 915,
+    "sha256": "9c505ba65879101482df624de28f5f0c666c7cb91193c77a90c82ce4f9ed7f28"
+  },
+  {
+    "path": "manuscript/previous/2026-10-11-checks/最终内容核对.json",
+    "bytes": 259,
+    "sha256": "ba3919e3bbb82597b5d183ae95dc3cd53442207b502c57ba4b111ee11b1d954d"
+  },
+  {
+    "path": "manuscript/previous/2026-10-11-figure-resolution.docx",
+    "bytes": 43615588,
+    "sha256": "b6bddcbee096a405f8891fa1b6d42e9dd01f745465b9cf9ebb686be21daaec5f"
+  },
+  {
+    "path": "manuscript/previous/2026-11-02-annotated.docx",
+    "bytes": 2479562,
+    "sha256": "4f0e335e0d9c226dc27776a795ea691ac2d7d9bf14c0e5b092a010d14c2c9bae"
+  },
+  {
+    "path": "manuscript/previous/reference-draft-figures/图6_投稿前精简.png",
+    "bytes": 840054,
+    "sha256": "0595d849bd9641a33ae01b65168052cad81eb49f000d64fd940b5d10406f9db7"
+  },
+  {
+    "path": "manuscript/previous/reference-draft-figures/图8_投稿前精简.png",
+    "bytes": 965973,
+    "sha256": "fd30ee969bb18832b25d861567dde103cf28f4020d1f468ab0cef77a604db823"
+  },
+  {
+    "path": "manuscript/references/一致性检查.json",
+    "bytes": 716,
+    "sha256": "1e9a7d0d4d5ecd7b8cccea8fb08366a1c3c5cc58a8b661b0b3c95e76693b31a1"
+  },
+  {
+    "path": "manuscript/references/参考文献_按正文顺序.md",
+    "bytes": 11051,
+    "sha256": "012ea0818691771bd6d8bb58c8d519451f084763f0444901b3250708f1a1588e"
+  },
+  {
+    "path": "manuscript/references/参考文献整理与核验说明.md",
+    "bytes": 37300,
+    "sha256": "803856dbbbd9d2184e1c9a04377a1a82e7b80bdae1858be7ac94fd11c49e23b5"
+  },
+  {
+    "path": "manuscript/references/旧编号到新编号.csv",
+    "bytes": 6976,
+    "sha256": "5af6f928b2ae210e1c47b7430113cb7febcc33de9bd28ec3c4f75a6018c4503c"
+  },
+  {
+    "path": "manuscript/references/正文引文逐处对照.json",
+    "bytes": 24867,
+    "sha256": "97f94e24b84873787c7379401b4ca0d50bac71a718f099cfc82325ebb7537675"
+  },
+  {
+    "path": "manuscript/references/规范题录与核验范围.json",
+    "bytes": 44363,
+    "sha256": "b3a6baad78f5ed210af451ac242ea4b9c095797a32bdb2d3a3671f70459217c2"
+  },
+  {
+    "path": "manuscript/references/论文参考文献.bib",
+    "bytes": 17199,
+    "sha256": "71bded5065d8f472afba827b845284ca9a5cf8ee6ac25768bf53328bd86bd8a0"
+  },
+  {
+    "path": "manuscript/references/论文参考文献.ris",
+    "bytes": 15890,
+    "sha256": "71f1183fa68129d1632b8e1654bffb9f0750384ac08d25735d6d4619eed6b13c"
+  },
+  {
+    "path": "README.md",
+    "bytes": 2251,
+    "sha256": "15a4d0083b893cb587d8f5c42bb1d80784759a005a6baf2e1845e87c0b9213ad"
+  },
+  {
+    "path": "results/battery/rebuilt-tables/README.md",
+    "bytes": 340,
+    "sha256": "d8954a3e32930c1dc8670159ea4669d123391cba713381bd4abb14042296b48a"
+  },
+  {
+    "path": "results/battery/rebuilt-tables/表_STEP实例与输出步骤映射.csv",
+    "bytes": 956,
+    "sha256": "b39eacb762a811515a017a2429434ff8c4482812031ff383771ef749985eb5de"
+  },
+  {
+    "path": "results/battery/rebuilt-tables/表_工艺资料可用性审计.csv",
+    "bytes": 871,
+    "sha256": "43d1bb13b9aebb24c0fc59f7812de621e4e0546625e392438be180cb45170a3e"
+  },
+  {
+    "path": "results/battery/rebuilt-tables/表_最终富语义装配序列.csv",
+    "bytes": 3921,
+    "sha256": "237358c64443a263d2dbdd6e7ec0cfed47203c37383a1a44cfb6e931562db59f"
+  },
+  {
+    "path": "results/battery/rebuilt-tables/表_锂电池案例评价结果.csv",
+    "bytes": 745,
+    "sha256": "c2c6367f01e28da70c497741007a4b4f9356d6064187d78b8ba1a8de79e77611"
+  },
+  {
+    "path": "results/battery/rebuilt-tables/表_锂电池输入资料及信息边界.csv",
+    "bytes": 939,
+    "sha256": "75819a688759fa257cd1c601cb82b51c49b39740bc3c3c34bd5a6a8144ef9dd0"
+  },
+  {
+    "path": "results/battery/source-inventory.json",
+    "bytes": 17654,
+    "sha256": "0f2d8e6441485482310e79f5803469f8a9d42423560f901829f74fcf14ab197d"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B01_battery_complete_plan.json",
+    "bytes": 140650,
+    "sha256": "850cf23e47d3d92b2f1dc3c1bf676153385e155a76922656697e556cdaaa1371"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B02_evaluation_metrics.json",
+    "bytes": 515,
+    "sha256": "11e872d7f5d57c25a2a9e25256186f02d02d44b196b43df2d2ef256e4bd91f10"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B03_evidence_gate_report.json",
+    "bytes": 266,
+    "sha256": "d912f3d4e7c53e6a8b678ec68e52e34446cc790cd921bd40716e58db8cf293a7"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B04_run_summary.json",
+    "bytes": 621,
+    "sha256": "264cd21be60454e9f59a01b86526256f13d3ed9c4c14128800eb427cf134ce64"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B05_cad_evidence.json",
+    "bytes": 131701,
+    "sha256": "3ca06899711feef235634853b90745f0092420110ff18dc2c5eceade9696d077"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B06_source_manifest.json",
+    "bytes": 3221,
+    "sha256": "fb9513c596a856368c767d9415dfe661928a04ca38661ca1c1b63702c6d235f8"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B07_锂电池_执行轨迹来源核验.json",
+    "bytes": 8050,
+    "sha256": "0315d96c907121b0bb6e196fe96b995f2964d1898021085d4f40197f07c610b9"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B08_锂电池_在线取证事件索引.csv",
+    "bytes": 18332,
+    "sha256": "bbcea9e3f2f750bdad967a5f157615d1c79cb49186acae09fc6b4a93382e81d2"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B09_锂电池_CAD视图核对.json",
+    "bytes": 4258,
+    "sha256": "59a9ac7f6a5e3778a0268f55e076a65ad2eb70d6b037589fb41bc2cd2dbbf552"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B10_锂电池_图形核验记录.json",
+    "bytes": 1634,
+    "sha256": "6064e6119601b5e816f9e3ef23f5b1d45ba4894089b41ecb3ba24ebe047bc698"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B11_作业指导书.html",
+    "bytes": 8683,
+    "sha256": "d8cb3d9bf66a959d65bb331a778f830b5a4d7b046219062461ac3e303e618c20"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B12_summary.json",
+    "bytes": 346,
+    "sha256": "e0d270ffcd11ceb3a54bbc837d2c73f1a46b2cc3473dcffe2b479f92022e7997"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B13_triples.jsonl",
+    "bytes": 355047,
+    "sha256": "37fc73592930e6e556db0ce46db6ac2a1b18d433a6bc9ef410ec992991658e1c"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B14_pipeline_report.json",
+    "bytes": 1286,
+    "sha256": "301f8639e235e57cad0669d7809a64424ba2cc5acdae19ba4a5eb46541ca732e"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B15_step_model.json",
+    "bytes": 620729,
+    "sha256": "8068fd3a4b1b0d8f4a0a035c54a2abd37ac90b423b5746409c0bb4eb5e595666"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B16_triples.jsonl",
+    "bytes": 1547464,
+    "sha256": "87e9a2b43bd5ea0f65d5fabddd6596d32e3a5e8c1aae2357712c1d277fb5dc48"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B17_neo4j_post_rebuild_audit.json",
+    "bytes": 12329,
+    "sha256": "fcff808fce6f33acef67b4cb0f38d9826493c6cc51bedc88d5820357f4f8cf5b"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B18_battery_case_result.py",
+    "bytes": 25249,
+    "sha256": "f191de692466167492a2ff204e59eaf23cb4683a2df6fda3587c522e60cb12cf"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B19_build_battery_case_result.py",
+    "bytes": 12980,
+    "sha256": "69cb411b234475ad0da325167c8e346c74d44f31073992ad977e2e43d4bfa56e"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B20_run_battery_case.py",
+    "bytes": 5481,
+    "sha256": "f60148e4b793cd78a94c52255fec5c88468117f1f115b5b761e3b0a35a658d3b"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B21_zongzhuang.STEP",
+    "bytes": 631674,
+    "sha256": "131ec2b6b905e78949f0533cc6f819cfed259f00d5feadc583ac1684a7f5cc8e"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B22_validated_assembly_plan.json",
+    "bytes": 77477,
+    "sha256": "44a83aa6d589b5601b532012e60ae5b790222a68c3c545a2fed7747169c28f61"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B23_evidence_gate_report.json",
+    "bytes": 4693,
+    "sha256": "0958dd17da64322c660f6cb886ab31d9c102cb40a54929911d220c861654b938"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B24_工艺文档.pdf",
+    "bytes": 107016,
+    "sha256": "1707e3aea71220d9e506c272a712cdd734125b4216b960289d82249b46889c8f"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B25_pipeline_report.json",
+    "bytes": 1276,
+    "sha256": "f81da8844580263d25478e0ee8af627819b2531fbfafecf409afe301d68d50e8"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/B26_triples.jsonl",
+    "bytes": 10062,
+    "sha256": "6344abb7ccfbc3f945801c8d944d6aa6ea901bf5d1586b2d5544afeee088cb9f"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BC01_cell_representative.png",
+    "bytes": 10591,
+    "sha256": "b07716d7fea072d496f1d5470f9136b05b45d2cc6b8431ca4e3f0bb70a389e5d"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BC02_insulation_plate_representative.png",
+    "bytes": 9722,
+    "sha256": "482e987352f4ae4a91c26e9aaca470243b39cfe43bfd50abc4d38d51b3ee9623"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BC03_end_plate_representative.png",
+    "bytes": 17024,
+    "sha256": "9536408e822e4ae119966c72d1b193e98deb65274438a9f8717eb98d7707c760"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BC04_side_plate_representative.png",
+    "bytes": 15566,
+    "sha256": "09844b7a81f88ff19c709edb8338ebf3d398df1f90db986d5303a954123dc91e"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BC05_bottom_plate_representative.png",
+    "bytes": 13921,
+    "sha256": "74b6d559826feb8d4ef38beaee2a060a84fa51540775491e05f9b988f61c17c7"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BC06_isolation_plate_representative.png",
+    "bytes": 26990,
+    "sha256": "c09714b2a3ece6148e439caf77675595eadfc9fa90a0b22e29480d56396abea6"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BF1_锂电池案例执行轨迹.svg",
+    "bytes": 1371203,
+    "sha256": "f38e2cf9ef7ac314abcdb5acd84581f5d27a8e870db8b7ddc09355bb2d304e4e"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BF2_锂电池案例执行轨迹.pdf",
+    "bytes": 408645,
+    "sha256": "6a56ff41d9e393643b1b79ed0648e5ca03e1f413a44d5085d4b49d3b1d3c5da0"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BF3_锂电池案例执行轨迹_600dpi.png",
+    "bytes": 1308237,
+    "sha256": "719eee50fb29c2fac56d78f108856f4947c5005e91f8a9daa2a8dcba3fad7552"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BF4_锂电池执行轨迹_预览.png",
+    "bytes": 400129,
+    "sha256": "29634c7103b1e498dcc5f374de381330b2cf5f13d4c3ea415e51815f8fdd3535"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BF5_锂电池_STEP静态结构.svg",
+    "bytes": 1318294,
+    "sha256": "b3e105b55d60c6518efa3de3433f88cb90991a03a0be7d6adb06f70f7b0a2919"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BI01_step1.png",
+    "bytes": 307026,
+    "sha256": "afb3947fbdd1f108e7210df1f75dad49807f9184d8ca4d5dfa2343047c1aaad7"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BI02_step2.png",
+    "bytes": 236991,
+    "sha256": "23a885429b0fe8ef0801ad6896e8fb878857d94e9c050164ca25b0a3da354861"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BI03_step3.png",
+    "bytes": 177615,
+    "sha256": "6b9bca3c357731eeac0f8ccb856623719c396a0851bc493bb00d1af7a7cecb09"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BI04_step4.png",
+    "bytes": 238393,
+    "sha256": "a5ee3ba68c46844c7fdcb05badf6a8603b8a1267de6b53f5a50070230b9a9437"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BI05_step5.png",
+    "bytes": 217936,
+    "sha256": "b3cabad799d183c9139cfdd316d746ce5541bf200c7c476f2f6de827f6626f56"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BI06_step6.png",
+    "bytes": 445991,
+    "sha256": "3a368f193dbdc27b6ad4def8ae26b3dbe680ec468089e7dedec3092c6d5065af"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BI07_step7.png",
+    "bytes": 144104,
+    "sha256": "4f2b7cfadc52efaad4cdad336864f94d5e0a2dee0426d83149daa243966a0f92"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BI08_step8.png",
+    "bytes": 300979,
+    "sha256": "b52a31dc6bd8b230d9510d807171667c6493fd8d6760e8b4475990634a3a5ebb"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BI09_step9.png",
+    "bytes": 344604,
+    "sha256": "4550968595a009434ba7028f3b96f3c3e0c9f18907f2862eb487d719384adf66"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BI10_step10.png",
+    "bytes": 452357,
+    "sha256": "6d66986c8900494075ded77585b6a55f1f99ae581f128b0c6941fe8e26f7fa5c"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BI11_step11.png",
+    "bytes": 153663,
+    "sha256": "65b7afa6825b3fe2316e9d2e6d10f1c8c840cdcb19e3cb5c310020f729e85dcb"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BI12_step12.png",
+    "bytes": 388196,
+    "sha256": "611cb6bb564046006768a60e3728c5d9f98104a17f6b3b9304a14d2204bbf783"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BL1_events.jsonl",
+    "bytes": 2503941,
+    "sha256": "666042d2de98b8e7bfac0291e0e324a32e8eefaca18f2a07b3021c56bbbe52bb"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BL2_events.jsonl",
+    "bytes": 2972210,
+    "sha256": "0dde0d7fb80ecda62b0961a23d4386133e25171de8940c84fd26ef9ae69ff754"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/BL3_events.jsonl",
+    "bytes": 13787707,
+    "sha256": "fc52cf06bc26012edee415c74ce78db069180427eeedcee7fb0ca3171526aeb2"
+  },
+  {
+    "path": "results/battery/案例二_原始资料/原始资料校验清单.json",
+    "bytes": 28590,
+    "sha256": "026f357a7af45b0be38bdc44b945de9a49a2ebae4644a1b568b248f5abf3e109"
+  },
+  {
+    "path": "results/battery/案例二_锂电池模组_完整流程与原始数据.md",
+    "bytes": 800190,
+    "sha256": "22a4e1d7af1e8909053a0087eeb549d96c6349b11265ed0b4b95dc754bfbd62f"
+  },
+  {
+    "path": "results/vise/geometry-figures/corrected-moving-jaw.svg",
+    "bytes": 416298,
+    "sha256": "e41e52dec4bb737f9b66afd054a94afbac2797e1f5dbe46be12c878de8856936"
+  },
+  {
+    "path": "results/vise/geometry-figures/original-preassembly.svg",
+    "bytes": 1373045,
+    "sha256": "59d70920c17a34098b2ec5d913bbc2e1ad31e770d7ff0f7be61298c94d5b3d5d"
+  },
+  {
+    "path": "results/vise/paper-review-plan.json",
+    "bytes": 161790,
+    "sha256": "c53ae1eb715f7b1548451beb43aa6609e70175b7c96189c48cdf0b39d8b99980"
+  },
+  {
+    "path": "results/vise/source-inventory.json",
+    "bytes": 16590,
+    "sha256": "c4890f33118642bb12a05a7d380ab139f107ef52b160a2d8ba3215624428ee01"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V01_虎钳富语义装配序列.json",
+    "bytes": 160211,
+    "sha256": "3466b3d08972951bd56af60959c1218cfba590309c78d07669a76949e337dd5a"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V02_案例评价指标.json",
+    "bytes": 2936,
+    "sha256": "0daf5f8ea9d8eef8556195f0ef4fced17c48672291596d4b0887eb8d11763e1c"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V03_证据门报告.json",
+    "bytes": 264,
+    "sha256": "01e3b8680915a2d895f795b6113a9e27d2fa0c0dc5a51a7dfe409b93b7ccc6fa"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V04_知识图谱证据消融.json",
+    "bytes": 3178,
+    "sha256": "1087116e4af27ac51266c36e8bddcb8346732804bd1f29d2a0e1e1c0774c119b"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V05_interference_report.json",
+    "bytes": 62703,
+    "sha256": "85c1bf1ac97d99e9112ab809d3a380c06941ae8d527c2d0d48144e8bdfc56e1f"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V06_interference_samples.csv",
+    "bytes": 15840,
+    "sha256": "f9ae7053b956cc6e8d02753d00d61e98714b2f299fc8f595587498aebbca8685"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V07_run_manifest.json",
+    "bytes": 2459,
+    "sha256": "010654145de0d2a9e58f02a739e1b7f904847394f9e98f9b1e37675d748d640e"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V08_虎钳案例输入清单与实体映射.json",
+    "bytes": 6232,
+    "sha256": "4c2a032a5a439a83a43e312734000e297abcdbcc3058813823ce147256352528"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V09_cad_get_model_summary.json",
+    "bytes": 1054,
+    "sha256": "de3f60086345bdecbd389449e8ba1d4f786dc384ef1ec300559c863efe776979"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V10_cad_get_parts.json",
+    "bytes": 10171,
+    "sha256": "88c48e17c168f124ff844f4f0114dce9e7d05a8c423ae271a1073bc04d76163a"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V11_cad_get_contact_pairs.json",
+    "bytes": 35389,
+    "sha256": "f50665e75e16acf53a6d9d8f22c46ccf21ffb74173d8ce2e8f0e63e1449e4f91"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V12_triples.jsonl",
+    "bytes": 20165,
+    "sha256": "80322c0e4e757f0456072f1d67cd4937c1668cb6f255e479d1bb4d5293958097"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V13_triples.jsonl",
+    "bytes": 30165,
+    "sha256": "85ebc218f538787d9ec22ce8b32c1f368493b246733c8327c613dd429da9d1e9"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V14_open_knowledge.jsonl",
+    "bytes": 15797,
+    "sha256": "f9a40084a10d09806e8e747029c9d0bf85c9374c788f1c63e520f1b650cf0dcf"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V15_pipeline_report.json",
+    "bytes": 1279,
+    "sha256": "345963b345e976a3874ed517356b09cd1e2b9cc17f8642a41f9af92852da51d6"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V16_图6_数据核对.json",
+    "bytes": 1774,
+    "sha256": "a5a7b316dd2aba479cf3989b495fb8c3eb1a893242918ce7bd0afd4fddc4e68f"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V17_图6_真实干涉区域投影.json",
+    "bytes": 149376,
+    "sha256": "5461ceadb90c979c25586c7fc997eed75c8a639f3fa37c9fbf4ac4c308006765"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V18_图6_机制链核验记录.json",
+    "bytes": 1897,
+    "sha256": "59d245384cf4c850b396c332233b04412cd5bdb7e9b85371a6813319b03adca1"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V19_4.2_核验摘要.json",
+    "bytes": 4766,
+    "sha256": "cc2628228a6d0a756b7873c78d717f317cc6e07e6793f3ca7ef64281aa3f340f"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V20_4.2_实际调用与候选事件索引.csv",
+    "bytes": 85582,
+    "sha256": "bffbfc3380295ee9bb1c3ec30258a8603844e760b8b320f2b6199e5193ab9fe0"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V21_4.2_调用原始事件摘录.jsonl",
+    "bytes": 194284,
+    "sha256": "c10e03a5b8a18809659117bf97e176d199c86b60a053586da974332864f71398"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V22_run_metrics_corrected.json",
+    "bytes": 2914,
+    "sha256": "b2968292b654620805f3f1181a939b0da8cc9f53fbd7e1f502d0b06534fd3ea1"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V23_run_metrics.json",
+    "bytes": 1805,
+    "sha256": "d9f8b058a648397d55d9d98153cb03a8567d5ca3aeb85eb8715dcefff370c04d"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V24_运行记录.md",
+    "bytes": 4370,
+    "sha256": "f037124e1cd84a82ca75a67e653d711b89f0f22625235f3de9b0391e90238a4c"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V25_build_vise_case_result.py",
+    "bytes": 56276,
+    "sha256": "061ed81b4b38a3a0c21b10df9680a92bd217ab39a7c734c85c04d97f1575d0c7"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V26_vise_interference_candidates.json",
+    "bytes": 1295,
+    "sha256": "79d9c5fd0dff6f0fc73b2dacfa96acf3b16635174da6ddd6dc5a8cd691f3b1e6"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V27_虎钳装配体_complete.STEP",
+    "bytes": 6598811,
+    "sha256": "b34293b60f71b9a9109d7fd783d3dc783dc6d238570a29592bbb96f81fe28879"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V28_apo-plan-v3.enforced.json",
+    "bytes": 86401,
+    "sha256": "738c98e2097361a646f30be1207cf6ac986cc2d6e1099046820a5461284d4bf4"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V29_huqian-a0-corrected-raw.json",
+    "bytes": 40647,
+    "sha256": "ac71894913a1f02fa9046b922a6db70a70f58c0ba534bf4f7ae3093c067a7fae"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V30_huqian-a0-corrected-schema-normalized.json",
+    "bytes": 73673,
+    "sha256": "c096dc6f47f6e2da5299f85f8d71f09ad1b2e3641709d466328b8df370020f58"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V31_huqian-a0-corrected-enforced.json",
+    "bytes": 95983,
+    "sha256": "d5361372de5434f6603623e9073f9a051c0acf71c66a323da9c24582c9cc38b2"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V32_silver_standard_audit.json",
+    "bytes": 3765,
+    "sha256": "c24ee8b8d406dbc22497d5236e7158ab734d6b7c8f58786605e617ee541ea05e"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V33_evidence_gate_report.json",
+    "bytes": 264,
+    "sha256": "43e7c03f36097ed8e702ebf2ca2164cf0a400a68f796671afcf51e1a1b38bd53"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V34_ablation_summary.json",
+    "bytes": 661,
+    "sha256": "6bd08cb8cc1c5ac98d25df35a181719dc2765aaa529a8520651ccaea99800078"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/V35_装配图.STEP",
+    "bytes": 6534741,
+    "sha256": "111665663b14171884bfcf3ab995a1deaf36adfa70038e91cfa69715baf86e50"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/VD1_设计说明书正文.pdf",
+    "bytes": 3009807,
+    "sha256": "3e03c9b03a2dd70f91c90b053454be5e03906f35d586140312bd72e56d03dfd6"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/VF1_图6_虎钳案例运行路线.svg",
+    "bytes": 2027467,
+    "sha256": "a4a8930ac8bd73f538d6d48445a7703feb24049a6065128508c89ed73b860997"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/VF2_图6_虎钳案例执行轨迹.pdf",
+    "bytes": 400755,
+    "sha256": "ad1bf264ed5e6a1377464131057226235601ff59df620a5c9d69d64af64bbf10"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/VF3_图6_虎钳案例执行轨迹_600dpi.png",
+    "bytes": 1136332,
+    "sha256": "e8c5e5c0adac0b2a749f4d781f4ccdcdf6ff6db3318821aa502627adfca54947"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/VF4_图6_预览.png",
+    "bytes": 358909,
+    "sha256": "906aa126c171f0c5e57905a9295494fda40cb7f02c5c102daef7c7616bebc314"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/VI1_机用虎钳装配图.png",
+    "bytes": 46361,
+    "sha256": "ba7b96545089ac4a7f162cfff5479a6cd697003c9735d641aaf2a46a8b1ddb95"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/VI2_固定钳座零件工作图.png",
+    "bytes": 33534,
+    "sha256": "8c578599c8bdfb5a2c86011624bdc1b6a46878a4eea794115f1cdda74fb1b583"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/VI3_活动钳身零件图.PNG",
+    "bytes": 38809,
+    "sha256": "fb8efc3110cdf060d26a70a5b64c370aacdb47ed42839fccb8c97da9643e6621"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/VI4_螺杆零件工作图.png",
+    "bytes": 30573,
+    "sha256": "dfa9a2dc56399b6c11e02c59bcbf6b322d52b025011618037a0769cc8e321d19"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/VI5_螺母块零件图.png",
+    "bytes": 27593,
+    "sha256": "3431010d086c9ee72b232331d0508b0ee46e8c6b26f023d5a830a3ed3e914051"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/VI6_钳口板零件工作图.png",
+    "bytes": 28281,
+    "sha256": "ca6a7821ffefcb29e0554d4c2ac6189106e061fd42284328f13713c97eaaadb3"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/VI7_小零件图.png",
+    "bytes": 88589,
+    "sha256": "dda580930d6b4abe43463c238e6291d6f2726cf35ca36342a41eed6ee5a94df2"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/VL1_events.jsonl",
+    "bytes": 5604624,
+    "sha256": "40a87d4da53fc2ae0a03ac2260a90d0cb84475450f896c21f550d26fbc05146b"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/VL2_events.jsonl",
+    "bytes": 7450390,
+    "sha256": "86b9c6167ffa82dae2432a5284dc0d40910f83d352923d3c0b51d17721875a0e"
+  },
+  {
+    "path": "results/vise/案例一_原始资料/原始资料校验清单.json",
+    "bytes": 27150,
+    "sha256": "d6ac1ca0d04723444ec6d0b6f3e8687b8434883c1db59a05e799c5f8f9ebfee1"
+  },
+  {
+    "path": "results/vise/案例一_机用虎钳_完整流程与原始数据.md",
+    "bytes": 508284,
+    "sha256": "3175edda918130efd14ac91a895802c34d8e40d397695a2bf38f69d6509545d6"
+  },
+  {
+    "path": "scripts/rebuild_offline.py",
+    "bytes": 3076,
+    "sha256": "f6b1407428a7f99a3d6e8098b56bf552617d88360baefd3f14ddb1183778da6f"
+  },
+  {
+    "path": "scripts/verify_archive.py",
+    "bytes": 6503,
+    "sha256": "a8e9e197a172834dc87f46738228361f69b2f4bb576399ad85927ca38b4e82f5"
+  },
+  {
+    "path": "src/battery/docs/superpowers/plans/2026-07-28-vise-geometric-feasibility-gate.md",
+    "bytes": 28953,
+    "sha256": "cc4c2fc25138a5fa92c8eac18410abafad58ca3096f38458cc21137df61abb17"
+  },
+  {
+    "path": "src/battery/docs/superpowers/specs/2026-07-28-vise-geometric-feasibility-gate-design.md",
+    "bytes": 10730,
+    "sha256": "4805e0a797db7e4b76abdbdb45d243a2fa98075827a9b80d619bce63b4b21c54"
+  },
+  {
+    "path": "src/battery/harness/.env.example",
+    "bytes": 475,
+    "sha256": "ad472690ea2a5668425db6b8bd7a913e0cac02408f69ba84caae9352dc8d5ad7"
+  },
+  {
+    "path": "src/battery/harness/.gitignore",
+    "bytes": 385,
+    "sha256": "50c82e9acdbc0fa742535e50098710aed962c8b8516d2c8ed157291748379098"
+  },
+  {
+    "path": "src/battery/harness/experiments/skills/apo-process-intent-planning/SKILL.md",
+    "bytes": 2656,
+    "sha256": "83f9b5163a0ee56572dbd6290ef315427181d637b9b092cf12400766289150fc"
+  },
+  {
+    "path": "src/battery/harness/experiments/skills/cad-assembly-sequence-analysis/references/analysis-checklist.md",
+    "bytes": 7887,
+    "sha256": "acd072521b7c33f41c21766b8b54515d4004a3b7aba129eb46ffaaac9d424947"
+  },
+  {
+    "path": "src/battery/harness/experiments/skills/cad-assembly-sequence-analysis/references/apo-skill.md",
+    "bytes": 3382,
+    "sha256": "459322fc3791f21a14c0503c93036f9a3ae4a4a9187e4338c81165d39767552f"
+  },
+  {
+    "path": "src/battery/harness/experiments/skills/cad-assembly-sequence-analysis/references/kra-skill.md",
+    "bytes": 1403,
+    "sha256": "59044339d81b4c80579553f08c0fba2153e5d9ffdaa8505a349d7792d7509b23"
+  },
+  {
+    "path": "src/battery/harness/experiments/skills/cad-assembly-sequence-analysis/references/pfa-skill.md",
+    "bytes": 1671,
+    "sha256": "2f3cdfa9ecf8d9d5d670e7088b48ff86980c05e011fd420ba671c23595055838"
+  },
+  {
+    "path": "src/battery/harness/experiments/skills/cad-assembly-sequence-analysis/references/run-recording.md",
+    "bytes": 2792,
+    "sha256": "2efc6ee8f9f203effc7173626313e8c31495b60cc2ce92495bec9f500b44e9d9"
+  },
+  {
+    "path": "src/battery/harness/experiments/skills/cad-assembly-sequence-analysis/references/thresholds-and-validation.md",
+    "bytes": 4143,
+    "sha256": "c02138c926a51ff523f4008040c78ec345a885b6b1da6744a7ae88157a815913"
+  },
+  {
+    "path": "src/battery/harness/experiments/skills/cad-assembly-sequence-analysis/references/ves-skill.md",
+    "bytes": 1572,
+    "sha256": "b93c0151af823c92cff6598ed3a32f21f5a890077eed308b5b905615c300ace3"
+  },
+  {
+    "path": "src/battery/harness/experiments/skills/cad-assembly-sequence-analysis/SKILL.md",
+    "bytes": 14911,
+    "sha256": "5c92c74d0c63110654524c0139982a69c29ab1abdd76863db99d20046fa45940"
+  },
+  {
+    "path": "src/battery/harness/experiments/skills/kra-schema-guided-retrieval/SKILL.md",
+    "bytes": 2272,
+    "sha256": "dc63ddfdfaec1efeba33ccaa0650d0c97ca7508ce0a91cbaf116264e549566eb"
+  },
+  {
+    "path": "src/battery/harness/experiments/skills/pfa-single-part-feature-analysis/SKILL.md",
+    "bytes": 1594,
+    "sha256": "ef57dbbc5dad007527362e7bfb6ec3342dea90478dbd52af0cb5fb19650ac927"
+  },
+  {
+    "path": "src/battery/harness/experiments/skills/ves-targeted-visual-evidence/SKILL.md",
+    "bytes": 1551,
+    "sha256": "1a63237a7ed6e9090190d342cbf697bbe7596f600b9106ff48cc01e0ee360a09"
+  },
+  {
+    "path": "src/battery/harness/graph.json",
+    "bytes": 270,
+    "sha256": "c5e2a0d61245840188abf09ca8819475cecad93c23de3d9e412bbbaeb731c11f"
+  },
+  {
+    "path": "src/battery/harness/requirements.txt",
+    "bytes": 112,
+    "sha256": "9957d522a2c4fd0fbdd30a2c2b41b203b7c8192ee48d32a48aedbd51ee97b4da"
+  },
+  {
+    "path": "src/battery/harness/scripts/build_battery_case_kg.py",
+    "bytes": 3103,
+    "sha256": "fc557ae8b608b4adea95212ee1a5487d343ad475ad786eec29be2a264e5c8ec9"
+  },
+  {
+    "path": "src/battery/harness/scripts/build_battery_case_result.py",
+    "bytes": 13266,
+    "sha256": "a54e850dcdc7edad4cd924481e7363d4a7c650d8b95ee4a9275a0820836bd013"
+  },
+  {
+    "path": "src/battery/harness/scripts/build_vise_case_result.py",
+    "bytes": 44948,
+    "sha256": "ced8d906206d4850839c38875f636484352c1493b2a8f0c48d5f9ad9494c9c67"
+  },
+  {
+    "path": "src/battery/harness/scripts/capture_battery_cad_evidence.py",
+    "bytes": 3700,
+    "sha256": "f7c000043b863f14c824b0eff5bd12d3ce378ecd8f8c008cd5c7304eb6c0f9a6"
+  },
+  {
+    "path": "src/battery/harness/scripts/kra_smoke.py",
+    "bytes": 1429,
+    "sha256": "3da99d93e1b23efbf944875ed905ff3ed77206a603f3eda721a4f909ccca8124"
+  },
+  {
+    "path": "src/battery/harness/scripts/rebuild_case_neo4j.py",
+    "bytes": 5808,
+    "sha256": "365fee5f8edc871ff5b5e69e7cfb5189a167f0ea6b25a50abff692fb94a34d2f"
+  },
+  {
+    "path": "src/battery/harness/scripts/run_battery_case.py",
+    "bytes": 5597,
+    "sha256": "4a84ff4c394fc9d8c9676b2223fc797c9f5fea543f064f74a2c60c9e14644f45"
+  },
+  {
+    "path": "src/battery/harness/scripts/run_vise_case.py",
+    "bytes": 4990,
+    "sha256": "a616b6e8ef8d13b0c3610f2fca579591e0da40d64c342e90681f4e19b1d971ab"
+  },
+  {
+    "path": "src/battery/harness/scripts/validate_assembly_plan.py",
+    "bytes": 2313,
+    "sha256": "085420c6f962cacaa9a8255ba36fcdbd090949b09aa6280c8f597f0cac6b42f7"
+  },
+  {
+    "path": "src/battery/harness/src/agent/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "src/battery/harness/src/agent/agent_mode.py",
+    "bytes": 2355,
+    "sha256": "834cccc69a4199e4c93cd8f69d70159b76524bed7de2b82a964db244adf97703"
+  },
+  {
+    "path": "src/battery/harness/src/agent/assembly_plan_schema.py",
+    "bytes": 16830,
+    "sha256": "f6b9294ec3cd91a503f778980558a2a1220bf10cbc5da7cbbe8203f520a10181"
+  },
+  {
+    "path": "src/battery/harness/src/agent/cad_agent.py",
+    "bytes": 14164,
+    "sha256": "698cc04a476f18745680cdeac005274855cd0d483fc60516501d83e198c6e561"
+  },
+  {
+    "path": "src/battery/harness/src/agent/cad_tools.py",
+    "bytes": 2065,
+    "sha256": "944a65e5cf1ffc7012f92b0f83f1dc787766ad4fb53a7ea1e9f42498c075b081"
+  },
+  {
+    "path": "src/battery/harness/src/agent/clamping_schema.py",
+    "bytes": 1637,
+    "sha256": "04d347f536d9fa960b31902eb5cb7eb2c055b2cde5b4a0564cc21e325a49430a"
+  },
+  {
+    "path": "src/battery/harness/src/agent/clamping_subagent.py",
+    "bytes": 5102,
+    "sha256": "54539cfa3df409b191005719a5e0335347ff915dba855c1a06f89acdb31c37ba"
+  },
+  {
+    "path": "src/battery/harness/src/agent/evidence_gate.py",
+    "bytes": 21668,
+    "sha256": "51715977d1f2a000fdbfdff3b7cc85a8523fd0cdbeb227d0ebf7d11e33e09fbd"
+  },
+  {
+    "path": "src/battery/harness/src/agent/evidence_gate_tools.py",
+    "bytes": 9195,
+    "sha256": "f46c32f98c08d608d938179115cda40cc9b92b1598da678f925fea366ad4ee6f"
+  },
+  {
+    "path": "src/battery/harness/src/agent/kg_tools.py",
+    "bytes": 27288,
+    "sha256": "f2f8eb706f24c9ac6c18999c429886b629c76877a18346a7a4c56a9f19ee6254"
+  },
+  {
+    "path": "src/battery/harness/src/agent/knowledge_retrieval_schema.py",
+    "bytes": 5699,
+    "sha256": "8ba0c8081276cee7d7cf0a486e8c56758142ce9f77e2b798cc2aaab3175e87d1"
+  },
+  {
+    "path": "src/battery/harness/src/agent/knowledge_retrieval_subagent.py",
+    "bytes": 5580,
+    "sha256": "c4779b3d49b43183c6e24f193f0f0b84823fd35247c1611737a3803f626b18d8"
+  },
+  {
+    "path": "src/battery/harness/src/agent/llm.py",
+    "bytes": 1713,
+    "sha256": "2b27644f00f1ba76fa9e16c0ce89a19bbfa6a3ba21f9dec3a8581ca5b21483ea"
+  },
+  {
+    "path": "src/battery/harness/src/agent/part_feature_schema.py",
+    "bytes": 6406,
+    "sha256": "2771cd5fb2e68a3c3244778febb6534c2da9a888f06e105b2dcdfb256f9a9464"
+  },
+  {
+    "path": "src/battery/harness/src/agent/planning_config.py",
+    "bytes": 3674,
+    "sha256": "e8dabb9c7c210afb3ce1b25750d410294ff4a052c89f374212aacecfeaf3d663"
+  },
+  {
+    "path": "src/battery/harness/src/agent/run_recorder.py",
+    "bytes": 9948,
+    "sha256": "8ddb2b803e6aec14a11ec8e61221f71f83ec6d93de01eee43b74703f484ec243"
+  },
+  {
+    "path": "src/battery/harness/src/agent/skill_text.py",
+    "bytes": 756,
+    "sha256": "c3bcc98c92706ea6b551271f42d8e5c20f2b352330d947cebc2cbe75610a4d16"
+  },
+  {
+    "path": "src/battery/harness/src/agent/visual_evidence_schema.py",
+    "bytes": 3376,
+    "sha256": "3e59fa74dfa25f48c5b80ebb415ae964217700002a798cf3eb254cb053aea993"
+  },
+  {
+    "path": "src/battery/harness/src/agent/visual_evidence_subagent.py",
+    "bytes": 5636,
+    "sha256": "494d1265b84fb3a0843497296dced38c0646778037c0ebf0dd785ea0ee568406"
+  },
+  {
+    "path": "src/battery/harness/src/case_study/__init__.py",
+    "bytes": 79,
+    "sha256": "004b1c0a7598be2038d8071ca57f46670e54ccbf11fa1e1e938173a57291f102"
+  },
+  {
+    "path": "src/battery/harness/src/case_study/battery_case_result.py",
+    "bytes": 25806,
+    "sha256": "f5e8654357c8af7ded7396e9b46f6e2a15fc3ccbc8aa9e3e7fa2af7405629120"
+  },
+  {
+    "path": "src/battery/harness/src/case_study/battery_kg_builder.py",
+    "bytes": 14725,
+    "sha256": "6a3925bd2ef7d61abd183dd08efe87f0837a5eb548dc190b30dbb4cb6ff46a2f"
+  },
+  {
+    "path": "src/battery/harness/src/case_study/deepagents_compat.py",
+    "bytes": 1468,
+    "sha256": "f4a2610b6bc43511cc31850d7fd343d761290ea502d925c0ed15261de6f28c80"
+  },
+  {
+    "path": "src/battery/harness/start_server.py",
+    "bytes": 3790,
+    "sha256": "3f60f0896ec5f1a954ca36e92dedce2b3b4dbdbce832e98bbbac85460ef6942d"
+  },
+  {
+    "path": "src/battery/harness/tests/test_agent_mode.py",
+    "bytes": 2502,
+    "sha256": "6f73a396b6d08e5800d497cab92284a1ebcb5c87726ea6538bc39631b7167341"
+  },
+  {
+    "path": "src/battery/harness/tests/test_assembly_interface_field_evidence.py",
+    "bytes": 776,
+    "sha256": "a0ae680b2523dddc4e42469b665d071188c55a51a17662339a447bde0c9b5317"
+  },
+  {
+    "path": "src/battery/harness/tests/test_battery_case_kg_builder.py",
+    "bytes": 5361,
+    "sha256": "1a83241d80a49665dced470787d613606d876c342dd6ac885908bb1e94d8af1c"
+  },
+  {
+    "path": "src/battery/harness/tests/test_battery_case_result.py",
+    "bytes": 3588,
+    "sha256": "7c99efaf5b1870e20bb8fd7610964cacc24c42eaa810aa90e01b3d29731285d6"
+  },
+  {
+    "path": "src/battery/harness/tests/test_deepagents_compat.py",
+    "bytes": 1362,
+    "sha256": "2f063e0a84d0ca62f5f726de6ee1a2047a17d1b59615f0248d9b1c7977d45c06"
+  },
+  {
+    "path": "src/battery/harness/tests/test_kg_tools.py",
+    "bytes": 4217,
+    "sha256": "603d6b7eb29b88488bc9f1a05770e4e620f716e2c20c598e35046da7c8bb76d1"
+  },
+  {
+    "path": "src/battery/harness/tests/test_rebuild_case_neo4j.py",
+    "bytes": 495,
+    "sha256": "85cc70166efa78392d0d5d951ad949b1d1d43e407c28f1d411bf91b70140bfdb"
+  },
+  {
+    "path": "src/battery/harness/tests/test_validate_script_entrypoint.py",
+    "bytes": 599,
+    "sha256": "82c23103848bed99f6bd0bdf86601c5bb89ae45be09474b4c39aeebebfde842d"
+  },
+  {
+    "path": "src/battery/only_viewer/.gitignore",
+    "bytes": 44,
+    "sha256": "10534d42a3ecda9307f7ec9d3e2f902af7fd42edf917e7768e52544c643864d7"
+  },
+  {
+    "path": "src/battery/only_viewer/app.js",
+    "bytes": 103618,
+    "sha256": "e919d09f323d2d9018f0ee4e03ac52d0e3a2327ece601266c55cab88422ff660"
+  },
+  {
+    "path": "src/battery/only_viewer/build-contact-dataset.js",
+    "bytes": 24755,
+    "sha256": "576b4fb766dacfc557f420d0b7f5c5ccd5a89cf02a948e17f5d95689d28d20e4"
+  },
+  {
+    "path": "src/battery/only_viewer/cad-assembly-sequence-analysis/agents/openai.yaml",
+    "bytes": 547,
+    "sha256": "1afe32c8a72776e546bd3fcd162f8b3dc8f4ff5043bec76f31f37ef5911802cc"
+  },
+  {
+    "path": "src/battery/only_viewer/cad-assembly-sequence-analysis/references/analysis-checklist.md",
+    "bytes": 7210,
+    "sha256": "ea13293c4977b24856d82a69bb7d2549e00ed143ce74a02a7e366e9069c755ce"
+  },
+  {
+    "path": "src/battery/only_viewer/cad-assembly-sequence-analysis/SKILL.md",
+    "bytes": 12074,
+    "sha256": "fa580247013e47c13716ab896c9e2965409857cce3308fd400aad89bf1e15480"
+  },
+  {
+    "path": "src/battery/only_viewer/CLAUDE.md",
+    "bytes": 3575,
+    "sha256": "31ea705484f21c9497495c1e01c9735f3a8dd5dcf116e7e774df265fdaba3b2e"
+  },
+  {
+    "path": "src/battery/only_viewer/docs/assets/home-wireframe.svg",
+    "bytes": 7245,
+    "sha256": "e4a1382d93406178e54bb02d3c55534026d04fe4d12324dbf05e9002a76f1db9"
+  },
+  {
+    "path": "src/battery/only_viewer/docs/assets/workbench-wireframe.svg",
+    "bytes": 8016,
+    "sha256": "ed51f464b445de2865112243292b161d593942e0b49f16b56de5fd9bc9941a02"
+  },
+  {
+    "path": "src/battery/only_viewer/docs/mcp-evidence-contract.md",
+    "bytes": 6586,
+    "sha256": "57ae96c5e64ffe2f06d6264aa43495c3ba98398ba6d9e70ee6b67808dab28e5b"
+  },
+  {
+    "path": "src/battery/only_viewer/docs/product-spec.md",
+    "bytes": 10235,
+    "sha256": "4ebaa1bf01bb7f8bc7b78ae43f07df03f835c7469a3dcb8356f5e40baf154c8d"
+  },
+  {
+    "path": "src/battery/only_viewer/index.html",
+    "bytes": 1022,
+    "sha256": "c9d215afde085a16bcdf747c373c9920c62d0db16871899428a4651d60e09901"
+  },
+  {
+    "path": "src/battery/only_viewer/lib/mock-cad.js",
+    "bytes": 11997,
+    "sha256": "d6f4260fd95292ffde9cf8709332589e5f9231c728f76501f685e8ed515ed929"
+  },
+  {
+    "path": "src/battery/only_viewer/lib/project-service.js",
+    "bytes": 10633,
+    "sha256": "728d3aeb1a343eb9d02ee6e2db1237fc0121e24018eb153ad14e6613f2bac7d7"
+  },
+  {
+    "path": "src/battery/only_viewer/main.js",
+    "bytes": 9109,
+    "sha256": "f02e13734121aeb290227886406187776adba85d11d6dc8c70af3a48444473df"
+  },
+  {
+    "path": "src/battery/only_viewer/mcp-server.js",
+    "bytes": 84172,
+    "sha256": "89e4d0ef1fbdc423f66f4b716ee8d1a8a03239ce6282be0da8b9e422622472b1"
+  },
+  {
+    "path": "src/battery/only_viewer/MCP_TOOLS.md",
+    "bytes": 5676,
+    "sha256": "34736f1ca7f5bbe13e28a8ce035486ee198fe57d9f68e0f801785a22aa557dcc"
+  },
+  {
+    "path": "src/battery/only_viewer/mesh-viewer.js",
+    "bytes": 43930,
+    "sha256": "d1c03587fc658f8cf13c630feb436d8d886c3bc83716721d49ea58c328180184"
+  },
+  {
+    "path": "src/battery/only_viewer/occt-sidecar.js",
+    "bytes": 18875,
+    "sha256": "5194dd00b003a35769fad61198648f8e1b9d778617dedaaa19a1ed1e7e7e2909"
+  },
+  {
+    "path": "src/battery/only_viewer/package-lock.json",
+    "bytes": 72125,
+    "sha256": "b03f65187e7b0dfd2d077477ab9b9d9cc5e5dff4daf2bc50c37aa8c286322c35"
+  },
+  {
+    "path": "src/battery/only_viewer/package.json",
+    "bytes": 552,
+    "sha256": "27b0e2064502fa19d6493c9d7f30fc341caa2dbe2bbdcee7ec99eb7febfcc711"
+  },
+  {
+    "path": "src/battery/only_viewer/preload.js",
+    "bytes": 4186,
+    "sha256": "ff799235280257fc9e9515b82dd5a1818502b3f9d31ba2c143998a06c951842e"
+  },
+  {
+    "path": "src/battery/only_viewer/project-service.js",
+    "bytes": 12930,
+    "sha256": "548696736a3adb02d2abd29e6c15b233818359bf81032b8123cb079207c7de6f"
+  },
+  {
+    "path": "src/battery/only_viewer/README.md",
+    "bytes": 1720,
+    "sha256": "b66a2760ee65a60af55e94abd21a1994ac725c9609ba38ca7f43023af0732fc0"
+  },
+  {
+    "path": "src/battery/only_viewer/src/index.html",
+    "bytes": 807,
+    "sha256": "3fd6c01f3cc2dc63024880086177c5994067f3892192f7bd1aacafcf4cb306e5"
+  },
+  {
+    "path": "src/battery/only_viewer/src/styles.css",
+    "bytes": 20252,
+    "sha256": "721118e8dccfa01fffcbbede9dcd7616d636475f0c92c790c503fa08da74b58d"
+  },
+  {
+    "path": "src/battery/only_viewer/step-parser.js",
+    "bytes": 39952,
+    "sha256": "99a561136acd66224bbddcb7e0055020f1c6e0be4f82eb1ba27f02d1b89b729c"
+  },
+  {
+    "path": "src/battery/only_viewer/tests/step-parser-encoding.test.js",
+    "bytes": 2430,
+    "sha256": "6fa29eca51e5c9c7647fa71727f724303d90e6453054376c23ce9524dc7213b7"
+  },
+  {
+    "path": "src/battery/only_viewer/ui.css",
+    "bytes": 31428,
+    "sha256": "a9bfb960e91e634bd219943a67938acc03918b025eec135d97116f1e5ecc80d0"
+  },
+  {
+    "path": "src/battery/only_viewer/viewer-api.js",
+    "bytes": 1855,
+    "sha256": "d09d472bcfa3f82916df0336353631dbdc68b97d0adef55a086c7863dd505acd"
+  },
+  {
+    "path": "src/battery/only_viewer/viewer.js",
+    "bytes": 20342,
+    "sha256": "4a067457df599761818f9abcbd7124b86c1cba424b40edef42355a6a949faf33"
+  },
+  {
+    "path": "src/kg_construct/__init__.py",
+    "bytes": 1250,
+    "sha256": "1bd3ba0b386b4a3494767e1c34c5bfdefe7bbb439f04ce38d4434ac8fdec062e"
+  },
+  {
+    "path": "src/kg_construct/__main__.py",
+    "bytes": 128,
+    "sha256": "068eca373bfe7158bccad00af19d90bd173ef4b2ae0a06ae1aa3ce60154219c5"
+  },
+  {
+    "path": "src/kg_construct/cli.py",
+    "bytes": 6527,
+    "sha256": "6f157e001b9eb9ec74ee08e2cd007e2c09c8b1fb797a9958aa71695267bbe472"
+  },
+  {
+    "path": "src/kg_construct/config.py",
+    "bytes": 6101,
+    "sha256": "94e453adf049f1be3c83c5eb340e5ad9ff735d7828bc0905ee4cc7129c0eda2e"
+  },
+  {
+    "path": "src/kg_construct/exporters/__init__.py",
+    "bytes": 42,
+    "sha256": "df9d61bd940695f499e3acadb6e1d047b7bb34fe9034f37fec48155fdcf2fe71"
+  },
+  {
+    "path": "src/kg_construct/exporters/neo4j_exporter.py",
+    "bytes": 15241,
+    "sha256": "c847586a7950e19037d56377b182aba616ee2c3b18892a966f049865d77f2058"
+  },
+  {
+    "path": "src/kg_construct/extractors/__init__.py",
+    "bytes": 489,
+    "sha256": "4d6e31e752dbe41a3c1a32d268205e6348e9910e80bbf02dd7180015c00f333e"
+  },
+  {
+    "path": "src/kg_construct/extractors/image_extractor.py",
+    "bytes": 24423,
+    "sha256": "e5956eda404bf8a20f1feaebd898122cb8d5a134f1465bae12a8caee2e70477d"
+  },
+  {
+    "path": "src/kg_construct/extractors/pdf_extractor.py",
+    "bytes": 7558,
+    "sha256": "373ec1f214f016e80ad2c2e7ac5a38d70648b6285edcab75e5649bad214e0795"
+  },
+  {
+    "path": "src/kg_construct/extractors/step_extractor.py",
+    "bytes": 31820,
+    "sha256": "6073939f0f542c5cc3bde0a5f19d68f5664c2b7f29f8a27043467f71f4454cff"
+  },
+  {
+    "path": "src/kg_construct/models.py",
+    "bytes": 10263,
+    "sha256": "e8c3c51153cfda3fe746f83aa23f8916a8ff2c26256d858a4208021133b1d1fc"
+  },
+  {
+    "path": "src/kg_construct/ontology.py",
+    "bytes": 13700,
+    "sha256": "d2eca2952abef045a0bd206fc08dcb3f4fb05e505de496ea99e9ace9d02b8534"
+  },
+  {
+    "path": "src/kg_construct/pipeline.py",
+    "bytes": 33120,
+    "sha256": "67cbf93eeffcbf068e041fd9b7921785a5eb9d8e8eeb8528a7556b8f3043489f"
+  },
+  {
+    "path": "src/kg_construct/processors/__init__.py",
+    "bytes": 135,
+    "sha256": "4240afed43ab68e203ca92904a89a103b6060564304f549c748b6cabdc22016f"
+  },
+  {
+    "path": "src/kg_construct/processors/drawing_kg_builder.py",
+    "bytes": 20232,
+    "sha256": "a9615228c6f47a743850d58938099b36e645fd94b5a773dc3312e2671aaa1fbf"
+  },
+  {
+    "path": "src/kg_construct/processors/llm_extractor.py",
+    "bytes": 16427,
+    "sha256": "dbe37ac38b6e64f4e622070c664ff78189e25a31ffde2472dcbc571aa043b983"
+  },
+  {
+    "path": "src/kg_construct/processors/workflow_builder.py",
+    "bytes": 14991,
+    "sha256": "7704f2f7f52fcd3517642d19ee921ecac69d082606803b917c68c7a593f8f9ea"
+  },
+  {
+    "path": "src/kg_construct/README.md",
+    "bytes": 10614,
+    "sha256": "f88b397279cc080843f92621cb8118354fb5355f1be81004a68d10f08eb30628"
+  },
+  {
+    "path": "src/kg_construct/scripts/__init__.py",
+    "bytes": 44,
+    "sha256": "595958415bec744d28b376791a16da6f7854ad5ee8294e4ae0f925ce9e1dbfa8"
+  },
+  {
+    "path": "src/kg_construct/scripts/import_case_schema_to_neo4j.py",
+    "bytes": 14692,
+    "sha256": "c404872207cf969acf7ddafb2bc366c423b79dc6850a95369da011f0643d62aa"
+  },
+  {
+    "path": "src/kg_construct/scripts/import_case_to_neo4j.py",
+    "bytes": 16495,
+    "sha256": "172bbd636cd7a5386b4780bc451ad08ab24be7d5b205fb35a4aa74336ccb2cda"
+  },
+  {
+    "path": "src/kg_construct/scripts/smoke_test_llm.py",
+    "bytes": 2608,
+    "sha256": "39e90447389301eec749c1e2f733db4ec37c85303bb56ff5eecd4489de76de72"
+  },
+  {
+    "path": "src/kg_construct/tests/test_config_env_loading.py",
+    "bytes": 1791,
+    "sha256": "6da92f2518b679d411d4aa142b05b307b22646497704d382e067f8612537eea6"
+  },
+  {
+    "path": "src/kg_construct/tests/test_drawing_kg_builder.py",
+    "bytes": 4477,
+    "sha256": "6aa3c839e061752aab60fedfaece22938857f08b50af614cd0e6d1521b30073a"
+  },
+  {
+    "path": "src/kg_construct/tests/test_image_extractor_client.py",
+    "bytes": 1858,
+    "sha256": "67424af1922fdce276ec090a9091daff6fb925cdea4bc912579b1d6f26af63da"
+  },
+  {
+    "path": "src/kg_construct/tests/test_llm_extractor_retry.py",
+    "bytes": 4026,
+    "sha256": "57a9a2c45efa1764e7993cd5b40faaf87e0bc8ca064b529740ac19af25dc28be"
+  },
+  {
+    "path": "src/kg_construct/tests/test_smoke_script_entrypoint.py",
+    "bytes": 826,
+    "sha256": "30682d2b58ddb499a294a2244d1cdaf94e8dc77d7a5ebca57887eee0a0aac3db"
+  },
+  {
+    "path": "src/README.md",
+    "bytes": 773,
+    "sha256": "984f115a2d93ba1f43d6b1477693f8599e93d94a71f4ee3ea4ab66b33d6ef6c5"
+  },
+  {
+    "path": "src/revisions.json",
+    "bytes": 276,
+    "sha256": "9e4f57077a1455dbd309c4ad6ee6dc204c0aa8cc66d7d774af0b53f7a83c71e7"
+  },
+  {
+    "path": "src/vise/docs/superpowers/plans/2026-07-28-vise-geometric-feasibility-gate.md",
+    "bytes": 28953,
+    "sha256": "cc4c2fc25138a5fa92c8eac18410abafad58ca3096f38458cc21137df61abb17"
+  },
+  {
+    "path": "src/vise/docs/superpowers/specs/2026-07-28-vise-geometric-feasibility-gate-design.md",
+    "bytes": 10730,
+    "sha256": "4805e0a797db7e4b76abdbdb45d243a2fa98075827a9b80d619bce63b4b21c54"
+  },
+  {
+    "path": "src/vise/harness/.env.example",
+    "bytes": 475,
+    "sha256": "ad472690ea2a5668425db6b8bd7a913e0cac02408f69ba84caae9352dc8d5ad7"
+  },
+  {
+    "path": "src/vise/harness/.gitignore",
+    "bytes": 385,
+    "sha256": "50c82e9acdbc0fa742535e50098710aed962c8b8516d2c8ed157291748379098"
+  },
+  {
+    "path": "src/vise/harness/config/vise_interference_candidates.json",
+    "bytes": 1342,
+    "sha256": "5552278392386ff0d6a10f4e260d037aa182d92ba04a9284a78f621b8c41baf7"
+  },
+  {
+    "path": "src/vise/harness/experiments/skills/apo-process-intent-planning/SKILL.md",
+    "bytes": 2656,
+    "sha256": "83f9b5163a0ee56572dbd6290ef315427181d637b9b092cf12400766289150fc"
+  },
+  {
+    "path": "src/vise/harness/experiments/skills/cad-assembly-sequence-analysis/references/analysis-checklist.md",
+    "bytes": 7887,
+    "sha256": "acd072521b7c33f41c21766b8b54515d4004a3b7aba129eb46ffaaac9d424947"
+  },
+  {
+    "path": "src/vise/harness/experiments/skills/cad-assembly-sequence-analysis/references/apo-skill.md",
+    "bytes": 3382,
+    "sha256": "459322fc3791f21a14c0503c93036f9a3ae4a4a9187e4338c81165d39767552f"
+  },
+  {
+    "path": "src/vise/harness/experiments/skills/cad-assembly-sequence-analysis/references/kra-skill.md",
+    "bytes": 1403,
+    "sha256": "59044339d81b4c80579553f08c0fba2153e5d9ffdaa8505a349d7792d7509b23"
+  },
+  {
+    "path": "src/vise/harness/experiments/skills/cad-assembly-sequence-analysis/references/pfa-skill.md",
+    "bytes": 1671,
+    "sha256": "2f3cdfa9ecf8d9d5d670e7088b48ff86980c05e011fd420ba671c23595055838"
+  },
+  {
+    "path": "src/vise/harness/experiments/skills/cad-assembly-sequence-analysis/references/run-recording.md",
+    "bytes": 2792,
+    "sha256": "2efc6ee8f9f203effc7173626313e8c31495b60cc2ce92495bec9f500b44e9d9"
+  },
+  {
+    "path": "src/vise/harness/experiments/skills/cad-assembly-sequence-analysis/references/thresholds-and-validation.md",
+    "bytes": 4143,
+    "sha256": "c02138c926a51ff523f4008040c78ec345a885b6b1da6744a7ae88157a815913"
+  },
+  {
+    "path": "src/vise/harness/experiments/skills/cad-assembly-sequence-analysis/references/ves-skill.md",
+    "bytes": 1572,
+    "sha256": "b93c0151af823c92cff6598ed3a32f21f5a890077eed308b5b905615c300ace3"
+  },
+  {
+    "path": "src/vise/harness/experiments/skills/cad-assembly-sequence-analysis/SKILL.md",
+    "bytes": 14911,
+    "sha256": "5c92c74d0c63110654524c0139982a69c29ab1abdd76863db99d20046fa45940"
+  },
+  {
+    "path": "src/vise/harness/experiments/skills/kra-schema-guided-retrieval/SKILL.md",
+    "bytes": 2272,
+    "sha256": "dc63ddfdfaec1efeba33ccaa0650d0c97ca7508ce0a91cbaf116264e549566eb"
+  },
+  {
+    "path": "src/vise/harness/experiments/skills/pfa-single-part-feature-analysis/SKILL.md",
+    "bytes": 1594,
+    "sha256": "ef57dbbc5dad007527362e7bfb6ec3342dea90478dbd52af0cb5fb19650ac927"
+  },
+  {
+    "path": "src/vise/harness/experiments/skills/ves-targeted-visual-evidence/SKILL.md",
+    "bytes": 1551,
+    "sha256": "1a63237a7ed6e9090190d342cbf697bbe7596f600b9106ff48cc01e0ee360a09"
+  },
+  {
+    "path": "src/vise/harness/graph.json",
+    "bytes": 270,
+    "sha256": "c5e2a0d61245840188abf09ca8819475cecad93c23de3d9e412bbbaeb731c11f"
+  },
+  {
+    "path": "src/vise/harness/requirements.txt",
+    "bytes": 112,
+    "sha256": "9957d522a2c4fd0fbdd30a2c2b41b203b7c8192ee48d32a48aedbd51ee97b4da"
+  },
+  {
+    "path": "src/vise/harness/scripts/build_vise_case_figures.py",
+    "bytes": 18780,
+    "sha256": "d8c590ab4834d5de7f4fd2600a7076650e81b355ba9fb7895284ac0688428839"
+  },
+  {
+    "path": "src/vise/harness/scripts/build_vise_case_result.py",
+    "bytes": 56526,
+    "sha256": "9b667fc63bff5f3e510617089f38d2132f057b0ff32f105ba20501b6a0ef5c37"
+  },
+  {
+    "path": "src/vise/harness/scripts/kra_smoke.py",
+    "bytes": 1429,
+    "sha256": "3da99d93e1b23efbf944875ed905ff3ed77206a603f3eda721a4f909ccca8124"
+  },
+  {
+    "path": "src/vise/harness/scripts/run_vise_case.py",
+    "bytes": 4990,
+    "sha256": "a616b6e8ef8d13b0c3610f2fca579591e0da40d64c342e90681f4e19b1d971ab"
+  },
+  {
+    "path": "src/vise/harness/scripts/run_vise_interference.py",
+    "bytes": 13372,
+    "sha256": "130ff847626357cb62bd1b132ac0d684a467454119d26d46323f07b0066ee701"
+  },
+  {
+    "path": "src/vise/harness/scripts/validate_assembly_plan.py",
+    "bytes": 2313,
+    "sha256": "085420c6f962cacaa9a8255ba36fcdbd090949b09aa6280c8f597f0cac6b42f7"
+  },
+  {
+    "path": "src/vise/harness/src/agent/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "src/vise/harness/src/agent/agent_mode.py",
+    "bytes": 2355,
+    "sha256": "834cccc69a4199e4c93cd8f69d70159b76524bed7de2b82a964db244adf97703"
+  },
+  {
+    "path": "src/vise/harness/src/agent/assembly_plan_schema.py",
+    "bytes": 17754,
+    "sha256": "6346a7ebecaed4ed487270b9544f129fa4cd642af89e0c0c1707340164ecb266"
+  },
+  {
+    "path": "src/vise/harness/src/agent/cad_agent.py",
+    "bytes": 14164,
+    "sha256": "698cc04a476f18745680cdeac005274855cd0d483fc60516501d83e198c6e561"
+  },
+  {
+    "path": "src/vise/harness/src/agent/cad_tools.py",
+    "bytes": 2065,
+    "sha256": "944a65e5cf1ffc7012f92b0f83f1dc787766ad4fb53a7ea1e9f42498c075b081"
+  },
+  {
+    "path": "src/vise/harness/src/agent/clamping_schema.py",
+    "bytes": 1637,
+    "sha256": "04d347f536d9fa960b31902eb5cb7eb2c055b2cde5b4a0564cc21e325a49430a"
+  },
+  {
+    "path": "src/vise/harness/src/agent/clamping_subagent.py",
+    "bytes": 5102,
+    "sha256": "54539cfa3df409b191005719a5e0335347ff915dba855c1a06f89acdb31c37ba"
+  },
+  {
+    "path": "src/vise/harness/src/agent/evidence_gate.py",
+    "bytes": 22853,
+    "sha256": "0e061f6d1ed69fae6349803a7c5e3710585ad8e994ca585d08ebb7be2016e7a3"
+  },
+  {
+    "path": "src/vise/harness/src/agent/evidence_gate_tools.py",
+    "bytes": 9195,
+    "sha256": "f46c32f98c08d608d938179115cda40cc9b92b1598da678f925fea366ad4ee6f"
+  },
+  {
+    "path": "src/vise/harness/src/agent/kg_tools.py",
+    "bytes": 27288,
+    "sha256": "f2f8eb706f24c9ac6c18999c429886b629c76877a18346a7a4c56a9f19ee6254"
+  },
+  {
+    "path": "src/vise/harness/src/agent/knowledge_retrieval_schema.py",
+    "bytes": 5699,
+    "sha256": "8ba0c8081276cee7d7cf0a486e8c56758142ce9f77e2b798cc2aaab3175e87d1"
+  },
+  {
+    "path": "src/vise/harness/src/agent/knowledge_retrieval_subagent.py",
+    "bytes": 5580,
+    "sha256": "c4779b3d49b43183c6e24f193f0f0b84823fd35247c1611737a3803f626b18d8"
+  },
+  {
+    "path": "src/vise/harness/src/agent/llm.py",
+    "bytes": 1713,
+    "sha256": "2b27644f00f1ba76fa9e16c0ce89a19bbfa6a3ba21f9dec3a8581ca5b21483ea"
+  },
+  {
+    "path": "src/vise/harness/src/agent/part_feature_schema.py",
+    "bytes": 6406,
+    "sha256": "2771cd5fb2e68a3c3244778febb6534c2da9a888f06e105b2dcdfb256f9a9464"
+  },
+  {
+    "path": "src/vise/harness/src/agent/planning_config.py",
+    "bytes": 3674,
+    "sha256": "e8dabb9c7c210afb3ce1b25750d410294ff4a052c89f374212aacecfeaf3d663"
+  },
+  {
+    "path": "src/vise/harness/src/agent/run_recorder.py",
+    "bytes": 9948,
+    "sha256": "8ddb2b803e6aec14a11ec8e61221f71f83ec6d93de01eee43b74703f484ec243"
+  },
+  {
+    "path": "src/vise/harness/src/agent/skill_text.py",
+    "bytes": 756,
+    "sha256": "c3bcc98c92706ea6b551271f42d8e5c20f2b352330d947cebc2cbe75610a4d16"
+  },
+  {
+    "path": "src/vise/harness/src/agent/visual_evidence_schema.py",
+    "bytes": 3376,
+    "sha256": "3e59fa74dfa25f48c5b80ebb415ae964217700002a798cf3eb254cb053aea993"
+  },
+  {
+    "path": "src/vise/harness/src/agent/visual_evidence_subagent.py",
+    "bytes": 5636,
+    "sha256": "494d1265b84fb3a0843497296dced38c0646778037c0ebf0dd785ea0ee568406"
+  },
+  {
+    "path": "src/vise/harness/src/cad/__init__.py",
+    "bytes": 70,
+    "sha256": "d04e27ecc4cf45249077f745050fa736a995f078e59eb061bf6ba9b5bf0af172"
+  },
+  {
+    "path": "src/vise/harness/src/cad/occ_interference.py",
+    "bytes": 9023,
+    "sha256": "9d3e870b3054143da27242dd2697192b797709b7f9b8534115f61922613a7232"
+  },
+  {
+    "path": "src/vise/harness/start_server.py",
+    "bytes": 3790,
+    "sha256": "3f60f0896ec5f1a954ca36e92dedce2b3b4dbdbce832e98bbbac85460ef6942d"
+  },
+  {
+    "path": "src/vise/harness/tests/test_agent_mode.py",
+    "bytes": 2502,
+    "sha256": "6f73a396b6d08e5800d497cab92284a1ebcb5c87726ea6538bc39631b7167341"
+  },
+  {
+    "path": "src/vise/harness/tests/test_assembly_interface_field_evidence.py",
+    "bytes": 776,
+    "sha256": "a0ae680b2523dddc4e42469b665d071188c55a51a17662339a447bde0c9b5317"
+  },
+  {
+    "path": "src/vise/harness/tests/test_geometric_feasibility_gate.py",
+    "bytes": 2198,
+    "sha256": "a9a1567bc07da928f47c60c30baa6a5d1f580f255b9566101ba015b7f7cd38c9"
+  },
+  {
+    "path": "src/vise/harness/tests/test_kg_tools.py",
+    "bytes": 4217,
+    "sha256": "603d6b7eb29b88488bc9f1a05770e4e620f716e2c20c598e35046da7c8bb76d1"
+  },
+  {
+    "path": "src/vise/harness/tests/test_validate_script_entrypoint.py",
+    "bytes": 599,
+    "sha256": "82c23103848bed99f6bd0bdf86601c5bb89ae45be09474b4c39aeebebfde842d"
+  },
+  {
+    "path": "src/vise/harness/tests/test_vise_case_figures.py",
+    "bytes": 4362,
+    "sha256": "e01af8406c95b3e3ddeebc7022126bed608c0fd6c3476222f85842650ba95690"
+  },
+  {
+    "path": "src/vise/harness/tests/test_vise_case_geometry_integration.py",
+    "bytes": 2561,
+    "sha256": "0034a96369b0512388a7b50d40881cc035d10802ad5b027365527c0d46bbc2b5"
+  },
+  {
+    "path": "src/vise/harness/tests/test_vise_case_sequence.py",
+    "bytes": 4519,
+    "sha256": "fc14b342b1a1772f1f6859f129fb0c1b446848aa86eab766d32b3c27a2607a2f"
+  },
+  {
+    "path": "src/vise/harness/tests_occ/test_occ_interference.py",
+    "bytes": 3656,
+    "sha256": "106baa23d8e3ccdc2c436c60d079b1da753554e2ba55204a2146e99937b9e6ee"
+  },
+  {
+    "path": "src/vise/only_viewer/.gitignore",
+    "bytes": 44,
+    "sha256": "10534d42a3ecda9307f7ec9d3e2f902af7fd42edf917e7768e52544c643864d7"
+  },
+  {
+    "path": "src/vise/only_viewer/app.js",
+    "bytes": 103618,
+    "sha256": "e919d09f323d2d9018f0ee4e03ac52d0e3a2327ece601266c55cab88422ff660"
+  },
+  {
+    "path": "src/vise/only_viewer/build-contact-dataset.js",
+    "bytes": 24755,
+    "sha256": "576b4fb766dacfc557f420d0b7f5c5ccd5a89cf02a948e17f5d95689d28d20e4"
+  },
+  {
+    "path": "src/vise/only_viewer/cad-assembly-sequence-analysis/agents/openai.yaml",
+    "bytes": 547,
+    "sha256": "1afe32c8a72776e546bd3fcd162f8b3dc8f4ff5043bec76f31f37ef5911802cc"
+  },
+  {
+    "path": "src/vise/only_viewer/cad-assembly-sequence-analysis/references/analysis-checklist.md",
+    "bytes": 7210,
+    "sha256": "ea13293c4977b24856d82a69bb7d2549e00ed143ce74a02a7e366e9069c755ce"
+  },
+  {
+    "path": "src/vise/only_viewer/cad-assembly-sequence-analysis/SKILL.md",
+    "bytes": 12074,
+    "sha256": "fa580247013e47c13716ab896c9e2965409857cce3308fd400aad89bf1e15480"
+  },
+  {
+    "path": "src/vise/only_viewer/CLAUDE.md",
+    "bytes": 3575,
+    "sha256": "31ea705484f21c9497495c1e01c9735f3a8dd5dcf116e7e774df265fdaba3b2e"
+  },
+  {
+    "path": "src/vise/only_viewer/docs/assets/home-wireframe.svg",
+    "bytes": 7245,
+    "sha256": "e4a1382d93406178e54bb02d3c55534026d04fe4d12324dbf05e9002a76f1db9"
+  },
+  {
+    "path": "src/vise/only_viewer/docs/assets/workbench-wireframe.svg",
+    "bytes": 8016,
+    "sha256": "ed51f464b445de2865112243292b161d593942e0b49f16b56de5fd9bc9941a02"
+  },
+  {
+    "path": "src/vise/only_viewer/docs/mcp-evidence-contract.md",
+    "bytes": 6586,
+    "sha256": "57ae96c5e64ffe2f06d6264aa43495c3ba98398ba6d9e70ee6b67808dab28e5b"
+  },
+  {
+    "path": "src/vise/only_viewer/docs/product-spec.md",
+    "bytes": 10235,
+    "sha256": "4ebaa1bf01bb7f8bc7b78ae43f07df03f835c7469a3dcb8356f5e40baf154c8d"
+  },
+  {
+    "path": "src/vise/only_viewer/index.html",
+    "bytes": 1022,
+    "sha256": "c9d215afde085a16bcdf747c373c9920c62d0db16871899428a4651d60e09901"
+  },
+  {
+    "path": "src/vise/only_viewer/lib/mock-cad.js",
+    "bytes": 11997,
+    "sha256": "d6f4260fd95292ffde9cf8709332589e5f9231c728f76501f685e8ed515ed929"
+  },
+  {
+    "path": "src/vise/only_viewer/lib/project-service.js",
+    "bytes": 10633,
+    "sha256": "728d3aeb1a343eb9d02ee6e2db1237fc0121e24018eb153ad14e6613f2bac7d7"
+  },
+  {
+    "path": "src/vise/only_viewer/main.js",
+    "bytes": 9109,
+    "sha256": "f02e13734121aeb290227886406187776adba85d11d6dc8c70af3a48444473df"
+  },
+  {
+    "path": "src/vise/only_viewer/mcp-server.js",
+    "bytes": 84172,
+    "sha256": "89e4d0ef1fbdc423f66f4b716ee8d1a8a03239ce6282be0da8b9e422622472b1"
+  },
+  {
+    "path": "src/vise/only_viewer/MCP_TOOLS.md",
+    "bytes": 5676,
+    "sha256": "34736f1ca7f5bbe13e28a8ce035486ee198fe57d9f68e0f801785a22aa557dcc"
+  },
+  {
+    "path": "src/vise/only_viewer/mesh-viewer.js",
+    "bytes": 43930,
+    "sha256": "d1c03587fc658f8cf13c630feb436d8d886c3bc83716721d49ea58c328180184"
+  },
+  {
+    "path": "src/vise/only_viewer/occt-sidecar.js",
+    "bytes": 18875,
+    "sha256": "5194dd00b003a35769fad61198648f8e1b9d778617dedaaa19a1ed1e7e7e2909"
+  },
+  {
+    "path": "src/vise/only_viewer/package-lock.json",
+    "bytes": 72125,
+    "sha256": "b03f65187e7b0dfd2d077477ab9b9d9cc5e5dff4daf2bc50c37aa8c286322c35"
+  },
+  {
+    "path": "src/vise/only_viewer/package.json",
+    "bytes": 552,
+    "sha256": "27b0e2064502fa19d6493c9d7f30fc341caa2dbe2bbdcee7ec99eb7febfcc711"
+  },
+  {
+    "path": "src/vise/only_viewer/preload.js",
+    "bytes": 4186,
+    "sha256": "ff799235280257fc9e9515b82dd5a1818502b3f9d31ba2c143998a06c951842e"
+  },
+  {
+    "path": "src/vise/only_viewer/project-service.js",
+    "bytes": 12930,
+    "sha256": "548696736a3adb02d2abd29e6c15b233818359bf81032b8123cb079207c7de6f"
+  },
+  {
+    "path": "src/vise/only_viewer/README.md",
+    "bytes": 1720,
+    "sha256": "b66a2760ee65a60af55e94abd21a1994ac725c9609ba38ca7f43023af0732fc0"
+  },
+  {
+    "path": "src/vise/only_viewer/src/index.html",
+    "bytes": 807,
+    "sha256": "3fd6c01f3cc2dc63024880086177c5994067f3892192f7bd1aacafcf4cb306e5"
+  },
+  {
+    "path": "src/vise/only_viewer/src/styles.css",
+    "bytes": 20252,
+    "sha256": "721118e8dccfa01fffcbbede9dcd7616d636475f0c92c790c503fa08da74b58d"
+  },
+  {
+    "path": "src/vise/only_viewer/step-parser.js",
+    "bytes": 39952,
+    "sha256": "99a561136acd66224bbddcb7e0055020f1c6e0be4f82eb1ba27f02d1b89b729c"
+  },
+  {
+    "path": "src/vise/only_viewer/tests/step-parser-encoding.test.js",
+    "bytes": 2430,
+    "sha256": "6fa29eca51e5c9c7647fa71727f724303d90e6453054376c23ce9524dc7213b7"
+  },
+  {
+    "path": "src/vise/only_viewer/ui.css",
+    "bytes": 31428,
+    "sha256": "a9bfb960e91e634bd219943a67938acc03918b025eec135d97116f1e5ecc80d0"
+  },
+  {
+    "path": "src/vise/only_viewer/viewer-api.js",
+    "bytes": 1855,
+    "sha256": "d09d472bcfa3f82916df0336353631dbdc68b97d0adef55a086c7863dd505acd"
+  },
+  {
+    "path": "src/vise/only_viewer/viewer.js",
+    "bytes": 20342,
+    "sha256": "4a067457df599761818f9abcbd7124b86c1cba424b40edef42355a6a949faf33"
+  }
+]

@@ -1,0 +1,81 @@
+{
+  "instance_mapping": 15,
+  "contact_candidates": 33,
+  "path_mm": 160.0,
+  "sample_step_mm": 1.0,
+  "sample_count": 161,
+  "threshold_mm3": 1e-06,
+  "original_candidate": {
+    "candidate_id": "original-preassembly",
+    "static_part_ids": [
+      "node-2"
+    ],
+    "moving_part_ids": [
+      "node-3",
+      "node-4",
+      "node-11"
+    ],
+    "status": "Rejected",
+    "first_interference_offset_mm": 74.0,
+    "max_interference_volume_mm3": 4403.510286442836,
+    "interfering_pairs": [
+      [
+        "node-2",
+        "node-3"
+      ]
+    ]
+  },
+  "corrected_candidate": {
+    "candidate_id": "corrected-moving-jaw",
+    "moving_part_ids": [
+      "node-4"
+    ],
+    "status": "Accepted",
+    "max_interference_volume_mm3": 0.0,
+    "sample_count": 161
+  },
+  "final": {
+    "steps": 13,
+    "edges": 13,
+    "confidence": {
+      "High": 11,
+      "Medium": 2,
+      "Low": 0,
+      "Unknown": 0
+    },
+    "gate_issues": 0
+  },
+  "without_kg": {
+    "gate_issues": 13,
+    "downgraded_steps": [
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S10",
+      "S11",
+      "S12",
+      "S13"
+    ],
+    "gate_added_gaps": [
+      "gap-step-S1-1",
+      "gap-step-S2-2",
+      "gap-step-S3-3",
+      "gap-step-S4-4",
+      "gap-step-S5-5",
+      "gap-step-S6-6",
+      "gap-step-S7-7",
+      "gap-step-S8-8",
+      "gap-step-S9-9",
+      "gap-step-S10-10",
+      "gap-step-S11-11",
+      "gap-step-S12-12",
+      "gap-step-S13-13"
+    ],
+    "knowledge_gaps_total": 17
+  },
+  "evidence_boundary": "Online candidate records, separate geometry checks, deterministic final result construction; qualified independent L2 evidence count is zero."
+}

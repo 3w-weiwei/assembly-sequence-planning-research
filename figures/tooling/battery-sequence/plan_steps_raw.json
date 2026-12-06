@@ -1,0 +1,1366 @@
+[
+  {
+    "step_id": "S1",
+    "label": "电芯顺序堆叠",
+    "parts": [
+      "node-3",
+      "node-4",
+      "node-5",
+      "node-6",
+      "node-7",
+      "node-8",
+      "node-9",
+      "node-10",
+      "node-11",
+      "node-12",
+      "node-13"
+    ],
+    "subassembly_id": null,
+    "assembly_type": "stacking",
+    "process_primitive": "stacking",
+    "operation": "以首个电芯为堆叠基准，依次放置其余10个电芯形成电芯堆叠体。",
+    "interface_spec": {
+      "process_primitive": "stacking",
+      "field_evidence_ids": {
+        "prim": [
+          "E-KG-P04"
+        ],
+        "B_M": [
+          "E-L1-MODEL",
+          "E-KG-P04"
+        ],
+        "F": [
+          "E-L1-MODEL",
+          "E-L3-CONTACTS"
+        ],
+        "Theta": [
+          "E-L1-MODEL",
+          "E-KG-P04"
+        ],
+        "Gamma": [
+          "E-KG-P04"
+        ]
+      },
+      "base_part_ids": [
+        "node-3"
+      ],
+      "moving_part_ids": [
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13"
+      ],
+      "role_assignments": [
+        {
+          "part_id": "node-3",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P04"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-4",
+          "role": "moving",
+          "reason": "源工序说明该零件在本步骤被放置、贴合或连接。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P04"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-5",
+          "role": "moving",
+          "reason": "源工序说明该零件在本步骤被放置、贴合或连接。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P04"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-6",
+          "role": "moving",
+          "reason": "源工序说明该零件在本步骤被放置、贴合或连接。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P04"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-7",
+          "role": "moving",
+          "reason": "源工序说明该零件在本步骤被放置、贴合或连接。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P04"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-8",
+          "role": "moving",
+          "reason": "源工序说明该零件在本步骤被放置、贴合或连接。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P04"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-9",
+          "role": "moving",
+          "reason": "源工序说明该零件在本步骤被放置、贴合或连接。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P04"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-10",
+          "role": "moving",
+          "reason": "源工序说明该零件在本步骤被放置、贴合或连接。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P04"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-11",
+          "role": "moving",
+          "reason": "源工序说明该零件在本步骤被放置、贴合或连接。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P04"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-12",
+          "role": "moving",
+          "reason": "源工序说明该零件在本步骤被放置、贴合或连接。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P04"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-13",
+          "role": "moving",
+          "reason": "源工序说明该零件在本步骤被放置、贴合或连接。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P04"
+          ],
+          "confidence": "Medium"
+        }
+      ],
+      "assembly_surfaces": [
+        {
+          "surface_id": null,
+          "part_id": "node-4",
+          "role": "assembly_surface",
+          "geometry_type": "planar",
+          "description": "依据完成位姿与平面接触候选识别的待复核装配界面。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-L3-CONTACTS"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "surface_id": null,
+          "part_id": "node-5",
+          "role": "assembly_surface",
+          "geometry_type": "planar",
+          "description": "依据完成位姿与平面接触候选识别的待复核装配界面。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-L3-CONTACTS"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "surface_id": null,
+          "part_id": "node-6",
+          "role": "assembly_surface",
+          "geometry_type": "planar",
+          "description": "依据完成位姿与平面接触候选识别的待复核装配界面。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-L3-CONTACTS"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "surface_id": null,
+          "part_id": "node-7",
+          "role": "assembly_surface",
+          "geometry_type": "planar",
+          "description": "依据完成位姿与平面接触候选识别的待复核装配界面。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-L3-CONTACTS"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "surface_id": null,
+          "part_id": "node-8",
+          "role": "assembly_surface",
+          "geometry_type": "planar",
+          "description": "依据完成位姿与平面接触候选识别的待复核装配界面。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-L3-CONTACTS"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "surface_id": null,
+          "part_id": "node-9",
+          "role": "assembly_surface",
+          "geometry_type": "planar",
+          "description": "依据完成位姿与平面接触候选识别的待复核装配界面。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-L3-CONTACTS"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "surface_id": null,
+          "part_id": "node-10",
+          "role": "assembly_surface",
+          "geometry_type": "planar",
+          "description": "依据完成位姿与平面接触候选识别的待复核装配界面。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-L3-CONTACTS"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "surface_id": null,
+          "part_id": "node-11",
+          "role": "assembly_surface",
+          "geometry_type": "planar",
+          "description": "依据完成位姿与平面接触候选识别的待复核装配界面。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-L3-CONTACTS"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "surface_id": null,
+          "part_id": "node-12",
+          "role": "assembly_surface",
+          "geometry_type": "planar",
+          "description": "依据完成位姿与平面接触候选识别的待复核装配界面。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-L3-CONTACTS"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "surface_id": null,
+          "part_id": "node-13",
+          "role": "assembly_surface",
+          "geometry_type": "planar",
+          "description": "依据完成位姿与平面接触候选识别的待复核装配界面。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-L3-CONTACTS"
+          ],
+          "confidence": "Medium"
+        }
+      ],
+      "pose_requirement": {
+        "approach_direction": null,
+        "insertion_axis": null,
+        "rotation_axis": null,
+        "required_rotation": null,
+        "orientation_constraints": [
+          "沿电芯厚度方向顺序接近；模型坐标到工位坐标的正负方向仍需标定。"
+        ],
+        "pose_confidence": "Medium",
+        "evidence_ids": [
+          "E-L1-MODEL",
+          "E-KG-P04"
+        ]
+      },
+      "tooling_requirement": {
+        "gripper_type": "manual_or_unknown",
+        "fixture_type": "旋转工作台；具备顺序取放与平面定位能力。",
+        "grasp_surfaces": [],
+        "keep_clear_surfaces": [],
+        "required_capabilities": [
+          "保持已形成的模组状态",
+          "完成源工序规定的取放、定位或连接动作"
+        ],
+        "missing_inputs": [
+          "零件质量与刚度",
+          "夹持力/压合力或焊接参数",
+          "最终末端执行器型号"
+        ],
+        "confidence": "Medium"
+      },
+      "expected_contact_or_mate": "相邻电芯大平面形成顺序堆叠界面候选。",
+      "verification_need": [
+        "确认涂胶前置工序已完成",
+        "确认堆叠基准、压紧状态与胶层参数"
+      ],
+      "evidence_ids": [
+        "E-KG-P04",
+        "E-L1-MODEL",
+        "E-L3-CONTACTS",
+        "E-L2-P04",
+        "E-L2-CAD-01"
+      ],
+      "confidence": "Medium"
+    },
+    "direction": null,
+    "prerequisites": [],
+    "blockers_resolved": [],
+    "data_evidence_ids": [
+      "E-KG-P04",
+      "E-L1-MODEL",
+      "E-L3-CONTACTS"
+    ],
+    "visual_evidence_ids": [
+      "E-L2-P04",
+      "E-L2-CAD-01"
+    ],
+    "best_visual_evidence_id": "E-L2-P04",
+    "assumptions": [
+      "同类重复件和左右对称件可在同一宏观装配步骤中分实例执行。"
+    ],
+    "risks": [
+      "当前输出不包含连续碰撞检测、焊接轨迹或机器人节拍验证。"
+    ],
+    "confidence": "Medium"
+  },
+  {
+    "step_id": "S2",
+    "label": "两端绝缘板定位",
+    "parts": [
+      "node-14",
+      "node-15"
+    ],
+    "subassembly_id": null,
+    "assembly_type": "stacking",
+    "process_primitive": "planar_mating",
+    "operation": "将两块绝缘板分别定位于电芯堆叠体两端。",
+    "interface_spec": {
+      "process_primitive": "planar_mating",
+      "field_evidence_ids": {
+        "prim": [
+          "E-KG-P05"
+        ],
+        "B_M": [
+          "E-L1-MODEL",
+          "E-KG-P05"
+        ],
+        "F": [
+          "E-L1-MODEL",
+          "E-L3-CONTACTS"
+        ],
+        "Theta": [
+          "E-L1-MODEL",
+          "E-KG-P05"
+        ],
+        "Gamma": [
+          "E-KG-P05"
+        ]
+      },
+      "base_part_ids": [
+        "node-3",
+        "node-13"
+      ],
+      "moving_part_ids": [
+        "node-14",
+        "node-15"
+      ],
+      "role_assignments": [
+        {
+          "part_id": "node-3",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P05"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-13",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P05"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-14",
+          "role": "moving",
+          "reason": "源工序说明该零件在本步骤被放置、贴合或连接。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P05"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-15",
+          "role": "moving",
+          "reason": "源工序说明该零件在本步骤被放置、贴合或连接。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P05"
+          ],
+          "confidence": "Medium"
+        }
+      ],
+      "assembly_surfaces": [
+        {
+          "surface_id": null,
+          "part_id": "node-14",
+          "role": "assembly_surface",
+          "geometry_type": "planar",
+          "description": "依据完成位姿与平面接触候选识别的待复核装配界面。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-L3-CONTACTS"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "surface_id": null,
+          "part_id": "node-15",
+          "role": "assembly_surface",
+          "geometry_type": "planar",
+          "description": "依据完成位姿与平面接触候选识别的待复核装配界面。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-L3-CONTACTS"
+          ],
+          "confidence": "Medium"
+        }
+      ],
+      "pose_requirement": {
+        "approach_direction": null,
+        "insertion_axis": null,
+        "rotation_axis": null,
+        "required_rotation": null,
+        "orientation_constraints": [
+          "沿模组堆叠轴从两端接近；左右实例对应关系需工位标定。"
+        ],
+        "pose_confidence": "Medium",
+        "evidence_ids": [
+          "E-L1-MODEL",
+          "E-KG-P05"
+        ]
+      },
+      "tooling_requirement": {
+        "gripper_type": "manual_or_unknown",
+        "fixture_type": "六轴堆叠机器人与清洗涂胶工位；具备两端定位能力。",
+        "grasp_surfaces": [],
+        "keep_clear_surfaces": [],
+        "required_capabilities": [
+          "保持已形成的模组状态",
+          "完成源工序规定的取放、定位或连接动作"
+        ],
+        "missing_inputs": [
+          "零件质量与刚度",
+          "夹持力/压合力或焊接参数",
+          "最终末端执行器型号"
+        ],
+        "confidence": "Medium"
+      },
+      "expected_contact_or_mate": "绝缘板与两端电芯大平面形成平面贴合候选。",
+      "verification_need": [
+        "确认绝缘板清洗与涂胶前置条件",
+        "确认两端实例映射和贴合方向"
+      ],
+      "evidence_ids": [
+        "E-KG-P05",
+        "E-L1-MODEL",
+        "E-L3-CONTACTS",
+        "E-L2-P05",
+        "E-L2-CAD-02"
+      ],
+      "confidence": "Medium"
+    },
+    "direction": null,
+    "prerequisites": [
+      "S1"
+    ],
+    "blockers_resolved": [],
+    "data_evidence_ids": [
+      "E-KG-P05",
+      "E-L1-MODEL",
+      "E-L3-CONTACTS"
+    ],
+    "visual_evidence_ids": [
+      "E-L2-P05",
+      "E-L2-CAD-02"
+    ],
+    "best_visual_evidence_id": "E-L2-P05",
+    "assumptions": [
+      "同类重复件和左右对称件可在同一宏观装配步骤中分实例执行。"
+    ],
+    "risks": [
+      "当前输出不包含连续碰撞检测、焊接轨迹或机器人节拍验证。"
+    ],
+    "confidence": "Medium"
+  },
+  {
+    "step_id": "S3",
+    "label": "两端端板定位",
+    "parts": [
+      "node-16",
+      "node-17"
+    ],
+    "subassembly_id": null,
+    "assembly_type": "stacking",
+    "process_primitive": "planar_mating",
+    "operation": "在绝缘板完成定位后，将两块端板分别放置于模组两端。",
+    "interface_spec": {
+      "process_primitive": "planar_mating",
+      "field_evidence_ids": {
+        "prim": [
+          "E-KG-P05"
+        ],
+        "B_M": [
+          "E-L1-MODEL",
+          "E-KG-P05"
+        ],
+        "F": [
+          "E-L1-MODEL",
+          "E-L3-CONTACTS"
+        ],
+        "Theta": [
+          "E-L1-MODEL",
+          "E-KG-P05"
+        ],
+        "Gamma": [
+          "E-KG-P05"
+        ]
+      },
+      "base_part_ids": [
+        "node-14",
+        "node-15"
+      ],
+      "moving_part_ids": [
+        "node-16",
+        "node-17"
+      ],
+      "role_assignments": [
+        {
+          "part_id": "node-14",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P05"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-15",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P05"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-16",
+          "role": "moving",
+          "reason": "源工序说明该零件在本步骤被放置、贴合或连接。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P05"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-17",
+          "role": "moving",
+          "reason": "源工序说明该零件在本步骤被放置、贴合或连接。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P05"
+          ],
+          "confidence": "Medium"
+        }
+      ],
+      "assembly_surfaces": [
+        {
+          "surface_id": null,
+          "part_id": "node-16",
+          "role": "assembly_surface",
+          "geometry_type": "planar",
+          "description": "依据完成位姿与平面接触候选识别的待复核装配界面。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-L3-CONTACTS"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "surface_id": null,
+          "part_id": "node-17",
+          "role": "assembly_surface",
+          "geometry_type": "planar",
+          "description": "依据完成位姿与平面接触候选识别的待复核装配界面。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-L3-CONTACTS"
+          ],
+          "confidence": "Medium"
+        }
+      ],
+      "pose_requirement": {
+        "approach_direction": null,
+        "insertion_axis": null,
+        "rotation_axis": null,
+        "required_rotation": null,
+        "orientation_constraints": [
+          "沿模组堆叠轴从两端接近；具体端板朝向需依据工位坐标复核。"
+        ],
+        "pose_confidence": "Medium",
+        "evidence_ids": [
+          "E-L1-MODEL",
+          "E-KG-P05"
+        ]
+      },
+      "tooling_requirement": {
+        "gripper_type": "manual_or_unknown",
+        "fixture_type": "六轴堆叠机器人与清洗涂胶工位；具备端板定位能力。",
+        "grasp_surfaces": [],
+        "keep_clear_surfaces": [],
+        "required_capabilities": [
+          "保持已形成的模组状态",
+          "完成源工序规定的取放、定位或连接动作"
+        ],
+        "missing_inputs": [
+          "零件质量与刚度",
+          "夹持力/压合力或焊接参数",
+          "最终末端执行器型号"
+        ],
+        "confidence": "Medium"
+      },
+      "expected_contact_or_mate": "端板与绝缘板形成平面贴合候选。",
+      "verification_need": [
+        "确认绝缘板先于端板",
+        "确认端板朝向、胶层和定位公差"
+      ],
+      "evidence_ids": [
+        "E-KG-P05",
+        "E-L1-MODEL",
+        "E-L3-CONTACTS",
+        "E-L2-P05",
+        "E-L2-CAD-03"
+      ],
+      "confidence": "Medium"
+    },
+    "direction": null,
+    "prerequisites": [
+      "S2"
+    ],
+    "blockers_resolved": [],
+    "data_evidence_ids": [
+      "E-KG-P05",
+      "E-L1-MODEL",
+      "E-L3-CONTACTS"
+    ],
+    "visual_evidence_ids": [
+      "E-L2-P05",
+      "E-L2-CAD-03"
+    ],
+    "best_visual_evidence_id": "E-L2-P05",
+    "assumptions": [
+      "同类重复件和左右对称件可在同一宏观装配步骤中分实例执行。"
+    ],
+    "risks": [
+      "当前输出不包含连续碰撞检测、焊接轨迹或机器人节拍验证。"
+    ],
+    "confidence": "Medium"
+  },
+  {
+    "step_id": "S4",
+    "label": "侧板贴合与焊接",
+    "parts": [
+      "node-18",
+      "node-19"
+    ],
+    "subassembly_id": null,
+    "assembly_type": "subassembly_join",
+    "process_primitive": "welding",
+    "operation": "夹紧已有模组，上料机器人吸取两块侧板完成贴合，随后执行端板—侧板焊接。",
+    "interface_spec": {
+      "process_primitive": "welding",
+      "field_evidence_ids": {
+        "prim": [
+          "E-KG-P06"
+        ],
+        "B_M": [
+          "E-L1-MODEL",
+          "E-KG-P06"
+        ],
+        "F": [
+          "E-L1-MODEL",
+          "E-L3-CONTACTS"
+        ],
+        "Theta": [
+          "E-L1-MODEL",
+          "E-KG-P06"
+        ],
+        "Gamma": [
+          "E-KG-P06"
+        ]
+      },
+      "base_part_ids": [
+        "node-16",
+        "node-17"
+      ],
+      "moving_part_ids": [
+        "node-18",
+        "node-19"
+      ],
+      "role_assignments": [
+        {
+          "part_id": "node-16",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P06"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-17",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P06"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-18",
+          "role": "moving",
+          "reason": "源工序说明该零件在本步骤被放置、贴合或连接。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P06"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-19",
+          "role": "moving",
+          "reason": "源工序说明该零件在本步骤被放置、贴合或连接。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P06"
+          ],
+          "confidence": "Medium"
+        }
+      ],
+      "assembly_surfaces": [
+        {
+          "surface_id": null,
+          "part_id": "node-18",
+          "role": "assembly_surface",
+          "geometry_type": "planar",
+          "description": "依据完成位姿与平面接触候选识别的待复核装配界面。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-L3-CONTACTS"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "surface_id": null,
+          "part_id": "node-19",
+          "role": "assembly_surface",
+          "geometry_type": "planar",
+          "description": "依据完成位姿与平面接触候选识别的待复核装配界面。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-L3-CONTACTS"
+          ],
+          "confidence": "Medium"
+        }
+      ],
+      "pose_requirement": {
+        "approach_direction": null,
+        "insertion_axis": null,
+        "rotation_axis": null,
+        "required_rotation": null,
+        "orientation_constraints": [
+          "沿侧板法向贴合并保持焊接区域可达；精确姿态与焊缝路径待补充。"
+        ],
+        "pose_confidence": "Medium",
+        "evidence_ids": [
+          "E-L1-MODEL",
+          "E-KG-P06"
+        ]
+      },
+      "tooling_requirement": {
+        "gripper_type": "vacuum_pad",
+        "fixture_type": "气动推杆夹紧、侧板上料机器人和六轴焊接机器人。",
+        "grasp_surfaces": [],
+        "keep_clear_surfaces": [],
+        "required_capabilities": [
+          "保持已形成的模组状态",
+          "完成源工序规定的取放、定位或连接动作"
+        ],
+        "missing_inputs": [
+          "零件质量与刚度",
+          "夹持力/压合力或焊接参数",
+          "最终末端执行器型号"
+        ],
+        "confidence": "Medium"
+      },
+      "expected_contact_or_mate": "侧板与端板边缘形成贴合及焊接连接界面。",
+      "verification_need": [
+        "确认气动夹紧状态",
+        "确认焊缝位置、焊接参数和变形控制要求"
+      ],
+      "evidence_ids": [
+        "E-KG-P06",
+        "E-L1-MODEL",
+        "E-L3-CONTACTS",
+        "E-L2-P06",
+        "E-L2-CAD-04"
+      ],
+      "confidence": "Medium"
+    },
+    "direction": null,
+    "prerequisites": [
+      "S3"
+    ],
+    "blockers_resolved": [],
+    "data_evidence_ids": [
+      "E-KG-P06",
+      "E-L1-MODEL",
+      "E-L3-CONTACTS"
+    ],
+    "visual_evidence_ids": [
+      "E-L2-P06",
+      "E-L2-CAD-04"
+    ],
+    "best_visual_evidence_id": "E-L2-P06",
+    "assumptions": [
+      "同类重复件和左右对称件可在同一宏观装配步骤中分实例执行。"
+    ],
+    "risks": [
+      "当前输出不包含连续碰撞检测、焊接轨迹或机器人节拍验证。"
+    ],
+    "confidence": "Medium"
+  },
+  {
+    "step_id": "S5",
+    "label": "底板压合组装",
+    "parts": [
+      "node-20"
+    ],
+    "subassembly_id": null,
+    "assembly_type": "closure",
+    "process_primitive": "press_fit",
+    "operation": "在底板完成清洗和涂胶后，将其放入压合装置并与已有模组压合。",
+    "interface_spec": {
+      "process_primitive": "press_fit",
+      "field_evidence_ids": {
+        "prim": [
+          "E-KG-P09"
+        ],
+        "B_M": [
+          "E-L1-MODEL",
+          "E-KG-P09"
+        ],
+        "F": [
+          "E-L1-MODEL",
+          "E-L3-CONTACTS"
+        ],
+        "Theta": [
+          "E-L1-MODEL",
+          "E-KG-P09"
+        ],
+        "Gamma": [
+          "E-KG-P09"
+        ]
+      },
+      "base_part_ids": [
+        "node-18",
+        "node-19"
+      ],
+      "moving_part_ids": [
+        "node-20"
+      ],
+      "role_assignments": [
+        {
+          "part_id": "node-18",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P09"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-19",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P09"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-20",
+          "role": "moving",
+          "reason": "源工序说明该零件在本步骤被放置、贴合或连接。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P09"
+          ],
+          "confidence": "Medium"
+        }
+      ],
+      "assembly_surfaces": [
+        {
+          "surface_id": null,
+          "part_id": "node-20",
+          "role": "assembly_surface",
+          "geometry_type": "planar",
+          "description": "依据完成位姿与平面接触候选识别的待复核装配界面。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-L3-CONTACTS"
+          ],
+          "confidence": "Medium"
+        }
+      ],
+      "pose_requirement": {
+        "approach_direction": null,
+        "insertion_axis": null,
+        "rotation_axis": null,
+        "required_rotation": null,
+        "orientation_constraints": [
+          "沿底板法向压合；精确压合方向由工位坐标和压合装置确定。"
+        ],
+        "pose_confidence": "Medium",
+        "evidence_ids": [
+          "E-L1-MODEL",
+          "E-KG-P09"
+        ]
+      },
+      "tooling_requirement": {
+        "gripper_type": "manual_or_unknown",
+        "fixture_type": "六轴上料机器人与底板组装压合装置。",
+        "grasp_surfaces": [],
+        "keep_clear_surfaces": [],
+        "required_capabilities": [
+          "保持已形成的模组状态",
+          "完成源工序规定的取放、定位或连接动作"
+        ],
+        "missing_inputs": [
+          "零件质量与刚度",
+          "夹持力/压合力或焊接参数",
+          "最终末端执行器型号"
+        ],
+        "confidence": "Medium"
+      },
+      "expected_contact_or_mate": "底板与模组底部形成大平面压合界面。",
+      "verification_need": [
+        "确认低压绝缘检测质量门已通过",
+        "确认胶量、压合力、保压时间和位置公差"
+      ],
+      "evidence_ids": [
+        "E-KG-P09",
+        "E-L1-MODEL",
+        "E-L3-CONTACTS",
+        "E-L2-P09",
+        "E-L2-CAD-05"
+      ],
+      "confidence": "Medium"
+    },
+    "direction": null,
+    "prerequisites": [
+      "S4"
+    ],
+    "blockers_resolved": [],
+    "data_evidence_ids": [
+      "E-KG-P09",
+      "E-L1-MODEL",
+      "E-L3-CONTACTS"
+    ],
+    "visual_evidence_ids": [
+      "E-L2-P09",
+      "E-L2-CAD-05"
+    ],
+    "best_visual_evidence_id": "E-L2-P09",
+    "assumptions": [
+      "同类重复件和左右对称件可在同一宏观装配步骤中分实例执行。"
+    ],
+    "risks": [
+      "当前输出不包含连续碰撞检测、焊接轨迹或机器人节拍验证。"
+    ],
+    "confidence": "Medium"
+  },
+  {
+    "step_id": "S6",
+    "label": "线束隔离板定位与激光焊接",
+    "parts": [
+      "node-21"
+    ],
+    "subassembly_id": null,
+    "assembly_type": "closure",
+    "process_primitive": "laser_welding",
+    "operation": "视觉定位后放置线束隔离板，并由激光焊接机器人完成连接。",
+    "interface_spec": {
+      "process_primitive": "laser_welding",
+      "field_evidence_ids": {
+        "prim": [
+          "E-KG-P10"
+        ],
+        "B_M": [
+          "E-L1-MODEL",
+          "E-KG-P10"
+        ],
+        "F": [
+          "E-L1-MODEL",
+          "E-L3-CONTACTS"
+        ],
+        "Theta": [
+          "E-L1-MODEL",
+          "E-KG-P10"
+        ],
+        "Gamma": [
+          "E-KG-P10"
+        ]
+      },
+      "base_part_ids": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17",
+        "node-18",
+        "node-19",
+        "node-20"
+      ],
+      "moving_part_ids": [
+        "node-21"
+      ],
+      "role_assignments": [
+        {
+          "part_id": "node-3",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P10"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-4",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P10"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-5",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P10"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-6",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P10"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-7",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P10"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-8",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P10"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-9",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P10"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-10",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P10"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-11",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P10"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-12",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P10"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-13",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P10"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-14",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P10"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-15",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P10"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-16",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P10"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-17",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P10"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-18",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P10"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-19",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P10"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-20",
+          "role": "base",
+          "reason": "在该步骤中保持已有装配状态。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P10"
+          ],
+          "confidence": "Medium"
+        },
+        {
+          "part_id": "node-21",
+          "role": "moving",
+          "reason": "源工序说明该零件在本步骤被放置、贴合或连接。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-KG-P10"
+          ],
+          "confidence": "Medium"
+        }
+      ],
+      "assembly_surfaces": [
+        {
+          "surface_id": null,
+          "part_id": "node-21",
+          "role": "assembly_surface",
+          "geometry_type": "planar",
+          "description": "依据完成位姿与平面接触候选识别的待复核装配界面。",
+          "evidence_ids": [
+            "E-L1-MODEL",
+            "E-L3-CONTACTS"
+          ],
+          "confidence": "Medium"
+        }
+      ],
+      "pose_requirement": {
+        "approach_direction": null,
+        "insertion_axis": null,
+        "rotation_axis": null,
+        "required_rotation": null,
+        "orientation_constraints": [
+          "根据视觉定位结果沿板面法向放置；精确焊接姿态与路径待补充。"
+        ],
+        "pose_confidence": "Medium",
+        "evidence_ids": [
+          "E-L1-MODEL",
+          "E-KG-P10"
+        ]
+      },
+      "tooling_requirement": {
+        "gripper_type": "manual_or_unknown",
+        "fixture_type": "视觉相机、上料机器人和激光焊接机器人。",
+        "grasp_surfaces": [],
+        "keep_clear_surfaces": [],
+        "required_capabilities": [
+          "保持已形成的模组状态",
+          "完成源工序规定的取放、定位或连接动作"
+        ],
+        "missing_inputs": [
+          "零件质量与刚度",
+          "夹持力/压合力或焊接参数",
+          "最终末端执行器型号"
+        ],
+        "confidence": "Medium"
+      },
+      "expected_contact_or_mate": "线束隔离板与模组上部支承区域形成定位及焊接连接界面。",
+      "verification_need": [
+        "确认视觉定位结果",
+        "确认激光焊接路径、功率及后续EOL测试要求"
+      ],
+      "evidence_ids": [
+        "E-KG-P10",
+        "E-L1-MODEL",
+        "E-L3-CONTACTS",
+        "E-L2-P10",
+        "E-L2-CAD-06"
+      ],
+      "confidence": "Medium"
+    },
+    "direction": null,
+    "prerequisites": [
+      "S5"
+    ],
+    "blockers_resolved": [],
+    "data_evidence_ids": [
+      "E-KG-P10",
+      "E-L1-MODEL",
+      "E-L3-CONTACTS"
+    ],
+    "visual_evidence_ids": [
+      "E-L2-P10",
+      "E-L2-CAD-06"
+    ],
+    "best_visual_evidence_id": "E-L2-P10",
+    "assumptions": [
+      "同类重复件和左右对称件可在同一宏观装配步骤中分实例执行。"
+    ],
+    "risks": [
+      "当前输出不包含连续碰撞检测、焊接轨迹或机器人节拍验证。"
+    ],
+    "confidence": "Medium"
+  }
+]

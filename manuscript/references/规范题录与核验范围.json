@@ -1,0 +1,1137 @@
+[
+  {
+    "number": 1,
+    "citation_key": "jimenez2013",
+    "title": "Survey on assembly sequencing: a combinatorial and geometrical perspective",
+    "authors": [
+      "Jiménez, P."
+    ],
+    "year": 2013,
+    "publication_type": "article",
+    "venue": "Journal of Intelligent Manufacturing",
+    "doi": "10.1007/s10845-011-0578-5",
+    "url": "https://doi.org/10.1007/s10845-011-0578-5",
+    "sources": [
+      "https://link.springer.com/article/10.1007/s10845-011-0578-5",
+      "https://www.iri.upc.edu/publications/show/1280",
+      "https://www.iri.upc.edu/download/scidoc/1280",
+      "https://api.crossref.org/works/10.1007/s10845-011-0578-5"
+    ],
+    "read_scope": "出版商完整摘要及正式卷期题录、作者机构条目、作者机构公开稿的首页/引言索引片段；未通读全文。",
+    "claim_support": "直接支持序列求解、优先约束与几何推理的ASP定义。摘要未完整列举所有工艺约束类型；若引言仍用“几何与工艺约束”这一广义定义，可搭配已核实的装配工艺知识/资源模型文献，或将此句收敛为“在产品结构与装配约束下”。",
+    "source_platforms": [
+      "Crossref",
+      "publisher_or_author_institution"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 2,
+    "citation_key": "wilson1994",
+    "title": "Geometric reasoning about mechanical assembly",
+    "authors": [
+      "Wilson, Randall H.",
+      "Latombe, Jean-Claude"
+    ],
+    "year": 1994,
+    "publication_type": "article",
+    "venue": "Artificial Intelligence",
+    "doi": "10.1016/0004-3702(94)90048-5",
+    "url": "https://doi.org/10.1016/0004-3702(94)90048-5",
+    "sources": [
+      "https://www.sciencedirect.com/science/article/pii/0004370294900485",
+      "https://www.robotics.stanford.edu/~latombe/cs326/2002/class12.html",
+      "https://api.crossref.org/works/10.1016/0004-3702(94)90048-5"
+    ],
+    "read_scope": "出版商摘要、卷期页码；作者Stanford课程中的论文条目和主题说明；Crossref元数据。未读取全文。",
+    "claim_support": "支持操作排序、需要的自由度、可移出子装配及non-directional blocking graph。现文“阻挡关系、零件可分离性、运动自由度及操作排序”与摘要研究问题一致。",
+    "source_platforms": [
+      "publisher/author-institution",
+      "Crossref"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 3,
+    "citation_key": "bao2022workstep",
+    "title": "Ontology-based Assembly Process Modeling with Element Extraction and Reasoning",
+    "authors": [
+      "Bao, Qiangwei",
+      "Zhao, Gang",
+      "Yu, Yong",
+      "Dai, Sheng"
+    ],
+    "year": 2022,
+    "publication_type": "article",
+    "venue": "Computer-Aided Design and Applications",
+    "doi": "10.14733/cadaps.2022.280-292",
+    "url": "https://doi.org/10.14733/cadaps.2022.280-292",
+    "sources": [
+      "https://www.cad-journal.net/files/vol_19/CAD_19(2)_2022_280-292.pdf"
+    ],
+    "read_scope": "出版商正式PDF题名页、第2节图1与表1、第4节及案例相关段落。",
+    "claim_support": "supported",
+    "source_platforms": [
+      "Crossref",
+      "publisher/author source"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 4,
+    "citation_key": "koren1999",
+    "title": "Reconfigurable Manufacturing Systems",
+    "authors": [
+      "Koren, Y.",
+      "Heisel, U.",
+      "Jovane, F.",
+      "Moriwaki, T.",
+      "Pritschow, G.",
+      "Ulsoy, G.",
+      "Van Brussel, H."
+    ],
+    "year": 1999,
+    "publication_type": "article",
+    "venue": "CIRP Annals",
+    "doi": "10.1016/S0007-8506(07)63232-6",
+    "url": "https://doi.org/10.1016/S0007-8506(07)63232-6",
+    "sources": [
+      "https://cris.technion.ac.il/en/publications/reconfigurable-manufacturing-systems/",
+      "https://websites.umich.edu/~ykoren/uploads/Reconfigurable_manufacturing_systems_1999_keynote_paper.pdf",
+      "https://api.crossref.org/works/10.1016/S0007-8506(07)63232-6"
+    ],
+    "read_scope": "作者机构条目中的完整摘要、题录；作者机构公开PDF的索引片段（非全文通读）；Crossref出版商登记元数据。",
+    "claim_support": "支持制造背景。摘要强调不可预测且频繁的市场变化、快速响应与快速产能爬升，作者公开稿片段说明FMS能够以同一系统生产多种零件的小批次。它不提供本论文特定“频繁工艺准备”的定量统计，相关叙述应作为制造需求概括。",
+    "source_platforms": [
+      "Crossref",
+      "publisher_or_author_institution"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 5,
+    "citation_key": "elmaraghy2016",
+    "title": "Smart Adaptable Assembly Systems",
+    "authors": [
+      "ElMaraghy, H.",
+      "ElMaraghy, W."
+    ],
+    "year": 2016,
+    "publication_type": "article",
+    "venue": "Procedia CIRP",
+    "doi": "10.1016/j.procir.2016.04.107",
+    "url": "https://doi.org/10.1016/j.procir.2016.04.107",
+    "sources": [
+      "https://www.sciencedirect.com/science/article/pii/S2212827116302943",
+      "https://api.crossref.org/works/10.1016/j.procir.2016.04.107"
+    ],
+    "read_scope": "出版商公开摘要、题录与开放访问标记；Crossref出版商登记元数据。未阅读全文PDF。",
+    "claim_support": "支持。摘要明确讨论装配系统对产品、市场、技术和监管要求的适应，变型导向系统支持增加产品变型与调整产量。与Koren一起可支撑柔性和可重构制造背景；不提供工艺准备频率数据。",
+    "source_platforms": [
+      "Crossref",
+      "publisher_or_author_institution"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 6,
+    "citation_key": "reaminango2023",
+    "title": "Beyond assembly features: systematic review of the core concepts and perspectives towards a unified approach to assembly information representation",
+    "authors": [
+      "Rea Minango, Nathaly",
+      "Maffei, Antonio"
+    ],
+    "year": 2023,
+    "publication_type": "article",
+    "venue": "Research in Engineering Design",
+    "doi": "10.1007/s00163-022-00400-4",
+    "url": "https://doi.org/10.1007/s00163-022-00400-4",
+    "sources": [
+      "https://link.springer.com/article/10.1007/s00163-022-00400-4"
+    ],
+    "read_scope": "出版社摘要、引言、2.2—2.3节及正式引文元数据。",
+    "claim_support": "supported",
+    "source_platforms": [
+      "Crossref",
+      "publisher/author source"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 7,
+    "citation_key": "mohammed2021",
+    "title": "Leveraging model based definition and STEP AP242 in task specification for robotic assembly",
+    "authors": [
+      "Mohammed, Shafi K.",
+      "Arbo, Mathias H.",
+      "Tingelstad, Lars"
+    ],
+    "year": 2021,
+    "publication_type": "article",
+    "venue": "Procedia CIRP",
+    "doi": "10.1016/j.procir.2020.05.209",
+    "url": "https://doi.org/10.1016/j.procir.2020.05.209",
+    "sources": [
+      "https://www.sciencedirect.com/science/article/pii/S2212827120314281",
+      "https://ntnuopen.ntnu.no/ntnu-xmlui/bitstream/handle/11250/2731552/PROCIR_CATS_2020_Article_Shafi_Mathias_Lars.pdf?sequence=2",
+      "https://api.crossref.org/works/10.1016/j.procir.2020.05.209"
+    ],
+    "read_scope": "出版商开放摘要、卷页年信息；NTNU作者稿可检索摘要；Crossref元数据。此次未阅读全文。",
+    "claim_support": "明确支持STEP AP242关联PMI与3D CAD，并把几何/装配约束转为机器人运动约束，电机装配原型演示。",
+    "source_platforms": [
+      "publisher/author-institution",
+      "Crossref"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 8,
+    "citation_key": "mohammed2024",
+    "title": "Using semantic Geometric Dimensioning and Tolerancing (GD&T) information from STEP AP242 neutral exchange files for robotic applications",
+    "authors": [
+      "Mohammed, Shafi Khurieshi",
+      "Arbo, Mathias Hauan",
+      "Tingelstad, Lars"
+    ],
+    "year": 2024,
+    "publication_type": "article",
+    "venue": "International Journal on Interactive Design and Manufacturing (IJIDeM)",
+    "doi": "10.1007/s12008-023-01242-7",
+    "url": "https://doi.org/10.1007/s12008-023-01242-7",
+    "sources": [
+      "https://link.springer.com/article/10.1007/s12008-023-01242-7",
+      "https://api.crossref.org/works/10.1007/s12008-023-01242-7"
+    ],
+    "read_scope": "出版商开放HTML全文；核读摘要、第1–3节、第6节提取机制、第7节用例和第8节结论；Crossref元数据。",
+    "claim_support": "支持从STEP AP242 Ed2语义GD&T提取PMI，为配合间隙、插入长度、控制方法选择及焊接感知窗口等提供参数。电机用例公差为演示值，不能引申为普遍工程验证。",
+    "source_platforms": [
+      "publisher/author-institution",
+      "Crossref"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 9,
+    "citation_key": "ou2013",
+    "title": "Relationship matrix based automatic assembly sequence generation from a CAD model",
+    "authors": [
+      "Ou, Li-Ming",
+      "Xu, Xun"
+    ],
+    "year": 2013,
+    "publication_type": "article",
+    "venue": "Computer-Aided Design",
+    "doi": "10.1016/j.cad.2013.04.002",
+    "url": "https://doi.org/10.1016/j.cad.2013.04.002",
+    "sources": [
+      "https://www.sciencedirect.com/science/article/pii/S0010448513000523",
+      "https://lisms.auckland.ac.nz/publications/",
+      "https://api.crossref.org/works/10.1016/j.cad.2013.04.002"
+    ],
+    "read_scope": "出版商摘要与Highlights；作者机构发表清单；本轮重新成功读取Crossref元数据。未取得正文。",
+    "claim_support": "支持从CAD装配数据/约束出发，采用矩阵处理并生成可行序列，开展干涉、稳定性分析和排序。摘要未逐一列出“连接、接触、方向阻挡”三种矩阵内容。",
+    "source_platforms": [
+      "publisher/author-institution",
+      "Crossref"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 10,
+    "citation_key": "shu2025",
+    "title": "Subassembly to Full Assembly: Effective Assembly Sequence Planning Through Graph-Based Reinforcement Learning",
+    "authors": [
+      "Shu, Chang",
+      "Kim, Anton",
+      "Park, Shinkyu"
+    ],
+    "year": 2025,
+    "publication_type": "inproceedings",
+    "venue": "2025 IEEE International Conference on Robotics and Automation (ICRA)",
+    "doi": "10.1109/ICRA55743.2025.11127710",
+    "url": "https://doi.org/10.1109/icra55743.2025.11127710",
+    "sources": [
+      "https://changshu.site/publication/s2a/",
+      "https://arxiv.org/html/2409.13620v1",
+      "https://api.crossref.org/works/10.1109/ICRA55743.2025.11127710"
+    ],
+    "read_scope": "作者正式ICRA 2025页面；arXiv预印本HTML全文尤其I、II、IV-B/C；正式会议Crossref元数据。未读取IEEE最终排版全文。",
+    "claim_support": "支持graph-based RL在预先指定目标结构中选择装配动作；延迟奖励分配综合当前物理可行性和后续达到完整装配的可能性。",
+    "source_platforms": [
+      "publisher/author-institution",
+      "Crossref"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 11,
+    "citation_key": "tian2022",
+    "title": "Assemble Them All: Physics-Based Planning for Generalizable Assembly by Disassembly",
+    "authors": [
+      "Tian, Yunsheng",
+      "Xu, Jie",
+      "Li, Yichen",
+      "Luo, Jieliang",
+      "Sueda, Shinjiro",
+      "Li, Hui",
+      "Willis, Karl D. D.",
+      "Matusik, Wojciech"
+    ],
+    "year": 2022,
+    "publication_type": "article",
+    "venue": "ACM Transactions on Graphics",
+    "doi": "10.1145/3550454.3555525",
+    "url": "https://doi.org/10.1145/3550454.3555525",
+    "sources": [
+      "https://assembly.csail.mit.edu/",
+      "https://people.csail.mit.edu/yunsheng/Assemble-Them-All/paper.pdf",
+      "https://api.crossref.org/works/10.1145/3550454.3555525"
+    ],
+    "read_scope": "作者MIT项目页摘要和BibTeX；作者公开PDF解析文本已获取；Crossref摘要与元数据。",
+    "claim_support": "支持assembly-by-disassembly、物理仿真探索拆卸运动、反序构建装配序列及运动规划。现文可保留。",
+    "source_platforms": [
+      "publisher/author-institution",
+      "Crossref"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 12,
+    "citation_key": "tian2024",
+    "title": "ASAP: Automated Sequence Planning for Complex Robotic Assembly with Physical Feasibility",
+    "authors": [
+      "Tian, Yunsheng",
+      "Willis, Karl D. D.",
+      "Al Omari, Bassel",
+      "Luo, Jieliang",
+      "Ma, Pingchuan",
+      "Li, Yichen",
+      "Javid, Farhad",
+      "Gu, Edward",
+      "Jacob, Joshua",
+      "Sueda, Shinjiro",
+      "Li, Hui",
+      "Chitta, Sachin",
+      "Matusik, Wojciech"
+    ],
+    "year": 2024,
+    "publication_type": "inproceedings",
+    "venue": "2024 IEEE International Conference on Robotics and Automation (ICRA)",
+    "doi": "10.1109/icra57147.2024.10611595",
+    "url": "https://doi.org/10.1109/icra57147.2024.10611595",
+    "sources": [
+      "https://asap.csail.mit.edu/",
+      "https://api.crossref.org/works/10.1109/ICRA57147.2024.10611595"
+    ],
+    "read_scope": "MIT项目页摘要与研究说明（路径、重力稳定性、支承、抓持和机器人演示）；正式会议Crossref元数据。未读取最终IEEE全文。",
+    "claim_support": "明确支持重力稳定性、支承面、有限抓持部件、无穿透路径及机器人执行约束。现文可保留。",
+    "source_platforms": [
+      "publisher/author-institution",
+      "Crossref"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 13,
+    "citation_key": "chen2020kgam",
+    "title": "Assembly Information Model Based on Knowledge Graph",
+    "authors": [
+      "Chen, Zhiyu",
+      "Bao, Jinsong",
+      "Zheng, Xiaohu",
+      "Liu, Tianyuan"
+    ],
+    "year": 2020,
+    "publication_type": "article",
+    "venue": "Journal of Shanghai Jiaotong University (Science)",
+    "doi": "10.1007/s12204-020-2179-y",
+    "url": "https://doi.org/10.1007/s12204-020-2179-y",
+    "sources": [
+      "https://xuebao.sjtu.edu.cn/sjtu_en/EN/abstract/abstract42989.shtml"
+    ],
+    "read_scope": "期刊官网摘要和作者、卷期题录。",
+    "claim_support": "supported",
+    "source_platforms": [
+      "Crossref",
+      "publisher/author source"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 14,
+    "citation_key": "zhou2022",
+    "title": "KGAssembly: Knowledge graph-driven assembly process generation and evaluation for complex components",
+    "authors": [
+      "Zhou, Bin",
+      "Bao, Jinsong",
+      "Chen, Zhiyu",
+      "Liu, Yahui"
+    ],
+    "year": 2022,
+    "publication_type": "article",
+    "venue": "International Journal of Computer Integrated Manufacturing",
+    "doi": "10.1080/0951192X.2021.1891572",
+    "url": "https://doi.org/10.1080/0951192X.2021.1891572",
+    "sources": [
+      "https://www.tandfonline.com/doi/abs/10.1080/0951192X.2021.1891572",
+      "https://www.researchgate.net/publication/350102338_KGAssembly_Knowledge_graph-driven_assembly_process_generation_and_evaluation_for_complex_components"
+    ],
+    "read_scope": "出版社摘要及题录；作者Bao Jinsong于2021-08-01公开上传的原文第3.3节、第4.1—4.3节相关段落。",
+    "claim_support": "supported",
+    "source_platforms": [
+      "Crossref",
+      "publisher/author source"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 15,
+    "citation_key": "ahmad2018",
+    "title": "Knowledge-based PPR modelling for assembly automation",
+    "authors": [
+      "Ahmad, Mussawar",
+      "Ferrer, Borja Ramis",
+      "Ahmad, Bilal",
+      "Vera, Daniel",
+      "Martinez Lastra, Jose L.",
+      "Harrison, Robert"
+    ],
+    "year": 2018,
+    "publication_type": "article",
+    "venue": "CIRP Journal of Manufacturing Science and Technology",
+    "doi": "10.1016/j.cirpj.2018.01.001",
+    "url": "https://doi.org/10.1016/j.cirpj.2018.01.001",
+    "sources": [
+      "https://www.sciencedirect.com/science/article/pii/S1755581718300014",
+      "https://wrap.warwick.ac.uk/id/eprint/122356/",
+      "https://www.researchgate.net/publication/322594898_Knowledge-based_PPR_modelling_for_assembly_automation"
+    ],
+    "read_scope": "出版社摘要/引言片段、Warwick作者机构题录、第一作者Mussawar Ahmad于2020-11-23公开上传原文中的Query 1及图8相关段落。",
+    "claim_support": "supported",
+    "source_platforms": [
+      "Crossref",
+      "publisher/author source"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 16,
+    "citation_key": "liu2025step",
+    "title": "Digital twin-based assembly process framework utilizing STEP and knowledge graph",
+    "authors": [
+      "Liu, Yazui",
+      "Shen, Haodong",
+      "Zhao, Gang",
+      "Du, Xiaoxiao",
+      "Jing, Xishuang"
+    ],
+    "year": 2025,
+    "publication_type": "article",
+    "venue": "Advanced Engineering Informatics",
+    "doi": "10.1016/j.aei.2025.103502",
+    "url": "https://doi.org/10.1016/j.aei.2025.103502",
+    "sources": [
+      "https://www.sciencedirect.com/science/article/pii/S1474034625003957",
+      "https://api.crossref.org/works/10.1016/j.aei.2025.103502"
+    ],
+    "read_scope": "正式期刊版的出版商摘要、引言和章节摘要；Crossref出版商登记元数据。未读取付费全文。",
+    "claim_support": "支持。论文通过扩展STEP建立DT-APF/DT-APIM，再转为DT-APKG，组织多阶段异构装配信息并提供知识推理。用于支持STEP与KG结合的概括性论述合适。该文ASP为Autoregressive Structured Prediction，不能解释为Assembly Sequence Planning；不将其性能结果迁移到本论文。",
+    "source_platforms": [
+      "Crossref",
+      "publisher_or_author_institution"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 17,
+    "citation_key": "zheng2025",
+    "title": "AssemMate: Graph-Based LLM for Robotic Assembly Assistance",
+    "authors": [
+      "Zheng, Qi",
+      "Zhang, Chaoran",
+      "Liang, Zijian",
+      "Lin, EnTe",
+      "Cui, Shubo",
+      "Xie, Qinghongbing",
+      "Xu, Zhaobo",
+      "Zeng, Long"
+    ],
+    "year": 2026,
+    "publication_type": "misc",
+    "venue": "arXiv",
+    "doi": "10.48550/arXiv.2509.11617",
+    "url": "https://arxiv.org/abs/2509.11617v2",
+    "sources": [
+      "https://arxiv.org/abs/2509.11617v2",
+      "https://arxiv.org/html/2509.11617v2"
+    ],
+    "read_scope": "arXiv v2元数据；全文III Problem Statement及IV Method的相关段落",
+    "claim_support": "支持装配问答、序列推理及辅助抓取。采用明确可核实的arXiv v2，不混入未经核实的ICRA页码和DOI。",
+    "source_platforms": [
+      "primary publications / official metadata"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 18,
+    "citation_key": "tie2025",
+    "title": "Manual2Skill: Learning to Read Manuals and Acquire Robotic Skills for Furniture Assembly Using Vision-Language Models",
+    "authors": [
+      "Tie, Chenrui",
+      "Sun, Shengxiang",
+      "Zhu, Jinxuan",
+      "Liu, Yiwei",
+      "Guo, Jingxiang",
+      "Hu, Yue",
+      "Chen, Haonan",
+      "Chen, Junting",
+      "Wu, Ruihai",
+      "Shao, Lin"
+    ],
+    "year": 2025,
+    "publication_type": "inproceedings",
+    "venue": "Proceedings of Robotics: Science and Systems XXI",
+    "doi": "10.15607/RSS.2025.XXI.150",
+    "url": "https://doi.org/10.15607/rss.2025.xxi.150",
+    "sources": [
+      "https://www.roboticsproceedings.org/rss21/p150.html"
+    ],
+    "read_scope": "RSS官方论文摘要及作者完整BibTeX",
+    "claim_support": "支持正文。",
+    "source_platforms": [
+      "primary publications / official metadata"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 19,
+    "citation_key": "jing2026",
+    "title": "AssemLM: A Spatial Reasoning Multimodal Large Language Model for Robotic Assembly",
+    "authors": [
+      "Jing, Zhi",
+      "Qiao, Jinbin",
+      "Lu, Ouyang",
+      "Ao, Jicong",
+      "Qiu, Shuang",
+      "Xu, Huazhe",
+      "Jiang, Yu-Gang",
+      "Bai, Chenjia"
+    ],
+    "year": 2026,
+    "publication_type": "misc",
+    "venue": "arXiv",
+    "doi": "10.48550/arXiv.2604.08983",
+    "url": "https://arxiv.org/abs/2604.08983v2",
+    "sources": [
+      "https://arxiv.org/abs/2604.08983v2",
+      "https://arxiv.org/html/2604.08983v2"
+    ],
+    "read_scope": "arXiv v2元数据；全文3.1 Problem Formulation",
+    "claim_support": "支持正文给定顺序条件下的多模态位姿预测，不支持将其描述为自主生成装配序列。",
+    "source_platforms": [
+      "primary publications / official metadata"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 20,
+    "citation_key": "yao2023",
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "authors": [
+      "Yao, Shunyu",
+      "Zhao, Jeffrey",
+      "Yu, Dian",
+      "Du, Nan",
+      "Shafran, Izhak",
+      "Narasimhan, Karthik",
+      "Cao, Yuan"
+    ],
+    "year": 2023,
+    "publication_type": "inproceedings",
+    "venue": "The Eleventh International Conference on Learning Representations",
+    "doi": null,
+    "url": "https://arxiv.org/abs/2210.03629",
+    "sources": [
+      "https://react-lm.github.io/",
+      "https://arxiv.org/abs/2210.03629"
+    ],
+    "read_scope": "作者项目页摘要与ReAct prompting说明；arXiv元数据",
+    "claim_support": "支持正文的一般机制表述，不据此证明本研究的工程自主运行。",
+    "source_platforms": [
+      "primary publications / official metadata"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 21,
+    "citation_key": "shinn2023",
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "authors": [
+      "Shinn, Noah",
+      "Cassano, Federico",
+      "Gopinath, Ashwin",
+      "Narasimhan, Karthik",
+      "Yao, Shunyu"
+    ],
+    "year": 2023,
+    "publication_type": "inproceedings",
+    "venue": "Advances in Neural Information Processing Systems",
+    "doi": "10.52202/075280-0377",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html",
+    "sources": [
+      "https://proceedings.neurips.cc/paper_files/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html",
+      "https://proceedings.neurips.cc/paper_files/paper/20995-/bibtex"
+    ],
+    "read_scope": "官方会议摘要、作者、会议卷次及DOI；官方BibTeX卷36，页8634–8652",
+    "claim_support": "支持利用反馈调整后续尝试；无需引入本文没有验证的性能结论。",
+    "source_platforms": [
+      "primary publications / official metadata"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 22,
+    "citation_key": "kambhampati2024",
+    "title": "Position: LLMs Can’t Plan, But Can Help Planning in LLM-Modulo Frameworks",
+    "authors": [
+      "Kambhampati, Subbarao",
+      "Valmeekam, Karthik",
+      "Guan, Lin",
+      "Verma, Mudit",
+      "Stechly, Kaya",
+      "Bhambri, Siddhant",
+      "Saldyt, Lucas Paul",
+      "B Murthy, Anil"
+    ],
+    "year": 2024,
+    "publication_type": "inproceedings",
+    "venue": "Proceedings of the 41st International Conference on Machine Learning",
+    "doi": null,
+    "url": "https://proceedings.mlr.press/v235/kambhampati24a.html",
+    "sources": [
+      "https://proceedings.mlr.press/v235/kambhampati24a.html"
+    ],
+    "read_scope": "官方会议摘要及完整BibTeX",
+    "claim_support": "支持生成与外部验证结合；该文为Position paper，不作为本文实验效果证据。",
+    "source_platforms": [
+      "primary publications / official metadata"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 23,
+    "citation_key": "marian2003",
+    "title": "Assembly sequence planning and optimisation using genetic algorithms: Part I. Automatic generation of feasible assembly sequences",
+    "authors": [
+      "Marian, Romeo M.",
+      "Luong, Lee H.S.",
+      "Abhary, Kazem"
+    ],
+    "year": 2003,
+    "publication_type": "article",
+    "venue": "Applied Soft Computing",
+    "doi": "10.1016/S1568-4946(02)00064-9",
+    "url": "https://doi.org/10.1016/s1568-4946(02)00064-9",
+    "sources": [
+      "https://www.sciencedirect.com/science/article/pii/S1568494602000649",
+      "https://researchers.adelaide.edu.au/profile/romeo.marian",
+      "https://api.crossref.org/works/10.1016/S1568-4946(02)00064-9"
+    ],
+    "read_scope": "出版商摘要、引言与章节摘录；作者所在机构书目；Crossref元数据。未取得完整正文。",
+    "claim_support": "部分支持。支持ASP形式化、可行序列生成及GA研究背景；本篇为Part I，摘要明确详细GA优化另在后续Part II，不能以此篇单独落实方向、工具、成本三项优化。",
+    "source_platforms": [
+      "publisher/author-institution",
+      "Crossref"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 24,
+    "citation_key": "choi2009",
+    "title": "An approach to multi-criteria assembly sequence planning using genetic algorithms",
+    "authors": [
+      "Choi, Young-Keun",
+      "Lee, Dong Myung",
+      "Cho, Yeong Bin"
+    ],
+    "year": 2009,
+    "publication_type": "article",
+    "venue": "The International Journal of Advanced Manufacturing Technology",
+    "doi": "10.1007/s00170-008-1576-4",
+    "url": "https://doi.org/10.1007/s00170-008-1576-4",
+    "sources": [
+      "https://link.springer.com/article/10.1007/s00170-008-1576-4",
+      "https://api.crossref.org/works/10.1007/s00170-008-1576-4"
+    ],
+    "read_scope": "出版商摘要、作者信息、正式引用、出版日期；Crossref元数据。正文为订阅内容。",
+    "claim_support": "支持多准则ASP、GA及优先矩阵生成满足先后约束的可行序列。摘要不列方向变化、工具切换、成本三项具体准则，不据摘要确认这些细节。",
+    "source_platforms": [
+      "publisher/author-institution",
+      "Crossref"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 25,
+    "citation_key": "jiang2024",
+    "title": "A novel fine-grained assembly sequence planning method based on knowledge graph and deep reinforcement learning",
+    "authors": [
+      "Jiang, Mingjie",
+      "Guo, Yu",
+      "Huang, Shaohua",
+      "Pu, Jun",
+      "Zhang, Litong",
+      "Wang, Shengbo"
+    ],
+    "year": 2024,
+    "publication_type": "article",
+    "venue": "Journal of Manufacturing Systems",
+    "doi": "10.1016/j.jmsy.2024.08.001",
+    "url": "https://doi.org/10.1016/j.jmsy.2024.08.001",
+    "sources": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S027861252400164X",
+      "https://api.crossref.org/works/10.1016/j.jmsy.2024.08.001"
+    ],
+    "read_scope": "出版商摘要与Highlights；Crossref元数据。未取得完整正文。",
+    "claim_support": "明确支持以装配操作为单位的fine-grained ASP、动态KG、优先/聚合/基准约束、连续与离散工序，以及带标签度中心性算法和改进DQN。现文准确。",
+    "source_platforms": [
+      "publisher/author-institution",
+      "Crossref"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 26,
+    "citation_key": "vanholland2000",
+    "title": "Assembly features in modeling and planning",
+    "authors": [
+      "van Holland, Winfried",
+      "Bronsvoort, Willem F"
+    ],
+    "year": 2000,
+    "publication_type": "article",
+    "venue": "Robotics and Computer-Integrated Manufacturing",
+    "doi": "10.1016/s0736-5845(00)00014-4",
+    "url": "https://doi.org/10.1016/s0736-5845(00)00014-4",
+    "sources": [
+      "https://www.sciencedirect.com/science/article/pii/S0736584500000144"
+    ],
+    "read_scope": "出版社题录、摘要及引言片段。",
+    "claim_support": "supported",
+    "source_platforms": [
+      "Crossref",
+      "publisher/author source"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 27,
+    "citation_key": "lohse2005",
+    "title": "An ontology for the definition and validation of assembly processes for evolvable assembly systems",
+    "authors": [
+      "Lohse, Niels",
+      "Hirani, Hitendra",
+      "Ratchev, Svetan",
+      "Turitto, Michele"
+    ],
+    "year": 2005,
+    "publication_type": "inproceedings",
+    "venue": "The 6th IEEE International Symposium on Assembly and Task Planning: From Nano to Macro Assembly and Manufacturing (ISATP 2005)",
+    "doi": "10.1109/isatp.2005.1511480",
+    "url": "https://doi.org/10.1109/isatp.2005.1511480",
+    "sources": [
+      "https://ieeexplore.ieee.org/document/1511480/",
+      "https://www.researchgate.net/publication/4176009_An_ontology_for_the_definition_and_validation_of_assembly_processes_for_evolvable_assembly_systems"
+    ],
+    "read_scope": "Crossref会议题录；作者Niels Lohse于2015-03-28公开上传的原论文第2—3节及案例相关段落。IEEE页本次出现机器人验证。",
+    "claim_support": "supported",
+    "source_platforms": [
+      "Crossref",
+      "publisher/author source"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 28,
+    "citation_key": "bao2022node2vec",
+    "title": "A node2vec-based graph embedding approach for unified assembly process information modeling and workstep execution time prediction",
+    "authors": [
+      "Bao, Qiangwei",
+      "Zhao, Gang",
+      "Yu, Yong",
+      "Zheng, Pai"
+    ],
+    "year": 2022,
+    "publication_type": "article",
+    "venue": "Computers & Industrial Engineering",
+    "doi": "10.1016/j.cie.2021.107864",
+    "url": "https://doi.org/10.1016/j.cie.2021.107864",
+    "sources": [
+      "https://research.polyu.edu.hk/en/publications/a-node2vec-based-graph-embedding-approach-for-unified-assembly-pr/"
+    ],
+    "read_scope": "作者机构PolyU的摘要及完整题录。",
+    "claim_support": "supported",
+    "source_platforms": [
+      "Crossref",
+      "publisher/author source"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 29,
+    "citation_key": "swain2014",
+    "title": "Extended liaison as an interface between product and process model in assembly",
+    "authors": [
+      "Swain, Abinash Kumar",
+      "Sen, Dibakar",
+      "Gurumoorthy, B."
+    ],
+    "year": 2014,
+    "publication_type": "article",
+    "venue": "Robotics and Computer-Integrated Manufacturing",
+    "doi": "10.1016/j.rcim.2014.02.005",
+    "url": "https://doi.org/10.1016/j.rcim.2014.02.005",
+    "sources": [
+      "https://www.sciencedirect.com/science/article/pii/S0736584514000167"
+    ],
+    "read_scope": "出版社题录、摘要、Highlights及公开章节片段。",
+    "claim_support": "supported",
+    "source_platforms": [
+      "Crossref",
+      "publisher/author source"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 30,
+    "citation_key": "vilmart2018",
+    "title": "From CAD assemblies toward knowledge-based assemblies using an intrinsic knowledge-based assembly model",
+    "authors": [
+      "Vilmart, Harold",
+      "Léon, Jean-Claude",
+      "Ulliana, Federico"
+    ],
+    "year": 2018,
+    "publication_type": "article",
+    "venue": "Computer-Aided Design and Applications",
+    "doi": "10.1080/16864360.2017.1397882",
+    "url": "https://doi.org/10.1080/16864360.2017.1397882",
+    "sources": [
+      "https://www.cad-journal.net/files/vol_15/CAD_15(3)_2018_300-317.pdf"
+    ],
+    "read_scope": "出版商正式PDF题名页、第3节及第5.1—5.2节相关段落。",
+    "claim_support": "supported",
+    "source_platforms": [
+      "Crossref",
+      "publisher/author source"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 31,
+    "citation_key": "hasan2017",
+    "title": "Features Extraction from CAD as a Basis for Assembly Process Planning",
+    "authors": [
+      "Hasan, Baha",
+      "Wikander, Jan"
+    ],
+    "year": 2017,
+    "publication_type": "incollection",
+    "venue": "Technological Innovation for Smart Systems",
+    "doi": "10.1007/978-3-319-56077-9_13",
+    "url": "https://doi.org/10.1007/978-3-319-56077-9_13",
+    "sources": [
+      "https://link.springer.com/chapter/10.1007/978-3-319-56077-9_13",
+      "https://www.researchgate.net/publication/315858561_Features_Extraction_from_CAD_as_a_Basis_for_Assembly_Process_Planning"
+    ],
+    "read_scope": "Springer章页摘要及题录；第一作者Baha Hasan于2019-05-28公开上传原章第1节与第3节相关段落。",
+    "claim_support": "supported",
+    "source_platforms": [
+      "Crossref",
+      "publisher/author source"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 32,
+    "citation_key": "fiorentini2007",
+    "title": "An ontology for assembly representation",
+    "authors": [
+      "Fiorentini, Xenia",
+      "Gambino, Iacopo",
+      "Liang, Vei-Chung",
+      "Rachuri, Sudarsan",
+      "Mani, Mahesh",
+      "Bock, Conrad"
+    ],
+    "year": 2007,
+    "publication_type": "techreport",
+    "venue": "National Institute of Standards and Technology",
+    "doi": "10.6028/NIST.IR.7436",
+    "url": "https://doi.org/10.6028/nist.ir.7436",
+    "sources": [
+      "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir7436.pdf",
+      "https://www.nist.gov/publications/ontology-assembly-representation"
+    ],
+    "read_scope": "正式报告题名页、摘要及第2.1节相关段落；官网目录元数据。",
+    "claim_support": "supported",
+    "source_platforms": [
+      "Crossref",
+      "publisher/author source"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 33,
+    "citation_key": "pu2026",
+    "title": "MA-APKG: A multi-agent LLM-based method for construction aviation product assembly process knowledge graph",
+    "authors": [
+      "Pu, Jun",
+      "Guo, Yu",
+      "Huang, Shaohua",
+      "Zhou, ChenXin",
+      "Tian, JiaJun",
+      "Ma, Lijun"
+    ],
+    "year": 2026,
+    "publication_type": "article",
+    "venue": "Journal of Manufacturing Systems",
+    "doi": "10.1016/j.jmsy.2026.04.031",
+    "url": "https://doi.org/10.1016/j.jmsy.2026.04.031",
+    "sources": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S0278612526001172",
+      "https://api.crossref.org/works/10.1016/j.jmsy.2026.04.031"
+    ],
+    "read_scope": "出版商摘要、Highlights及章节片段；Crossref出版商登记元数据。未读取付费全文。",
+    "claim_support": "支持。摘要明确给出多层本体、LLM多智能体三元组抽取、本体约束和自一致性思维链，以及面向实体唯一性与语义一致性的动态更新。",
+    "source_platforms": [
+      "Crossref",
+      "publisher_or_author_institution"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 34,
+    "citation_key": "ma2026",
+    "title": "Aircraft assembly process planning based on knowledge graph constructed by integrating LLMs and SLMs",
+    "authors": [
+      "Ma, Yunfei",
+      "Zheng, Shuai",
+      "Yang, Zheng",
+      "Zheng, Pai",
+      "Leng, Jiewu",
+      "Hong, Jun"
+    ],
+    "year": 2026,
+    "publication_type": "article",
+    "venue": "Journal of Manufacturing Systems",
+    "doi": "10.1016/j.jmsy.2025.11.016",
+    "url": "https://doi.org/10.1016/j.jmsy.2025.11.016",
+    "sources": [
+      "https://research.polyu.edu.hk/en/publications/aircraft-assembly-process-planning-based-on-knowledge-graph-const/",
+      "https://api.crossref.org/works/10.1016/j.jmsy.2025.11.016"
+    ],
+    "read_scope": "作者所属机构PolyU Scholars Hub的全文摘要及出版信息；Crossref出版商登记元数据。未读取付费论文全文。",
+    "claim_support": "大意支持，建议精确区分自动预标注与专家修正：先由基于聚类的多智能体方法预标注工艺数据，专家重新标注缺陷数据；再用所得数据训练SLM，并结合LLM构建KE-LSM。笼统“人工标注”可能让读者误以为全部初始标签由人工完成。",
+    "source_platforms": [
+      "Crossref",
+      "publisher_or_author_institution"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 35,
+    "citation_key": "xie2025",
+    "title": "Rapid generation method of process routes based on multi-agent collaboration with LLMs",
+    "authors": [
+      "Xie, Yanling",
+      "Liu, Jihong",
+      "Wang, Ruiwen",
+      "Wang, Zuoxu",
+      "Yu, Kai",
+      "Song, Ziming"
+    ],
+    "year": 2025,
+    "publication_type": "article",
+    "venue": "Advanced Engineering Informatics",
+    "doi": "10.1016/j.aei.2025.103733",
+    "url": "https://doi.org/10.1016/j.aei.2025.103733",
+    "sources": [
+      "https://www.sciencedirect.com/science/article/pii/S1474034625006263",
+      "https://api.crossref.org/works/10.1016/j.aei.2025.103733"
+    ],
+    "read_scope": "出版商公开摘要、引言、章节摘要及结论片段；Crossref出版商登记元数据。未读取付费全文。",
+    "claim_support": "支持。摘要明确列出加工特征识别、排序、加工工艺链与资源选择、路线合并优化四项任务，并列出STP解析和工艺知识库查询工具。其研究对象为零件机加工工艺路线，可作为多角色信息处理的相关工作，不能当作机械装配序列实验。",
+    "source_platforms": [
+      "Crossref",
+      "publisher_or_author_institution"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 36,
+    "citation_key": "hua2025",
+    "title": "Integration of dynamic knowledge and LLM for adaptive human-robot collaborative assembly solution generation",
+    "authors": [
+      "Hua, Yiwei",
+      "Li, Kerun",
+      "Wang, Ru",
+      "Li, Yingjie",
+      "Wang, Guoxin",
+      "Yan, Yan"
+    ],
+    "year": 2025,
+    "publication_type": "article",
+    "venue": "Advanced Engineering Informatics",
+    "doi": "10.1016/j.aei.2025.103613",
+    "url": "https://doi.org/10.1016/j.aei.2025.103613",
+    "sources": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S1474034625005063",
+      "https://api.crossref.org/works/10.1016/j.aei.2025.103613"
+    ],
+    "read_scope": "出版商公开摘要、Highlights及引言；Crossref出版商登记元数据。未读取付费全文。",
+    "claim_support": "支持。摘要给出动态上下文需求与历史场景状态的记忆迭代循环，利用知识演化为LLM提供提示并生成协作装配方案；现有简短描述不涉及其未经复核的性能数值。引言还明确联系高品种低产量与装配程序频繁变化，可辅助支持引言背景。",
+    "source_platforms": [
+      "Crossref",
+      "publisher_or_author_institution"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 37,
+    "citation_key": "huang2025",
+    "title": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",
+    "authors": [
+      "Huang, Lei",
+      "Yu, Weijiang",
+      "Ma, Weitao",
+      "Zhong, Weihong",
+      "Feng, Zhangyin",
+      "Wang, Haotian",
+      "Chen, Qianglong",
+      "Peng, Weihua",
+      "Feng, Xiaocheng",
+      "Qin, Bing",
+      "Liu, Ting"
+    ],
+    "year": 2025,
+    "publication_type": "article",
+    "venue": "ACM Transactions on Information Systems",
+    "doi": "10.1145/3703155",
+    "url": "https://doi.org/10.1145/3703155",
+    "sources": [
+      "https://doi.org/10.1145/3703155",
+      "https://arxiv.org/abs/2311.05232v2",
+      "https://api.crossref.org/works/10.1145/3703155"
+    ],
+    "read_scope": "出版商论文定义段落、作者预印本摘要、已有Crossref元数据快照",
+    "claim_support": "支持正文的一般风险表述。采用正式期刊2025年43(2)1–55，与作者2024预印本占位卷页区分。",
+    "source_platforms": [
+      "primary publications / official metadata"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  },
+  {
+    "number": 38,
+    "citation_key": "antonelli2026",
+    "title": "A Neuro-Symbolic Framework for LLM-Driven Task Planning and Execution in Industrial Assembly",
+    "authors": [
+      "Antonelli, Dario",
+      "Yang, Xiaolang",
+      "Urbani, Leonardo",
+      "Liu, Xuemei",
+      "Yang, Bo"
+    ],
+    "year": 2026,
+    "publication_type": "article",
+    "venue": "AI",
+    "doi": "10.3390/ai7100395",
+    "url": "https://doi.org/10.3390/ai7100395",
+    "sources": [
+      "https://www.mdpi.com/2673-2688/7/10/395",
+      "https://www.mdpi.com/2673-2688/7/10/395/notes"
+    ],
+    "read_scope": "出版商作者信息、2026-10-02正式版本、摘要及第3节相关段落",
+    "claim_support": "支持生成任务、规则检查和行为树执行关联。无需宣称无人工自主运行或几何完整验证。",
+    "source_platforms": [
+      "primary publications / official metadata"
+    ],
+    "fetched_at": "2026-10-10",
+    "download_status": "not_requested",
+    "citation_count": null
+  }
+]

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>锂电池模组自动化装配产线工艺流程单</title>
+    <style>
+        body { font-family: "Microsoft YaHei", Arial, sans-serif; margin: 20px; background-color: #f4f6f9; color: #333; }
+        .container { max-width: 1200px; margin: 0 auto; background-color: #fff; padding: 30px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 15px; }
+        .overview { margin-bottom: 30px; padding: 15px; background-color: #e8f4fc; border-left: 5px solid #3498db; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; table-layout: fixed; } /* 固定表格布局 */
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; vertical-align: top; word-wrap: break-word; }
+        th { background-color: #2c3e50; color: white; font-weight: bold; text-align: center; }
+        
+        /* 列宽微调 */
+        th:nth-child(1) { width: 60px; text-align: center; } 
+        th:nth-child(2) { width: 120px; }
+        th:nth-child(3) { width: 30%; }
+        th:nth-child(4) { width: 20%; }
+        th:nth-child(5) { width: 300px; } /* 给图片列固定的宽度 */
+
+        tr:nth-child(even) { background-color: #f9f9f9; }
+        tr:hover { background-color: #f1f1f1; }
+        .equipment-tag { display: inline-block; background-color: #ecf0f1; padding: 2px 6px; margin: 2px; border-radius: 4px; border: 1px solid #bdc3c7; font-size: 0.9em; }
+        
+        /* 图片样式修正 */
+        img { 
+            width: 100%; /* 让图片宽度撑满单元格 */
+            height: auto; 
+            display: block; 
+            border: 1px solid #ccc; 
+            margin-top: 5px;
+        }
+        
+        footer { text-align: center; margin-top: 40px; font-size: 0.8em; color: #7f8c8d; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>锂电池模组自动化装配产线工艺流程</h1>
+
+    <div class="overview">
+        <h3>产线概况</h3>
+        <p>本工艺文档描述了一条完整的锂电池模组自动化装配生产线，涵盖从电芯上料到最终模组下线的全过程。产线集成了多种工业机器人（六轴、直角坐标等）、视觉系统及激光焊接技术，实现了清洗、涂胶、堆叠、焊接、检测等工艺的自动化。</p>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>序号</th>
+                <th>工序名称</th>
+                <th>工艺详细描述</th>
+                <th>主要设备配置</th>
+                <th>工位示意图</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td style="text-align: center;">1</td>
+                <td>电芯上料</td>
+                <td>滚筒输送机将盛具输送至上料位，机器人按次序夹取电芯，放置到回转工作台。</td>
+                <td><span class="equipment-tag">滚筒输送机</span><span class="equipment-tag">六轴上料机器人</span></td>
+                <td>
+                    <img src="step1.png" alt="请确保图片命名为 step1.png">
+                </td>
+            </tr>
+
+            <tr>
+                <td style="text-align: center;">2</td>
+                <td>电芯等离子清洗</td>
+                <td>利用等离子体去除电芯表面污染物。机器人对正反两面依次进行清洗。</td>
+                <td><span class="equipment-tag">三轴直角坐标机器人</span><span class="equipment-tag">等离子喷头</span></td>
+                <td><img src="step2.png" alt="请确保图片命名为 step2.png"></td>
+            </tr>
+
+            <tr>
+                <td style="text-align: center;">3</td>
+                <td>电芯涂胶</td>
+                <td>机器人涂胶头沿方形轨迹运动执行涂胶动作。</td>
+                <td><span class="equipment-tag">三轴直角坐标机器人</span><span class="equipment-tag">涂胶系统</span></td>
+                <td><img src="step3.png" alt="请确保图片命名为 step3.png"></td>
+            </tr>
+
+            <tr>
+                <td style="text-align: center;">4</td>
+                <td>电芯堆叠组装</td>
+                <td>协作机器人抓取涂胶后的电芯，堆叠至旋转工作台上的半成品模组中。</td>
+                <td><span class="equipment-tag">六轴协作机器人</span><span class="equipment-tag">旋转工作台</span></td>
+                <td><img src="step4.png" alt="请确保图片命名为 step4.png"></td>
+            </tr>
+
+            <tr>
+                <td style="text-align: center;">5</td>
+                <td>端板/绝缘板堆叠</td>
+                <td>机器人依次夹取绝缘板和端板，清洗涂胶后堆叠组装至模组两端。</td>
+                <td><span class="equipment-tag">六轴堆叠机器人</span><span class="equipment-tag">清洗涂胶工位</span></td>
+                <td><img src="step5.png" alt="请确保图片命名为 step5.png"></td>
+            </tr>
+
+            <tr>
+                <td style="text-align: center;">6</td>
+                <td>端板与侧板焊接</td>
+                <td>气动推杆夹紧，上料机器人吸取侧板贴合，焊接机器人完成焊接。</td>
+                <td><span class="equipment-tag">六轴焊接机器人</span><span class="equipment-tag">侧板上料机器人</span></td>
+                <td><img src="step6.png" alt="请确保图片命名为 step6.png"></td>
+            </tr>
+
+            <tr>
+                <td style="text-align: center;">7</td>
+                <td>焊缝清理</td>
+                <td>机器人夹持模组，使焊缝通过高速旋转的砂轮表面进行清理。</td>
+                <td><span class="equipment-tag">大功率电机砂轮</span><span class="equipment-tag">夹持机器人</span></td>
+                <td><img src="step7.png" alt="请确保图片命名为 step7.png"></td>
+            </tr>
+
+            <tr>
+                <td style="text-align: center;">8</td>
+                <td>模组低压绝缘检测</td>
+                <td>检测模组绝缘电阻和强度。机器人将模组侧板朝下放置检测。</td>
+                <td><span class="equipment-tag">低压绝缘检测装置</span><span class="equipment-tag">夹持机器人2</span></td>
+                <td><img src="step8.png" alt="请确保图片命名为 step8.png"></td>
+            </tr>
+
+            <tr>
+                <td style="text-align: center;">9</td>
+                <td>底板组装</td>
+                <td>底板清洗涂胶后放入压合装置，与模组压合组装。</td>
+                <td><span class="equipment-tag">六轴上料机器人</span><span class="equipment-tag">底板组装压合装置</span></td>
+                <td><img src="step9.png" alt="请确保图片命名为 step9.png"></td>
+            </tr>
+
+            <tr>
+                <td style="text-align: center;">10</td>
+                <td>线束隔离板组装</td>
+                <td>视觉定位，上料机器人放置隔离板，激光焊接机器人完成焊接。</td>
+                <td><span class="equipment-tag">激光焊接机器人</span><span class="equipment-tag">视觉相机</span></td>
+                <td><img src="step10.png" alt="请确保图片命名为 step10.png"></td>
+            </tr>
+
+            <tr>
+                <td style="text-align: center;">11</td>
+                <td>模组EOL测试</td>
+                <td>对成品模组进行电气、安全和机械性能的终检。</td>
+                <td><span class="equipment-tag">EOL测试装置</span><span class="equipment-tag">夹持机器人2</span></td>
+                <td><img src="step11.png" alt="请确保图片命名为 step11.png"></td>
+            </tr>
+
+            <tr>
+                <td style="text-align: center;">12</td>
+                <td>模组下线</td>
+                <td>成品模组放置到滚筒输送机上完成下料。</td>
+                <td><span class="equipment-tag">夹持机器人3</span><span class="equipment-tag">滚筒输送机</span></td>
+                <td><img src="step12.png" alt="请确保图片命名为 step12.png"></td>
+            </tr>
+        </tbody>
+    </table>
+    <footer>
+        <p>Generated based on Engineering Process Document. &copy; 2025</p>
+    </footer>
+</div>
+
+</body>
+</html>

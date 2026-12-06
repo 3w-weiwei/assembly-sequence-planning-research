@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="208mm" height="158mm" viewBox="0 0 2080 1580" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">图3 在线多智能体证据闭环装配规划流程</title>
+<desc id="desc">参照提供的样式图重绘中文方法流程。输入 CAD 模型和可追溯知识图谱；(a) APO 委派 KRA/PFA 分析形成候选边；(b) EvidenceGate 逐条核验候选边并按需委派 KRA/VES 补证。直接支持与证据合格的软边进入证据合格约束集，其余部分支持、冲突及缺口进入未决项。(c) APO 更新约束并检测环路，仅软环消解后返回检测，硬环直接报告，只有无环分支进入拓扑排序。(d) 当前候选接受关键路径几何验证：通过则继续下一关键步骤，拒绝则解释失败并更新约束、重规划与再验证，待复核则进入未决项。所有未决支路先汇聚，再单一输出。最终候选仅在任一终止条件满足后输出。</desc>
+<metadata>全部文字、图标、状态符号、卡片、渐变和等轴测 CAD 示意均为原生可编辑矢量，无嵌入栅格图像。附件仅作为样式参考；软环返回 DAG 检测，无环分支进入拓扑排序。候选边 e_uv=(u,v,δ,β,ℰ)，δ 为关系，β 为硬/软强度，ℰ 为证据集合。步骤元组来自论文式（9）。终止条件为或关系。CAD 为概念性路径示意而非真实计算结果；通过仅对应所记录的路径参数。全局约束与序列由 APO 维护。</metadata>
+<defs>
+<style>
+text{font-family:'Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif;fill:#142F49}.panel-title{font-size:37px;font-weight:700}.heading{font-size:31px;font-weight:700}.body{font-size:27px}.small{font-size:25px}.muted{fill:#3E647B}.white{fill:#fff}.math{font-family:'Cambria Math','Times New Roman',serif;font-size:35px;font-style:italic}.status-title{font-size:28px;font-weight:700}.panel{stroke-width:1.9}.card{stroke-width:1.8}
+.flow{fill:none;stroke:#2469AC;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#blue-arrow)}.analysis{fill:none;stroke:#2469AC;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#blue-arrow)}.cycle{fill:none;stroke:#2469AC;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#blue-arrow)}.pair{fill:none;stroke:#4F7997;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round;marker-start:url(#local-arrow);marker-end:url(#local-arrow)}.exception{fill:none;stroke:#D07424;stroke-width:2.8;stroke-dasharray:8 6;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#orange-arrow)}.connector{fill:none;stroke:#2469AC;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}.junction{fill:#2469AC}.rule{stroke:#A8C5DA;stroke-width:1.5}.line-icon{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}.icon{color:#28648C}.label-bg{fill:white;stroke:none}
+</style>
+<linearGradient id="panel-blue" x2="0" y2="1"><stop stop-color="#F0FAFF"/><stop offset="1" stop-color="#E2F3FC"/></linearGradient>
+<linearGradient id="panel-green" x2="0" y2="1"><stop stop-color="#F6FBF3"/><stop offset="1" stop-color="#EAF5E7"/></linearGradient>
+<linearGradient id="panel-gold" x2="0" y2="1"><stop stop-color="#FFFCED"/><stop offset="1" stop-color="#FBF3D4"/></linearGradient>
+<linearGradient id="panel-gray" x2="0" y2="1"><stop stop-color="#F3F8FE"/><stop offset="1" stop-color="#EAF3FA"/></linearGradient>
+<linearGradient id="apo-head" x2="1" y2="1"><stop stop-color="#356F96"/><stop offset="1" stop-color="#1E5278"/></linearGradient>
+<linearGradient id="violet-card" x2="0" y2="1"><stop stop-color="#F7F2FB"/><stop offset="1" stop-color="#EEE5F6"/></linearGradient>
+<linearGradient id="cyan-card" x2="0" y2="1"><stop stop-color="#F2FAFC"/><stop offset="1" stop-color="#E2F3FA"/></linearGradient>
+<linearGradient id="green-chip" x2="0" y2="1"><stop stop-color="#EFF9EC"/><stop offset="1" stop-color="#DDEEDC"/></linearGradient>
+<linearGradient id="yellow-chip" x2="0" y2="1"><stop stop-color="#FFFBE8"/><stop offset="1" stop-color="#F7EDC9"/></linearGradient>
+<linearGradient id="red-chip" x2="0" y2="1"><stop stop-color="#FFF4F3"/><stop offset="1" stop-color="#F8E4E1"/></linearGradient>
+<linearGradient id="orange-chip" x2="0" y2="1"><stop stop-color="#FFF7EC"/><stop offset="1" stop-color="#F9E7CF"/></linearGradient>
+<linearGradient id="blue-badge" x2="1" y2="1"><stop stop-color="#387EB6"/><stop offset="1" stop-color="#1F6099"/></linearGradient>
+<linearGradient id="green-badge" x2="1" y2="1"><stop stop-color="#54956A"/><stop offset="1" stop-color="#35794F"/></linearGradient>
+<linearGradient id="gold-badge" x2="1" y2="1"><stop stop-color="#D8B845"/><stop offset="1" stop-color="#BA972F"/></linearGradient>
+<linearGradient id="red-badge" x2="1" y2="1"><stop stop-color="#DB6A62"/><stop offset="1" stop-color="#B84040"/></linearGradient>
+<linearGradient id="orange-badge" x2="1" y2="1"><stop stop-color="#E89944"/><stop offset="1" stop-color="#C26824"/></linearGradient>
+<linearGradient id="cad-top" x2="1" y2="1"><stop stop-color="#F4FAFF"/><stop offset="1" stop-color="#C6E0F2"/></linearGradient>
+<linearGradient id="cad-front" x2="0" y2="1"><stop stop-color="#BDD9ED"/><stop offset="1" stop-color="#91B9D6"/></linearGradient>
+<linearGradient id="cad-side" x2="1" y2="0"><stop stop-color="#9DC4E1"/><stop offset="1" stop-color="#D1E7F6"/></linearGradient>
+<marker id="blue-arrow" markerWidth="16" markerHeight="16" refX="14" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L15 8L1 15Z" fill="#2469AC"/></marker>
+<marker id="orange-arrow" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L13 7L1 13Z" fill="#D07424"/></marker>
+<marker id="local-arrow" markerWidth="13" markerHeight="13" refX="11" refY="6.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L12 6.5L1 12Z" fill="#4F7997"/></marker>
+<g id="robot" class="line-icon"><path d="M22 7V1M17 1H27"/><rect x="4" y="8" width="36" height="29" rx="9"/><circle cx="15" cy="20" r="2.4" fill="currentColor" stroke="none"/><circle cx="29" cy="20" r="2.4" fill="currentColor" stroke="none"/><path d="M13 29H31M0 17V29M44 17V29M10 38V43M34 38V43"/></g>
+<g id="cube" class="line-icon"><path d="M2 12L24 1L46 12V38L24 50L2 38ZM2 12L24 24L46 12M24 24V50"/></g>
+<g id="knowledge" class="line-icon"><path d="M4 31L18 6L40 16L31 46L4 31M18 6L31 46M4 31L40 16"/><circle cx="4" cy="31" r="5" fill="white"/><circle cx="18" cy="6" r="5" fill="white"/><circle cx="40" cy="16" r="5" fill="white"/><circle cx="31" cy="46" r="5" fill="white"/></g>
+<g id="document" class="line-icon"><path d="M7 2H29L40 13V48H7ZM29 2V13H40M14 20H31M14 29H31M14 38H27"/></g>
+<g id="search" class="line-icon"><circle cx="19" cy="18" r="15"/><path d="M30 30L46 46" stroke-width="5"/></g>
+<g id="gear" fill="currentColor"><path d="M19 0H31L33 7L40 11L47 9L53 20L48 26V34L53 40L47 51L40 49L33 53L31 60H19L17 53L10 49L3 51L-3 40L2 34V26L-3 20L3 9L10 11L17 7Z"/><circle cx="25" cy="30" r="13" fill="white"/><circle cx="25" cy="30" r="8" fill="currentColor"/></g>
+<g id="database" class="line-icon"><path d="M3 10V40C3 52 45 52 45 40V10M3 24C3 36 45 36 45 24M3 36C3 48 45 48 45 36"/><ellipse cx="24" cy="10" rx="21" ry="8" fill="currentColor" stroke="none"/><path d="M3 13C3 24 45 24 45 13"/></g>
+<g id="image" class="line-icon"><rect x="2" y="5" width="44" height="36" rx="5"/><circle cx="14" cy="16" r="5" fill="currentColor" stroke="none"/><path d="M6 36L19 23L28 31L36 21L44 32" fill="currentColor" stroke="none"/></g>
+<g id="evidence" class="line-icon"><path d="M6 1H27L37 11V38H6ZM27 1V11H37M13 16H28M13 24H24"/><path d="M23 37L31 45L47 28" stroke-width="4"/></g>
+<g id="dag" class="line-icon"><path d="M25 5L5 42H45L25 5M25 5V28M5 42L25 28L45 42"/><circle cx="25" cy="5" r="5" fill="currentColor"/><circle cx="5" cy="42" r="5" fill="currentColor"/><circle cx="45" cy="42" r="5" fill="currentColor"/><circle cx="25" cy="28" r="4" fill="currentColor"/></g>
+<g id="sort" fill="currentColor"><rect x="1" y="28" width="11" height="22" rx="1"/><rect x="19" y="15" width="11" height="35" rx="1"/><rect x="37" y="1" width="11" height="49" rx="1"/></g>
+<g id="flag" class="line-icon"><path d="M7 48V2H37L28 15L37 28H7"/><path d="M10 5H32L23 15L32 25H10Z" fill="currentColor" stroke="none"/></g>
+<g id="loop" class="line-icon"><path d="M7 8A16 16 0 1 1 4 30"/><path d="M4 30L4 40L14 33Z" fill="currentColor" stroke="none"/></g>
+<g id="check" fill="none" stroke="white" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-12 0L-3 9L14-11"/></g>
+<g id="cross" fill="none" stroke="white" stroke-width="4.5" stroke-linecap="round"><path d="M-10-10L10 10M10-10L-10 10"/></g>
+<g id="partial" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M-14 5L-5-4L4 6L14-7"/></g>
+<g id="warning" fill="none" stroke="white" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><path d="M0-15L16 13H-16Z M0-6V3M0 8V9"/></g>
+</defs>
+<rect width="2080" height="1580" fill="white"/>
+<g id="cad-source">
+<rect x="55" y="50" width="390" height="220" rx="17" fill="url(#panel-blue)" stroke="#3C83B9" class="card"/>
+<use href="#cube" transform="translate(88 79)" class="icon"/><text x="164" y="111" class="heading">CAD 几何模型</text><path d="M83 134H417" class="rule"/>
+<text x="136" y="172" class="body">• 装配树</text><text x="136" y="211" class="body">• 零件实例</text><text x="136" y="250" class="body">• 几何范围</text>
+</g>
+<g id="kg-source">
+<rect x="485" y="50" width="465" height="220" rx="17" fill="url(#panel-green)" stroke="#6C9F80" class="card"/>
+<use href="#knowledge" transform="translate(517 79)" class="icon"/><text x="592" y="111" class="heading">可追溯知识图谱</text><path d="M512 134H923" class="rule"/>
+<text x="577" y="172" class="body">• 知识断言</text><text x="577" y="211" class="body">• 来源定位</text><text x="577" y="250" class="body">• 装配规则</text>
+</g>
+<g id="final-sequence">
+<rect x="1110" y="25" width="420" height="270" rx="18" fill="url(#panel-gray)" stroke="#3C83B9" class="card"/>
+<path d="M1128 25H1512Q1530 25 1530 43V103H1110V43Q1110 25 1128 25Z" fill="#E4F2FC"/>
+<circle cx="1152" cy="65" r="27" fill="url(#blue-badge)"/><use href="#document" transform="translate(1136 43) scale(.66)" style="color:white"/>
+<text x="1195" y="77" class="heading" style="font-size:30px">最终候选装配序列 <tspan font-family="Cambria Math,Times New Roman,serif" font-style="italic">S</tspan></text>
+<text x="1320" y="150" class="math" text-anchor="middle">S = ⟨s<tspan baseline-shift="sub" font-size="24">1</tspan>, s<tspan baseline-shift="sub" font-size="24">i</tspan>, …, s<tspan baseline-shift="sub" font-size="24">n</tspan>⟩</text>
+<text x="1320" y="214" class="math" style="font-size:29px" text-anchor="middle">s<tspan baseline-shift="sub" font-size="20">i</tspan> = (prim, (B, M), F, Θ, Γ)</text><text x="1163" y="270" class="body">• 语义与证据绑定</text>
+</g>
+<g id="unresolved-set">
+<rect x="1555" y="25" width="445" height="270" rx="18" fill="url(#orange-chip)" stroke="#B97738" class="card"/>
+<path d="M1573 25H1982Q2000 25 2000 43V103H1555V43Q1555 25 1573 25Z" fill="#F8E8D2"/>
+<circle cx="1598" cy="65" r="27" fill="url(#orange-badge)"/><text x="1598" y="81" class="white" text-anchor="middle" style="font-family:Arial;font-size:44px;font-weight:700">?</text>
+<text x="1640" y="77" class="heading">未决信息集合 <tspan font-family="Cambria Math,Times New Roman,serif" font-style="italic">ℛ</tspan></text>
+<text x="1608" y="141" class="math" style="font-size:30px">• (i, f)</text><text x="1608" y="176" class="body">• 证据缺口</text><text x="1608" y="211" class="body">• 冲突来源</text><text x="1608" y="246" class="body">• 几何缺口</text><text x="1608" y="281" class="body">• 复核需求</text>
+</g>
+<g id="panel-a">
+<rect x="30" y="340" width="970" height="535" rx="23" fill="url(#panel-blue)" stroke="#6AAED0" class="panel"/><text x="60" y="392" class="panel-title">(a) 候选约束获取</text>
+<g id="apo-a"><rect x="60" y="428" width="255" height="230" rx="14" fill="white" stroke="#6C9FBB" class="card"/>
+<path d="M74 428H301Q315 428 315 442V496H60V442Q60 428 74 428Z" fill="url(#apo-head)"/><use href="#robot" transform="translate(80 443)" style="color:white"/><text x="144" y="476" class="heading white" style="font-size:36px">APO</text>
+<text x="84" y="536" class="body">• 初始化规划节点</text><text x="84" y="580" class="body">• 组织候选约束</text><text x="84" y="624" class="body">• 委派局部分析</text></g>
+<g id="kra-a"><rect x="415" y="425" width="525" height="105" rx="14" fill="url(#violet-card)" stroke="#A07ABA" class="card"/>
+<circle cx="466" cy="476" r="29" fill="#EEE4F5"/><use href="#search" transform="translate(445 453) scale(.87)" style="color:#79579E"/><text x="515" y="466" class="heading">KRA · 知识检索</text><text x="515" y="507" class="body">• 可追溯断言</text></g>
+<g id="pfa-a"><rect x="415" y="549" width="525" height="120" rx="14" fill="url(#cyan-card)" stroke="#75ACBD" class="card"/>
+<circle cx="466" cy="589" r="29" fill="#E5F2F7"/><use href="#gear" transform="translate(445 564) scale(.83)" style="color:#63A7BA"/><text x="515" y="587" class="heading">PFA · 零件特征</text><text x="515" y="626" class="body">• 几何与方向</text><text x="515" y="657" class="body">• 候选界面</text></g>
+<path d="M315 530H360V475H415" class="analysis"/><path d="M360 530V611H415" class="analysis"/><circle cx="360" cy="530" r="3.5" class="junction"/>
+<path d="M675 530V539H960V694H640V713" class="analysis"/><path d="M675 669V694" class="connector"/><circle cx="675" cy="694" r="3.5" class="junction"/><path d="M188 658V790H305" class="analysis"/>
+<g id="candidate-edges"><rect x="305" y="713" width="645" height="139" rx="15" fill="white" stroke="#6199BA" class="card"/>
+<circle cx="355" cy="756" r="29" fill="#E6F3FC"/><use href="#document" transform="translate(338 730) scale(.79)" class="icon"/><text x="404" y="750" class="heading">候选约束集</text>
+<text x="658" y="795" class="math" text-anchor="middle">e<tspan baseline-shift="sub" font-size="24">uv</tspan> = (u, v, δ, β, ℰ)</text><text x="658" y="835" class="small muted" text-anchor="middle">δ：关系　β：硬/软　ℰ：证据</text></g>
+</g>
+<g id="panel-b">
+<rect x="30" y="960" width="970" height="525" rx="23" fill="url(#panel-green)" stroke="#7CAF7D" class="panel"/><text x="60" y="1008" class="panel-title">(b) 证据核验</text>
+<g id="apo-b"><rect x="60" y="1040" width="255" height="230" rx="14" fill="white" stroke="#6C9FBB" class="card"/>
+<path d="M74 1040H301Q315 1040 315 1054V1108H60V1054Q60 1040 74 1040Z" fill="url(#apo-head)"/><use href="#robot" transform="translate(80 1055)" style="color:white"/><text x="144" y="1088" class="heading white" style="font-size:36px">APO</text>
+<text x="84" y="1149" class="body">• 组织证据核验</text><text x="84" y="1197" class="body">• 请求补充证据</text><text x="84" y="1245" class="body">• 汇总字段状态</text></g>
+<path d="M315 1150H350" class="flow"/>
+<g id="evidence-gate"><rect x="350" y="1040" width="385" height="223" rx="15" fill="url(#panel-green)" stroke="#7AAB88" class="card"/>
+<circle cx="393" cy="1096" r="29" fill="#DDEEDC"/><use href="#evidence" transform="translate(373 1070) scale(.86)" style="color:#355F56"/>
+<text x="435" y="1084" class="heading" style="font-size:30px">EvidenceGate</text><use href="#loop" transform="translate(685 1084) scale(.68)" class="icon"/>
+<text x="695" y="1137" class="math" text-anchor="middle" style="font-size:25px">∀e<tspan baseline-shift="sub" font-size="18">uv</tspan></text>
+<text x="386" y="1174" class="body">• 来源可定位</text><text x="386" y="1213" class="body">• 证据支持当前判断</text><text x="386" y="1252" class="body">• 多来源一致性</text></g>
+<g id="kra-b"><rect x="780" y="1040" width="195" height="98" rx="14" fill="url(#violet-card)" stroke="#A07ABA" class="card"/>
+<use href="#database" transform="translate(794 1053) scale(.65)" style="color:#79579E"/><text x="843" y="1077" class="heading">KRA</text><text x="814" y="1117" class="body" style="font-size:26px">• 检索补证</text></g>
+<g id="ves-b"><rect x="780" y="1160" width="195" height="118" rx="14" fill="url(#panel-green)" stroke="#77A786" class="card"/>
+<use href="#image" transform="translate(794 1172) scale(.64)" style="color:#437C59"/><text x="843" y="1197" class="heading">VES</text><text x="814" y="1236" class="small">• 选择视角</text><text x="814" y="1269" class="small">• 视觉取证</text></g>
+<path d="M735 1108H780" class="pair"/><path d="M735 1208H755V1230H780" class="pair"/><text x="879" y="1030" class="small muted" text-anchor="middle">按需补证</text>
+<path d="M542 1263V1287H160V1300" class="analysis"/><path d="M542 1287H862V1300" class="analysis"/><path d="M392 1287V1300" class="analysis"/><path d="M628 1287V1300" class="analysis"/>
+<g id="supported"><rect x="55" y="1300" width="211" height="77" rx="13" fill="url(#green-chip)" stroke="#71A97D" class="card"/><circle cx="85" cy="1339" r="23" fill="url(#green-badge)"/><use href="#check" transform="translate(85 1339) scale(.8)"/><text x="116" y="1350" class="status-title">证据支持</text></g>
+<g id="partial-state"><rect x="280" y="1300" width="225" height="77" rx="13" fill="url(#yellow-chip)" stroke="#D5B45A" class="card"/><circle cx="311" cy="1339" r="23" fill="url(#gold-badge)"/><use href="#partial" transform="translate(311 1339) scale(.8)"/><text x="345" y="1331" class="status-title">部分支持</text><text x="345" y="1363" class="small">软边 / 待复核</text></g>
+<g id="conflict"><rect x="520" y="1300" width="215" height="77" rx="13" fill="url(#red-chip)" stroke="#D97B73" class="card"/><circle cx="550" cy="1339" r="23" fill="url(#red-badge)"/><use href="#cross" transform="translate(550 1339) scale(.8)"/><text x="582" y="1350" class="status-title">证据冲突</text></g>
+<g id="gap"><rect x="750" y="1300" width="225" height="77" rx="13" fill="url(#orange-chip)" stroke="#D59450" class="card"/><circle cx="782" cy="1339" r="23" fill="url(#orange-badge)"/><use href="#warning" transform="translate(782 1339) scale(.82)"/><text x="816" y="1350" class="status-title">证据缺口</text></g>
+<g id="qualified-constraints"><rect x="55" y="1406" width="310" height="66" rx="13" fill="white" stroke="#6199BA" class="card"/><use href="#database" transform="translate(74 1417) scale(.85)" class="icon"/><text x="127" y="1449" class="heading" style="font-size:28px">证据合格约束集</text></g>
+<path d="M160 1377V1390H177V1406" class="flow"/><path d="M392 1377V1390H260V1406" class="flow"/><text x="405" y="1468" class="small" style="fill:#2469AC">部分支持：仅合格软边入图</text>
+</g>
+<g id="panel-c">
+<rect x="1080" y="345" width="920" height="555" rx="23" fill="url(#panel-gold)" stroke="#C5AC58" class="panel"/><text x="1105" y="395" class="panel-title">(c) 约束更新与序列合成</text>
+<g id="apo-c"><rect x="1105" y="430" width="285" height="220" rx="14" fill="white" stroke="#6C9FBB" class="card"/>
+<path d="M1119 430H1376Q1390 430 1390 444V498H1105V444Q1105 430 1119 430Z" fill="url(#apo-head)"/><use href="#robot" transform="translate(1125 445)" style="color:white"/><text x="1189" y="478" class="heading white" style="font-size:36px">APO</text>
+<text x="1127" y="538" class="body">• 合并证据合格约束</text><text x="1127" y="580" class="body">• 整合几何反馈</text><text x="1127" y="622" class="body">• 更新全局约束图</text></g>
+<path d="M1390 555H1445" class="flow"/><use href="#loop" transform="translate(1465 404) scale(.7)" class="icon"/><text x="1505" y="430" class="body muted">至无未消解环</text>
+<polygon points="1680,455 1940,555 1680,655 1445,555" fill="url(#cad-top)" stroke="#72A7CC" stroke-width="2.1"/>
+<use href="#dag" transform="translate(1560 528) scale(1.02)" style="color:#234E76"/><text x="1628" y="566" class="heading">DAG 环检测</text>
+<path d="M1680 655V690" class="analysis"/><text x="1696" y="681" class="small muted">软环</text>
+<g id="soft-cycle-resolution"><rect x="1460" y="690" width="470" height="85" rx="14" fill="white" stroke="#74A5C5" class="card"/><circle cx="1511" cy="732" r="29" fill="#EDF5FB"/><use href="#gear" transform="translate(1491 707) scale(.82)" style="color:#4386B2"/><text x="1585" y="724" class="heading">软环消解</text><text x="1585" y="760" class="body" style="font-size:26px">• 移除最低支持软边</text></g>
+<path d="M1460 732H1430V610H1574" class="cycle"/><path d="M1940 555H1955V839H1930" class="flow"/><text x="1990" y="737" class="body" style="fill:#2469AC" transform="rotate(-90 1990 737)">无环</text>
+<g id="topological-sort"><rect x="1490" y="803" width="440" height="73" rx="14" fill="white" stroke="#74A5C5" class="card"/><use href="#sort" transform="translate(1518 815) scale(.87)" style="color:#4D9ABE"/><text x="1585" y="850" class="heading">拓扑排序</text><text x="1838" y="850" class="math" text-anchor="middle" style="font-size:32px">S<tspan baseline-shift="super" font-size="21">(k)</tspan></text></g>
+<text x="1830" y="487" class="body" style="fill:#A85C21;font-weight:700">硬环冲突</text>
+<g id="termination-check"><rect x="1105" y="726" width="285" height="150" rx="14" fill="white" stroke="#74A5C5" class="card"/><circle cx="1141" cy="760" r="25" fill="#E6F2FB"/><use href="#flag" transform="translate(1126 739) scale(.7)" style="color:#4386B2"/><text x="1175" y="767" class="heading" style="font-size:26px">终止检查（任一）</text><text x="1140" y="804" class="small">• 关键步骤全通过</text><text x="1140" y="834" class="small">• 无新约束</text><text x="1140" y="864" class="small">• 反馈次数达限</text></g>
+<path d="M1365 650V710H1355V726" class="flow"/>
+</g>
+<g id="panel-d">
+<rect x="1060" y="1000" width="940" height="485" rx="23" fill="url(#panel-gray)" stroke="#76A2C4" class="panel"/><text x="1085" y="1054" class="panel-title">(d) GeoGate 关键路径验证</text><use href="#loop" transform="translate(1085 1071) scale(.7)" class="icon"/><text x="1125" y="1097" class="body muted">逐一验证触发步骤</text>
+<g id="geometric-inputs"><rect x="1080" y="1120" width="480" height="182" rx="15" fill="white" stroke="#76A2C4" class="card"/><circle cx="1120" cy="1153" r="25" fill="#E6F3FC"/><use href="#document" transform="translate(1104 1129) scale(.73)" style="color:#4D9ABE"/><text x="1167" y="1161" class="heading">验证输入</text><text x="1110" y="1202" class="body" style="font-size:26px">• 移动组件与当前装配状态</text><text x="1110" y="1243" class="body" style="font-size:26px">• 装入方向</text><text x="1110" y="1284" class="body" style="font-size:26px">• 路径长度、采样间隔与阈值</text></g>
+<g id="cad-path-example" transform="translate(1610 1101)" stroke="#80A5BF" stroke-width="1.6" stroke-linejoin="round">
+<polygon points="0,150 150,180 325,90 178,58" fill="url(#cad-top)"/><polygon points="0,150 150,180 150,200 0,170" fill="url(#cad-front)"/><polygon points="150,180 325,90 325,110 150,200" fill="url(#cad-side)"/><path d="M60 139L208 61M105 156L265 77" fill="none" stroke="#C2D9E9" stroke-width="2"/>
+<polygon points="254,10 297,-12 303,-8 260,14" fill="url(#cad-top)"/><polygon points="260,14 303,-8 303,105 260,126" fill="url(#cad-side)"/><polygon points="254,10 260,14 260,126 254,122" fill="url(#cad-front)"/><polygon points="50,74 110,44 171,59 109,91" fill="url(#cad-top)"/><polygon points="50,74 109,91 109,139 50,122" fill="url(#cad-front)"/><polygon points="109,91 171,59 171,107 109,139" fill="url(#cad-side)"/><path d="M170 95L242 76" class="analysis" stroke-dasharray="6 5"/><text x="214" y="64" class="math" style="font-size:25px;stroke:none">d<tspan baseline-shift="sub" font-size="17">c</tspan></text>
+</g>
+<text x="1795" y="1324" class="body muted" text-anchor="middle">CAD 实体检验</text><path d="M1320 1302V1330H1214V1345" class="analysis"/><path d="M1320 1330H1830V1345" class="analysis"/><path d="M1515 1330V1345" class="analysis"/>
+<g id="geo-accepted"><rect x="1080" y="1345" width="267" height="126" rx="15" fill="url(#green-chip)" stroke="#70A77A" class="card"/><circle cx="1114" cy="1408" r="25" fill="url(#green-badge)"/><use href="#check" transform="translate(1114 1408)"/><text x="1161" y="1389" class="heading">通过</text><text x="1161" y="1431" class="small">下一关键步骤</text></g>
+<g id="geo-rejected"><rect x="1362" y="1345" width="306" height="126" rx="15" fill="url(#red-chip)" stroke="#D37A73" class="card"/><circle cx="1396" cy="1408" r="25" fill="url(#red-badge)"/><use href="#cross" transform="translate(1396 1408)"/><text x="1444" y="1389" class="heading">拒绝</text><text x="1444" y="1420" class="small">解释失败</text><text x="1444" y="1451" class="small">→ 更新/重规划</text></g>
+<g id="geo-review"><rect x="1683" y="1345" width="292" height="126" rx="15" fill="url(#orange-chip)" stroke="#D59450" class="card"/><circle cx="1717" cy="1408" r="25" fill="url(#orange-badge)"/><text x="1717" y="1424" class="white" text-anchor="middle" style="font-family:Arial;font-size:44px;font-weight:700">?</text><text x="1765" y="1389" class="heading">待复核</text><text x="1765" y="1431" class="small">加入未决项</text></g>
+</g>
+<g id="main-flow">
+<path d="M250 270V306H415M718 270V306H415V340" class="flow"/>
+<path d="M640 852V914H180V960" class="flow"/><rect x="282" y="894" width="145" height="36" class="label-bg"/><text x="300" y="924" class="body" style="fill:#2469AC">候选边</text>
+<path d="M365 1439H1025V925H1035V555H1105" fill="none" stroke="white" stroke-width="8"/><path d="M365 1439H1025V925H1035V555H1105" class="flow"/><rect x="1020" y="608" width="34" height="224" class="label-bg"/><text x="1048" y="806" class="body" style="fill:#2469AC" transform="rotate(-90 1048 806)">合格约束</text>
+<path d="M1710 876V1000" class="flow"/><rect x="1678" y="946" width="72" height="35" class="label-bg"/><text x="1710" y="975" class="math" text-anchor="middle" style="font-size:31px">S<tspan baseline-shift="super" font-size="20">(k)</tspan></text>
+<path d="M1515 1471V1510H2015V935H1070V615H1105" fill="none" stroke="white" stroke-width="8"/><path d="M1515 1471V1510H2015V935H1070V615H1105" class="flow"/><rect x="1172" y="914" width="165" height="37" class="label-bg"/><text x="1190" y="944" class="body" style="fill:#2469AC">局部更新</text><rect x="1570" y="1492" width="262" height="35" class="label-bg"/><text x="1588" y="1520" class="body" style="fill:#2469AC">重规划 / 再验证</text>
+<path d="M1390 807H1410V417H1058V312H1320V295" fill="none" stroke="white" stroke-width="8"/><path d="M1390 807H1410V417H1058V312H1320V295" class="flow"/>
+</g>
+<g id="unresolved-flow">
+<path d="M460 1377V1400H628M628 1377V1400H1010V326H1680M862 1377V1400" fill="none" stroke="white" stroke-width="7"/><path d="M460 1377V1400H628" class="exception" style="marker-end:none"/><path d="M628 1377V1400H1010V326H1680" class="exception"/><path d="M862 1377V1400" class="exception" style="marker-end:none"/><circle cx="628" cy="1400" r="4" fill="#D07424"/><circle cx="862" cy="1400" r="4" fill="#D07424"/>
+<path d="M1875 530H2040M1975 1408H2040V326H1870" fill="none" stroke="white" stroke-width="7"/><path d="M1875 530H2040M1975 1408H2040V326H1870" class="exception"/><circle cx="2040" cy="530" r="4" fill="#D07424"/>
+<rect x="1680" y="310" width="190" height="34" rx="9" fill="#FFF6E7" stroke="#BF813E" stroke-width="1.8"/><text x="1775" y="335" class="small" text-anchor="middle" style="font-weight:700">未决项</text><path d="M1775 310V295" class="exception"/>
+</g>
+<g id="footer">
+<rect x="30" y="1537" width="2020" height="36" rx="8" fill="#FBFDFF" stroke="#9AB7CC" stroke-width="1.3"/><text x="49" y="1564" class="small" style="font-weight:700">图例：</text>
+<path d="M130 1556H190" class="flow"/><text x="207" y="1565" class="small muted">主流程</text><use href="#loop" transform="translate(332 1543) scale(.53)" class="icon"/><text x="366" y="1565" class="small muted">局部循环</text><path d="M504 1556H563" class="exception"/><text x="580" y="1565" class="small muted">未决输出</text><path d="M727 1543V1567" stroke="#91AAC0" stroke-width="1.2"/><text x="763" y="1564" class="small" style="font-size:24px">KRA、PFA和VES仅返回局部证据或分析结果；全局约束与序列由APO统一维护。</text>
+</g>
+</svg>

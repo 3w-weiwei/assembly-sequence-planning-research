@@ -1,0 +1,47 @@
+{
+  "schema_version": "vise-interference-config/v1",
+  "step_sha256": "B34293B60F71B9A9109D7FD783D3DC783DC6D238570A29592BBB96F81FE28879",
+  "sampling": {
+    "start_offset_axis": [-1.0, 0.0, 0.0],
+    "assembly_direction": [1.0, 0.0, 0.0],
+    "travel_mm": 160.0,
+    "step_mm": 1.0,
+    "threshold_mm3": 0.000001
+  },
+  "occurrences": {
+    "node-2": {
+      "occurrence_index": 1,
+      "source_name": "固定钳身",
+      "canonical_name": "固定钳座"
+    },
+    "node-3": {
+      "occurrence_index": 2,
+      "source_name": "螺母",
+      "canonical_name": "螺母块"
+    },
+    "node-4": {
+      "occurrence_index": 3,
+      "source_name": "活动钳身",
+      "canonical_name": "活动钳身"
+    },
+    "node-11": {
+      "occurrence_index": 10,
+      "source_name": "螺钉",
+      "canonical_name": "M10×1专用螺钉"
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "original-preassembly",
+      "label": "活动钳身、螺母块和专用螺钉预装后进入固定钳座",
+      "static_part_ids": ["node-2"],
+      "moving_part_ids": ["node-3", "node-4", "node-11"]
+    },
+    {
+      "candidate_id": "corrected-moving-jaw",
+      "label": "活动钳身单独进入固定钳座",
+      "static_part_ids": ["node-2"],
+      "moving_part_ids": ["node-4"]
+    }
+  ]
+}

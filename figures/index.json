@@ -1,0 +1,176 @@
+[
+  {
+    "figure": 1,
+    "embedded": "figures/fig-01/manuscript.png",
+    "earlier_high_resolution": "figures/fig-01/october-high-resolution.png",
+    "editable_candidates": [
+      "figures/fig-01/source/two_stage_framework_zh_v4.svg"
+    ],
+    "support_files": [
+      "figures/fig-01/source/two_stage_framework_zh_v4.svg",
+      "figures/fig-01/source/two_stage_framework_zh_v4.pdf",
+      "figures/fig-01/source/two_stage_framework_zh_v4_600dpi.png",
+      "figures/fig-01/source/export_figure_zh_v4.ps1"
+    ]
+  },
+  {
+    "figure": 2,
+    "embedded": "figures/fig-02/manuscript.png",
+    "earlier_high_resolution": "figures/fig-02/october-high-resolution.png",
+    "editable_candidates": [
+      "figures/fig-02/source/图2_来源候选.svg",
+      "figures/fig-02/source/Fig2_KG_three_layers_source.svg"
+    ],
+    "support_files": [
+      "figures/fig-02/source/图2_来源候选.svg",
+      "figures/fig-02/source/Fig2_KG_three_layers_source.svg",
+      "figures/fig-02/source/Fig2_KG_three_layers.pdf",
+      "figures/fig-02/source/Fig2_KG_three_layers_notes.md",
+      "figures/fig-02/source/render_cuboid.cjs",
+      "figures/fig-02/source/render_layout.cjs",
+      "figures/fig-02/source/render_reference_layout.cjs",
+      "figures/fig-02/source/test_renderer.cjs",
+      "figures/fig-02/source/cuboid_geometry.json",
+      "figures/fig-02/source/装配知识图谱_长方体交互预览.html"
+    ]
+  },
+  {
+    "figure": 3,
+    "embedded": "figures/fig-03/manuscript.png",
+    "earlier_high_resolution": "figures/fig-03/october-high-resolution.png",
+    "editable_candidates": [
+      "figures/fig-03/source/图3_多智能体证据闭环_高度还原.svg",
+      "figures/fig-03/source/图3_审阅修订候选.svg",
+      "figures/fig-03/source/Fig3_online_planning_workflow_zh.svg"
+    ],
+    "support_files": [
+      "figures/fig-03/source/图3_多智能体证据闭环_高度还原.svg",
+      "figures/fig-03/source/图3_SVG处理说明.txt",
+      "figures/fig-03/source/图3_审阅修订候选.svg",
+      "figures/fig-03/source/图3_审阅修订候选.png",
+      "figures/fig-03/source/Fig3_online_planning_workflow_zh.svg",
+      "figures/fig-03/source/Fig3_online_planning_workflow_zh.pdf"
+    ]
+  },
+  {
+    "figure": 4,
+    "embedded": "figures/fig-04/manuscript.png",
+    "earlier_high_resolution": "figures/fig-04/october-high-resolution.png",
+    "editable_candidates": [
+      "figures/fig-04/source/图4_三个专业智能体_高度还原.svg",
+      "figures/fig-04/source/Fig4_specialized_agents_source.svg"
+    ],
+    "support_files": [
+      "figures/fig-04/source/图4_三个专业智能体_高度还原.svg",
+      "figures/fig-04/source/图4_SVG处理说明.txt",
+      "figures/fig-04/source/Fig4_specialized_agents_source.svg",
+      "figures/fig-04/source/Fig4_specialized_agents.pdf",
+      "figures/fig-04/source/Fig4_design_notes.md"
+    ]
+  },
+  {
+    "figure": 5,
+    "embedded": "figures/fig-05/manuscript.png",
+    "earlier_high_resolution": "figures/fig-05/october-high-resolution.png",
+    "editable_candidates": [
+      "figures/fig-05/source/案例一_虎钳原始材料.svg"
+    ],
+    "support_files": [
+      "figures/fig-05/source/案例一_虎钳原始材料.svg",
+      "figures/fig-05/source/案例一_虎钳原始材料.pdf"
+    ]
+  },
+  {
+    "figure": 6,
+    "embedded": "figures/fig-06/manuscript.png",
+    "earlier_high_resolution": "figures/fig-06/october-high-resolution.png",
+    "editable_candidates": [
+      "figures/fig-06/source/虎钳知识图谱_全局与四处局部放大.svg"
+    ],
+    "support_files": [
+      "figures/fig-06/source/虎钳知识图谱_全局与四处局部放大.svg",
+      "figures/fig-06/source/虎钳知识图谱_全局与四处局部放大.pdf",
+      "figures/fig-06/source/放大窗重新布局核对.json",
+      "figures/fig-06/source/素材与放大区核对.json",
+      "figures/fig-06/source/说明.txt"
+    ]
+  },
+  {
+    "figure": 7,
+    "embedded": "figures/fig-07/manuscript.png",
+    "earlier_high_resolution": "figures/fig-07/october-high-resolution.png",
+    "editable_candidates": [
+      "figures/fig-07/source/案例一-机用虎钳执行轨迹流程图_微调优化_可编辑文字.svg",
+      "figures/fig-07/source/图6_虎钳案例运行路线.svg",
+      "figures/fig-07/source/图6_审阅修订候选.svg"
+    ],
+    "support_files": [
+      "figures/fig-07/source/案例一-机用虎钳执行轨迹流程图_微调优化_可编辑文字.svg",
+      "figures/fig-07/source/图6_虎钳案例运行路线.svg",
+      "figures/fig-07/source/图6_虎钳案例执行轨迹.pdf",
+      "figures/fig-07/source/图6_图题与正文说明.md",
+      "figures/fig-07/source/图6_审阅修订候选.svg",
+      "figures/fig-07/source/图6_审阅修订候选.png"
+    ]
+  },
+  {
+    "figure": 8,
+    "embedded": "figures/fig-08/manuscript.png",
+    "earlier_high_resolution": "figures/fig-08/october-high-resolution.png",
+    "editable_candidates": [
+      "figures/fig-08/source/机用虎钳候选装配结果_S3修正版.svg"
+    ],
+    "support_files": [
+      "figures/fig-08/source/机用虎钳候选装配结果_S3修正版.svg",
+      "figures/fig-08/source/机用虎钳候选装配结果_S3修正版.pdf",
+      "figures/fig-08/source/图注.txt",
+      "figures/fig-08/source/约束核对.json",
+      "figures/fig-08/source/步骤语义与标签.json",
+      "figures/fig-08/source/S3_钳口板侧紧固.png"
+    ]
+  },
+  {
+    "figure": 9,
+    "embedded": "figures/fig-09/manuscript.png",
+    "earlier_high_resolution": "figures/fig-09/october-high-resolution.png",
+    "editable_candidates": [
+      "figures/fig-09/source/案例二_锂电池原始材料.svg"
+    ],
+    "support_files": [
+      "figures/fig-09/source/案例二_锂电池原始材料.svg",
+      "figures/fig-09/source/案例二_锂电池原始材料.pdf",
+      "figures/fig-09/source/材料来源与使用说明.txt"
+    ]
+  },
+  {
+    "figure": 10,
+    "embedded": "figures/fig-10/manuscript.png",
+    "earlier_high_resolution": "figures/fig-10/october-high-resolution.png",
+    "editable_candidates": [
+      "figures/fig-10/source/锂电池知识图谱_全局与关键子图.svg"
+    ],
+    "support_files": [
+      "figures/fig-10/source/锂电池知识图谱_全局与关键子图.svg",
+      "figures/fig-10/source/锂电池知识图谱_全局与关键子图.pdf",
+      "figures/fig-10/source/放大窗重新布局核对.json"
+    ]
+  },
+  {
+    "figure": 11,
+    "embedded": "figures/fig-11/manuscript.png",
+    "earlier_high_resolution": "figures/fig-11/october-high-resolution.png",
+    "editable_candidates": [
+      "figures/fig-11/source/锂电池模组装配规划流程图_微调优化_可编辑文字.svg",
+      "figures/fig-11/source/锂电池案例执行轨迹.svg",
+      "figures/fig-11/source/图8_审阅修订候选.svg"
+    ],
+    "support_files": [
+      "figures/fig-11/source/锂电池模组装配规划流程图_微调优化_可编辑文字.svg",
+      "figures/fig-11/source/锂电池案例执行轨迹.svg",
+      "figures/fig-11/source/锂电池案例执行轨迹.pdf",
+      "figures/fig-11/source/锂电池执行轨迹_整理与图注.md",
+      "figures/fig-11/source/图8_审阅修订候选.svg",
+      "figures/fig-11/source/图8_审阅修订候选.png"
+    ]
+  }
+]

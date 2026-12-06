@@ -1,0 +1,176 @@
+{
+  "schema_version": "step-to-process/evidence-gate-report/v1",
+  "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+  "valid": false,
+  "issues": [
+    {
+      "issue_id": "gap-step-S2-1",
+      "severity": "Medium",
+      "target": "S2",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [
+        "L1_assembly_tree",
+        "PFA_geliban_node21",
+        "L3_contact_pairs"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S4-2",
+      "severity": "Medium",
+      "target": "S4",
+      "reason": "High confidence step lacks tau evidence plus independent L1 support.",
+      "evidence_ids": [
+        "LKG_process_sequence",
+        "L3_contact_pairs",
+        "PFA_dianxin_node3",
+        "L2_overview_iso"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S6-3",
+      "severity": "Medium",
+      "target": "S6",
+      "reason": "High confidence step lacks tau evidence plus independent L1 support.",
+      "evidence_ids": [
+        "LKG_process_sequence",
+        "LKG_mating",
+        "L3_contact_pairs",
+        "L2_overview_iso"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S7-4",
+      "severity": "Medium",
+      "target": "S7",
+      "reason": "High confidence step lacks tau evidence plus independent L1 support.",
+      "evidence_ids": [
+        "LKG_process_sequence",
+        "LKG_mating",
+        "L3_contact_pairs",
+        "PFA_ceban_node18",
+        "L2_overview_iso"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S8-5",
+      "severity": "Medium",
+      "target": "S8",
+      "reason": "High confidence step lacks tau evidence plus independent L1 support.",
+      "evidence_ids": [
+        "LKG_process_sequence"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S9-6",
+      "severity": "Medium",
+      "target": "S9",
+      "reason": "High confidence step lacks tau evidence plus independent L1 support.",
+      "evidence_ids": [
+        "LKG_process_sequence"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S10-7",
+      "severity": "Medium",
+      "target": "S10",
+      "reason": "High confidence step lacks tau evidence plus independent L1 support.",
+      "evidence_ids": [
+        "LKG_process_sequence"
+      ],
+      "action": "knowledge_gap_added"
+    }
+  ],
+  "added_gap_ids": [
+    "gap-step-S2-1",
+    "gap-step-S4-2",
+    "gap-step-S6-3",
+    "gap-step-S7-4",
+    "gap-step-S8-5",
+    "gap-step-S9-6",
+    "gap-step-S10-7"
+  ],
+  "downgraded_steps": [
+    "S4",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10"
+  ],
+  "downgraded_edges": [],
+  "candidate_states": {
+    "edge_diban_first": {
+      "candidate_id": "edge_diban_first",
+      "evidence_ids": [
+        "L1_assembly_tree",
+        "LKG_process_sequence",
+        "PFA_diban_node20"
+      ],
+      "visual_rounds": 0,
+      "status": "accepted",
+      "gap_reason": null
+    },
+    "edge_jueyuanban_ends": {
+      "candidate_id": "edge_jueyuanban_ends",
+      "evidence_ids": [
+        "L3_contact_pairs",
+        "LKG_mating",
+        "LKG_process_sequence"
+      ],
+      "visual_rounds": 0,
+      "status": "accepted",
+      "gap_reason": null
+    },
+    "edge_duanban_after_cells": {
+      "candidate_id": "edge_duanban_after_cells",
+      "evidence_ids": [
+        "L3_contact_pairs",
+        "LKG_mating",
+        "LKG_process_sequence"
+      ],
+      "visual_rounds": 0,
+      "status": "accepted",
+      "gap_reason": null
+    },
+    "edge_ceban_after_duanban": {
+      "candidate_id": "edge_ceban_after_duanban",
+      "evidence_ids": [
+        "L3_contact_pairs",
+        "LKG_mating",
+        "LKG_process_sequence",
+        "PFA_ceban_node18"
+      ],
+      "visual_rounds": 0,
+      "status": "accepted",
+      "gap_reason": null
+    },
+    "edge_cells_stack_order": {
+      "candidate_id": "edge_cells_stack_order",
+      "evidence_ids": [
+        "L3_contact_pairs",
+        "LKG_process_sequence",
+        "PFA_dianxin_node3"
+      ],
+      "visual_rounds": 0,
+      "status": "accepted",
+      "gap_reason": null
+    },
+    "edge_geliban_before_cells": {
+      "candidate_id": "edge_geliban_before_cells",
+      "evidence_ids": [
+        "L3_contact_pairs",
+        "LKG_process_sequence",
+        "PFA_geliban_node21"
+      ],
+      "visual_rounds": 0,
+      "status": "accepted",
+      "gap_reason": null
+    }
+  }
+}

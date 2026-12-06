@@ -1,0 +1,727 @@
+{
+  "schema_version": "step-to-process/assembly-plan/v1",
+  "project_id": "d4776414-f17a-4753-be40-39f28a973a01",
+  "product_name": "机用虎钳",
+  "plan_type": "A0_process_intent",
+  "generated_at": "2025-07-26T12:00:00Z",
+  "metadata": {
+    "skill_used": "apo-process-intent-planning",
+    "tau": "L2_or_LKG",
+    "Kmax": 2,
+    "q_min": 0.65,
+    "cad_unit": "mm",
+    "cad_part_count": 14,
+    "cad_face_count": 1941,
+    "names_restored_from_step": true,
+    "name_policy": "GB18030 Chinese names from STEP PRODUCT/PRODUCT_DEFINITION/NAUO are primary identity anchors"
+  },
+  "part_analyses": [
+    {
+      "part_id": "node-2",
+      "name": "固定钳身",
+      "geometric_class": "mixed",
+      "role_in_assembly": "base_body",
+      "key_features": ["V-groove_guideway", "central_bore_R13.34", "through_mounting_holes", "T-profile_cross_section", "jaw_clamping_face"],
+      "main_axis": [1, 0, 0],
+      "orientation_cue": "V-groove on top + asymmetric T-profile + one-sided jaw face",
+      "candidate_grasp_surfaces": ["side_wall_planar"],
+      "avoid_surfaces": ["V-groove_guideway", "jaw_clamping_face", "central_bore"],
+      "evidence_ids": ["e-l2-pfa-node2", "e-l1-parts"]
+    },
+    {
+      "part_id": "node-3",
+      "name": "螺母",
+      "geometric_class": "fastener_like",
+      "role_in_assembly": "threaded_insert",
+      "key_features": ["central_threaded_through_hole", "polygonal_outer_profile", "planar_end_faces"],
+      "main_axis": [1, 0, 0],
+      "orientation_cue": "rotational symmetry around X with discrete angular positions",
+      "candidate_grasp_surfaces": ["outer_engagement_faces"],
+      "avoid_surfaces": ["inner_threaded_bore"],
+      "evidence_ids": ["e-l2-pfa-node3", "e-l1-parts"]
+    },
+    {
+      "part_id": "node-4",
+      "name": "活动钳身",
+      "geometric_class": "mixed",
+      "role_in_assembly": "sliding_jaw",
+      "key_features": ["jaw_clamping_face", "sliding_guide_surface", "multiple_bores_R5_to_R13.4", "M8_threaded_holes_2x"],
+      "main_axis": [0, 0, 1],
+      "orientation_cue": "jaw face distinct from rear face + asymmetric mass distribution",
+      "candidate_grasp_surfaces": ["side_mounting_face", "rear_face"],
+      "avoid_surfaces": ["jaw_clamping_face", "main_bore_inner", "freeform_complex_surfaces"],
+      "evidence_ids": ["e-l2-pfa-node4", "e-l1-parts"]
+    },
+    {
+      "part_id": "node-5",
+      "name": "护口板１",
+      "geometric_class": "plate",
+      "role_in_assembly": "jaw_protector_plate",
+      "key_features": ["large_planar_faces", "through_mounting_holes", "stepped_edges"],
+      "main_axis": null,
+      "orientation_cue": "asymmetric hole pattern + stepped edge features",
+      "candidate_grasp_surfaces": ["back_large_flat_face", "edge_narrow_sides"],
+      "avoid_surfaces": ["hole_regions", "front_assembly_face"],
+      "evidence_ids": ["e-l2-pfa-node5", "e-l1-parts"]
+    },
+    {
+      "part_id": "node-6",
+      "name": "螺丝钉1",
+      "geometric_class": "fastener_like",
+      "role_in_assembly": "fastener",
+      "key_features": ["cylindrical_shank", "head", "threaded_portion"],
+      "evidence_ids": ["e-l1-parts"]
+    },
+    {
+      "part_id": "node-7",
+      "name": "螺丝钉2",
+      "geometric_class": "fastener_like",
+      "role_in_assembly": "fastener",
+      "key_features": ["cylindrical_shank", "head", "threaded_portion"],
+      "evidence_ids": ["e-l1-parts"]
+    },
+    {
+      "part_id": "node-8",
+      "name": "护口板2",
+      "geometric_class": "plate",
+      "role_in_assembly": "jaw_protector_plate",
+      "key_features": ["large_planar_faces", "through_mounting_holes", "stepped_edges"],
+      "evidence_ids": ["e-l1-parts"]
+    },
+    {
+      "part_id": "node-9",
+      "name": "螺丝钉3",
+      "geometric_class": "fastener_like",
+      "role_in_assembly": "fastener",
+      "key_features": ["cylindrical_shank", "head", "threaded_portion"],
+      "evidence_ids": ["e-l1-parts"]
+    },
+    {
+      "part_id": "node-10",
+      "name": "螺丝钉4",
+      "geometric_class": "fastener_like",
+      "role_in_assembly": "fastener",
+      "key_features": ["cylindrical_shank", "head", "threaded_portion"],
+      "evidence_ids": ["e-l1-parts"]
+    },
+    {
+      "part_id": "node-11",
+      "name": "螺钉",
+      "geometric_class": "fastener_like",
+      "role_in_assembly": "position_lock_screw",
+      "key_features": ["cylindrical_shank", "head", "threaded_portion"],
+      "evidence_ids": ["e-l1-parts"]
+    },
+    {
+      "part_id": "node-12",
+      "name": "螺杆",
+      "geometric_class": "shaft",
+      "role_in_assembly": "lead_screw",
+      "key_features": ["threaded_shaft_L210mm", "stepped_diameters_R6_R8", "axisymmetric_with_orientation"],
+      "main_axis": [1, 0, 0],
+      "orientation_cue": "stepped diameter transitions + thread directionality",
+      "candidate_grasp_surfaces": ["large_diameter_cylindrical_section", "small_diameter_cylindrical_section"],
+      "avoid_surfaces": ["threaded_helical_surface"],
+      "evidence_ids": ["e-l2-pfa-node12", "e-l1-parts"]
+    },
+    {
+      "part_id": "node-13",
+      "name": "垫圈",
+      "geometric_class": "disk",
+      "role_in_assembly": "washer",
+      "key_features": ["thin_annular_disk", "central_hole"],
+      "evidence_ids": ["e-l1-parts"]
+    },
+    {
+      "part_id": "node-14",
+      "name": "圆环",
+      "geometric_class": "ring",
+      "role_in_assembly": "retaining_ring",
+      "key_features": ["annular_ring", "axial_retention"],
+      "evidence_ids": ["e-l1-parts"]
+    },
+    {
+      "part_id": "node-15",
+      "name": "Backup of 圆杆",
+      "geometric_class": "shaft",
+      "role_in_assembly": "handle_rod",
+      "key_features": ["short_cylindrical_rod", "connects_to_lead_screw_end"],
+      "evidence_ids": ["e-l1-parts"],
+      "notes": "Name 'Backup of 圆杆' suggests handle/operating rod for the lead screw. Exact BOM mapping uncertain."
+    }
+  ],
+  "bom_coverage_analysis": {
+    "step_instances": 14,
+    "bom_names_from_kg": ["固定钳座", "钳口板", "活动钳身", "螺杆", "螺母块", "垫圈", "圆环", "销", "螺钉"],
+    "name_mapping": [
+      {"step_node": "node-2", "step_name": "固定钳身", "kg_bom_equivalent": "固定钳座", "mapping_confidence": "High", "note": "Same part, different naming convention between STEP and drawing BOM"},
+      {"step_node": "node-3", "step_name": "螺母", "kg_bom_equivalent": "螺母块", "mapping_confidence": "High", "note": "KG distinguishes 螺母(step) vs 螺母块(BOM item 9); they are pin-connected. In this STEP assembly, 螺母(node-3) serves the nut block role."},
+      {"step_node": "node-4", "step_name": "活动钳身", "kg_bom_equivalent": "活动钳身", "mapping_confidence": "High"},
+      {"step_node": "node-12", "step_name": "螺杆", "kg_bom_equivalent": "螺杆", "mapping_confidence": "High"},
+      {"step_node": "node-5", "step_name": "护口板１", "kg_bom_equivalent": "钳口板", "mapping_confidence": "High", "note": "护口板 = 钳口板 (jaw plate), quantity 2 in BOM"},
+      {"step_node": "node-8", "step_name": "护口板2", "kg_bom_equivalent": "钳口板", "mapping_confidence": "High"},
+      {"step_node": "node-13", "step_name": "垫圈", "kg_bom_equivalent": "垫圈", "mapping_confidence": "High"},
+      {"step_node": "node-14", "step_name": "圆环", "kg_bom_equivalent": "圆环", "mapping_confidence": "High"},
+      {"step_node": "node-15", "step_name": "Backup of 圆杆", "kg_bom_equivalent": "销", "mapping_confidence": "Low", "note": "STEP name 'Backup of 圆杆' does not cleanly match BOM '销'(pin). Geometry is short rod. Requires human review."},
+      {"step_node": "node-11", "step_name": "螺钉", "kg_bom_equivalent": "螺钉", "mapping_confidence": "High"},
+      {"step_node": "node-6", "step_name": "螺丝钉1", "kg_bom_equivalent": null, "mapping_confidence": "Medium", "note": "BOM does not list individual screws by number; these are fasteners for jaw plates"},
+      {"step_node": "node-7", "step_name": "螺丝钉2", "kg_bom_equivalent": null, "mapping_confidence": "Medium"},
+      {"step_node": "node-9", "step_name": "螺丝钉3", "kg_bom_equivalent": null, "mapping_confidence": "Medium"},
+      {"step_node": "node-10", "step_name": "螺丝钉4", "kg_bom_equivalent": null, "mapping_confidence": "Medium"}
+    ],
+    "missing_instances": [],
+    "name_conflicts": [
+      "固定钳身(step) vs 固定钳座(drawing BOM): same part, naming variation",
+      "螺母(step) vs 螺母块(drawing BOM): KG shows they are separate entities connected by 销, but STEP assembly only has one nut-like part node-3",
+      "钳口板(drawing BOM, qty=2) maps to 护口板１ and 护口板2 in STEP",
+      "Backup of 圆杆(step) has unclear BOM equivalent"
+    ],
+    "source_conflict_notes": "KG shows 螺母块(BOM item 9, Q235A) and 螺母(STEP part) as distinct entities connected by pin(销). The STEP assembly contains only node-3 named 螺母. This may indicate the STEP model merged the nut block into a single nut part, or 销(pin) is missing from the STEP. This is registered as a knowledge gap."
+  },
+  "evidence_trace": [
+    {"evidence_id": "e-l0-model-summary", "source_tool": "cad_get_model_summary", "evidence_level": "L0_metadata_fact", "summary": "Model: 装配图.STEP, 14 parts, 1941 faces, unit=mm"},
+    {"evidence_id": "e-l1-assembly-tree", "source_tool": "cad_get_assembly_tree", "evidence_level": "L1_geometry_fact", "summary": "Flat assembly: node-1 root with 14 children node-2 to node-15"},
+    {"evidence_id": "e-l1-parts", "source_tool": "cad_get_parts", "evidence_level": "L1_geometry_fact", "summary": "14 parts with confirmed GB18030 Chinese names"},
+    {"evidence_id": "e-lkg-kra-triples", "source_tool": "knowledge-retriever", "evidence_level": "L_KG_traceable_triple", "summary": "27 triples, 9 paths, 9 auxiliary claims from Neo4j. Key mating: φ20H8/f7, 82H8/f7, φ18H8/f7 fits"},
+    {"evidence_id": "e-l3-contact-pairs", "source_tool": "cad_get_contact_pairs", "evidence_level": "L3_heuristic_candidate", "summary": "29 compact contact pairs, heuristic confidence 0.14-0.93"},
+    {"evidence_id": "e-l2-pfa-node2", "source_tool": "part-feature-analyzer", "evidence_level": "L2_visual_artifact", "summary": "PFA: 固定钳身, mixed geometry, V-groove guideway, central bore R13.34"},
+    {"evidence_id": "e-l2-pfa-node3", "source_tool": "part-feature-analyzer", "evidence_level": "L2_visual_artifact", "summary": "PFA: 螺母, fastener_like, threaded through-hole"},
+    {"evidence_id": "e-l2-pfa-node4", "source_tool": "part-feature-analyzer", "evidence_level": "L2_visual_artifact", "summary": "PFA: 活动钳身, mixed, jaw face, sliding guide, multiple bores"},
+    {"evidence_id": "e-l2-pfa-node5", "source_tool": "part-feature-analyzer", "evidence_level": "L2_visual_artifact", "summary": "PFA: 护口板１, plate, through-holes, 93% planar"},
+    {"evidence_id": "e-l2-pfa-node12", "source_tool": "part-feature-analyzer", "evidence_level": "L2_visual_artifact", "summary": "PFA: 螺杆, shaft L/D=9.55, thread-like 76.8% freeform"},
+    {"evidence_id": "e-l2-overview-iso", "source_tool": "cad_render_view", "evidence_level": "L2_visual_artifact", "summary": "ISO overview of full assembly, clean state", "artifact_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\d4776414-f17a-4753-be40-39f28a973a01\\visual-evidence\\1785066868723-iso.png"},
+    {"evidence_id": "e-l2-cp-螺杆螺母", "source_tool": "cad_render_contact_pair_multiview", "evidence_level": "L2_visual_artifact", "summary": "螺杆::螺母 contact pair 8-view multiview 512x512", "artifact_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\d4776414-f17a-4753-be40-39f28a973a01\\visual-evidence\\1785067103852-node-12__node-3-front-1.png"},
+    {"evidence_id": "e-l2-cp-螺杆圆环", "source_tool": "cad_render_contact_pair_multiview", "evidence_level": "L2_visual_artifact", "summary": "螺杆::圆环 contact pair 8-view multiview 512x512", "artifact_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\d4776414-f17a-4753-be40-39f28a973a01\\visual-evidence\\1785067138529-node-12__node-14-front-1.png"}
+  ],
+  "constraint_dag": {
+    "nodes": [
+      {"node_id": "node-2", "label": "固定钳身", "part_ids": ["node-2"], "type": "base"},
+      {"node_id": "node-12", "label": "螺杆", "part_ids": ["node-12"], "type": "internal_mechanism"},
+      {"node_id": "node-3", "label": "螺母", "part_ids": ["node-3"], "type": "internal_mechanism"},
+      {"node_id": "node-13", "label": "垫圈", "part_ids": ["node-13"], "type": "axial_retention"},
+      {"node_id": "node-14", "label": "圆环", "part_ids": ["node-14"], "type": "axial_retention"},
+      {"node_id": "node-15", "label": "Backup of 圆杆", "part_ids": ["node-15"], "type": "handle"},
+      {"node_id": "node-4", "label": "活动钳身", "part_ids": ["node-4"], "type": "sliding_jaw"},
+      {"node_id": "node-5", "label": "护口板１", "part_ids": ["node-5"], "type": "jaw_plate"},
+      {"node_id": "node-8", "label": "护口板2", "part_ids": ["node-8"], "type": "jaw_plate"},
+      {"node_id": "node-6", "label": "螺丝钉1", "part_ids": ["node-6"], "type": "fastener"},
+      {"node_id": "node-7", "label": "螺丝钉2", "part_ids": ["node-7"], "type": "fastener"},
+      {"node_id": "node-9", "label": "螺丝钉3", "part_ids": ["node-9"], "type": "fastener"},
+      {"node_id": "node-10", "label": "螺丝钉4", "part_ids": ["node-10"], "type": "fastener"},
+      {"node_id": "node-11", "label": "螺钉", "part_ids": ["node-11"], "type": "position_lock"}
+    ],
+    "edges": [
+      {
+        "edge_id": "e1",
+        "source": "node-2",
+        "target": "node-12",
+        "constraint_type": "hard",
+        "source_rule": "phi_2_spatial_precedence",
+        "rationale": "固定钳身 is the base; 螺杆 must be inserted into its central bore after base is positioned",
+        "evidence_levels": ["L1_geometry_fact", "L2_visual_artifact", "L_KG_traceable_triple", "L3_heuristic_candidate"],
+        "candidate_id": "edge-螺杆-into-固定钳身",
+        "data_evidence_ids": ["e-l1-parts", "e-l2-pfa-node2", "e-l2-pfa-node12", "e-lkg-kra-triples", "e-l3-contact-pairs", "e-l2-cp-螺杆螺母"]
+      },
+      {
+        "edge_id": "e2",
+        "source": "node-2",
+        "target": "node-3",
+        "constraint_type": "hard",
+        "source_rule": "phi_1_enclosure_priority",
+        "rationale": "螺母 must be placed into 固定钳身 before 活动钳身 can slide on top",
+        "evidence_levels": ["L1_geometry_fact", "L2_visual_artifact", "L_KG_traceable_triple", "L3_heuristic_candidate"],
+        "candidate_id": "edge-螺母-into-固定钳身",
+        "data_evidence_ids": ["e-l1-parts", "e-l2-pfa-node2", "e-l2-pfa-node3", "e-lkg-kra-triples", "e-l3-contact-pairs", "e-l2-cp-螺杆螺母"]
+      },
+      {
+        "edge_id": "e3",
+        "source": "node-12",
+        "target": "node-3",
+        "constraint_type": "hard",
+        "source_rule": "phi_7_mating_order",
+        "rationale": "螺杆 threads into 螺母; 螺杆 must be partially inserted before nut engages (or nut pre-assembled on 螺杆 then both inserted). KG: 螺杆轴颈↔固定钳座支撑孔, 螺母↔活动钳身 coaxial.",
+        "evidence_levels": ["L_KG_traceable_triple", "L2_visual_artifact", "L3_heuristic_candidate"],
+        "candidate_id": "edge-螺杆-into-固定钳身",
+        "data_evidence_ids": ["e-lkg-kra-triples", "e-l2-cp-螺杆螺母", "e-l3-contact-pairs"]
+      },
+      {
+        "edge_id": "e4",
+        "source": "node-2",
+        "target": "node-4",
+        "constraint_type": "hard",
+        "source_rule": "phi_2_spatial_precedence",
+        "rationale": "固定钳身 guideway must be ready before 活动钳身 can slide onto it. KG: 活动钳身导轨面↔固定钳座导轨面(82H8/f7)",
+        "evidence_levels": ["L1_geometry_fact", "L2_visual_artifact", "L_KG_traceable_triple", "L3_heuristic_candidate"],
+        "candidate_id": "edge-活动钳身-on-固定钳身",
+        "data_evidence_ids": ["e-l1-parts", "e-l2-pfa-node2", "e-l2-pfa-node4", "e-lkg-kra-triples", "e-l3-contact-pairs", "e-l2-overview-iso"]
+      },
+      {
+        "edge_id": "e5",
+        "source": "node-3",
+        "target": "node-4",
+        "constraint_type": "hard",
+        "source_rule": "phi_1_enclosure_priority",
+        "rationale": "螺母 inside 固定钳身 must engage with 活动钳身 before 活动钳身 is fully positioned. KG: 螺母↔活动钳身 coaxial mating.",
+        "evidence_levels": ["L_KG_traceable_triple", "L2_visual_artifact", "L3_heuristic_candidate"],
+        "candidate_id": "edge-活动钳身-on-固定钳身",
+        "data_evidence_ids": ["e-lkg-kra-triples", "e-l2-cp-螺杆螺母", "e-l3-contact-pairs", "e-l2-pfa-node4"]
+      },
+      {
+        "edge_id": "e6",
+        "source": "node-2",
+        "target": "node-5",
+        "constraint_type": "soft",
+        "source_rule": "phi_1_enclosure_priority",
+        "rationale": "护口板１ mounts on 固定钳身 jaw face; should be placed after base is positioned but before/after other plates",
+        "evidence_levels": ["L1_geometry_fact", "L2_visual_artifact", "L_KG_traceable_triple", "L3_heuristic_candidate"],
+        "candidate_id": "edge-护口板1-on-固定钳身",
+        "data_evidence_ids": ["e-l1-parts", "e-l2-pfa-node5", "e-lkg-kra-triples", "e-l3-contact-pairs", "e-l2-overview-iso"]
+      },
+      {
+        "edge_id": "e7",
+        "source": "node-4",
+        "target": "node-8",
+        "constraint_type": "soft",
+        "source_rule": "phi_1_enclosure_priority",
+        "rationale": "护口板2 mounts on 活动钳身 jaw face; must wait until 活动钳身 is positioned",
+        "evidence_levels": ["L1_geometry_fact", "L_KG_traceable_triple", "L3_heuristic_candidate"],
+        "candidate_id": "edge-护口板2-on-活动钳身",
+        "data_evidence_ids": ["e-l1-parts", "e-lkg-kra-triples", "e-l3-contact-pairs", "e-l2-overview-iso"]
+      },
+      {
+        "edge_id": "e8",
+        "source": "node-5",
+        "target": "node-6",
+        "constraint_type": "hard",
+        "source_rule": "phi_3_fastener_after",
+        "rationale": "螺丝钉1 fastens 护口板１; fastener after plate placement",
+        "evidence_levels": ["L1_geometry_fact", "L3_heuristic_candidate"],
+        "candidate_id": "edge-螺丝钉1-护口板1",
+        "data_evidence_ids": ["e-l1-parts", "e-l3-contact-pairs", "e-l2-overview-iso"]
+      },
+      {
+        "edge_id": "e9",
+        "source": "node-5",
+        "target": "node-7",
+        "constraint_type": "hard",
+        "source_rule": "phi_3_fastener_after",
+        "rationale": "螺丝钉2 fastens 护口板１; fastener after plate placement",
+        "evidence_levels": ["L1_geometry_fact", "L3_heuristic_candidate"],
+        "candidate_id": "edge-螺丝钉2-护口板1",
+        "data_evidence_ids": ["e-l1-parts", "e-l3-contact-pairs", "e-l2-overview-iso"]
+      },
+      {
+        "edge_id": "e10",
+        "source": "node-8",
+        "target": "node-9",
+        "constraint_type": "hard",
+        "source_rule": "phi_3_fastener_after",
+        "rationale": "螺丝钉3 fastens 护口板2; fastener after plate placement",
+        "evidence_levels": ["L1_geometry_fact", "L3_heuristic_candidate"],
+        "candidate_id": "edge-螺丝钉3-护口板2",
+        "data_evidence_ids": ["e-l1-parts", "e-l3-contact-pairs", "e-l2-overview-iso"]
+      },
+      {
+        "edge_id": "e11",
+        "source": "node-8",
+        "target": "node-10",
+        "constraint_type": "hard",
+        "source_rule": "phi_3_fastener_after",
+        "rationale": "螺丝钉4 fastens 护口板2; fastener after plate placement",
+        "evidence_levels": ["L1_geometry_fact", "L3_heuristic_candidate"],
+        "candidate_id": "edge-螺丝钉4-护口板2",
+        "data_evidence_ids": ["e-l1-parts", "e-l3-contact-pairs", "e-l2-overview-iso"]
+      },
+      {
+        "edge_id": "e12",
+        "source": "node-12",
+        "target": "node-13",
+        "constraint_type": "soft",
+        "source_rule": "phi_7_mating_order",
+        "rationale": "垫圈 slides onto 螺杆 end after 螺杆 is partially positioned",
+        "evidence_levels": ["L1_geometry_fact", "L_KG_traceable_triple", "L3_heuristic_candidate"],
+        "candidate_id": "edge-垫圈-on-螺杆",
+        "data_evidence_ids": ["e-l1-parts", "e-lkg-kra-triples", "e-l3-contact-pairs", "e-l2-cp-螺杆圆环"]
+      },
+      {
+        "edge_id": "e13",
+        "source": "node-12",
+        "target": "node-14",
+        "constraint_type": "soft",
+        "source_rule": "phi_7_mating_order",
+        "rationale": "圆环 retains 螺杆 axially; must be placed after 螺杆 and 垫圈 are positioned",
+        "evidence_levels": ["L1_geometry_fact", "L_KG_traceable_triple", "L3_heuristic_candidate"],
+        "candidate_id": "edge-圆环-on-螺杆",
+        "data_evidence_ids": ["e-l1-parts", "e-lkg-kra-triples", "e-l3-contact-pairs", "e-l2-cp-螺杆圆环"]
+      },
+      {
+        "edge_id": "e14",
+        "source": "node-14",
+        "target": "node-15",
+        "constraint_type": "soft",
+        "source_rule": "phi_7_mating_order",
+        "rationale": "Backup of 圆杆 connects to 螺杆 left end after 圆环 is placed",
+        "evidence_levels": ["L1_geometry_fact", "L3_heuristic_candidate"],
+        "candidate_id": "edge-圆杆-on-螺杆",
+        "data_evidence_ids": ["e-l1-parts", "e-l3-contact-pairs", "e-l2-overview-iso"]
+      },
+      {
+        "edge_id": "e15",
+        "source": "node-12",
+        "target": "node-11",
+        "constraint_type": "soft",
+        "source_rule": "phi_3_fastener_after",
+        "rationale": "螺钉 likely locks 螺杆 or 活动钳身 position; must wait until mechanism is assembled",
+        "evidence_levels": ["L1_geometry_fact", "L_KG_traceable_triple", "L3_heuristic_candidate"],
+        "candidate_id": "edge-螺钉-活动钳身",
+        "data_evidence_ids": ["e-l1-parts", "e-lkg-kra-triples", "e-l3-contact-pairs", "e-l2-overview-iso"]
+      },
+      {
+        "edge_id": "e16",
+        "source": "node-13",
+        "target": "node-14",
+        "constraint_type": "soft",
+        "source_rule": "phi_7_mating_order",
+        "rationale": "垫圈 before 圆环 in axial retention chain on 螺杆",
+        "evidence_levels": ["L1_geometry_fact", "L_KG_traceable_triple", "L3_heuristic_candidate"],
+        "candidate_id": "edge-圆环-on-螺杆",
+        "data_evidence_ids": ["e-l1-parts", "e-lkg-kra-triples", "e-l3-contact-pairs", "e-l2-cp-螺杆圆环"]
+      }
+    ],
+    "unresolved_cycles": []
+  },
+  "subassemblies": [
+    {
+      "subassembly_id": "sa-lead-screw-group",
+      "name": "螺杆驱动组",
+      "member_part_ids": ["node-12", "node-13", "node-14", "node-15"],
+      "rationale": "螺杆 + 垫圈 + 圆环 + 圆杆 form an axial retention sub-assembly that can be pre-assembled before installing into 固定钳身",
+      "confidence": "Medium",
+      "evidence_ids": ["e-lkg-kra-triples", "e-l3-contact-pairs", "e-l2-cp-螺杆圆环"]
+    },
+    {
+      "subassembly_id": "sa-jaw-plate-fixed",
+      "name": "固定钳身护口板组",
+      "member_part_ids": ["node-5", "node-6", "node-7"],
+      "rationale": "护口板１ + 螺丝钉1 + 螺丝钉2 form a jaw plate sub-assembly for the fixed jaw",
+      "confidence": "Medium",
+      "evidence_ids": ["e-lkg-kra-triples", "e-l3-contact-pairs"]
+    },
+    {
+      "subassembly_id": "sa-jaw-plate-moving",
+      "name": "活动钳身护口板组",
+      "member_part_ids": ["node-8", "node-9", "node-10"],
+      "rationale": "护口板2 + 螺丝钉3 + 螺丝钉4 form a jaw plate sub-assembly for the movable jaw",
+      "confidence": "Medium",
+      "evidence_ids": ["e-lkg-kra-triples", "e-l3-contact-pairs"]
+    }
+  ],
+  "sequence_steps": [
+    {
+      "step_id": "S1",
+      "description": "Place 固定钳身 as the base reference on the assembly fixture/workbench",
+      "part_ids": ["node-2"],
+      "action": "place_base",
+      "confidence": "High",
+      "data_evidence_ids": ["e-l0-model-summary", "e-l1-parts", "e-l2-pfa-node2", "e-lkg-kra-triples", "e-l2-overview-iso"],
+      "visual_evidence_ids": ["e-l2-overview-iso", "e-l2-pfa-node2"],
+      "interface_spec": {
+        "process_primitive": "load_and_position",
+        "base_part_ids": [],
+        "moving_part_ids": ["node-2"],
+        "role_assignments": {"node-2": "base_reference"},
+        "assembly_surfaces": ["base_bottom_planar_surface"],
+        "pose_requirement": "base_bottom_surface_on_workbench, V-groove_guideway_facing_up, main_axis_along_X",
+        "tooling_requirement": "workbench_or_fixture_table, parallel_gripper_or_V-block",
+        "expected_contact_or_mate": "base_bottom_surface contacts workbench reference plane",
+        "verification_need": "confirm V-groove guideway facing up and central bore accessible"
+      }
+    },
+    {
+      "step_id": "S2",
+      "description": "Pre-assemble 螺杆驱动组: slide 垫圈 onto 螺杆 right end, then install 圆环 as retaining ring, then attach 圆杆(handle) on left end",
+      "part_ids": ["node-12", "node-13", "node-14", "node-15"],
+      "action": "pre_assemble_subassembly",
+      "confidence": "Medium",
+      "data_evidence_ids": ["e-l1-parts", "e-l2-pfa-node12", "e-lkg-kra-triples", "e-l3-contact-pairs", "e-l2-cp-螺杆圆环"],
+      "visual_evidence_ids": ["e-l2-cp-螺杆圆环"],
+      "interface_spec": {
+        "process_primitive": "stacking",
+        "base_part_ids": ["node-12"],
+        "moving_part_ids": ["node-13", "node-14", "node-15"],
+        "role_assignments": {"node-12": "base_shaft", "node-13": "washer", "node-14": "retaining_ring", "node-15": "handle_rod"},
+        "assembly_surfaces": ["螺杆_right_end_cylindrical", "螺杆_left_end_cylindrical"],
+        "pose_requirement": "螺杆_horizontal, right_end_facing_assembly_direction",
+        "tooling_requirement": "V-block_for_shaft_support, soft_gripper_for_washer_and_ring",
+        "expected_contact_or_mate": "垫圈 coaxial on 螺杆 shoulder, 圆环 snap-fit or press-fit on 螺杆 groove, 圆杆 inserted into 螺杆 left end",
+        "verification_need": "confirm 垫圈 seated on shoulder, 圆环 secured in groove, 圆杆 engaged"
+      }
+    },
+    {
+      "step_id": "S3",
+      "description": "Insert 螺杆(with 垫圈+圆环+圆杆 pre-assembled) into 固定钳身 central bore from the right side",
+      "part_ids": ["node-12", "node-13", "node-14", "node-15"],
+      "action": "insert_shaft_into_bore",
+      "confidence": "Medium",
+      "data_evidence_ids": ["e-l1-parts", "e-l2-pfa-node2", "e-l2-pfa-node12", "e-lkg-kra-triples", "e-l3-contact-pairs", "e-l2-cp-螺杆螺母"],
+      "visual_evidence_ids": ["e-l2-cp-螺杆螺母"],
+      "interface_spec": {
+        "process_primitive": "press_fit",
+        "base_part_ids": ["node-2"],
+        "moving_part_ids": ["node-12", "node-13", "node-14", "node-15"],
+        "role_assignments": {"node-2": "housing", "node-12": "inserted_shaft"},
+        "assembly_surfaces": ["固定钳身_central_bore", "螺杆_journal_surface"],
+        "pose_requirement": "螺杆_axis_aligned_with_central_bore_axis, insertion_direction_along_negative_X",
+        "tooling_requirement": "V-block_or_collet_for_shaft_handling, alignment_fixture",
+        "expected_contact_or_mate": "螺杆轴颈 journals mate with 固定钳身支撑孔(φ18H8/f7 per KG)",
+        "verification_need": "confirm smooth rotation per KG auxiliary claim '螺杆转动灵活'"
+      }
+    },
+    {
+      "step_id": "S4",
+      "description": "Place 螺母 into 固定钳身, engaging with 螺杆 thread",
+      "part_ids": ["node-3"],
+      "action": "thread_nut_onto_screw",
+      "confidence": "Medium",
+      "data_evidence_ids": ["e-l1-parts", "e-l2-pfa-node3", "e-lkg-kra-triples", "e-l3-contact-pairs", "e-l2-cp-螺杆螺母"],
+      "visual_evidence_ids": ["e-l2-cp-螺杆螺母"],
+      "interface_spec": {
+        "process_primitive": "stacking",
+        "base_part_ids": ["node-2", "node-12"],
+        "moving_part_ids": ["node-3"],
+        "role_assignments": {"node-3": "threaded_insert"},
+        "assembly_surfaces": ["螺母_inner_thread", "螺杆_threaded_section"],
+        "pose_requirement": "螺母_axis_aligned_with螺杆_thread_axis, rotational engagement",
+        "tooling_requirement": "soft_gripper_or_nut_driver",
+        "expected_contact_or_mate": "螺母 threads onto 螺杆; 螺母 bottom contacts 固定钳身 mounting surface",
+        "verification_need": "confirm nut rotates freely on screw, proper seating on base"
+      }
+    },
+    {
+      "step_id": "S5",
+      "description": "Slide 活动钳身 onto 固定钳身 guideway, engaging with 螺杆/螺母 mechanism",
+      "part_ids": ["node-4"],
+      "action": "slide_movable_jaw",
+      "confidence": "High",
+      "data_evidence_ids": ["e-l1-parts", "e-l2-pfa-node4", "e-l2-pfa-node2", "e-lkg-kra-triples", "e-l3-contact-pairs", "e-l2-overview-iso"],
+      "visual_evidence_ids": ["e-l2-overview-iso", "e-l2-pfa-node4"],
+      "interface_spec": {
+        "process_primitive": "stacking",
+        "base_part_ids": ["node-2"],
+        "moving_part_ids": ["node-4"],
+        "role_assignments": {"node-4": "sliding_jaw"},
+        "assembly_surfaces": ["活动钳身_sliding_guide_surface", "固定钳身_V-groove_guideway"],
+        "pose_requirement": "活动钳身_sliding_surface_aligned_with_V-groove, main_axis_along_X, jaw_face_facing_fixed_jaw",
+        "tooling_requirement": "soft_parallel_gripper_on_side_faces",
+        "expected_contact_or_mate": "活动钳身导轨面 mates with 固定钳座导轨面(82H8/f7 per KG); 活动钳身外圆 mates with 固定钳座内孔(φ20H8/f7 per KG); 活动钳身 engages with 螺母 for screw-driven translation",
+        "verification_need": "confirm smooth sliding on guideway, no binding"
+      }
+    },
+    {
+      "step_id": "S6",
+      "description": "Mount 护口板１ on 固定钳身 jaw face",
+      "part_ids": ["node-5"],
+      "action": "mount_jaw_plate",
+      "confidence": "Medium",
+      "data_evidence_ids": ["e-l1-parts", "e-l2-pfa-node5", "e-lkg-kra-triples", "e-l3-contact-pairs", "e-l2-overview-iso"],
+      "visual_evidence_ids": ["e-l2-overview-iso"],
+      "interface_spec": {
+        "process_primitive": "load_and_position",
+        "base_part_ids": ["node-2"],
+        "moving_part_ids": ["node-5"],
+        "role_assignments": {"node-5": "jaw_protector_plate"},
+        "assembly_surfaces": ["护口板１_back_face", "固定钳身_jaw_face"],
+        "pose_requirement": "护口板１ planar face against fixed jaw face, holes aligned",
+        "tooling_requirement": "soft_parallel_gripper_or_vacuum_pad",
+        "expected_contact_or_mate": "护口板１ flat face contacts 固定钳身 jaw clamping face; through-holes align with 固定钳身 threaded holes",
+        "verification_need": "confirm flush contact and hole alignment"
+      }
+    },
+    {
+      "step_id": "S7",
+      "description": "Fasten 护口板１ with 螺丝钉1 and 螺丝钉2",
+      "part_ids": ["node-6", "node-7"],
+      "action": "fasten",
+      "confidence": "Medium",
+      "data_evidence_ids": ["e-l1-parts", "e-l3-contact-pairs", "e-lkg-kra-triples", "e-l2-overview-iso"],
+      "visual_evidence_ids": ["e-l2-overview-iso"],
+      "interface_spec": {
+        "process_primitive": "fastening",
+        "base_part_ids": ["node-2", "node-5"],
+        "moving_part_ids": ["node-6", "node-7"],
+        "role_assignments": {"node-6": "fastener", "node-7": "fastener"},
+        "assembly_surfaces": ["螺丝钉1_head", "螺丝钉2_head", "护口板１_through_holes"],
+        "pose_requirement": "screws inserted through plate holes into 固定钳身 threaded holes, axial direction",
+        "tooling_requirement": "screwdriver_or_hex_key_appropriate_for_screw_head",
+        "expected_contact_or_mate": "screw heads bear on 护口板１ surface, threads engage with 固定钳身 internal threads",
+        "verification_need": "per KG auxiliary: support surface flush with plate, no damage to screw slot/head"
+      }
+    },
+    {
+      "step_id": "S8",
+      "description": "Mount 护口板2 on 活动钳身 jaw face",
+      "part_ids": ["node-8"],
+      "action": "mount_jaw_plate",
+      "confidence": "Medium",
+      "data_evidence_ids": ["e-l1-parts", "e-lkg-kra-triples", "e-l3-contact-pairs", "e-l2-overview-iso"],
+      "visual_evidence_ids": ["e-l2-overview-iso"],
+      "interface_spec": {
+        "process_primitive": "load_and_position",
+        "base_part_ids": ["node-4"],
+        "moving_part_ids": ["node-8"],
+        "role_assignments": {"node-8": "jaw_protector_plate"},
+        "assembly_surfaces": ["护口板2_back_face", "活动钳身_jaw_face"],
+        "pose_requirement": "护口板2 planar face against movable jaw face, holes aligned",
+        "tooling_requirement": "soft_parallel_gripper_or_vacuum_pad",
+        "expected_contact_or_mate": "护口板2 flat face contacts 活动钳身 jaw clamping face",
+        "verification_need": "confirm flush contact and hole alignment"
+      }
+    },
+    {
+      "step_id": "S9",
+      "description": "Fasten 护口板2 with 螺丝钉3 and 螺丝钉4",
+      "part_ids": ["node-9", "node-10"],
+      "action": "fasten",
+      "confidence": "Medium",
+      "data_evidence_ids": ["e-l1-parts", "e-l3-contact-pairs", "e-lkg-kra-triples", "e-l2-overview-iso"],
+      "visual_evidence_ids": ["e-l2-overview-iso"],
+      "interface_spec": {
+        "process_primitive": "fastening",
+        "base_part_ids": ["node-4", "node-8"],
+        "moving_part_ids": ["node-9", "node-10"],
+        "role_assignments": {"node-9": "fastener", "node-10": "fastener"},
+        "assembly_surfaces": ["螺丝钉3_head", "螺丝钉4_head", "护口板2_through_holes"],
+        "pose_requirement": "screws inserted through plate holes into 活动钳身 threaded holes (M8-6H per KG)",
+        "tooling_requirement": "screwdriver_or_hex_key",
+        "expected_contact_or_mate": "screw heads bear on 护口板2 surface, threads engage with 活动钳身 M8-6H threads",
+        "verification_need": "per KG auxiliary: support surface flush, no damage to screw head"
+      }
+    },
+    {
+      "step_id": "S10",
+      "description": "Install 螺钉 as position lock for 活动钳身 or 螺杆 mechanism",
+      "part_ids": ["node-11"],
+      "action": "fasten_position_lock",
+      "confidence": "Low",
+      "data_evidence_ids": ["e-l1-parts", "e-lkg-kra-triples", "e-l3-contact-pairs", "e-l2-overview-iso"],
+      "visual_evidence_ids": ["e-l2-overview-iso"],
+      "interface_spec": {
+        "process_primitive": "fastening",
+        "base_part_ids": ["node-4"],
+        "moving_part_ids": ["node-11"],
+        "role_assignments": {"node-11": "position_lock_screw"},
+        "assembly_surfaces": ["unknown"],
+        "pose_requirement": "axial insertion into 活动钳身 M8 threaded hole or 螺杆 locking point",
+        "tooling_requirement": "screwdriver_or_hex_key",
+        "expected_contact_or_mate": "螺钉 engages with M8-6H threaded hole in 活动钳身 (per KG); exact mating function uncertain",
+        "verification_need": "confirm lock screw function does not impede 螺杆 rotation per KG requirement"
+      }
+    }
+  ],
+  "knowledge_gaps": [
+    {
+      "gap_id": "gap-01",
+      "description": "KG contains NO process steps (Step, PRECEDES, HAS_ACTION) for 机用虎钳 assembly sequence. All sequencing derived from geometry and heuristics.",
+      "affected_step_ids": ["S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8", "S9", "S10"],
+      "severity": "High"
+    },
+    {
+      "gap_id": "gap-02",
+      "description": "KG contains NO HAS_ASSEMBLY_DIRECTION or HAS_ORIENTATION relations. Insertion directions (e.g., 螺杆 insertion direction along X) are inferred from geometry.",
+      "affected_step_ids": ["S3", "S4", "S5"],
+      "severity": "Medium"
+    },
+    {
+      "gap_id": "gap-03",
+      "description": "KG contains NO REQUIRES_FIXTURE relations. All fixture/tooling recommendations are L4 agent inference.",
+      "affected_step_ids": ["S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8", "S9", "S10"],
+      "severity": "Medium"
+    },
+    {
+      "gap_id": "gap-04",
+      "description": "KG 螺母 vs 螺母块 distinction: STEP assembly has only node-3 '螺母', while BOM has separate '螺母块'(item 9) and '销'(pin) for connection. The pin part may be missing from STEP or merged into node-3.",
+      "affected_step_ids": ["S4"],
+      "severity": "High"
+    },
+    {
+      "gap_id": "gap-05",
+      "description": "node-15 'Backup of 圆杆' name does not clearly map to any BOM item. Most likely equivalent to '销'(pin) or a handle rod, but confirmation requires engineering drawing review.",
+      "affected_step_ids": ["S2"],
+      "severity": "Medium"
+    },
+    {
+      "gap_id": "gap-06",
+      "description": "node-11 '螺钉' exact mating function uncertain: could be a position lock for 活动钳身 (using M8-6H holes per KG) or a locking screw for 螺杆 rotation. Contact pairs show connections to both node-3(螺母) and node-4(活动钳身).",
+      "affected_step_ids": ["S10"],
+      "severity": "Medium"
+    },
+    {
+      "gap_id": "gap-07",
+      "description": "No process parameters available: no tightening torque for screws, no press-fit force for 圆环, no clearance verification criteria.",
+      "affected_step_ids": ["S3", "S7", "S9", "S10"],
+      "severity": "High"
+    },
+    {
+      "gap_id": "gap-08",
+      "description": "护口板(node-5, node-8) have no image-derived part entities in KG - no drawing parameters, tolerances, or surface finish extracted for jaw plates.",
+      "affected_step_ids": ["S6", "S7", "S8", "S9"],
+      "severity": "Low"
+    }
+  ],
+  "open_risks": [
+    {
+      "risk_id": "risk-01",
+      "description": "S2 螺杆驱动组 pre-assembly order of 垫圈/圆环/圆杆 relative to 螺杆 insertion: if pre-assembled unit is too long, it may interfere with 固定钳身 bore during insertion. Alternative: assemble sequentially after 螺杆 is inserted.",
+      "mitigation": "Consider sequential assembly: insert 螺杆 first, then slide 垫圈, then 圆环, then 圆杆.",
+      "confidence": "Medium"
+    },
+    {
+      "risk_id": "risk-02",
+      "description": "S4 螺母 placement: whether 螺母 should be pre-threaded on 螺杆 before insertion into 固定钳身, or placed separately and then engaged. Both are mechanically plausible.",
+      "mitigation": "Preferred approach per KG: 螺母 engages with both 螺杆 and 活动钳身; thread nut onto screw first, then insert assembly.",
+      "confidence": "Low"
+    },
+    {
+      "risk_id": "risk-03",
+      "description": "S10 螺钉 function uncertain; if it locks 螺杆 rotation, tightening it too much may violate KG requirement '螺杆转动灵活'.",
+      "mitigation": "Set 螺钉 as final verification step; test 螺杆 rotation after installation.",
+      "confidence": "Medium"
+    }
+  ],
+  "human_review_items": [
+    {
+      "item_id": "hr-01",
+      "description": "Verify node-15 'Backup of 圆杆' identity: is this the '销'(pin) that connects 螺母块 to 活动钳身 per BOM, or is it a separate handle/operating rod for the lead screw?",
+      "related_parts": ["node-15"],
+      "review_type": "identity_mapping"
+    },
+    {
+      "item_id": "hr-02",
+      "description": "Verify node-11 '螺钉' exact function: position lock for 活动钳身, or locking screw for 螺杆 end? The KG shows contact with both 活动钳身(M8 holes) and 螺母.",
+      "related_parts": ["node-11", "node-3", "node-4"],
+      "review_type": "function_confirmation"
+    },
+    {
+      "item_id": "hr-03",
+      "description": "Verify 螺母 vs 螺母块 distinction: does STEP node-3 represent the complete nut-block assembly, or is the pin(销) truly missing from the STEP model?",
+      "related_parts": ["node-3"],
+      "review_type": "bom_completeness"
+    },
+    {
+      "item_id": "hr-04",
+      "description": "Confirm assembly direction for 螺杆 insertion: should 螺杆 enter from the right side (positive X) or left side (negative X) of 固定钳身? Current analysis assumes right-side insertion based on 垫圈/圆环 being on the right.",
+      "related_parts": ["node-12", "node-2"],
+      "review_type": "assembly_direction"
+    }
+  ],
+  "gate_metadata": {
+    "tau": "L2_or_LKG",
+    "Kmax": 2,
+    "q_min": 0.65,
+    "total_candidates_opened": 14,
+    "total_visual_rounds_used": 1,
+    "candidates_accepted": 14,
+    "candidates_gap_recorded": 0,
+    "validation_pending": true
+  }
+}

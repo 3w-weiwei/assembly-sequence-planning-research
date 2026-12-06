@@ -1,0 +1,15 @@
+{
+  "process_step_count": 12,
+  "asp_assembly_step_count": 5,
+  "aligned_component_instance_count": 19,
+  "alignment_relation_count": 21,
+  "triple_count": 108,
+  "relation_counts": {
+    "HAS_STEP": 12,
+    "HAS_ACTION": 28,
+    "USES_EQUIPMENT": 24,
+    "HAS_VISUAL_EVIDENCE": 12,
+    "PRECEDES": 11,
+    "OPERATES_ON": 21
+  }
+}

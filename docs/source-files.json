@@ -1,0 +1,2221 @@
+{
+  "manuscript/current/2026-11-03-annotated.docx": {
+    "root": "paper",
+    "path": "1103论文修订稿_案例批注回复1.docx"
+  },
+  "manuscript/previous/2026-11-02-annotated.docx": {
+    "root": "paper",
+    "path": "1102导师修改-压缩图.docx"
+  },
+  "manuscript/previous/2026-10-11-figure-resolution.docx": {
+    "root": "paper",
+    "path": "汇总/基于可追溯知识图谱与多智能体证据闭环的装配序列规划_第四章更新.docx"
+  },
+  "manuscript/previous/2026-10-10-reference-draft.md": {
+    "root": "paper",
+    "path": "汇总/参考文献终稿整理/完整论文_参考文献完善版.md",
+    "source_sha256": "da603ce2cdbe2207e61995caa5253f1a3d87cbabf17827b653a2d3ec50340697",
+    "archive_changes": "Available Markdown links changed to archive-relative destinations."
+  },
+  "docs/history/2026-10-09-author-decisions.md": {
+    "root": "paper",
+    "path": "汇总/审核工作区/本轮修订/采纳分层与待定事项.md"
+  },
+  "manuscript/references/一致性检查.json": {
+    "root": "paper",
+    "path": "汇总/参考文献终稿整理/一致性检查.json"
+  },
+  "manuscript/references/参考文献_按正文顺序.md": {
+    "root": "paper",
+    "path": "汇总/参考文献终稿整理/参考文献_按正文顺序.md"
+  },
+  "manuscript/references/参考文献整理与核验说明.md": {
+    "root": "paper",
+    "path": "汇总/参考文献终稿整理/参考文献整理与核验说明.md"
+  },
+  "manuscript/references/旧编号到新编号.csv": {
+    "root": "paper",
+    "path": "汇总/参考文献终稿整理/旧编号到新编号.csv"
+  },
+  "manuscript/references/正文引文逐处对照.json": {
+    "root": "paper",
+    "path": "汇总/参考文献终稿整理/正文引文逐处对照.json"
+  },
+  "manuscript/references/规范题录与核验范围.json": {
+    "root": "paper",
+    "path": "汇总/参考文献终稿整理/规范题录与核验范围.json"
+  },
+  "manuscript/references/论文参考文献.bib": {
+    "root": "paper",
+    "path": "汇总/参考文献终稿整理/论文参考文献.bib"
+  },
+  "manuscript/references/论文参考文献.ris": {
+    "root": "paper",
+    "path": "汇总/参考文献终稿整理/论文参考文献.ris"
+  },
+  "manuscript/previous/2026-10-11-checks/合并核对记录.json": {
+    "root": "paper",
+    "path": "汇总/Word整理工作区/第四章修订/合并核对记录.json"
+  },
+  "manuscript/previous/2026-10-11-checks/嵌入图片清单.json": {
+    "root": "paper",
+    "path": "汇总/Word整理工作区/第四章修订/嵌入图片清单.json"
+  },
+  "manuscript/previous/2026-10-11-checks/最终内容核对.json": {
+    "root": "paper",
+    "path": "汇总/Word整理工作区/第四章修订/最终内容核对.json"
+  },
+  "data/raw/vise/机用虎钳整套图纸/固定钳座零件工作图.png": {
+    "root": "cases",
+    "path": "案例原始资料/01虎钳-设计资料/机用虎钳整套图纸/固定钳座零件工作图.png"
+  },
+  "data/raw/vise/机用虎钳整套图纸/小零件图.png": {
+    "root": "cases",
+    "path": "案例原始资料/01虎钳-设计资料/机用虎钳整套图纸/小零件图.png"
+  },
+  "data/raw/vise/机用虎钳整套图纸/机用虎钳装配图.png": {
+    "root": "cases",
+    "path": "案例原始资料/01虎钳-设计资料/机用虎钳整套图纸/机用虎钳装配图.png"
+  },
+  "data/raw/vise/机用虎钳整套图纸/活动钳身零件图.PNG": {
+    "root": "cases",
+    "path": "案例原始资料/01虎钳-设计资料/机用虎钳整套图纸/活动钳身零件图.PNG"
+  },
+  "data/raw/vise/机用虎钳整套图纸/螺杆零件工作图.png": {
+    "root": "cases",
+    "path": "案例原始资料/01虎钳-设计资料/机用虎钳整套图纸/螺杆零件工作图.png"
+  },
+  "data/raw/vise/机用虎钳整套图纸/螺母块零件图.png": {
+    "root": "cases",
+    "path": "案例原始资料/01虎钳-设计资料/机用虎钳整套图纸/螺母块零件图.png"
+  },
+  "data/raw/vise/机用虎钳整套图纸/钳口板零件工作图.png": {
+    "root": "cases",
+    "path": "案例原始资料/01虎钳-设计资料/机用虎钳整套图纸/钳口板零件工作图.png"
+  },
+  "data/raw/vise/虎钳装配体_complete.STEP": {
+    "root": "cases",
+    "path": "案例原始资料/01虎钳-设计资料/虎钳装配体_complete.STEP"
+  },
+  "data/raw/vise/装配图.STEP": {
+    "root": "cases",
+    "path": "案例原始资料/01虎钳-设计资料/装配图.STEP"
+  },
+  "data/raw/vise/设计说明书正文.pdf": {
+    "root": "cases",
+    "path": "案例原始资料/01虎钳-设计资料/设计说明书正文.pdf"
+  },
+  "results/vise/案例一_机用虎钳_完整流程与原始数据.md": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_机用虎钳_完整流程与原始数据.md",
+    "source_sha256": "6f443fd1e1ffd0f0048c4a04ad7be92e7b44024f21417ab8ce0e3bcab0ca5d54",
+    "archive_changes": "Available Markdown links changed to archive-relative destinations."
+  },
+  "results/vise/案例一_原始资料/V01_虎钳富语义装配序列.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V01_虎钳富语义装配序列.json"
+  },
+  "results/vise/案例一_原始资料/V02_案例评价指标.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V02_案例评价指标.json"
+  },
+  "results/vise/案例一_原始资料/V03_证据门报告.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V03_证据门报告.json"
+  },
+  "results/vise/案例一_原始资料/V04_知识图谱证据消融.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V04_知识图谱证据消融.json"
+  },
+  "results/vise/案例一_原始资料/V05_interference_report.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V05_interference_report.json"
+  },
+  "results/vise/案例一_原始资料/V06_interference_samples.csv": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V06_interference_samples.csv"
+  },
+  "results/vise/案例一_原始资料/V07_run_manifest.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V07_run_manifest.json"
+  },
+  "results/vise/案例一_原始资料/V08_虎钳案例输入清单与实体映射.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V08_虎钳案例输入清单与实体映射.json"
+  },
+  "results/vise/案例一_原始资料/V09_cad_get_model_summary.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V09_cad_get_model_summary.json"
+  },
+  "results/vise/案例一_原始资料/V10_cad_get_parts.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V10_cad_get_parts.json"
+  },
+  "results/vise/案例一_原始资料/V11_cad_get_contact_pairs.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V11_cad_get_contact_pairs.json"
+  },
+  "results/vise/案例一_原始资料/V12_triples.jsonl": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V12_triples.jsonl"
+  },
+  "results/vise/案例一_原始资料/V13_triples.jsonl": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V13_triples.jsonl"
+  },
+  "results/vise/案例一_原始资料/V14_open_knowledge.jsonl": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V14_open_knowledge.jsonl"
+  },
+  "results/vise/案例一_原始资料/V15_pipeline_report.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V15_pipeline_report.json"
+  },
+  "results/vise/案例一_原始资料/V16_图6_数据核对.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V16_图6_数据核对.json"
+  },
+  "results/vise/案例一_原始资料/V17_图6_真实干涉区域投影.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V17_图6_真实干涉区域投影.json"
+  },
+  "results/vise/案例一_原始资料/V18_图6_机制链核验记录.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V18_图6_机制链核验记录.json"
+  },
+  "results/vise/案例一_原始资料/V19_4.2_核验摘要.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V19_4.2_核验摘要.json"
+  },
+  "results/vise/案例一_原始资料/V20_4.2_实际调用与候选事件索引.csv": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V20_4.2_实际调用与候选事件索引.csv"
+  },
+  "results/vise/案例一_原始资料/V21_4.2_调用原始事件摘录.jsonl": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V21_4.2_调用原始事件摘录.jsonl"
+  },
+  "results/vise/案例一_原始资料/V22_run_metrics_corrected.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V22_run_metrics_corrected.json"
+  },
+  "results/vise/案例一_原始资料/V23_run_metrics.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V23_run_metrics.json"
+  },
+  "results/vise/案例一_原始资料/V24_运行记录.md": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V24_运行记录.md"
+  },
+  "results/vise/案例一_原始资料/V25_build_vise_case_result.py": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V25_build_vise_case_result.py"
+  },
+  "results/vise/案例一_原始资料/V26_vise_interference_candidates.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V26_vise_interference_candidates.json"
+  },
+  "results/vise/案例一_原始资料/V27_虎钳装配体_complete.STEP": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V27_虎钳装配体_complete.STEP"
+  },
+  "results/vise/案例一_原始资料/V28_apo-plan-v3.enforced.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V28_apo-plan-v3.enforced.json"
+  },
+  "results/vise/案例一_原始资料/V29_huqian-a0-corrected-raw.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V29_huqian-a0-corrected-raw.json"
+  },
+  "results/vise/案例一_原始资料/V30_huqian-a0-corrected-schema-normalized.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V30_huqian-a0-corrected-schema-normalized.json"
+  },
+  "results/vise/案例一_原始资料/V31_huqian-a0-corrected-enforced.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V31_huqian-a0-corrected-enforced.json"
+  },
+  "results/vise/案例一_原始资料/V32_silver_standard_audit.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V32_silver_standard_audit.json"
+  },
+  "results/vise/案例一_原始资料/V33_evidence_gate_report.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V33_evidence_gate_report.json"
+  },
+  "results/vise/案例一_原始资料/V34_ablation_summary.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V34_ablation_summary.json"
+  },
+  "results/vise/案例一_原始资料/V35_装配图.STEP": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/V35_装配图.STEP"
+  },
+  "results/vise/案例一_原始资料/VD1_设计说明书正文.pdf": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/VD1_设计说明书正文.pdf"
+  },
+  "results/vise/案例一_原始资料/VF1_图6_虎钳案例运行路线.svg": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/VF1_图6_虎钳案例运行路线.svg"
+  },
+  "results/vise/案例一_原始资料/VF2_图6_虎钳案例执行轨迹.pdf": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/VF2_图6_虎钳案例执行轨迹.pdf"
+  },
+  "results/vise/案例一_原始资料/VF3_图6_虎钳案例执行轨迹_600dpi.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/VF3_图6_虎钳案例执行轨迹_600dpi.png"
+  },
+  "results/vise/案例一_原始资料/VF4_图6_预览.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/VF4_图6_预览.png"
+  },
+  "results/vise/案例一_原始资料/VI1_机用虎钳装配图.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/VI1_机用虎钳装配图.png"
+  },
+  "results/vise/案例一_原始资料/VI2_固定钳座零件工作图.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/VI2_固定钳座零件工作图.png"
+  },
+  "results/vise/案例一_原始资料/VI3_活动钳身零件图.PNG": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/VI3_活动钳身零件图.PNG"
+  },
+  "results/vise/案例一_原始资料/VI4_螺杆零件工作图.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/VI4_螺杆零件工作图.png"
+  },
+  "results/vise/案例一_原始资料/VI5_螺母块零件图.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/VI5_螺母块零件图.png"
+  },
+  "results/vise/案例一_原始资料/VI6_钳口板零件工作图.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/VI6_钳口板零件工作图.png"
+  },
+  "results/vise/案例一_原始资料/VI7_小零件图.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/VI7_小零件图.png"
+  },
+  "results/vise/案例一_原始资料/VL1_events.jsonl": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/VL1_events.jsonl"
+  },
+  "results/vise/案例一_原始资料/VL2_events.jsonl": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/VL2_events.jsonl"
+  },
+  "results/vise/案例一_原始资料/原始资料校验清单.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例一_原始资料/原始资料校验清单.json"
+  },
+  "data/raw/battery/zongzhuang.STEP": {
+    "root": "cases",
+    "path": "案例原始资料/02锂电池-产线组装资料/zongzhuang.STEP"
+  },
+  "data/raw/battery/作业指导书/step1.png": {
+    "root": "cases",
+    "path": "案例原始资料/02锂电池-产线组装资料/作业指导书/step1.png"
+  },
+  "data/raw/battery/作业指导书/step10.png": {
+    "root": "cases",
+    "path": "案例原始资料/02锂电池-产线组装资料/作业指导书/step10.png"
+  },
+  "data/raw/battery/作业指导书/step11.png": {
+    "root": "cases",
+    "path": "案例原始资料/02锂电池-产线组装资料/作业指导书/step11.png"
+  },
+  "data/raw/battery/作业指导书/step12.png": {
+    "root": "cases",
+    "path": "案例原始资料/02锂电池-产线组装资料/作业指导书/step12.png"
+  },
+  "data/raw/battery/作业指导书/step2.png": {
+    "root": "cases",
+    "path": "案例原始资料/02锂电池-产线组装资料/作业指导书/step2.png"
+  },
+  "data/raw/battery/作业指导书/step3.png": {
+    "root": "cases",
+    "path": "案例原始资料/02锂电池-产线组装资料/作业指导书/step3.png"
+  },
+  "data/raw/battery/作业指导书/step4.png": {
+    "root": "cases",
+    "path": "案例原始资料/02锂电池-产线组装资料/作业指导书/step4.png"
+  },
+  "data/raw/battery/作业指导书/step5.png": {
+    "root": "cases",
+    "path": "案例原始资料/02锂电池-产线组装资料/作业指导书/step5.png"
+  },
+  "data/raw/battery/作业指导书/step6.png": {
+    "root": "cases",
+    "path": "案例原始资料/02锂电池-产线组装资料/作业指导书/step6.png"
+  },
+  "data/raw/battery/作业指导书/step7.png": {
+    "root": "cases",
+    "path": "案例原始资料/02锂电池-产线组装资料/作业指导书/step7.png"
+  },
+  "data/raw/battery/作业指导书/step8.png": {
+    "root": "cases",
+    "path": "案例原始资料/02锂电池-产线组装资料/作业指导书/step8.png"
+  },
+  "data/raw/battery/作业指导书/step9.png": {
+    "root": "cases",
+    "path": "案例原始资料/02锂电池-产线组装资料/作业指导书/step9.png"
+  },
+  "data/raw/battery/作业指导书/作业指导书.html": {
+    "root": "cases",
+    "path": "案例原始资料/02锂电池-产线组装资料/作业指导书/作业指导书.html"
+  },
+  "data/raw/battery/工艺文档.pdf": {
+    "root": "cases",
+    "path": "案例原始资料/02锂电池-产线组装资料/工艺文档.pdf"
+  },
+  "results/battery/案例二_锂电池模组_完整流程与原始数据.md": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_锂电池模组_完整流程与原始数据.md",
+    "source_sha256": "668dd61123651e3d878ce632126fa4c62b28731bf07dbfe30dbe95dd60da8732",
+    "archive_changes": "Available Markdown links changed to archive-relative destinations."
+  },
+  "results/battery/案例二_原始资料/B01_battery_complete_plan.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B01_battery_complete_plan.json"
+  },
+  "results/battery/案例二_原始资料/B02_evaluation_metrics.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B02_evaluation_metrics.json"
+  },
+  "results/battery/案例二_原始资料/B03_evidence_gate_report.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B03_evidence_gate_report.json"
+  },
+  "results/battery/案例二_原始资料/B04_run_summary.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B04_run_summary.json"
+  },
+  "results/battery/案例二_原始资料/B05_cad_evidence.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B05_cad_evidence.json"
+  },
+  "results/battery/案例二_原始资料/B06_source_manifest.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B06_source_manifest.json"
+  },
+  "results/battery/案例二_原始资料/B07_锂电池_执行轨迹来源核验.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B07_锂电池_执行轨迹来源核验.json"
+  },
+  "results/battery/案例二_原始资料/B08_锂电池_在线取证事件索引.csv": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B08_锂电池_在线取证事件索引.csv"
+  },
+  "results/battery/案例二_原始资料/B09_锂电池_CAD视图核对.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B09_锂电池_CAD视图核对.json"
+  },
+  "results/battery/案例二_原始资料/B10_锂电池_图形核验记录.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B10_锂电池_图形核验记录.json"
+  },
+  "results/battery/案例二_原始资料/B11_作业指导书.html": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B11_作业指导书.html"
+  },
+  "results/battery/案例二_原始资料/B12_summary.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B12_summary.json"
+  },
+  "results/battery/案例二_原始资料/B13_triples.jsonl": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B13_triples.jsonl"
+  },
+  "results/battery/案例二_原始资料/B14_pipeline_report.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B14_pipeline_report.json"
+  },
+  "results/battery/案例二_原始资料/B15_step_model.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B15_step_model.json"
+  },
+  "results/battery/案例二_原始资料/B16_triples.jsonl": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B16_triples.jsonl"
+  },
+  "results/battery/案例二_原始资料/B17_neo4j_post_rebuild_audit.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B17_neo4j_post_rebuild_audit.json"
+  },
+  "results/battery/案例二_原始资料/B18_battery_case_result.py": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B18_battery_case_result.py"
+  },
+  "results/battery/案例二_原始资料/B19_build_battery_case_result.py": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B19_build_battery_case_result.py"
+  },
+  "results/battery/案例二_原始资料/B20_run_battery_case.py": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B20_run_battery_case.py"
+  },
+  "results/battery/案例二_原始资料/B21_zongzhuang.STEP": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B21_zongzhuang.STEP"
+  },
+  "results/battery/案例二_原始资料/B22_validated_assembly_plan.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B22_validated_assembly_plan.json"
+  },
+  "results/battery/案例二_原始资料/B23_evidence_gate_report.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B23_evidence_gate_report.json"
+  },
+  "results/battery/案例二_原始资料/B24_工艺文档.pdf": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B24_工艺文档.pdf"
+  },
+  "results/battery/案例二_原始资料/B25_pipeline_report.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B25_pipeline_report.json"
+  },
+  "results/battery/案例二_原始资料/B26_triples.jsonl": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/B26_triples.jsonl"
+  },
+  "results/battery/案例二_原始资料/BF1_锂电池案例执行轨迹.svg": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BF1_锂电池案例执行轨迹.svg"
+  },
+  "results/battery/案例二_原始资料/BF2_锂电池案例执行轨迹.pdf": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BF2_锂电池案例执行轨迹.pdf"
+  },
+  "results/battery/案例二_原始资料/BF3_锂电池案例执行轨迹_600dpi.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BF3_锂电池案例执行轨迹_600dpi.png"
+  },
+  "results/battery/案例二_原始资料/BF4_锂电池执行轨迹_预览.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BF4_锂电池执行轨迹_预览.png"
+  },
+  "results/battery/案例二_原始资料/BF5_锂电池_STEP静态结构.svg": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BF5_锂电池_STEP静态结构.svg"
+  },
+  "results/battery/案例二_原始资料/BL1_events.jsonl": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BL1_events.jsonl"
+  },
+  "results/battery/案例二_原始资料/BL2_events.jsonl": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BL2_events.jsonl"
+  },
+  "results/battery/案例二_原始资料/BL3_events.jsonl": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BL3_events.jsonl"
+  },
+  "results/battery/案例二_原始资料/BI01_step1.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BI01_step1.png"
+  },
+  "results/battery/案例二_原始资料/BI02_step2.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BI02_step2.png"
+  },
+  "results/battery/案例二_原始资料/BI03_step3.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BI03_step3.png"
+  },
+  "results/battery/案例二_原始资料/BI04_step4.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BI04_step4.png"
+  },
+  "results/battery/案例二_原始资料/BI05_step5.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BI05_step5.png"
+  },
+  "results/battery/案例二_原始资料/BI06_step6.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BI06_step6.png"
+  },
+  "results/battery/案例二_原始资料/BI07_step7.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BI07_step7.png"
+  },
+  "results/battery/案例二_原始资料/BI08_step8.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BI08_step8.png"
+  },
+  "results/battery/案例二_原始资料/BI09_step9.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BI09_step9.png"
+  },
+  "results/battery/案例二_原始资料/BI10_step10.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BI10_step10.png"
+  },
+  "results/battery/案例二_原始资料/BI11_step11.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BI11_step11.png"
+  },
+  "results/battery/案例二_原始资料/BI12_step12.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BI12_step12.png"
+  },
+  "results/battery/案例二_原始资料/BC01_cell_representative.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BC01_cell_representative.png"
+  },
+  "results/battery/案例二_原始资料/BC02_insulation_plate_representative.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BC02_insulation_plate_representative.png"
+  },
+  "results/battery/案例二_原始资料/BC03_end_plate_representative.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BC03_end_plate_representative.png"
+  },
+  "results/battery/案例二_原始资料/BC04_side_plate_representative.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BC04_side_plate_representative.png"
+  },
+  "results/battery/案例二_原始资料/BC05_bottom_plate_representative.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BC05_bottom_plate_representative.png"
+  },
+  "results/battery/案例二_原始资料/BC06_isolation_plate_representative.png": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/BC06_isolation_plate_representative.png"
+  },
+  "results/battery/案例二_原始资料/原始资料校验清单.json": {
+    "root": "cases",
+    "path": "案例研究工作区/08_两案例完整流程资料/案例二_原始资料/原始资料校验清单.json"
+  },
+  "data/processed/vise/neo4j/graph.json": {
+    "root": "cases",
+    "path": ".codex-kg-layout/neo4j_readonly_snapshot.json"
+  },
+  "data/processed/vise/neo4j/graph-summary.json": {
+    "root": "cases",
+    "path": ".codex-kg-layout/graph_summary.json"
+  },
+  "data/processed/battery/neo4j/graph.json": {
+    "root": "cases",
+    "path": ".codex-battery-kg-layout/neo4j_readonly_snapshot.json"
+  },
+  "data/processed/battery/neo4j/graph-summary.json": {
+    "root": "cases",
+    "path": ".codex-battery-kg-layout/graph_summary.json"
+  },
+  "data/processed/battery/neo4j/graph-for-illustrations.json": {
+    "root": "cases",
+    "path": ".codex-battery-kg-layout/normalized_snapshot.json"
+  },
+  "data/processed/vise/neo4j/historical/neo4j_before_complete_model_20260728.cypher": {
+    "root": "cases",
+    "path": "案例研究工作区/04_运行产物/huqian_baseline/backups/neo4j_before_complete_model_20260728.cypher"
+  },
+  "data/processed/vise/neo4j/historical/neo4j_before_complete_model_20260728.meta.json": {
+    "root": "cases",
+    "path": "案例研究工作区/04_运行产物/huqian_baseline/backups/neo4j_before_complete_model_20260728.meta.json"
+  },
+  "src/vise/docs/superpowers/plans/2026-07-28-vise-geometric-feasibility-gate.md": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "docs/superpowers/plans/2026-07-28-vise-geometric-feasibility-gate.md"
+  },
+  "src/vise/docs/superpowers/specs/2026-07-28-vise-geometric-feasibility-gate-design.md": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "docs/superpowers/specs/2026-07-28-vise-geometric-feasibility-gate-design.md"
+  },
+  "src/vise/harness/.env.example": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/.env.example"
+  },
+  "src/vise/harness/.gitignore": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/.gitignore"
+  },
+  "src/vise/harness/config/vise_interference_candidates.json": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/config/vise_interference_candidates.json"
+  },
+  "src/vise/harness/experiments/skills/apo-process-intent-planning/SKILL.md": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/experiments/skills/apo-process-intent-planning/SKILL.md"
+  },
+  "src/vise/harness/experiments/skills/cad-assembly-sequence-analysis/SKILL.md": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/experiments/skills/cad-assembly-sequence-analysis/SKILL.md"
+  },
+  "src/vise/harness/experiments/skills/cad-assembly-sequence-analysis/references/analysis-checklist.md": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/experiments/skills/cad-assembly-sequence-analysis/references/analysis-checklist.md"
+  },
+  "src/vise/harness/experiments/skills/cad-assembly-sequence-analysis/references/apo-skill.md": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/experiments/skills/cad-assembly-sequence-analysis/references/apo-skill.md"
+  },
+  "src/vise/harness/experiments/skills/cad-assembly-sequence-analysis/references/kra-skill.md": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/experiments/skills/cad-assembly-sequence-analysis/references/kra-skill.md"
+  },
+  "src/vise/harness/experiments/skills/cad-assembly-sequence-analysis/references/pfa-skill.md": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/experiments/skills/cad-assembly-sequence-analysis/references/pfa-skill.md"
+  },
+  "src/vise/harness/experiments/skills/cad-assembly-sequence-analysis/references/run-recording.md": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/experiments/skills/cad-assembly-sequence-analysis/references/run-recording.md"
+  },
+  "src/vise/harness/experiments/skills/cad-assembly-sequence-analysis/references/thresholds-and-validation.md": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/experiments/skills/cad-assembly-sequence-analysis/references/thresholds-and-validation.md"
+  },
+  "src/vise/harness/experiments/skills/cad-assembly-sequence-analysis/references/ves-skill.md": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/experiments/skills/cad-assembly-sequence-analysis/references/ves-skill.md"
+  },
+  "src/vise/harness/experiments/skills/kra-schema-guided-retrieval/SKILL.md": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/experiments/skills/kra-schema-guided-retrieval/SKILL.md"
+  },
+  "src/vise/harness/experiments/skills/pfa-single-part-feature-analysis/SKILL.md": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/experiments/skills/pfa-single-part-feature-analysis/SKILL.md"
+  },
+  "src/vise/harness/experiments/skills/ves-targeted-visual-evidence/SKILL.md": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/experiments/skills/ves-targeted-visual-evidence/SKILL.md"
+  },
+  "src/vise/harness/graph.json": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/graph.json"
+  },
+  "src/vise/harness/requirements.txt": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/requirements.txt"
+  },
+  "src/vise/harness/scripts/build_vise_case_figures.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/scripts/build_vise_case_figures.py"
+  },
+  "src/vise/harness/scripts/build_vise_case_result.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/scripts/build_vise_case_result.py"
+  },
+  "src/vise/harness/scripts/kra_smoke.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/scripts/kra_smoke.py"
+  },
+  "src/vise/harness/scripts/run_vise_case.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/scripts/run_vise_case.py"
+  },
+  "src/vise/harness/scripts/run_vise_interference.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/scripts/run_vise_interference.py"
+  },
+  "src/vise/harness/scripts/validate_assembly_plan.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/scripts/validate_assembly_plan.py"
+  },
+  "src/vise/harness/src/agent/__init__.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/src/agent/__init__.py"
+  },
+  "src/vise/harness/src/agent/agent_mode.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/src/agent/agent_mode.py"
+  },
+  "src/vise/harness/src/agent/assembly_plan_schema.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/src/agent/assembly_plan_schema.py"
+  },
+  "src/vise/harness/src/agent/cad_agent.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/src/agent/cad_agent.py"
+  },
+  "src/vise/harness/src/agent/cad_tools.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/src/agent/cad_tools.py"
+  },
+  "src/vise/harness/src/agent/clamping_schema.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/src/agent/clamping_schema.py"
+  },
+  "src/vise/harness/src/agent/clamping_subagent.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/src/agent/clamping_subagent.py"
+  },
+  "src/vise/harness/src/agent/evidence_gate.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/src/agent/evidence_gate.py"
+  },
+  "src/vise/harness/src/agent/evidence_gate_tools.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/src/agent/evidence_gate_tools.py"
+  },
+  "src/vise/harness/src/agent/kg_tools.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/src/agent/kg_tools.py"
+  },
+  "src/vise/harness/src/agent/knowledge_retrieval_schema.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/src/agent/knowledge_retrieval_schema.py"
+  },
+  "src/vise/harness/src/agent/knowledge_retrieval_subagent.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/src/agent/knowledge_retrieval_subagent.py"
+  },
+  "src/vise/harness/src/agent/llm.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/src/agent/llm.py"
+  },
+  "src/vise/harness/src/agent/part_feature_schema.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/src/agent/part_feature_schema.py"
+  },
+  "src/vise/harness/src/agent/planning_config.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/src/agent/planning_config.py"
+  },
+  "src/vise/harness/src/agent/run_recorder.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/src/agent/run_recorder.py"
+  },
+  "src/vise/harness/src/agent/skill_text.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/src/agent/skill_text.py"
+  },
+  "src/vise/harness/src/agent/visual_evidence_schema.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/src/agent/visual_evidence_schema.py"
+  },
+  "src/vise/harness/src/agent/visual_evidence_subagent.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/src/agent/visual_evidence_subagent.py"
+  },
+  "src/vise/harness/src/cad/__init__.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/src/cad/__init__.py"
+  },
+  "src/vise/harness/src/cad/occ_interference.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/src/cad/occ_interference.py"
+  },
+  "src/vise/harness/start_server.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/start_server.py"
+  },
+  "src/vise/harness/tests/test_agent_mode.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/tests/test_agent_mode.py"
+  },
+  "src/vise/harness/tests/test_assembly_interface_field_evidence.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/tests/test_assembly_interface_field_evidence.py"
+  },
+  "src/vise/harness/tests/test_geometric_feasibility_gate.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/tests/test_geometric_feasibility_gate.py"
+  },
+  "src/vise/harness/tests/test_kg_tools.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/tests/test_kg_tools.py"
+  },
+  "src/vise/harness/tests/test_validate_script_entrypoint.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/tests/test_validate_script_entrypoint.py"
+  },
+  "src/vise/harness/tests/test_vise_case_figures.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/tests/test_vise_case_figures.py"
+  },
+  "src/vise/harness/tests/test_vise_case_geometry_integration.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/tests/test_vise_case_geometry_integration.py"
+  },
+  "src/vise/harness/tests/test_vise_case_sequence.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/tests/test_vise_case_sequence.py"
+  },
+  "src/vise/harness/tests_occ/test_occ_interference.py": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "harness/tests_occ/test_occ_interference.py"
+  },
+  "src/vise/only_viewer/.gitignore": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/.gitignore"
+  },
+  "src/vise/only_viewer/CLAUDE.md": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/CLAUDE.md"
+  },
+  "src/vise/only_viewer/MCP_TOOLS.md": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/MCP_TOOLS.md"
+  },
+  "src/vise/only_viewer/README.md": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/README.md"
+  },
+  "src/vise/only_viewer/app.js": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/app.js"
+  },
+  "src/vise/only_viewer/build-contact-dataset.js": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/build-contact-dataset.js"
+  },
+  "src/vise/only_viewer/cad-assembly-sequence-analysis/SKILL.md": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/cad-assembly-sequence-analysis/SKILL.md"
+  },
+  "src/vise/only_viewer/cad-assembly-sequence-analysis/agents/openai.yaml": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/cad-assembly-sequence-analysis/agents/openai.yaml"
+  },
+  "src/vise/only_viewer/cad-assembly-sequence-analysis/references/analysis-checklist.md": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/cad-assembly-sequence-analysis/references/analysis-checklist.md"
+  },
+  "src/vise/only_viewer/docs/assets/home-wireframe.svg": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/docs/assets/home-wireframe.svg"
+  },
+  "src/vise/only_viewer/docs/assets/workbench-wireframe.svg": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/docs/assets/workbench-wireframe.svg"
+  },
+  "src/vise/only_viewer/docs/mcp-evidence-contract.md": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/docs/mcp-evidence-contract.md"
+  },
+  "src/vise/only_viewer/docs/product-spec.md": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/docs/product-spec.md"
+  },
+  "src/vise/only_viewer/index.html": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/index.html"
+  },
+  "src/vise/only_viewer/lib/mock-cad.js": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/lib/mock-cad.js"
+  },
+  "src/vise/only_viewer/lib/project-service.js": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/lib/project-service.js"
+  },
+  "src/vise/only_viewer/main.js": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/main.js"
+  },
+  "src/vise/only_viewer/mcp-server.js": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/mcp-server.js"
+  },
+  "src/vise/only_viewer/mesh-viewer.js": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/mesh-viewer.js"
+  },
+  "src/vise/only_viewer/occt-sidecar.js": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/occt-sidecar.js"
+  },
+  "src/vise/only_viewer/package-lock.json": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/package-lock.json"
+  },
+  "src/vise/only_viewer/package.json": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/package.json"
+  },
+  "src/vise/only_viewer/preload.js": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/preload.js"
+  },
+  "src/vise/only_viewer/project-service.js": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/project-service.js"
+  },
+  "src/vise/only_viewer/src/index.html": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/src/index.html"
+  },
+  "src/vise/only_viewer/src/styles.css": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/src/styles.css"
+  },
+  "src/vise/only_viewer/step-parser.js": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/step-parser.js"
+  },
+  "src/vise/only_viewer/tests/step-parser-encoding.test.js": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/tests/step-parser-encoding.test.js"
+  },
+  "src/vise/only_viewer/ui.css": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/ui.css"
+  },
+  "src/vise/only_viewer/viewer-api.js": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/viewer-api.js"
+  },
+  "src/vise/only_viewer/viewer.js": {
+    "root": "code-git",
+    "commit": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "path": "only_viewer/viewer.js"
+  },
+  "src/battery/docs/superpowers/plans/2026-07-28-vise-geometric-feasibility-gate.md": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "docs/superpowers/plans/2026-07-28-vise-geometric-feasibility-gate.md"
+  },
+  "src/battery/docs/superpowers/specs/2026-07-28-vise-geometric-feasibility-gate-design.md": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "docs/superpowers/specs/2026-07-28-vise-geometric-feasibility-gate-design.md"
+  },
+  "src/battery/harness/.env.example": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/.env.example"
+  },
+  "src/battery/harness/.gitignore": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/.gitignore"
+  },
+  "src/battery/harness/experiments/skills/apo-process-intent-planning/SKILL.md": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/experiments/skills/apo-process-intent-planning/SKILL.md"
+  },
+  "src/battery/harness/experiments/skills/cad-assembly-sequence-analysis/SKILL.md": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/experiments/skills/cad-assembly-sequence-analysis/SKILL.md"
+  },
+  "src/battery/harness/experiments/skills/cad-assembly-sequence-analysis/references/analysis-checklist.md": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/experiments/skills/cad-assembly-sequence-analysis/references/analysis-checklist.md"
+  },
+  "src/battery/harness/experiments/skills/cad-assembly-sequence-analysis/references/apo-skill.md": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/experiments/skills/cad-assembly-sequence-analysis/references/apo-skill.md"
+  },
+  "src/battery/harness/experiments/skills/cad-assembly-sequence-analysis/references/kra-skill.md": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/experiments/skills/cad-assembly-sequence-analysis/references/kra-skill.md"
+  },
+  "src/battery/harness/experiments/skills/cad-assembly-sequence-analysis/references/pfa-skill.md": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/experiments/skills/cad-assembly-sequence-analysis/references/pfa-skill.md"
+  },
+  "src/battery/harness/experiments/skills/cad-assembly-sequence-analysis/references/run-recording.md": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/experiments/skills/cad-assembly-sequence-analysis/references/run-recording.md"
+  },
+  "src/battery/harness/experiments/skills/cad-assembly-sequence-analysis/references/thresholds-and-validation.md": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/experiments/skills/cad-assembly-sequence-analysis/references/thresholds-and-validation.md"
+  },
+  "src/battery/harness/experiments/skills/cad-assembly-sequence-analysis/references/ves-skill.md": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/experiments/skills/cad-assembly-sequence-analysis/references/ves-skill.md"
+  },
+  "src/battery/harness/experiments/skills/kra-schema-guided-retrieval/SKILL.md": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/experiments/skills/kra-schema-guided-retrieval/SKILL.md"
+  },
+  "src/battery/harness/experiments/skills/pfa-single-part-feature-analysis/SKILL.md": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/experiments/skills/pfa-single-part-feature-analysis/SKILL.md"
+  },
+  "src/battery/harness/experiments/skills/ves-targeted-visual-evidence/SKILL.md": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/experiments/skills/ves-targeted-visual-evidence/SKILL.md"
+  },
+  "src/battery/harness/graph.json": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/graph.json"
+  },
+  "src/battery/harness/requirements.txt": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/requirements.txt"
+  },
+  "src/battery/harness/scripts/build_battery_case_kg.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/scripts/build_battery_case_kg.py"
+  },
+  "src/battery/harness/scripts/build_battery_case_result.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/scripts/build_battery_case_result.py"
+  },
+  "src/battery/harness/scripts/build_vise_case_result.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/scripts/build_vise_case_result.py"
+  },
+  "src/battery/harness/scripts/capture_battery_cad_evidence.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/scripts/capture_battery_cad_evidence.py"
+  },
+  "src/battery/harness/scripts/kra_smoke.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/scripts/kra_smoke.py"
+  },
+  "src/battery/harness/scripts/rebuild_case_neo4j.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/scripts/rebuild_case_neo4j.py"
+  },
+  "src/battery/harness/scripts/run_battery_case.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/scripts/run_battery_case.py"
+  },
+  "src/battery/harness/scripts/run_vise_case.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/scripts/run_vise_case.py"
+  },
+  "src/battery/harness/scripts/validate_assembly_plan.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/scripts/validate_assembly_plan.py"
+  },
+  "src/battery/harness/src/agent/__init__.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/src/agent/__init__.py"
+  },
+  "src/battery/harness/src/agent/agent_mode.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/src/agent/agent_mode.py"
+  },
+  "src/battery/harness/src/agent/assembly_plan_schema.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/src/agent/assembly_plan_schema.py"
+  },
+  "src/battery/harness/src/agent/cad_agent.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/src/agent/cad_agent.py"
+  },
+  "src/battery/harness/src/agent/cad_tools.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/src/agent/cad_tools.py"
+  },
+  "src/battery/harness/src/agent/clamping_schema.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/src/agent/clamping_schema.py"
+  },
+  "src/battery/harness/src/agent/clamping_subagent.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/src/agent/clamping_subagent.py"
+  },
+  "src/battery/harness/src/agent/evidence_gate.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/src/agent/evidence_gate.py"
+  },
+  "src/battery/harness/src/agent/evidence_gate_tools.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/src/agent/evidence_gate_tools.py"
+  },
+  "src/battery/harness/src/agent/kg_tools.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/src/agent/kg_tools.py"
+  },
+  "src/battery/harness/src/agent/knowledge_retrieval_schema.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/src/agent/knowledge_retrieval_schema.py"
+  },
+  "src/battery/harness/src/agent/knowledge_retrieval_subagent.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/src/agent/knowledge_retrieval_subagent.py"
+  },
+  "src/battery/harness/src/agent/llm.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/src/agent/llm.py"
+  },
+  "src/battery/harness/src/agent/part_feature_schema.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/src/agent/part_feature_schema.py"
+  },
+  "src/battery/harness/src/agent/planning_config.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/src/agent/planning_config.py"
+  },
+  "src/battery/harness/src/agent/run_recorder.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/src/agent/run_recorder.py"
+  },
+  "src/battery/harness/src/agent/skill_text.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/src/agent/skill_text.py"
+  },
+  "src/battery/harness/src/agent/visual_evidence_schema.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/src/agent/visual_evidence_schema.py"
+  },
+  "src/battery/harness/src/agent/visual_evidence_subagent.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/src/agent/visual_evidence_subagent.py"
+  },
+  "src/battery/harness/src/case_study/__init__.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/src/case_study/__init__.py"
+  },
+  "src/battery/harness/src/case_study/battery_case_result.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/src/case_study/battery_case_result.py"
+  },
+  "src/battery/harness/src/case_study/battery_kg_builder.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/src/case_study/battery_kg_builder.py"
+  },
+  "src/battery/harness/src/case_study/deepagents_compat.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/src/case_study/deepagents_compat.py"
+  },
+  "src/battery/harness/start_server.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/start_server.py"
+  },
+  "src/battery/harness/tests/test_agent_mode.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/tests/test_agent_mode.py"
+  },
+  "src/battery/harness/tests/test_assembly_interface_field_evidence.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/tests/test_assembly_interface_field_evidence.py"
+  },
+  "src/battery/harness/tests/test_battery_case_kg_builder.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/tests/test_battery_case_kg_builder.py"
+  },
+  "src/battery/harness/tests/test_battery_case_result.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/tests/test_battery_case_result.py"
+  },
+  "src/battery/harness/tests/test_deepagents_compat.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/tests/test_deepagents_compat.py"
+  },
+  "src/battery/harness/tests/test_kg_tools.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/tests/test_kg_tools.py"
+  },
+  "src/battery/harness/tests/test_rebuild_case_neo4j.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/tests/test_rebuild_case_neo4j.py"
+  },
+  "src/battery/harness/tests/test_validate_script_entrypoint.py": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "harness/tests/test_validate_script_entrypoint.py"
+  },
+  "src/battery/only_viewer/.gitignore": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/.gitignore"
+  },
+  "src/battery/only_viewer/CLAUDE.md": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/CLAUDE.md"
+  },
+  "src/battery/only_viewer/MCP_TOOLS.md": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/MCP_TOOLS.md"
+  },
+  "src/battery/only_viewer/README.md": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/README.md"
+  },
+  "src/battery/only_viewer/app.js": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/app.js"
+  },
+  "src/battery/only_viewer/build-contact-dataset.js": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/build-contact-dataset.js"
+  },
+  "src/battery/only_viewer/cad-assembly-sequence-analysis/SKILL.md": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/cad-assembly-sequence-analysis/SKILL.md"
+  },
+  "src/battery/only_viewer/cad-assembly-sequence-analysis/agents/openai.yaml": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/cad-assembly-sequence-analysis/agents/openai.yaml"
+  },
+  "src/battery/only_viewer/cad-assembly-sequence-analysis/references/analysis-checklist.md": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/cad-assembly-sequence-analysis/references/analysis-checklist.md"
+  },
+  "src/battery/only_viewer/docs/assets/home-wireframe.svg": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/docs/assets/home-wireframe.svg"
+  },
+  "src/battery/only_viewer/docs/assets/workbench-wireframe.svg": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/docs/assets/workbench-wireframe.svg"
+  },
+  "src/battery/only_viewer/docs/mcp-evidence-contract.md": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/docs/mcp-evidence-contract.md"
+  },
+  "src/battery/only_viewer/docs/product-spec.md": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/docs/product-spec.md"
+  },
+  "src/battery/only_viewer/index.html": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/index.html"
+  },
+  "src/battery/only_viewer/lib/mock-cad.js": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/lib/mock-cad.js"
+  },
+  "src/battery/only_viewer/lib/project-service.js": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/lib/project-service.js"
+  },
+  "src/battery/only_viewer/main.js": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/main.js"
+  },
+  "src/battery/only_viewer/mcp-server.js": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/mcp-server.js"
+  },
+  "src/battery/only_viewer/mesh-viewer.js": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/mesh-viewer.js"
+  },
+  "src/battery/only_viewer/occt-sidecar.js": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/occt-sidecar.js"
+  },
+  "src/battery/only_viewer/package-lock.json": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/package-lock.json"
+  },
+  "src/battery/only_viewer/package.json": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/package.json"
+  },
+  "src/battery/only_viewer/preload.js": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/preload.js"
+  },
+  "src/battery/only_viewer/project-service.js": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/project-service.js"
+  },
+  "src/battery/only_viewer/src/index.html": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/src/index.html"
+  },
+  "src/battery/only_viewer/src/styles.css": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/src/styles.css"
+  },
+  "src/battery/only_viewer/step-parser.js": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/step-parser.js"
+  },
+  "src/battery/only_viewer/tests/step-parser-encoding.test.js": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/tests/step-parser-encoding.test.js"
+  },
+  "src/battery/only_viewer/ui.css": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/ui.css"
+  },
+  "src/battery/only_viewer/viewer-api.js": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/viewer-api.js"
+  },
+  "src/battery/only_viewer/viewer.js": {
+    "root": "code-git",
+    "commit": "e423152320a0f6f27546ccdc0170b7dcb03baaa1",
+    "path": "only_viewer/viewer.js"
+  },
+  "src/kg_construct/__init__.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/__init__.py"
+  },
+  "src/kg_construct/__main__.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/__main__.py"
+  },
+  "src/kg_construct/cli.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/cli.py"
+  },
+  "src/kg_construct/config.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/config.py"
+  },
+  "src/kg_construct/exporters/__init__.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/exporters/__init__.py"
+  },
+  "src/kg_construct/exporters/neo4j_exporter.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/exporters/neo4j_exporter.py"
+  },
+  "src/kg_construct/extractors/__init__.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/extractors/__init__.py"
+  },
+  "src/kg_construct/extractors/image_extractor.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/extractors/image_extractor.py"
+  },
+  "src/kg_construct/extractors/pdf_extractor.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/extractors/pdf_extractor.py"
+  },
+  "src/kg_construct/extractors/step_extractor.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/extractors/step_extractor.py"
+  },
+  "src/kg_construct/models.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/models.py"
+  },
+  "src/kg_construct/ontology.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/ontology.py"
+  },
+  "src/kg_construct/pipeline.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/pipeline.py"
+  },
+  "src/kg_construct/processors/__init__.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/processors/__init__.py"
+  },
+  "src/kg_construct/processors/drawing_kg_builder.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/processors/drawing_kg_builder.py"
+  },
+  "src/kg_construct/processors/llm_extractor.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/processors/llm_extractor.py"
+  },
+  "src/kg_construct/processors/workflow_builder.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/processors/workflow_builder.py"
+  },
+  "src/kg_construct/README.md": {
+    "root": "code-workspace",
+    "path": "kg_construct/README.md",
+    "source_sha256": "6530b19b5a2a50d98690692f9a7bac9f78edecdbe4b8717d206670d100fb519a",
+    "archive_changes": "Connection example password replaced with a placeholder."
+  },
+  "src/kg_construct/scripts/__init__.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/scripts/__init__.py"
+  },
+  "src/kg_construct/scripts/import_case_schema_to_neo4j.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/scripts/import_case_schema_to_neo4j.py"
+  },
+  "src/kg_construct/scripts/import_case_to_neo4j.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/scripts/import_case_to_neo4j.py"
+  },
+  "src/kg_construct/scripts/smoke_test_llm.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/scripts/smoke_test_llm.py"
+  },
+  "src/kg_construct/tests/test_config_env_loading.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/tests/test_config_env_loading.py"
+  },
+  "src/kg_construct/tests/test_drawing_kg_builder.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/tests/test_drawing_kg_builder.py"
+  },
+  "src/kg_construct/tests/test_image_extractor_client.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/tests/test_image_extractor_client.py"
+  },
+  "src/kg_construct/tests/test_llm_extractor_retry.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/tests/test_llm_extractor_retry.py"
+  },
+  "src/kg_construct/tests/test_smoke_script_entrypoint.py": {
+    "root": "code-workspace",
+    "path": "kg_construct/tests/test_smoke_script_entrypoint.py"
+  },
+  "figures/fig-01/manuscript.png": {
+    "root": "paper",
+    "path": "1103论文修订稿_案例批注回复1.docx",
+    "member": "word/media/image1.png"
+  },
+  "figures/fig-01/october-high-resolution.png": {
+    "root": "paper",
+    "path": "汇总/基于可追溯知识图谱与多智能体证据闭环的装配序列规划_第四章更新.docx",
+    "member": "word/media/image1.png"
+  },
+  "figures/fig-01/source/two_stage_framework_zh_v4.svg": {
+    "root": "paper",
+    "path": "论文插图/two_stage_framework_zh_v4.svg"
+  },
+  "figures/fig-01/source/two_stage_framework_zh_v4.pdf": {
+    "root": "paper",
+    "path": "论文插图/two_stage_framework_zh_v4.pdf"
+  },
+  "figures/fig-01/source/two_stage_framework_zh_v4_600dpi.png": {
+    "root": "paper",
+    "path": "论文插图/two_stage_framework_zh_v4_600dpi.png"
+  },
+  "figures/fig-01/source/export_figure_zh_v4.ps1": {
+    "root": "paper",
+    "path": "论文插图/export_figure_zh_v4.ps1"
+  },
+  "figures/fig-02/manuscript.png": {
+    "root": "paper",
+    "path": "1103论文修订稿_案例批注回复1.docx",
+    "member": "word/media/image2.png"
+  },
+  "figures/fig-02/october-high-resolution.png": {
+    "root": "paper",
+    "path": "汇总/基于可追溯知识图谱与多智能体证据闭环的装配序列规划_第四章更新.docx",
+    "member": "word/media/image2.png"
+  },
+  "figures/fig-02/source/图2_来源候选.svg": {
+    "root": "paper",
+    "path": "汇总/插图/SVG来源候选/图2_来源候选.svg"
+  },
+  "figures/fig-02/source/Fig2_KG_three_layers_source.svg": {
+    "root": "paper",
+    "path": "论文插图/Fig2_KG_three_layers_source.svg"
+  },
+  "figures/fig-02/source/Fig2_KG_three_layers.pdf": {
+    "root": "paper",
+    "path": "论文插图/Fig2_KG_three_layers.pdf"
+  },
+  "figures/fig-02/source/Fig2_KG_three_layers_notes.md": {
+    "root": "paper",
+    "path": "论文插图/Fig2_KG_three_layers_notes.md"
+  },
+  "figures/fig-02/source/render_cuboid.cjs": {
+    "root": "paper",
+    "path": "论文插图/图2-知识图谱构建/空间布局输出/render_cuboid.cjs"
+  },
+  "figures/fig-02/source/render_layout.cjs": {
+    "root": "paper",
+    "path": "论文插图/图2-知识图谱构建/空间布局输出/render_layout.cjs"
+  },
+  "figures/fig-02/source/render_reference_layout.cjs": {
+    "root": "paper",
+    "path": "论文插图/图2-知识图谱构建/空间布局输出/render_reference_layout.cjs"
+  },
+  "figures/fig-02/source/test_renderer.cjs": {
+    "root": "paper",
+    "path": "论文插图/图2-知识图谱构建/空间布局输出/test_renderer.cjs"
+  },
+  "figures/fig-02/source/cuboid_geometry.json": {
+    "root": "paper",
+    "path": "论文插图/图2-知识图谱构建/空间布局输出/cuboid_geometry.json"
+  },
+  "figures/fig-02/source/装配知识图谱_长方体交互预览.html": {
+    "root": "paper",
+    "path": "论文插图/图2-知识图谱构建/空间布局输出/装配知识图谱_长方体交互预览.html"
+  },
+  "figures/fig-03/manuscript.png": {
+    "root": "paper",
+    "path": "1103论文修订稿_案例批注回复1.docx",
+    "member": "word/media/image3.png"
+  },
+  "figures/fig-03/october-high-resolution.png": {
+    "root": "paper",
+    "path": "汇总/基于可追溯知识图谱与多智能体证据闭环的装配序列规划_第四章更新.docx",
+    "member": "word/media/image3.png"
+  },
+  "figures/fig-03/source/图3_多智能体证据闭环_高度还原.svg": {
+    "root": "paper",
+    "path": "论文插图/图3-多智能体运行/图3_多智能体证据闭环_高度还原.svg"
+  },
+  "figures/fig-03/source/图3_SVG处理说明.txt": {
+    "root": "paper",
+    "path": "论文插图/图3-多智能体运行/图3_SVG处理说明.txt"
+  },
+  "figures/fig-03/source/图3_审阅修订候选.svg": {
+    "root": "paper",
+    "path": "汇总/插图/审阅修订候选/图3_审阅修订候选.svg"
+  },
+  "figures/fig-03/source/图3_审阅修订候选.png": {
+    "root": "paper",
+    "path": "汇总/插图/审阅修订候选/图3_审阅修订候选.png"
+  },
+  "figures/fig-03/source/Fig3_online_planning_workflow_zh.svg": {
+    "root": "paper",
+    "path": "论文插图/Fig3_online_planning_workflow_zh.svg"
+  },
+  "figures/fig-03/source/Fig3_online_planning_workflow_zh.pdf": {
+    "root": "paper",
+    "path": "论文插图/Fig3_online_planning_workflow_zh.pdf"
+  },
+  "figures/fig-04/manuscript.png": {
+    "root": "paper",
+    "path": "1103论文修订稿_案例批注回复1.docx",
+    "member": "word/media/image4.png"
+  },
+  "figures/fig-04/october-high-resolution.png": {
+    "root": "paper",
+    "path": "汇总/基于可追溯知识图谱与多智能体证据闭环的装配序列规划_第四章更新.docx",
+    "member": "word/media/image4.png"
+  },
+  "figures/fig-04/source/图4_三个专业智能体_高度还原.svg": {
+    "root": "paper",
+    "path": "论文插图/图4-子智能体功能/图4_三个专业智能体_高度还原.svg"
+  },
+  "figures/fig-04/source/图4_SVG处理说明.txt": {
+    "root": "paper",
+    "path": "论文插图/图4-子智能体功能/图4_SVG处理说明.txt"
+  },
+  "figures/fig-04/source/Fig4_specialized_agents_source.svg": {
+    "root": "paper",
+    "path": "论文插图/Fig4_specialized_agents_source.svg"
+  },
+  "figures/fig-04/source/Fig4_specialized_agents.pdf": {
+    "root": "paper",
+    "path": "论文插图/Fig4_specialized_agents.pdf"
+  },
+  "figures/fig-04/source/Fig4_design_notes.md": {
+    "root": "paper",
+    "path": "论文插图/Fig4_design_notes.md"
+  },
+  "figures/fig-05/manuscript.png": {
+    "root": "paper",
+    "path": "1103论文修订稿_案例批注回复1.docx",
+    "member": "word/media/image5.png"
+  },
+  "figures/fig-05/october-high-resolution.png": {
+    "root": "paper",
+    "path": "汇总/基于可追溯知识图谱与多智能体证据闭环的装配序列规划_第四章更新.docx",
+    "member": "word/media/image5.png"
+  },
+  "figures/fig-05/source/案例一_虎钳原始材料.svg": {
+    "root": "cases",
+    "path": "案例插图_原始材料/案例一_虎钳原始材料.svg"
+  },
+  "figures/fig-05/source/案例一_虎钳原始材料.pdf": {
+    "root": "cases",
+    "path": "案例插图_原始材料/案例一_虎钳原始材料.pdf"
+  },
+  "figures/fig-06/manuscript.png": {
+    "root": "paper",
+    "path": "1103论文修订稿_案例批注回复1.docx",
+    "member": "word/media/image6.png"
+  },
+  "figures/fig-06/october-high-resolution.png": {
+    "root": "paper",
+    "path": "汇总/基于可追溯知识图谱与多智能体证据闭环的装配序列规划_第四章更新.docx",
+    "member": "word/media/image6.png"
+  },
+  "figures/fig-06/source/虎钳知识图谱_全局与四处局部放大.svg": {
+    "root": "cases",
+    "path": "案例插图_虎钳知识图谱/全局与局部放大/虎钳知识图谱_全局与四处局部放大.svg"
+  },
+  "figures/fig-06/source/虎钳知识图谱_全局与四处局部放大.pdf": {
+    "root": "cases",
+    "path": "案例插图_虎钳知识图谱/全局与局部放大/虎钳知识图谱_全局与四处局部放大.pdf"
+  },
+  "figures/fig-06/source/放大窗重新布局核对.json": {
+    "root": "cases",
+    "path": "案例插图_虎钳知识图谱/全局与局部放大/放大窗重新布局核对.json"
+  },
+  "figures/fig-06/source/素材与放大区核对.json": {
+    "root": "cases",
+    "path": "案例插图_虎钳知识图谱/全局与局部放大/素材与放大区核对.json"
+  },
+  "figures/fig-06/source/说明.txt": {
+    "root": "cases",
+    "path": "案例插图_虎钳知识图谱/全局与局部放大/说明.txt"
+  },
+  "figures/fig-07/manuscript.png": {
+    "root": "paper",
+    "path": "1103论文修订稿_案例批注回复1.docx",
+    "member": "word/media/image7.png"
+  },
+  "figures/fig-07/october-high-resolution.png": {
+    "root": "paper",
+    "path": "汇总/基于可追溯知识图谱与多智能体证据闭环的装配序列规划_第四章更新.docx",
+    "member": "word/media/image7.png"
+  },
+  "figures/fig-07/source/案例一-机用虎钳执行轨迹流程图_微调优化_可编辑文字.svg": {
+    "root": "paper",
+    "path": "论文插图/案例图/案例一：机用虎钳执行轨迹流程图_微调优化_可编辑文字.svg"
+  },
+  "figures/fig-07/source/图6_虎钳案例运行路线.svg": {
+    "root": "cases",
+    "path": "案例研究工作区/06_虎钳章节重组/图6_执行轨迹/图6_虎钳案例运行路线.svg"
+  },
+  "figures/fig-07/source/图6_虎钳案例执行轨迹.pdf": {
+    "root": "cases",
+    "path": "案例研究工作区/06_虎钳章节重组/图6_执行轨迹/图6_虎钳案例执行轨迹.pdf"
+  },
+  "figures/fig-07/source/图6_图题与正文说明.md": {
+    "root": "cases",
+    "path": "案例研究工作区/06_虎钳章节重组/图6_执行轨迹/图6_图题与正文说明.md"
+  },
+  "figures/fig-07/source/图6_审阅修订候选.svg": {
+    "root": "paper",
+    "path": "汇总/插图/审阅修订候选/图6_审阅修订候选.svg"
+  },
+  "figures/fig-07/source/图6_审阅修订候选.png": {
+    "root": "paper",
+    "path": "汇总/插图/审阅修订候选/图6_审阅修订候选.png"
+  },
+  "figures/fig-08/manuscript.png": {
+    "root": "paper",
+    "path": "1103论文修订稿_案例批注回复1.docx",
+    "member": "word/media/image8.png"
+  },
+  "figures/fig-08/october-high-resolution.png": {
+    "root": "paper",
+    "path": "汇总/基于可追溯知识图谱与多智能体证据闭环的装配序列规划_第四章更新.docx",
+    "member": "word/media/image8.png"
+  },
+  "figures/fig-08/source/机用虎钳候选装配结果_S3修正版.svg": {
+    "root": "cases",
+    "path": "虎钳装配序列图_表7/S3装入侧修正版_v5/机用虎钳候选装配结果_S3修正版.svg"
+  },
+  "figures/fig-08/source/机用虎钳候选装配结果_S3修正版.pdf": {
+    "root": "cases",
+    "path": "虎钳装配序列图_表7/S3装入侧修正版_v5/机用虎钳候选装配结果_S3修正版.pdf"
+  },
+  "figures/fig-08/source/图注.txt": {
+    "root": "cases",
+    "path": "虎钳装配序列图_表7/S3装入侧修正版_v5/图注.txt"
+  },
+  "figures/fig-08/source/约束核对.json": {
+    "root": "cases",
+    "path": "虎钳装配序列图_表7/S3装入侧修正版_v5/约束核对.json"
+  },
+  "figures/fig-08/source/步骤语义与标签.json": {
+    "root": "cases",
+    "path": "虎钳装配序列图_表7/S3装入侧修正版_v5/步骤语义与标签.json"
+  },
+  "figures/fig-08/source/S3_钳口板侧紧固.png": {
+    "root": "cases",
+    "path": "虎钳装配序列图_表7/S3装入侧修正版_v5/S3_钳口板侧紧固.png"
+  },
+  "figures/fig-09/manuscript.png": {
+    "root": "paper",
+    "path": "1103论文修订稿_案例批注回复1.docx",
+    "member": "word/media/image9.png"
+  },
+  "figures/fig-09/october-high-resolution.png": {
+    "root": "paper",
+    "path": "汇总/基于可追溯知识图谱与多智能体证据闭环的装配序列规划_第四章更新.docx",
+    "member": "word/media/image9.png"
+  },
+  "figures/fig-09/source/案例二_锂电池原始材料.svg": {
+    "root": "cases",
+    "path": "案例插图_原始材料/案例二_锂电池原始材料.svg"
+  },
+  "figures/fig-09/source/案例二_锂电池原始材料.pdf": {
+    "root": "cases",
+    "path": "案例插图_原始材料/案例二_锂电池原始材料.pdf"
+  },
+  "figures/fig-09/source/材料来源与使用说明.txt": {
+    "root": "cases",
+    "path": "案例插图_原始材料/材料来源与使用说明.txt"
+  },
+  "figures/fig-10/manuscript.png": {
+    "root": "paper",
+    "path": "1103论文修订稿_案例批注回复1.docx",
+    "member": "word/media/image10.png"
+  },
+  "figures/fig-10/october-high-resolution.png": {
+    "root": "paper",
+    "path": "汇总/基于可追溯知识图谱与多智能体证据闭环的装配序列规划_第四章更新.docx",
+    "member": "word/media/image10.png"
+  },
+  "figures/fig-10/source/锂电池知识图谱_全局与关键子图.svg": {
+    "root": "cases",
+    "path": "案例插图_锂电池知识图谱/全局与局部放大/锂电池知识图谱_全局与关键子图.svg"
+  },
+  "figures/fig-10/source/锂电池知识图谱_全局与关键子图.pdf": {
+    "root": "cases",
+    "path": "案例插图_锂电池知识图谱/全局与局部放大/锂电池知识图谱_全局与关键子图.pdf"
+  },
+  "figures/fig-10/source/放大窗重新布局核对.json": {
+    "root": "cases",
+    "path": "案例插图_锂电池知识图谱/全局与局部放大/放大窗重新布局核对.json"
+  },
+  "figures/fig-11/manuscript.png": {
+    "root": "paper",
+    "path": "1103论文修订稿_案例批注回复1.docx",
+    "member": "word/media/image11.png"
+  },
+  "figures/fig-11/october-high-resolution.png": {
+    "root": "paper",
+    "path": "汇总/基于可追溯知识图谱与多智能体证据闭环的装配序列规划_第四章更新.docx",
+    "member": "word/media/image11.png"
+  },
+  "figures/fig-11/source/锂电池模组装配规划流程图_微调优化_可编辑文字.svg": {
+    "root": "paper",
+    "path": "论文插图/案例图/锂电池模组装配规划流程图_微调优化_可编辑文字.svg"
+  },
+  "figures/fig-11/source/锂电池案例执行轨迹.svg": {
+    "root": "cases",
+    "path": "案例研究工作区/07_锂电池执行轨迹/锂电池案例执行轨迹.svg"
+  },
+  "figures/fig-11/source/锂电池案例执行轨迹.pdf": {
+    "root": "cases",
+    "path": "案例研究工作区/07_锂电池执行轨迹/锂电池案例执行轨迹.pdf"
+  },
+  "figures/fig-11/source/锂电池执行轨迹_整理与图注.md": {
+    "root": "cases",
+    "path": "案例研究工作区/07_锂电池执行轨迹/锂电池执行轨迹_整理与图注.md"
+  },
+  "figures/fig-11/source/图8_审阅修订候选.svg": {
+    "root": "paper",
+    "path": "汇总/插图/审阅修订候选/图8_审阅修订候选.svg"
+  },
+  "figures/fig-11/source/图8_审阅修订候选.png": {
+    "root": "paper",
+    "path": "汇总/插图/审阅修订候选/图8_审阅修订候选.png"
+  },
+  "figures/supplement-battery-sequence/CAD阶段素材/S1_完成位姿.png": {
+    "root": "cases",
+    "path": "锂电池装配序列图_表9/CAD阶段素材/S1_完成位姿.png"
+  },
+  "figures/supplement-battery-sequence/CAD阶段素材/S2_完成位姿.png": {
+    "root": "cases",
+    "path": "锂电池装配序列图_表9/CAD阶段素材/S2_完成位姿.png"
+  },
+  "figures/supplement-battery-sequence/CAD阶段素材/S3_完成位姿.png": {
+    "root": "cases",
+    "path": "锂电池装配序列图_表9/CAD阶段素材/S3_完成位姿.png"
+  },
+  "figures/supplement-battery-sequence/CAD阶段素材/S4_完成位姿.png": {
+    "root": "cases",
+    "path": "锂电池装配序列图_表9/CAD阶段素材/S4_完成位姿.png"
+  },
+  "figures/supplement-battery-sequence/CAD阶段素材/S5_完成位姿.png": {
+    "root": "cases",
+    "path": "锂电池装配序列图_表9/CAD阶段素材/S5_完成位姿.png"
+  },
+  "figures/supplement-battery-sequence/CAD阶段素材/S6_完成位姿.png": {
+    "root": "cases",
+    "path": "锂电池装配序列图_表9/CAD阶段素材/S6_完成位姿.png"
+  },
+  "figures/supplement-battery-sequence/数据核查说明.txt": {
+    "root": "cases",
+    "path": "锂电池装配序列图_表9/数据核查说明.txt"
+  },
+  "figures/supplement-battery-sequence/锂电池模组_结构化候选装配结果.pdf": {
+    "root": "cases",
+    "path": "锂电池装配序列图_表9/锂电池模组_结构化候选装配结果.pdf"
+  },
+  "figures/supplement-battery-sequence/锂电池模组_结构化候选装配结果.svg": {
+    "root": "cases",
+    "path": "锂电池装配序列图_表9/锂电池模组_结构化候选装配结果.svg"
+  },
+  "figures/supplement-battery-sequence/锂电池模组_结构化候选装配结果_600dpi.png": {
+    "root": "cases",
+    "path": "锂电池装配序列图_表9/锂电池模组_结构化候选装配结果_600dpi.png"
+  },
+  "figures/tooling/raw-material-figures/battery_doc-1.png": {
+    "root": "cases",
+    "path": ".codex-case-layout/battery_doc-1.png"
+  },
+  "figures/tooling/raw-material-figures/battery_doc-2.png": {
+    "root": "cases",
+    "path": ".codex-case-layout/battery_doc-2.png"
+  },
+  "figures/tooling/raw-material-figures/battery_doc-3.png": {
+    "root": "cases",
+    "path": ".codex-case-layout/battery_doc-3.png"
+  },
+  "figures/tooling/raw-material-figures/build_layout.py": {
+    "root": "cases",
+    "path": ".codex-case-layout/build_layout.py"
+  },
+  "figures/tooling/raw-material-figures/inspect_sources.py": {
+    "root": "cases",
+    "path": ".codex-case-layout/inspect_sources.py"
+  },
+  "figures/tooling/raw-material-figures/vise_doc-27.png": {
+    "root": "cases",
+    "path": ".codex-case-layout/vise_doc-27.png"
+  },
+  "figures/tooling/raw-material-figures/vise_doc-28.png": {
+    "root": "cases",
+    "path": ".codex-case-layout/vise_doc-28.png"
+  },
+  "figures/tooling/raw-material-figures/案例一_虎钳原始材料_sources.json": {
+    "root": "cases",
+    "path": ".codex-case-layout/案例一_虎钳原始材料_sources.json"
+  },
+  "figures/tooling/raw-material-figures/案例二_锂电池原始材料_sources.json": {
+    "root": "cases",
+    "path": ".codex-case-layout/案例二_锂电池原始材料_sources.json"
+  },
+  "figures/tooling/vise-graph/build_kg_figure.py": {
+    "root": "cases",
+    "path": ".codex-kg-layout/build_kg_figure.py"
+  },
+  "figures/tooling/vise-graph/build_source_zoom_figure.py": {
+    "root": "cases",
+    "path": ".codex-kg-layout/build_source_zoom_figure.py"
+  },
+  "figures/tooling/vise-graph/compose_global_zooms.py": {
+    "root": "cases",
+    "path": ".codex-kg-layout/compose_global_zooms.py"
+  },
+  "figures/tooling/vise-graph/compose_reflowed_zooms.py": {
+    "root": "cases",
+    "path": ".codex-kg-layout/compose_reflowed_zooms.py"
+  },
+  "figures/tooling/vise-graph/d3.v7.min.js": {
+    "root": "cases",
+    "path": ".codex-kg-layout/d3.v7.min.js"
+  },
+  "figures/tooling/vise-graph/finalize_subgraphs.py": {
+    "root": "cases",
+    "path": ".codex-kg-layout/finalize_subgraphs.py"
+  },
+  "figures/tooling/vise-graph/full_d3_layout.json": {
+    "root": "cases",
+    "path": ".codex-kg-layout/full_d3_layout.json"
+  },
+  "figures/tooling/vise-graph/global_positions.json": {
+    "root": "cases",
+    "path": ".codex-kg-layout/global_positions.json"
+  },
+  "figures/tooling/vise-graph/layout_full_d3.cjs": {
+    "root": "cases",
+    "path": ".codex-kg-layout/layout_full_d3.cjs"
+  },
+  "figures/tooling/vise-graph/layout_subgraphs.cjs": {
+    "root": "cases",
+    "path": ".codex-kg-layout/layout_subgraphs.cjs"
+  },
+  "figures/tooling/vise-graph/read_graph.py": {
+    "root": "cases",
+    "path": ".codex-kg-layout/read_graph.py"
+  },
+  "figures/tooling/vise-graph/render_full_d3.py": {
+    "root": "cases",
+    "path": ".codex-kg-layout/render_full_d3.py"
+  },
+  "figures/tooling/vise-graph/render_subgraphs.py": {
+    "root": "cases",
+    "path": ".codex-kg-layout/render_subgraphs.py"
+  },
+  "figures/tooling/vise-graph/select_subgraphs.py": {
+    "root": "cases",
+    "path": ".codex-kg-layout/select_subgraphs.py"
+  },
+  "figures/tooling/vise-graph/selected_subgraphs.json": {
+    "root": "cases",
+    "path": ".codex-kg-layout/selected_subgraphs.json"
+  },
+  "figures/tooling/vise-graph/subgraphs_layout.json": {
+    "root": "cases",
+    "path": ".codex-kg-layout/subgraphs_layout.json"
+  },
+  "figures/tooling/battery-graph/build_compositor.py": {
+    "root": "cases",
+    "path": ".codex-battery-kg-layout/build_compositor.py"
+  },
+  "figures/tooling/battery-graph/build_renderer.py": {
+    "root": "cases",
+    "path": ".codex-battery-kg-layout/build_renderer.py"
+  },
+  "figures/tooling/battery-graph/circular_positions.json": {
+    "root": "cases",
+    "path": ".codex-battery-kg-layout/circular_positions.json"
+  },
+  "figures/tooling/battery-graph/compose_battery.py": {
+    "root": "cases",
+    "path": ".codex-battery-kg-layout/compose_battery.py"
+  },
+  "figures/tooling/battery-graph/composition_base.py": {
+    "root": "cases",
+    "path": ".codex-battery-kg-layout/composition_base.py"
+  },
+  "figures/tooling/battery-graph/d3.v7.min.js": {
+    "root": "cases",
+    "path": ".codex-battery-kg-layout/d3.v7.min.js"
+  },
+  "figures/tooling/battery-graph/finalize_assets.py": {
+    "root": "cases",
+    "path": ".codex-battery-kg-layout/finalize_assets.py"
+  },
+  "figures/tooling/battery-graph/global_layout.json": {
+    "root": "cases",
+    "path": ".codex-battery-kg-layout/global_layout.json"
+  },
+  "figures/tooling/battery-graph/inspect_graph.py": {
+    "root": "cases",
+    "path": ".codex-battery-kg-layout/inspect_graph.py"
+  },
+  "figures/tooling/battery-graph/layout_global.cjs": {
+    "root": "cases",
+    "path": ".codex-battery-kg-layout/layout_global.cjs"
+  },
+  "figures/tooling/battery-graph/prepare_graphs.py": {
+    "root": "cases",
+    "path": ".codex-battery-kg-layout/prepare_graphs.py"
+  },
+  "figures/tooling/battery-graph/read_graph.py": {
+    "root": "cases",
+    "path": ".codex-battery-kg-layout/read_graph.py"
+  },
+  "figures/tooling/battery-graph/render_global.py": {
+    "root": "cases",
+    "path": ".codex-battery-kg-layout/render_global.py"
+  },
+  "figures/tooling/battery-graph/selected_subgraphs.json": {
+    "root": "cases",
+    "path": ".codex-battery-kg-layout/selected_subgraphs.json"
+  },
+  "figures/tooling/vise-sequence/build_paper_tree.py": {
+    "root": "cases",
+    "path": ".codex-vise-sequence/build_paper_tree.py"
+  },
+  "figures/tooling/vise-sequence/build_result_semantics.py": {
+    "root": "cases",
+    "path": ".codex-vise-sequence/build_result_semantics.py"
+  },
+  "figures/tooling/vise-sequence/build_s3_side_fix.py": {
+    "root": "cases",
+    "path": ".codex-vise-sequence/build_s3_side_fix.py"
+  },
+  "figures/tooling/vise-sequence/build_sequence.py": {
+    "root": "cases",
+    "path": ".codex-vise-sequence/build_sequence.py"
+  },
+  "figures/tooling/battery-sequence/cad_audit.json": {
+    "root": "cases",
+    "path": ".codex-battery-sequence/cad_audit.json"
+  },
+  "figures/tooling/battery-sequence/cad_renderer.html": {
+    "root": "cases",
+    "path": ".codex-battery-sequence/cad_renderer.html"
+  },
+  "figures/tooling/battery-sequence/compose_result.py": {
+    "root": "cases",
+    "path": ".codex-battery-sequence/compose_result.py"
+  },
+  "figures/tooling/battery-sequence/launch_render.cjs": {
+    "root": "cases",
+    "path": ".codex-battery-sequence/launch_render.cjs"
+  },
+  "figures/tooling/battery-sequence/plan_steps_raw.json": {
+    "root": "cases",
+    "path": ".codex-battery-sequence/plan_steps_raw.json"
+  },
+  "figures/tooling/battery-sequence/prepare_cad.py": {
+    "root": "cases",
+    "path": ".codex-battery-sequence/prepare_cad.py"
+  },
+  "figures/tooling/battery-sequence/render_data.json": {
+    "root": "cases",
+    "path": ".codex-battery-sequence/render_data.json"
+  },
+  "figures/tooling/battery-sequence/render_electron.cjs": {
+    "root": "cases",
+    "path": ".codex-battery-sequence/render_electron.cjs"
+  },
+  "figures/tooling/battery-sequence/render_metadata.json": {
+    "root": "cases",
+    "path": ".codex-battery-sequence/render_metadata.json"
+  },
+  "figures/tooling/battery-sequence/verify_result.py": {
+    "root": "cases",
+    "path": ".codex-battery-sequence/verify_result.py"
+  },
+  "results/vise/paper-review-plan.json": {
+    "root": "paper",
+    "path": "汇总/审核工作区/本轮修订/虎钳候选_审阅派生记录.json"
+  },
+  "manuscript/previous/reference-draft-figures/图6_投稿前精简.png": {
+    "root": "paper",
+    "path": "汇总/投稿前精修/插图/图6_投稿前精简.png"
+  },
+  "manuscript/previous/reference-draft-figures/图8_投稿前精简.png": {
+    "root": "paper",
+    "path": "汇总/投稿前精修/插图/图8_投稿前精简.png"
+  },
+  "results/vise/geometry-figures/original-preassembly.svg": {
+    "root": "cases",
+    "path": "案例研究工作区/04_运行产物/huqian_complete_v2/interference/20260728T142950Z-paper-v2/figures/original-preassembly.svg"
+  },
+  "results/vise/geometry-figures/corrected-moving-jaw.svg": {
+    "root": "cases",
+    "path": "案例研究工作区/04_运行产物/huqian_complete_v2/interference/20260728T142950Z-paper-v2/figures/corrected-moving-jaw.svg"
+  }
+}

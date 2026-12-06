@@ -1,0 +1,526 @@
+[
+  {
+    "step": "S1",
+    "visible": [
+      "node-3",
+      "node-4",
+      "node-5",
+      "node-6",
+      "node-7",
+      "node-8",
+      "node-9",
+      "node-10",
+      "node-11",
+      "node-12",
+      "node-13"
+    ],
+    "highlighted": [
+      "node-3",
+      "node-4",
+      "node-5",
+      "node-6",
+      "node-7",
+      "node-8",
+      "node-9",
+      "node-10",
+      "node-11",
+      "node-12",
+      "node-13"
+    ],
+    "camera": {
+      "position": [
+        560,
+        -429,
+        517.05
+      ],
+      "up": [
+        0,
+        -1,
+        0
+      ],
+      "left": -300,
+      "right": 300,
+      "top": 200,
+      "bottom": -200
+    },
+    "ghost": false,
+    "filename": "S1_完成位姿.png"
+  },
+  {
+    "step": "S2",
+    "visible": [
+      "node-3",
+      "node-4",
+      "node-5",
+      "node-6",
+      "node-7",
+      "node-8",
+      "node-9",
+      "node-10",
+      "node-11",
+      "node-12",
+      "node-13",
+      "node-14",
+      "node-15"
+    ],
+    "highlighted": [
+      "node-14",
+      "node-15"
+    ],
+    "camera": {
+      "position": [
+        560,
+        -429,
+        517.05
+      ],
+      "up": [
+        0,
+        -1,
+        0
+      ],
+      "left": -300,
+      "right": 300,
+      "top": 200,
+      "bottom": -200
+    },
+    "ghost": false,
+    "filename": "S2_完成位姿.png"
+  },
+  {
+    "step": "S3",
+    "visible": [
+      "node-3",
+      "node-4",
+      "node-5",
+      "node-6",
+      "node-7",
+      "node-8",
+      "node-9",
+      "node-10",
+      "node-11",
+      "node-12",
+      "node-13",
+      "node-14",
+      "node-15",
+      "node-16",
+      "node-17"
+    ],
+    "highlighted": [
+      "node-16",
+      "node-17"
+    ],
+    "camera": {
+      "position": [
+        560,
+        -429,
+        517.05
+      ],
+      "up": [
+        0,
+        -1,
+        0
+      ],
+      "left": -300,
+      "right": 300,
+      "top": 200,
+      "bottom": -200
+    },
+    "ghost": false,
+    "filename": "S3_完成位姿.png"
+  },
+  {
+    "step": "S4",
+    "visible": [
+      "node-3",
+      "node-4",
+      "node-5",
+      "node-6",
+      "node-7",
+      "node-8",
+      "node-9",
+      "node-10",
+      "node-11",
+      "node-12",
+      "node-13",
+      "node-14",
+      "node-15",
+      "node-16",
+      "node-17",
+      "node-18",
+      "node-19"
+    ],
+    "highlighted": [
+      "node-18",
+      "node-19"
+    ],
+    "camera": {
+      "position": [
+        560,
+        -429,
+        517.05
+      ],
+      "up": [
+        0,
+        -1,
+        0
+      ],
+      "left": -300,
+      "right": 300,
+      "top": 200,
+      "bottom": -200
+    },
+    "ghost": false,
+    "filename": "S4_完成位姿.png"
+  },
+  {
+    "step": "S5",
+    "visible": [
+      "node-3",
+      "node-4",
+      "node-5",
+      "node-6",
+      "node-7",
+      "node-8",
+      "node-9",
+      "node-10",
+      "node-11",
+      "node-12",
+      "node-13",
+      "node-14",
+      "node-15",
+      "node-16",
+      "node-17",
+      "node-18",
+      "node-19",
+      "node-20"
+    ],
+    "highlighted": [
+      "node-20"
+    ],
+    "camera": {
+      "position": [
+        560,
+        -429,
+        517.05
+      ],
+      "up": [
+        0,
+        -1,
+        0
+      ],
+      "left": -300,
+      "right": 300,
+      "top": 200,
+      "bottom": -200
+    },
+    "ghost": false,
+    "filename": "S5_完成位姿.png"
+  },
+  {
+    "step": "S6",
+    "visible": [
+      "node-3",
+      "node-4",
+      "node-5",
+      "node-6",
+      "node-7",
+      "node-8",
+      "node-9",
+      "node-10",
+      "node-11",
+      "node-12",
+      "node-13",
+      "node-14",
+      "node-15",
+      "node-16",
+      "node-17",
+      "node-18",
+      "node-19",
+      "node-20",
+      "node-21"
+    ],
+    "highlighted": [
+      "node-21"
+    ],
+    "camera": {
+      "position": [
+        560,
+        -429,
+        517.05
+      ],
+      "up": [
+        0,
+        -1,
+        0
+      ],
+      "left": -300,
+      "right": 300,
+      "top": 200,
+      "bottom": -200
+    },
+    "ghost": false,
+    "filename": "S6_完成位姿.png"
+  },
+  {
+    "step": "S1",
+    "visible": [
+      "node-3",
+      "node-4",
+      "node-5",
+      "node-6",
+      "node-7",
+      "node-8",
+      "node-9",
+      "node-10",
+      "node-11",
+      "node-12",
+      "node-13"
+    ],
+    "highlighted": [
+      "node-3",
+      "node-4",
+      "node-5",
+      "node-6",
+      "node-7",
+      "node-8",
+      "node-9",
+      "node-10",
+      "node-11",
+      "node-12",
+      "node-13"
+    ],
+    "camera": {
+      "position": [
+        560,
+        -429,
+        517.05
+      ],
+      "up": [
+        0,
+        -1,
+        0
+      ],
+      "left": -300,
+      "right": 300,
+      "top": 200,
+      "bottom": -200
+    },
+    "ghost": true,
+    "filename": "S1_透明上下文.png"
+  },
+  {
+    "step": "S2",
+    "visible": [
+      "node-3",
+      "node-4",
+      "node-5",
+      "node-6",
+      "node-7",
+      "node-8",
+      "node-9",
+      "node-10",
+      "node-11",
+      "node-12",
+      "node-13",
+      "node-14",
+      "node-15"
+    ],
+    "highlighted": [
+      "node-14",
+      "node-15"
+    ],
+    "camera": {
+      "position": [
+        560,
+        -429,
+        517.05
+      ],
+      "up": [
+        0,
+        -1,
+        0
+      ],
+      "left": -300,
+      "right": 300,
+      "top": 200,
+      "bottom": -200
+    },
+    "ghost": true,
+    "filename": "S2_透明上下文.png"
+  },
+  {
+    "step": "S3",
+    "visible": [
+      "node-3",
+      "node-4",
+      "node-5",
+      "node-6",
+      "node-7",
+      "node-8",
+      "node-9",
+      "node-10",
+      "node-11",
+      "node-12",
+      "node-13",
+      "node-14",
+      "node-15",
+      "node-16",
+      "node-17"
+    ],
+    "highlighted": [
+      "node-16",
+      "node-17"
+    ],
+    "camera": {
+      "position": [
+        560,
+        -429,
+        517.05
+      ],
+      "up": [
+        0,
+        -1,
+        0
+      ],
+      "left": -300,
+      "right": 300,
+      "top": 200,
+      "bottom": -200
+    },
+    "ghost": true,
+    "filename": "S3_透明上下文.png"
+  },
+  {
+    "step": "S4",
+    "visible": [
+      "node-3",
+      "node-4",
+      "node-5",
+      "node-6",
+      "node-7",
+      "node-8",
+      "node-9",
+      "node-10",
+      "node-11",
+      "node-12",
+      "node-13",
+      "node-14",
+      "node-15",
+      "node-16",
+      "node-17",
+      "node-18",
+      "node-19"
+    ],
+    "highlighted": [
+      "node-18",
+      "node-19"
+    ],
+    "camera": {
+      "position": [
+        560,
+        -429,
+        517.05
+      ],
+      "up": [
+        0,
+        -1,
+        0
+      ],
+      "left": -300,
+      "right": 300,
+      "top": 200,
+      "bottom": -200
+    },
+    "ghost": true,
+    "filename": "S4_透明上下文.png"
+  },
+  {
+    "step": "S5",
+    "visible": [
+      "node-3",
+      "node-4",
+      "node-5",
+      "node-6",
+      "node-7",
+      "node-8",
+      "node-9",
+      "node-10",
+      "node-11",
+      "node-12",
+      "node-13",
+      "node-14",
+      "node-15",
+      "node-16",
+      "node-17",
+      "node-18",
+      "node-19",
+      "node-20"
+    ],
+    "highlighted": [
+      "node-20"
+    ],
+    "camera": {
+      "position": [
+        560,
+        -429,
+        517.05
+      ],
+      "up": [
+        0,
+        -1,
+        0
+      ],
+      "left": -300,
+      "right": 300,
+      "top": 200,
+      "bottom": -200
+    },
+    "ghost": true,
+    "filename": "S5_透明上下文.png"
+  },
+  {
+    "step": "S6",
+    "visible": [
+      "node-3",
+      "node-4",
+      "node-5",
+      "node-6",
+      "node-7",
+      "node-8",
+      "node-9",
+      "node-10",
+      "node-11",
+      "node-12",
+      "node-13",
+      "node-14",
+      "node-15",
+      "node-16",
+      "node-17",
+      "node-18",
+      "node-19",
+      "node-20",
+      "node-21"
+    ],
+    "highlighted": [
+      "node-21"
+    ],
+    "camera": {
+      "position": [
+        560,
+        -429,
+        517.05
+      ],
+      "up": [
+        0,
+        -1,
+        0
+      ],
+      "left": -300,
+      "right": 300,
+      "top": 200,
+      "bottom": -200
+    },
+    "ghost": true,
+    "filename": "S6_透明上下文.png"
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "database": "neo4j",
+  "nodes": 2136,
+  "relationships": 2249,
+  "labels": {
+    "Face": 1949,
+    "Part": 41,
+    "Assembly": 2,
+    "Image": 7,
+    "Parameter": 7,
+    "JointType": 4,
+    "Doc": 1,
+    "Step": 1,
+    "Chunk": 3,
+    "Action": 7,
+    "Equipment": 4,
+    "OpenEntity": 31,
+    "OpenClaim": 17,
+    "OntologyClass": 18,
+    "OntologyRelation": 27,
+    "StepComponent": 15,
+    "Product": 1,
+    "StepFile": 1
+  },
+  "relationship_types": {
+    "FROM_SOURCE": 82,
+    "MAPS_TO": 30,
+    "HAS_MATING": 54,
+    "HAS_FACE": 1949,
+    "HAS_COMPONENT": 26,
+    "CONTAINS": 18,
+    "HAS_STEP": 1,
+    "USES_TOOL": 4,
+    "HAS_ACTION": 7,
+    "OPERATES_ON": 15,
+    "RELATED_TO": 17,
+    "HAS_OPEN_CLAIM": 17,
+    "CLAIM_TARGET": 17,
+    "JOINED_BY": 4,
+    "HAS_PARAMETER": 7,
+    "HAS_ASSEMBLY": 1
+  }
+}

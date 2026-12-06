@@ -1,0 +1,51 @@
+{
+  "revision": "Object-relation-state graphics: candidate moving-set network, supported solid relations, dashed path claim, obstacle localization, added edge, and local Before/After DAG.",
+  "main_nodes": 8,
+  "main_arrows": 7,
+  "main_direction": "All left to right, no folded or reversed row.",
+  "connected_cards": [
+    "product information→1",
+    "APO questions→2",
+    "KG/feature/view-need icons→3",
+    "candidate preassembly→EvidenceGate and GeoGate",
+    "VES path claim→GeoGate",
+    "Rejected CAD→obstacle localization→delta edge→local DAG update",
+    "Accepted CAD→7"
+  ],
+  "paragraph_causality_panel_removed": true,
+  "new_feedback_edge_highlighted": true,
+  "local_dag_only_three_nodes": true,
+  "manual_dash_geometry_preserved_in_svg_and_pdf": true,
+  "nonspace_characters": 1240,
+  "text_objects": 136,
+  "canvas_viewbox": [
+    1800,
+    1100
+  ],
+  "print_size_mm": [
+    200,
+    122.22222222222223
+  ],
+  "png_pixels": [
+    4725,
+    2888
+  ],
+  "png_dpi": [
+    599.9988,
+    599.9988
+  ],
+  "pdf_raster_images": 0,
+  "editable_native_text": true,
+  "out_of_canvas_text": [],
+  "real_intersection_overlay": {
+    "pose_offset_mm": 58.0,
+    "verified_volume_mm3": 4403.510286442836,
+    "triangles": 1200,
+    "method": "Exact Boolean common of fixed base and translated nut block at archived maximum-interference pose; X-Z projection matches preserved candidate SVG."
+  },
+  "evidence_boundary": "PFA candidate cues and VES observation needs remain unverified; no claim of successful visual confirmation or autonomous single-run closed loop.",
+  "no_global_unique_order_claim": true,
+  "source_experiment_artifacts_modified": false,
+  "svg_sha256": "a4a8930ac8bd73f538d6d48445a7703feb24049a6065128508c89ed73b860997",
+  "pdf_sha256": "ad1bf264ed5e6a1377464131057226235601ff59df620a5c9d69d64af64bbf10"
+}

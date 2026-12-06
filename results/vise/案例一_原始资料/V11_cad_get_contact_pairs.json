@@ -1,0 +1,1238 @@
+{
+  "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+  "method": "bbox_normal_area_heuristic",
+  "contact_pairs": [
+    {
+      "pair_id": "node-12::node-3",
+      "part_a": {
+        "id": "node-3",
+        "name": "螺母"
+      },
+      "part_b": {
+        "id": "node-12",
+        "name": "螺杆"
+      },
+      "confidence": 0.9347,
+      "relation_type": "parallel_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-1:face-57",
+          "other_face_id": "mesh-10:face-80",
+          "relation_type": "parallel_face_candidate",
+          "confidence": 0.9347,
+          "distance": 0,
+          "center_distance": 13.2003,
+          "normal_angle_deg": 0,
+          "overlap_score": 0.9363,
+          "area_ratio": 0.737
+        },
+        {
+          "face_id": "mesh-1:face-57",
+          "other_face_id": "mesh-10:face-79",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.9326,
+          "distance": 0,
+          "center_distance": 12.7174,
+          "normal_angle_deg": 179.96,
+          "overlap_score": 0.9363,
+          "area_ratio": 0.7272
+        }
+      ]
+    },
+    {
+      "pair_id": "node-5::node-7",
+      "part_a": {
+        "id": "node-5",
+        "name": "护口板１"
+      },
+      "part_b": {
+        "id": "node-7",
+        "name": "螺丝钉2"
+      },
+      "confidence": 0.9337,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-3:face-733",
+          "other_face_id": "mesh-5:face-0",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.9337,
+          "distance": 0,
+          "center_distance": 1.6731,
+          "normal_angle_deg": 166.3,
+          "overlap_score": 0.9359,
+          "area_ratio": 0.923
+        },
+        {
+          "face_id": "mesh-3:face-3",
+          "other_face_id": "mesh-5:face-21",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.9333,
+          "distance": 0,
+          "center_distance": 1.6649,
+          "normal_angle_deg": 166.37,
+          "overlap_score": 0.9356,
+          "area_ratio": 0.9203
+        }
+      ]
+    },
+    {
+      "pair_id": "node-3::node-4",
+      "part_a": {
+        "id": "node-3",
+        "name": "螺母"
+      },
+      "part_b": {
+        "id": "node-4",
+        "name": "活动钳身"
+      },
+      "confidence": 0.9139,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-1:face-0",
+          "other_face_id": "mesh-2:face-15",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.9139,
+          "distance": 0,
+          "center_distance": 7.5,
+          "normal_angle_deg": 180,
+          "overlap_score": 0.7619,
+          "area_ratio": 0.8077
+        },
+        {
+          "face_id": "mesh-1:face-63",
+          "other_face_id": "mesh-2:face-7",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.9139,
+          "distance": 0,
+          "center_distance": 7.5,
+          "normal_angle_deg": 180,
+          "overlap_score": 0.7619,
+          "area_ratio": 0.8077
+        }
+      ]
+    },
+    {
+      "pair_id": "node-12::node-2",
+      "part_a": {
+        "id": "node-2",
+        "name": "固定钳身"
+      },
+      "part_b": {
+        "id": "node-12",
+        "name": "螺杆"
+      },
+      "confidence": 0.8994,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-0:face-6",
+          "other_face_id": "mesh-10:face-2",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.8994,
+          "distance": 0,
+          "center_distance": 4.7332,
+          "normal_angle_deg": 161.25,
+          "overlap_score": 0.8608,
+          "area_ratio": 0.8966
+        },
+        {
+          "face_id": "mesh-0:face-76",
+          "other_face_id": "mesh-10:face-65",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.8994,
+          "distance": 0,
+          "center_distance": 4.7332,
+          "normal_angle_deg": 161.25,
+          "overlap_score": 0.8608,
+          "area_ratio": 0.8966
+        }
+      ]
+    },
+    {
+      "pair_id": "node-12::node-14",
+      "part_a": {
+        "id": "node-12",
+        "name": "螺杆"
+      },
+      "part_b": {
+        "id": "node-14",
+        "name": "圆环"
+      },
+      "confidence": 0.85,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-10:face-4",
+          "other_face_id": "mesh-12:face-3",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.85,
+          "distance": 0,
+          "center_distance": 10,
+          "normal_angle_deg": 180,
+          "overlap_score": 1,
+          "area_ratio": 0.2498
+        },
+        {
+          "face_id": "mesh-10:face-61",
+          "other_face_id": "mesh-12:face-8",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.85,
+          "distance": 0,
+          "center_distance": 10,
+          "normal_angle_deg": 180,
+          "overlap_score": 1,
+          "area_ratio": 0.2498
+        }
+      ]
+    },
+    {
+      "pair_id": "node-12::node-15",
+      "part_a": {
+        "id": "node-12",
+        "name": "螺杆"
+      },
+      "part_b": {
+        "id": "node-15",
+        "name": "Backup of 圆杆"
+      },
+      "confidence": 0.8446,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-10:face-0",
+          "other_face_id": "mesh-13:face-4",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.8446,
+          "distance": 0,
+          "center_distance": 5.0768,
+          "normal_angle_deg": 178.4,
+          "overlap_score": 1,
+          "area_ratio": 0.2452
+        },
+        {
+          "face_id": "mesh-10:face-81",
+          "other_face_id": "mesh-13:face-2",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.8446,
+          "distance": 0,
+          "center_distance": 5.0768,
+          "normal_angle_deg": 178.4,
+          "overlap_score": 1,
+          "area_ratio": 0.2452
+        }
+      ]
+    },
+    {
+      "pair_id": "node-5::node-6",
+      "part_a": {
+        "id": "node-5",
+        "name": "护口板１"
+      },
+      "part_b": {
+        "id": "node-6",
+        "name": "螺丝钉1"
+      },
+      "confidence": 0.8283,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-3:face-735",
+          "other_face_id": "mesh-4:face-21",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.8283,
+          "distance": 0,
+          "center_distance": 4.5088,
+          "normal_angle_deg": 146.17,
+          "overlap_score": 0.6886,
+          "area_ratio": 0.923
+        },
+        {
+          "face_id": "mesh-3:face-1",
+          "other_face_id": "mesh-4:face-0",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.8275,
+          "distance": 0,
+          "center_distance": 4.5058,
+          "normal_angle_deg": 146.11,
+          "overlap_score": 0.6882,
+          "area_ratio": 0.9201
+        }
+      ]
+    },
+    {
+      "pair_id": "node-14::node-15",
+      "part_a": {
+        "id": "node-14",
+        "name": "圆环"
+      },
+      "part_b": {
+        "id": "node-15",
+        "name": "Backup of 圆杆"
+      },
+      "confidence": 0.8133,
+      "relation_type": "parallel_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-12:face-7",
+          "other_face_id": "mesh-13:face-5",
+          "relation_type": "parallel_face_candidate",
+          "confidence": 0.8133,
+          "distance": 0,
+          "center_distance": 5.3678,
+          "normal_angle_deg": 0,
+          "overlap_score": 1,
+          "area_ratio": 0.0665
+        },
+        {
+          "face_id": "mesh-12:face-4",
+          "other_face_id": "mesh-13:face-2",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.6636,
+          "distance": 0,
+          "center_distance": 2.2922,
+          "normal_angle_deg": 91.6,
+          "overlap_score": 0.5475,
+          "area_ratio": 0.9985
+        }
+      ]
+    },
+    {
+      "pair_id": "node-11::node-4",
+      "part_a": {
+        "id": "node-4",
+        "name": "活动钳身"
+      },
+      "part_b": {
+        "id": "node-11",
+        "name": "螺钉"
+      },
+      "confidence": 0.803,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-2:face-6",
+          "other_face_id": "mesh-9:face-20",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.803,
+          "distance": 0,
+          "center_distance": 3.3158,
+          "normal_angle_deg": 171.98,
+          "overlap_score": 0.8573,
+          "area_ratio": 0.2692
+        },
+        {
+          "face_id": "mesh-2:face-23",
+          "other_face_id": "mesh-9:face-18",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.803,
+          "distance": 0,
+          "center_distance": 3.3158,
+          "normal_angle_deg": 171.98,
+          "overlap_score": 0.8573,
+          "area_ratio": 0.2692
+        }
+      ]
+    },
+    {
+      "pair_id": "node-4::node-5",
+      "part_a": {
+        "id": "node-4",
+        "name": "活动钳身"
+      },
+      "part_b": {
+        "id": "node-5",
+        "name": "护口板１"
+      },
+      "confidence": 0.7926,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-2:face-21",
+          "other_face_id": "mesh-3:face-4",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.7926,
+          "distance": 0,
+          "center_distance": 0.9629,
+          "normal_angle_deg": 180,
+          "overlap_score": 0,
+          "area_ratio": 0.9631
+        },
+        {
+          "face_id": "mesh-2:face-22",
+          "other_face_id": "mesh-3:face-250",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.7768,
+          "distance": 0.0373,
+          "center_distance": 1.0009,
+          "normal_angle_deg": 180,
+          "overlap_score": 0,
+          "area_ratio": 0.9166
+        }
+      ]
+    },
+    {
+      "pair_id": "node-14::node-16",
+      "part_a": {
+        "id": "node-14",
+        "name": "圆环"
+      },
+      "part_b": {
+        "id": "node-16",
+        "name": "垫圈1"
+      },
+      "confidence": 0.7853,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-12:face-6",
+          "other_face_id": "mesh-14:face-3",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.7853,
+          "distance": 0,
+          "center_distance": 0,
+          "normal_angle_deg": 180,
+          "overlap_score": 0,
+          "area_ratio": 0.9265
+        },
+        {
+          "face_id": "mesh-12:face-3",
+          "other_face_id": "mesh-14:face-6",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.6408,
+          "distance": 0,
+          "center_distance": 8.7728,
+          "normal_angle_deg": 161.25,
+          "overlap_score": 0,
+          "area_ratio": 0.4646
+        }
+      ]
+    },
+    {
+      "pair_id": "node-2::node-9",
+      "part_a": {
+        "id": "node-2",
+        "name": "固定钳身"
+      },
+      "part_b": {
+        "id": "node-9",
+        "name": "螺丝钉3"
+      },
+      "confidence": 0.7851,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-0:face-5",
+          "other_face_id": "mesh-7:face-11",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.7851,
+          "distance": 0,
+          "center_distance": 3.5162,
+          "normal_angle_deg": 180,
+          "overlap_score": 0.7926,
+          "area_ratio": 0.1331
+        },
+        {
+          "face_id": "mesh-0:face-5",
+          "other_face_id": "mesh-7:face-12",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.7851,
+          "distance": 0,
+          "center_distance": 1.5237,
+          "normal_angle_deg": 180,
+          "overlap_score": 0.7926,
+          "area_ratio": 0.1331
+        }
+      ]
+    },
+    {
+      "pair_id": "node-10::node-2",
+      "part_a": {
+        "id": "node-2",
+        "name": "固定钳身"
+      },
+      "part_b": {
+        "id": "node-10",
+        "name": "螺丝钉4"
+      },
+      "confidence": 0.7851,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-0:face-2",
+          "other_face_id": "mesh-8:face-11",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.7851,
+          "distance": 0,
+          "center_distance": 3.5188,
+          "normal_angle_deg": 180,
+          "overlap_score": 0.7926,
+          "area_ratio": 0.1331
+        },
+        {
+          "face_id": "mesh-0:face-2",
+          "other_face_id": "mesh-8:face-12",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.7851,
+          "distance": 0,
+          "center_distance": 1.5298,
+          "normal_angle_deg": 180,
+          "overlap_score": 0.7926,
+          "area_ratio": 0.1331
+        }
+      ]
+    },
+    {
+      "pair_id": "node-2::node-8",
+      "part_a": {
+        "id": "node-2",
+        "name": "固定钳身"
+      },
+      "part_b": {
+        "id": "node-8",
+        "name": "护口板2"
+      },
+      "confidence": 0.7837,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-0:face-47",
+          "other_face_id": "mesh-6:face-4",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.7837,
+          "distance": 0,
+          "center_distance": 0.9629,
+          "normal_angle_deg": 180,
+          "overlap_score": 0,
+          "area_ratio": 0.9183
+        },
+        {
+          "face_id": "mesh-0:face-48",
+          "other_face_id": "mesh-6:face-250",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.7564,
+          "distance": 0.0373,
+          "center_distance": 1.0009,
+          "normal_angle_deg": 180,
+          "overlap_score": 0,
+          "area_ratio": 0.8147
+        }
+      ]
+    },
+    {
+      "pair_id": "node-16::node-2",
+      "part_a": {
+        "id": "node-2",
+        "name": "固定钳身"
+      },
+      "part_b": {
+        "id": "node-16",
+        "name": "垫圈1"
+      },
+      "confidence": 0.7714,
+      "relation_type": "parallel_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-0:face-12",
+          "other_face_id": "mesh-14:face-2",
+          "relation_type": "parallel_face_candidate",
+          "confidence": 0.7714,
+          "distance": 0,
+          "center_distance": 10.2956,
+          "normal_angle_deg": 0,
+          "overlap_score": 0,
+          "area_ratio": 0.8571
+        },
+        {
+          "face_id": "mesh-0:face-12",
+          "other_face_id": "mesh-14:face-5",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.7714,
+          "distance": 0,
+          "center_distance": 5.831,
+          "normal_angle_deg": 180,
+          "overlap_score": 0,
+          "area_ratio": 0.8571
+        }
+      ]
+    },
+    {
+      "pair_id": "node-10::node-8",
+      "part_a": {
+        "id": "node-8",
+        "name": "护口板2"
+      },
+      "part_b": {
+        "id": "node-10",
+        "name": "螺丝钉4"
+      },
+      "confidence": 0.7596,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-6:face-733",
+          "other_face_id": "mesh-8:face-0",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.7596,
+          "distance": 0,
+          "center_distance": 5.9682,
+          "normal_angle_deg": 134.97,
+          "overlap_score": 0.5002,
+          "area_ratio": 0.923
+        },
+        {
+          "face_id": "mesh-6:face-733",
+          "other_face_id": "mesh-8:face-21",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.7593,
+          "distance": 0,
+          "center_distance": 5.9736,
+          "normal_angle_deg": 134.91,
+          "overlap_score": 0.4998,
+          "area_ratio": 0.923
+        }
+      ]
+    },
+    {
+      "pair_id": "node-8::node-9",
+      "part_a": {
+        "id": "node-8",
+        "name": "护口板2"
+      },
+      "part_b": {
+        "id": "node-9",
+        "name": "螺丝钉3"
+      },
+      "confidence": 0.7595,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-6:face-735",
+          "other_face_id": "mesh-7:face-21",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.7595,
+          "distance": 0,
+          "center_distance": 5.9691,
+          "normal_angle_deg": 134.96,
+          "overlap_score": 0.5001,
+          "area_ratio": 0.923
+        },
+        {
+          "face_id": "mesh-6:face-735",
+          "other_face_id": "mesh-7:face-0",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.7594,
+          "distance": 0,
+          "center_distance": 5.9715,
+          "normal_angle_deg": 134.92,
+          "overlap_score": 0.4999,
+          "area_ratio": 0.923
+        }
+      ]
+    },
+    {
+      "pair_id": "node-11::node-3",
+      "part_a": {
+        "id": "node-3",
+        "name": "螺母"
+      },
+      "part_b": {
+        "id": "node-11",
+        "name": "螺钉"
+      },
+      "confidence": 0.7477,
+      "relation_type": "parallel_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-1:face-43",
+          "other_face_id": "mesh-9:face-30",
+          "relation_type": "parallel_face_candidate",
+          "confidence": 0.7477,
+          "distance": 0,
+          "center_distance": 2,
+          "normal_angle_deg": 0,
+          "overlap_score": 0,
+          "area_ratio": 0.7383
+        },
+        {
+          "face_id": "mesh-1:face-43",
+          "other_face_id": "mesh-9:face-31",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.7306,
+          "distance": 0,
+          "center_distance": 2,
+          "normal_angle_deg": 180,
+          "overlap_score": 0,
+          "area_ratio": 0.6531
+        }
+      ]
+    },
+    {
+      "pair_id": "node-2::node-4",
+      "part_a": {
+        "id": "node-2",
+        "name": "固定钳身"
+      },
+      "part_b": {
+        "id": "node-4",
+        "name": "活动钳身"
+      },
+      "confidence": 0.7371,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-0:face-20",
+          "other_face_id": "mesh-2:face-14",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.7371,
+          "distance": 0,
+          "center_distance": 10.0591,
+          "normal_angle_deg": 180,
+          "overlap_score": 0,
+          "area_ratio": 0.6856
+        },
+        {
+          "face_id": "mesh-0:face-13",
+          "other_face_id": "mesh-2:face-25",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.6178,
+          "distance": 0,
+          "center_distance": 10.0323,
+          "normal_angle_deg": 180,
+          "overlap_score": 0,
+          "area_ratio": 0.0892
+        }
+      ]
+    },
+    {
+      "pair_id": "node-12::node-16",
+      "part_a": {
+        "id": "node-12",
+        "name": "螺杆"
+      },
+      "part_b": {
+        "id": "node-16",
+        "name": "垫圈1"
+      },
+      "confidence": 0.737,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-10:face-4",
+          "other_face_id": "mesh-14:face-1",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.737,
+          "distance": 0,
+          "center_distance": 3.2404,
+          "normal_angle_deg": 161.25,
+          "overlap_score": 0.8293,
+          "area_ratio": 0.1161
+        },
+        {
+          "face_id": "mesh-10:face-61",
+          "other_face_id": "mesh-14:face-6",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.737,
+          "distance": 0,
+          "center_distance": 3.2404,
+          "normal_angle_deg": 161.25,
+          "overlap_score": 0.8294,
+          "area_ratio": 0.1161
+        }
+      ]
+    },
+    {
+      "pair_id": "node-12::node-4",
+      "part_a": {
+        "id": "node-4",
+        "name": "活动钳身"
+      },
+      "part_b": {
+        "id": "node-12",
+        "name": "螺杆"
+      },
+      "confidence": 0.7244,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-2:face-12",
+          "other_face_id": "mesh-10:face-80",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.7244,
+          "distance": 0,
+          "center_distance": 19.1795,
+          "normal_angle_deg": 180,
+          "overlap_score": 0,
+          "area_ratio": 0.6222
+        },
+        {
+          "face_id": "mesh-2:face-12",
+          "other_face_id": "mesh-10:face-79",
+          "relation_type": "parallel_face_candidate",
+          "confidence": 0.7224,
+          "distance": 0,
+          "center_distance": 19.4878,
+          "normal_angle_deg": 0.04,
+          "overlap_score": 0,
+          "area_ratio": 0.6139
+        }
+      ]
+    },
+    {
+      "pair_id": "node-12::node-13",
+      "part_a": {
+        "id": "node-12",
+        "name": "螺杆"
+      },
+      "part_b": {
+        "id": "node-13",
+        "name": "垫圈"
+      },
+      "confidence": 0.7016,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-10:face-66",
+          "other_face_id": "mesh-11:face-3",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.7016,
+          "distance": 0,
+          "center_distance": 0,
+          "normal_angle_deg": 180,
+          "overlap_score": 0,
+          "area_ratio": 0.5079
+        },
+        {
+          "face_id": "mesh-10:face-2",
+          "other_face_id": "mesh-11:face-6",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.6481,
+          "distance": 0,
+          "center_distance": 12.8866,
+          "normal_angle_deg": 139.93,
+          "overlap_score": 0.6513,
+          "area_ratio": 0.1456
+        }
+      ]
+    },
+    {
+      "pair_id": "node-4::node-6",
+      "part_a": {
+        "id": "node-4",
+        "name": "活动钳身"
+      },
+      "part_b": {
+        "id": "node-6",
+        "name": "螺丝钉1"
+      },
+      "confidence": 0.6738,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-2:face-2",
+          "other_face_id": "mesh-4:face-4",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.6738,
+          "distance": 0,
+          "center_distance": 2.6039,
+          "normal_angle_deg": 155,
+          "overlap_score": 0.5832,
+          "area_ratio": 0.1331
+        },
+        {
+          "face_id": "mesh-2:face-2",
+          "other_face_id": "mesh-4:face-5",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.6738,
+          "distance": 0,
+          "center_distance": 0.8594,
+          "normal_angle_deg": 155,
+          "overlap_score": 0.5832,
+          "area_ratio": 0.1331
+        }
+      ]
+    },
+    {
+      "pair_id": "node-2::node-3",
+      "part_a": {
+        "id": "node-2",
+        "name": "固定钳身"
+      },
+      "part_b": {
+        "id": "node-3",
+        "name": "螺母"
+      },
+      "confidence": 0.6655,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-0:face-87",
+          "other_face_id": "mesh-1:face-46",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.6655,
+          "distance": 0,
+          "center_distance": 6.3806,
+          "normal_angle_deg": 180,
+          "overlap_score": 0,
+          "area_ratio": 0.3277
+        },
+        {
+          "face_id": "mesh-0:face-88",
+          "other_face_id": "mesh-1:face-50",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.6655,
+          "distance": 0,
+          "center_distance": 6.3806,
+          "normal_angle_deg": 180,
+          "overlap_score": 0,
+          "area_ratio": 0.3277
+        }
+      ]
+    },
+    {
+      "pair_id": "node-4::node-7",
+      "part_a": {
+        "id": "node-4",
+        "name": "活动钳身"
+      },
+      "part_b": {
+        "id": "node-7",
+        "name": "螺丝钉2"
+      },
+      "confidence": 0.6651,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-2:face-5",
+          "other_face_id": "mesh-5:face-29",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.6651,
+          "distance": 0,
+          "center_distance": 3.2016,
+          "normal_angle_deg": 90.68,
+          "overlap_score": 0.9167,
+          "area_ratio": 0.6493
+        },
+        {
+          "face_id": "mesh-2:face-39",
+          "other_face_id": "mesh-5:face-29",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.6632,
+          "distance": 0,
+          "center_distance": 3.2016,
+          "normal_angle_deg": 89.32,
+          "overlap_score": 0.9167,
+          "area_ratio": 0.6493
+        }
+      ]
+    },
+    {
+      "pair_id": "node-13::node-2",
+      "part_a": {
+        "id": "node-2",
+        "name": "固定钳身"
+      },
+      "part_b": {
+        "id": "node-13",
+        "name": "垫圈"
+      },
+      "confidence": 0.6158,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-0:face-44",
+          "other_face_id": "mesh-11:face-4",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.6158,
+          "distance": 0,
+          "center_distance": 14,
+          "normal_angle_deg": 180,
+          "overlap_score": 0,
+          "area_ratio": 0.0788
+        },
+        {
+          "face_id": "mesh-0:face-7",
+          "other_face_id": "mesh-11:face-1",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.5524,
+          "distance": 0,
+          "center_distance": 7.2456,
+          "normal_angle_deg": 121.18,
+          "overlap_score": 0,
+          "area_ratio": 0.5789
+        }
+      ]
+    },
+    {
+      "pair_id": "node-15::node-16",
+      "part_a": {
+        "id": "node-15",
+        "name": "Backup of 圆杆"
+      },
+      "part_b": {
+        "id": "node-16",
+        "name": "垫圈1"
+      },
+      "confidence": 0.5807,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-13:face-2",
+          "other_face_id": "mesh-14:face-3",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.5807,
+          "distance": 1.0273,
+          "center_distance": 5.8207,
+          "normal_angle_deg": 178.4,
+          "overlap_score": 0,
+          "area_ratio": 0.8245
+        },
+        {
+          "face_id": "mesh-13:face-4",
+          "other_face_id": "mesh-14:face-4",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.4333,
+          "distance": 9,
+          "center_distance": 12.0623,
+          "normal_angle_deg": 178.4,
+          "overlap_score": 0,
+          "area_ratio": 0.9387
+        }
+      ]
+    },
+    {
+      "pair_id": "node-14::node-2",
+      "part_a": {
+        "id": "node-2",
+        "name": "固定钳身"
+      },
+      "part_b": {
+        "id": "node-14",
+        "name": "圆环"
+      },
+      "confidence": 0.348,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-0:face-12",
+          "other_face_id": "mesh-12:face-8",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.348,
+          "distance": 4,
+          "center_distance": 13.4771,
+          "normal_angle_deg": 161.25,
+          "overlap_score": 0,
+          "area_ratio": 0.7506
+        },
+        {
+          "face_id": "mesh-0:face-23",
+          "other_face_id": "mesh-12:face-3",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.348,
+          "distance": 4,
+          "center_distance": 13.4771,
+          "normal_angle_deg": 161.25,
+          "overlap_score": 0,
+          "area_ratio": 0.7506
+        }
+      ]
+    },
+    {
+      "pair_id": "node-15::node-2",
+      "part_a": {
+        "id": "node-2",
+        "name": "固定钳身"
+      },
+      "part_b": {
+        "id": "node-15",
+        "name": "Backup of 圆杆"
+      },
+      "confidence": 0.2848,
+      "relation_type": "parallel_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-0:face-57",
+          "other_face_id": "mesh-13:face-2",
+          "relation_type": "parallel_face_candidate",
+          "confidence": 0.2848,
+          "distance": 12.0273,
+          "center_distance": 14.8721,
+          "normal_angle_deg": 1.6,
+          "overlap_score": 0,
+          "area_ratio": 0.254
+        },
+        {
+          "face_id": "mesh-0:face-93",
+          "other_face_id": "mesh-13:face-2",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.2724,
+          "distance": 5.0273,
+          "center_distance": 8.6017,
+          "normal_angle_deg": 178.4,
+          "overlap_score": 0,
+          "area_ratio": 0.1344
+        }
+      ]
+    },
+    {
+      "pair_id": "node-11::node-2",
+      "part_a": {
+        "id": "node-2",
+        "name": "固定钳身"
+      },
+      "part_b": {
+        "id": "node-11",
+        "name": "螺钉"
+      },
+      "confidence": 0.2524,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 1,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-0:face-20",
+          "other_face_id": "mesh-9:face-25",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.2524,
+          "distance": 12,
+          "center_distance": 12.3499,
+          "normal_angle_deg": 180,
+          "overlap_score": 0,
+          "area_ratio": 0.0122
+        }
+      ]
+    },
+    {
+      "pair_id": "node-11::node-5",
+      "part_a": {
+        "id": "node-5",
+        "name": "护口板１"
+      },
+      "part_b": {
+        "id": "node-11",
+        "name": "螺钉"
+      },
+      "confidence": 0.2297,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-3:face-4",
+          "other_face_id": "mesh-9:face-8",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.2297,
+          "distance": 13.0078,
+          "center_distance": 15.9013,
+          "normal_angle_deg": 171.98,
+          "overlap_score": 0,
+          "area_ratio": 0.0101
+        },
+        {
+          "face_id": "mesh-3:face-4",
+          "other_face_id": "mesh-9:face-9",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.2297,
+          "distance": 13.0078,
+          "center_distance": 15.871,
+          "normal_angle_deg": 171.98,
+          "overlap_score": 0,
+          "area_ratio": 0.0101
+        }
+      ]
+    },
+    {
+      "pair_id": "node-11::node-6",
+      "part_a": {
+        "id": "node-6",
+        "name": "螺丝钉1"
+      },
+      "part_b": {
+        "id": "node-11",
+        "name": "螺钉"
+      },
+      "confidence": 0.1666,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 2,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-4:face-28",
+          "other_face_id": "mesh-9:face-27",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.1666,
+          "distance": 13.0254,
+          "center_distance": 15.2069,
+          "normal_angle_deg": 148.98,
+          "overlap_score": 0,
+          "area_ratio": 0.014
+        },
+        {
+          "face_id": "mesh-4:face-28",
+          "other_face_id": "mesh-9:face-2",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.1636,
+          "distance": 13.5264,
+          "center_distance": 15.7341,
+          "normal_angle_deg": 147.9,
+          "overlap_score": 0,
+          "area_ratio": 0.014
+        }
+      ]
+    },
+    {
+      "pair_id": "node-11::node-7",
+      "part_a": {
+        "id": "node-7",
+        "name": "螺丝钉2"
+      },
+      "part_b": {
+        "id": "node-11",
+        "name": "螺钉"
+      },
+      "confidence": 0.1392,
+      "relation_type": "opposing_face_candidate",
+      "face_pair_count": 1,
+      "top_face_pairs": [
+        {
+          "face_id": "mesh-5:face-10",
+          "other_face_id": "mesh-9:face-29",
+          "relation_type": "opposing_face_candidate",
+          "confidence": 0.1392,
+          "distance": 10.142,
+          "center_distance": 15.3989,
+          "normal_angle_deg": 28.46,
+          "overlap_score": 0,
+          "area_ratio": 0.696
+        }
+      ]
+    }
+  ]
+}

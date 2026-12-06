@@ -1,0 +1,140 @@
+{
+  "identity_anchor_accuracy": {
+    "baseline": "0/5",
+    "corrected": "5/5",
+    "items": {
+      "node-2": {
+        "truth": "????/????",
+        "baseline": "??????",
+        "baseline_correct": false,
+        "corrected": "????",
+        "corrected_correct": true
+      },
+      "node-3": {
+        "truth": "??/???",
+        "baseline": "????",
+        "baseline_correct": false,
+        "corrected": "??",
+        "corrected_correct": true
+      },
+      "node-4": {
+        "truth": "????",
+        "baseline": "?????",
+        "baseline_correct": false,
+        "corrected": "????",
+        "corrected_correct": true
+      },
+      "node-11": {
+        "truth": "??",
+        "baseline": "??",
+        "baseline_correct": false,
+        "corrected": "??",
+        "corrected_correct": true
+      },
+      "node-12": {
+        "truth": "??",
+        "baseline": "??????/????",
+        "baseline_correct": false,
+        "corrected": "??",
+        "corrected_correct": true
+      }
+    }
+  },
+  "component_coverage": {
+    "step_sequence": "14/14 (100%)",
+    "drawing_bom": "14/15 (93.3%)",
+    "missing": "item 5 small washer ?24/?13?4",
+    "agent_raw_missing_detection": "0/1",
+    "silver_correction": "1/1"
+  },
+  "dag": {
+    "nodes": 14,
+    "edges": 16,
+    "acyclic": true,
+    "unresolved_cycles": 0
+  },
+  "hard_rule_coverage": {
+    "satisfied": 1,
+    "not_represented": 6,
+    "total": 7,
+    "coverage_and_satisfaction_rate": 0.14285714285714285,
+    "rules": [
+      {
+        "id": "H1",
+        "rule": "????????????",
+        "status": "not_represented",
+        "note": "A0 ?????????"
+      },
+      {
+        "id": "H2",
+        "rule": "??????????????",
+        "status": "not_represented",
+        "note": "S5 ??????"
+      },
+      {
+        "id": "H3",
+        "rule": "????????????????",
+        "status": "not_represented",
+        "note": "S10 ??????"
+      },
+      {
+        "id": "H4",
+        "rule": "?????????????",
+        "status": "not_represented",
+        "note": "S10 ????"
+      },
+      {
+        "id": "H5",
+        "rule": "?????????????",
+        "status": "satisfied",
+        "note": "S6<S7 ? S8<S9"
+      },
+      {
+        "id": "H6",
+        "rule": "?????????????????",
+        "status": "not_represented",
+        "note": "S7/S9 ???????"
+      },
+      {
+        "id": "H7",
+        "rule": "?????????????",
+        "status": "not_represented",
+        "note": "???????"
+      }
+    ]
+  },
+  "candidate_rule_report": {
+    "conditionally_satisfied": 1,
+    "violated": 2,
+    "total": 3,
+    "rules": [
+      {
+        "id": "C1",
+        "rule": "????????3???????",
+        "status": "conditionally_satisfied",
+        "note": "S4<S10???3?????????"
+      },
+      {
+        "id": "C2",
+        "rule": "?????????????-??????",
+        "status": "violated_by_candidate_sequence",
+        "note": "S4 ????????S5 ??????"
+      },
+      {
+        "id": "C3",
+        "rule": "????????????/?/???",
+        "status": "violated_by_candidate_sequence",
+        "note": "S2 ???????S3 ?????"
+      }
+    ]
+  },
+  "schema_and_runtime": {
+    "agent_raw_schema_valid": false,
+    "reported_validation_errors": 128,
+    "normalized_schema_valid": true,
+    "evidence_gate_valid": true,
+    "api_terminal_status": "error",
+    "reason": "terminal grep tool null-output bug after raw plan creation"
+  },
+  "interpretation": "The corrected-name run fixes semantic identity, but it is not an expert-equivalent complete process plan: preparation, staged tightening, and final inspection remain absent, and two candidate order constraints require expert/disassembly confirmation."
+}

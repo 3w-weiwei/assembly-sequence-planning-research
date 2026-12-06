@@ -1,0 +1,53 @@
+﻿原编号,处理性质,引用键,新编号,题名
+1,按论述重新选择，不作为原书目恢复,koren1999,4,Reconfigurable Manufacturing Systems
+1,按论述重新选择，不作为原书目恢复,elmaraghy2016,5,Smart Adaptable Assembly Systems
+2,按论述重新选择，不作为原书目恢复,koren1999,4,Reconfigurable Manufacturing Systems
+2,按论述重新选择，不作为原书目恢复,elmaraghy2016,5,Smart Adaptable Assembly Systems
+3,按论述重新选择，不作为原书目恢复,koren1999,4,Reconfigurable Manufacturing Systems
+3,按论述重新选择，不作为原书目恢复,elmaraghy2016,5,Smart Adaptable Assembly Systems
+5,按论述重新选择，不作为原书目恢复,jimenez2013,1,Survey on assembly sequencing: a combinatorial and geometrical perspective
+6,按论述重新选择，不作为原书目恢复,jimenez2013,1,Survey on assembly sequencing: a combinatorial and geometrical perspective
+7,已有题录核实后沿用,marian2003,23,Assembly sequence planning and optimisation using genetic algorithms: Part I. Automatic generation of feasible assembly sequences
+8,已有题录核实后沿用,choi2009,24,An approach to multi-criteria assembly sequence planning using genetic algorithms
+9,已有题录核实后沿用,ou2013,9,Relationship matrix based automatic assembly sequence generation from a CAD model
+10,按论述重新选择，不作为原书目恢复,wilson1994,2,Geometric reasoning about mechanical assembly
+11,按论述重新选择，不作为原书目恢复,shu2025,10,Subassembly to Full Assembly: Effective Assembly Sequence Planning Through Graph-Based Reinforcement Learning
+13,已有题录核实后沿用,fiorentini2007,32,An ontology for assembly representation
+14,按论述重新选择，不作为原书目恢复,reaminango2023,6,Beyond assembly features: systematic review of the core concepts and perspectives towards a unified approach to assembly information representation
+17,已有题录核实后沿用,huang2025,37,"A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions"
+20,按论述重新选择，不作为原书目恢复,yao2023,20,ReAct: Synergizing Reasoning and Acting in Language Models
+24,已有题录核实后沿用,yao2023,20,ReAct: Synergizing Reasoning and Acting in Language Models
+25,已有题录核实后沿用,shinn2023,21,Reflexion: Language Agents with Verbal Reinforcement Learning
+26,已有题录核实后沿用,wilson1994,2,Geometric reasoning about mechanical assembly
+28,已有题录核实后沿用,shu2025,10,Subassembly to Full Assembly: Effective Assembly Sequence Planning Through Graph-Based Reinforcement Learning
+29,已有题录核实后沿用,tian2022,11,Assemble Them All: Physics-Based Planning for Generalizable Assembly by Disassembly
+31,已有题录核实后沿用,mohammed2021,7,Leveraging model based definition and STEP AP242 in task specification for robotic assembly
+32,已有题录核实后沿用,mohammed2024,8,Using semantic Geometric Dimensioning and Tolerancing (GD&T) information from STEP AP242 neutral exchange files for robotic applications
+34,按论述重新选择，不作为原书目恢复,chen2020kgam,13,Assembly Information Model Based on Knowledge Graph
+34,按论述重新选择，不作为原书目恢复,zhou2022,14,KGAssembly: Knowledge graph-driven assembly process generation and evaluation for complex components
+34,按论述重新选择，不作为原书目恢复,ahmad2018,15,Knowledge-based PPR modelling for assembly automation
+36,已有题录核实后沿用,xie2025,35,Rapid generation method of process routes based on multi-agent collaboration with LLMs
+37,已有题录核实后沿用,zheng2025,17,AssemMate: Graph-Based LLM for Robotic Assembly Assistance
+38,已有题录核实后沿用,pu2026,33,MA-APKG: A multi-agent LLM-based method for construction aviation product assembly process knowledge graph
+40,已有题录核实后沿用,ma2026,34,Aircraft assembly process planning based on knowledge graph constructed by integrating LLMs and SLMs
+41,已有题录核实后沿用,zhou2022,14,KGAssembly: Knowledge graph-driven assembly process generation and evaluation for complex components
+42,已有题录核实后沿用,jiang2024,25,A novel fine-grained assembly sequence planning method based on knowledge graph and deep reinforcement learning
+43,按论述重新选择，不作为原书目恢复,liu2025step,16,Digital twin-based assembly process framework utilizing STEP and knowledge graph
+44,已有题录核实后沿用,hua2025,36,Integration of dynamic knowledge and LLM for adaptive human-robot collaborative assembly solution generation
+45,已有题录核实后沿用,kambhampati2024,22,"Position: LLMs Can’t Plan, But Can Help Planning in LLM-Modulo Frameworks"
+46,按论述重新选择，不作为原书目恢复,shinn2023,21,Reflexion: Language Agents with Verbal Reinforcement Learning
+47,按论述重新选择，不作为原书目恢复,kambhampati2024,22,"Position: LLMs Can’t Plan, But Can Help Planning in LLM-Modulo Frameworks"
+49,已有题录核实后沿用,tian2024,12,ASAP: Automated Sequence Planning for Complex Robotic Assembly with Physical Feasibility
+50,已有题录核实后沿用,tie2025,18,Manual2Skill: Learning to Read Manuals and Acquire Robotic Skills for Furniture Assembly Using Vision-Language Models
+51,已有题录核实后沿用,jing2026,19,AssemLM: A Spatial Reasoning Multimodal Large Language Model for Robotic Assembly
+52,已有题录核实后沿用,antonelli2026,38,A Neuro-Symbolic Framework for LLM-Driven Task Planning and Execution in Industrial Assembly
+55,已有题录核实后沿用,reaminango2023,6,Beyond assembly features: systematic review of the core concepts and perspectives towards a unified approach to assembly information representation
+56,已有题录核实后沿用,lohse2005,27,An ontology for the definition and validation of assembly processes for evolvable assembly systems
+57,已有题录核实后沿用,bao2022workstep,3,Ontology-based Assembly Process Modeling with Element Extraction and Reasoning
+58,已有题录核实后沿用,ahmad2018,15,Knowledge-based PPR modelling for assembly automation
+59,已有题录核实后沿用,swain2014,29,Extended liaison as an interface between product and process model in assembly
+60,已有题录核实后沿用,vilmart2018,30,From CAD assemblies toward knowledge-based assemblies using an intrinsic knowledge-based assembly model
+61,已有题录核实后沿用,vanholland2000,26,Assembly features in modeling and planning
+62,已有题录核实后沿用,bao2022node2vec,28,A node2vec-based graph embedding approach for unified assembly process information modeling and workstep execution time prediction
+63,已有题录核实后沿用,chen2020kgam,13,Assembly Information Model Based on Knowledge Graph
+64,已有题录核实后沿用,hasan2017,31,Features Extraction from CAD as a Basis for Assembly Process Planning

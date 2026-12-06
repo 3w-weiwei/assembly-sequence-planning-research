@@ -1,0 +1,49 @@
+{
+  "main_nodes": 8,
+  "direction": "one left-to-right row",
+  "paper_version": "6 steps, 5 edges, 19 instances, seven categories of unresolved information",
+  "case_specific_route": "Online input → Planning scope → Local evidence → Task mapping → Step semantics → EvidenceGate → Gap registration → (S,R)",
+  "ordering_is_method_logic_not_raw_event_chronology": true,
+  "seven_gap_classes_preconfigured_in_existing_builder": true,
+  "all_five_hard_edges_are_source_supported": true,
+  "no_from_scratch_order_discovery_claim": true,
+  "gate_state_legend_is_classification_taxonomy_not_observed_state_counts": true,
+  "separate_native_groups_for_output_S_and_R": true,
+  "gate_issue_count": 0,
+  "geometry_path_checked": false,
+  "source_process_numbers": [
+    4,
+    5,
+    5,
+    6,
+    9,
+    10
+  ],
+  "svg_embedded_images": 0,
+  "pdf_raster_images": 0,
+  "editable_text_nodes": 187,
+  "canvas": [
+    1800,
+    1100
+  ],
+  "physical_size_mm": [
+    200,
+    122.22222222222223
+  ],
+  "png_pixels": [
+    4725,
+    2888
+  ],
+  "png_dpi": [
+    599.9988,
+    599.9988
+  ],
+  "out_of_canvas_text": [],
+  "cad_mesh_triangles": 8046,
+  "cad_scope": "Static designed assembly pose, no contact or motion feasibility verification.",
+  "six_step_case_is_deterministically_archived": true,
+  "no_claim_of_successful_continuous_multiagent_execution": true,
+  "no_new_experiment_or_source_artifact_edits": true,
+  "svg_sha256": "f38e2cf9ef7ac314abcdb5acd84581f5d27a8e870db8b7ddc09355bb2d304e4e",
+  "pdf_sha256": "6a56ff41d9e393643b1b79ed0648e5ca03e1f413a44d5085d4b49d3b1d3c5da0"
+}

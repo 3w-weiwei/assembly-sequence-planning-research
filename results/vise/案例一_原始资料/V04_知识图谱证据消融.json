@@ -1,0 +1,89 @@
+{
+  "protocol": "保持候选步骤和DAG不变，仅删除L_KG/L0_KG证据后重新执行EvidenceGate。",
+  "full": {
+    "gate_issues": 0,
+    "downgraded_steps": [],
+    "gate_added_gaps": [],
+    "knowledge_gaps_total": 4
+  },
+  "without_kg": {
+    "gate_issues": 13,
+    "downgraded_steps": [
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S10",
+      "S11",
+      "S12",
+      "S13"
+    ],
+    "gate_added_gaps": [
+      "gap-step-S1-1",
+      "gap-step-S2-2",
+      "gap-step-S3-3",
+      "gap-step-S4-4",
+      "gap-step-S5-5",
+      "gap-step-S6-6",
+      "gap-step-S7-7",
+      "gap-step-S8-8",
+      "gap-step-S9-9",
+      "gap-step-S10-10",
+      "gap-step-S11-11",
+      "gap-step-S12-12",
+      "gap-step-S13-13"
+    ],
+    "knowledge_gaps_total": 17
+  },
+  "geometric_gate_response": {
+    "protocol": "保持STEP模型、装入方向和非几何语义证据不变，对初始预装候选与证据反馈后的修正候选执行相同的离散平移路径干涉检验。",
+    "initial_candidate": {
+      "candidate_id": "original-preassembly",
+      "status": "Rejected",
+      "checked_path": true,
+      "max_interference_volume_mm3": 4403.510286442836,
+      "first_interference_offset_mm": 74.0,
+      "threshold_mm3": 1e-06,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-3"
+        ]
+      ],
+      "sample_count": 161,
+      "report_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\interference\\20260728T142950Z-paper-v2\\interference_report.json",
+      "figure_paths": [
+        "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\interference\\20260728T142950Z-paper-v2\\figures\\original-preassembly.svg"
+      ],
+      "limitations": [
+        "Result is limited to the recorded discrete translation path and sampling interval."
+      ]
+    },
+    "replanned_candidate": {
+      "candidate_id": "corrected-moving-jaw",
+      "status": "Accepted",
+      "checked_path": true,
+      "max_interference_volume_mm3": 0.0,
+      "first_interference_offset_mm": null,
+      "threshold_mm3": 1e-06,
+      "interfering_pairs": [],
+      "sample_count": 161,
+      "report_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\interference\\20260728T142950Z-paper-v2\\interference_report.json",
+      "figure_paths": [
+        "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\interference\\20260728T142950Z-paper-v2\\figures\\corrected-moving-jaw.svg"
+      ],
+      "limitations": [
+        "Result is limited to the recorded discrete translation path and sampling interval."
+      ]
+    },
+    "sequence_change": [
+      "活动钳身单独进入固定钳座",
+      "随后安装螺母块",
+      "最后安装M10×1专用螺钉"
+    ],
+    "mechanism_effect": "原候选被拒绝，修正候选通过并进入最终富语义序列。"
+  }
+}

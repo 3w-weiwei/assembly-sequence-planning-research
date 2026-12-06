@@ -1,0 +1,8 @@
+deepagents
+langchain-core
+langchain-openai
+langchain-mcp-adapters
+langfuse
+neo4j
+python-dotenv
+pydantic

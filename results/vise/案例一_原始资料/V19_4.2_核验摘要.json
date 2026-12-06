@@ -1,0 +1,126 @@
+{
+  "checked_date": "2026-10-07",
+  "scope": "Existing artifacts and preserved run events only; no rerun and no original artifact edits.",
+  "runs": [
+    {
+      "run_id": "assembly-run-20260727T184604Z-d5d6e4cd",
+      "source_path": "D:\\0Learn\\myself\\paper\\code\\harness\\experiments\\run_records\\assembly-run-20260727T184604Z-d5d6e4cd\\events.jsonl",
+      "sha256": "40a87d4da53fc2ae0a03ac2260a90d0cb84475450f896c21f550d26fbc05146b",
+      "parseable_events": 591,
+      "invalid_physical_lines": [
+        530
+      ],
+      "tool_start_counts": {
+        "write_todos": 2,
+        "read_file": 9,
+        "cad_get_model_summary": 1,
+        "cad_get_parts": 1,
+        "cad_get_assembly_tree": 1,
+        "cad_get_contact_pairs": 1,
+        "grep": 3,
+        "glob": 2,
+        "ls": 6,
+        "task": 2,
+        "kg_health_check": 2,
+        "kg_schema_peek": 1,
+        "kg_get_graph_statistics": 2,
+        "kg_get_product_process_steps": 1,
+        "kg_search_entities": 1,
+        "cad_render_part_multiview": 11,
+        "kg_get_step_context": 1,
+        "kg_search_open_knowledge": 5,
+        "kg_get_drawing_context": 1,
+        "execute": 9,
+        "write_file": 1,
+        "kg_read_only_cypher": 16,
+        "kg_trace_part_to_process": 4
+      },
+      "event_type_counts": {
+        "chain_start": 173,
+        "chain_end": 170,
+        "llm_start": 41,
+        "llm_end": 40,
+        "tool_start": 83,
+        "tool_end": 84
+      }
+    },
+    {
+      "run_id": "assembly-run-20260727T185958Z-a5cb5236",
+      "source_path": "D:\\0Learn\\myself\\paper\\code\\harness\\experiments\\run_records\\assembly-run-20260727T185958Z-a5cb5236\\events.jsonl",
+      "sha256": "86b9c6167ffa82dae2432a5284dc0d40910f83d352923d3c0b51d17721875a0e",
+      "parseable_events": 720,
+      "invalid_physical_lines": [],
+      "tool_start_counts": {
+        "read_file": 11,
+        "write_todos": 5,
+        "cad_get_assembly_tree": 1,
+        "cad_get_model_summary": 1,
+        "cad_get_parts": 1,
+        "cad_get_contact_pairs": 1,
+        "task": 2,
+        "kg_health_check": 1,
+        "kg_schema_peek": 1,
+        "kg_get_graph_statistics": 1,
+        "kg_read_only_cypher": 25,
+        "kg_search_open_knowledge": 2,
+        "ls": 3,
+        "execute": 2,
+        "cad_reset_view_state": 1,
+        "evidence_gate_register_evidence": 8,
+        "evidence_gate_open_candidate": 13,
+        "evidence_gate_should_request_visual": 3,
+        "evidence_gate_record_visual_attempt": 7
+      },
+      "event_type_counts": {
+        "chain_start": 191,
+        "chain_end": 189,
+        "llm_start": 44,
+        "llm_end": 43,
+        "tool_start": 89,
+        "tool_end": 89,
+        "evidence_gate_transition": 10,
+        "evidence_registered": 42,
+        "candidate_opened": 13,
+        "visual_round_recorded": 7,
+        "llm_error": 1,
+        "chain_error": 2
+      }
+    }
+  ],
+  "selected_event_count": 140,
+  "final_result_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\validated_result\\虎钳富语义装配序列.json",
+  "final_result_sha256": "3466b3d08972951bd56af60959c1218cfba590309c78d07669a76949e337dd5a",
+  "verified_counts": {
+    "sequence_steps": 13,
+    "dag_nodes": 13,
+    "dag_edges": 13,
+    "confidence_counts": {
+      "Medium": 2,
+      "High": 11
+    },
+    "field_evidence_id_presence": {
+      "prim": 13,
+      "B_M": 13,
+      "F": 13,
+      "Theta": 13,
+      "Gamma": 13
+    },
+    "explicit_four_state_labels_present": false,
+    "mapping_instances": 15,
+    "contact_candidates": 33
+  },
+  "source_locator_issues": [
+    {
+      "evidence_id": "E-SCOPE",
+      "saved_locator": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\cad_preflight\\cad_get_model_summary.json",
+      "issue": "Referenced base file does not exist; actual v1 source listed in manuscript source index."
+    },
+    {
+      "evidence_id": "E-RULES",
+      "saved_locator": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\kg_multisource_v5\\设计说明书_装配相关页27-29\\triples.jsonl",
+      "issue": "Referenced base file does not exist; actual v1 source listed in manuscript source index."
+    }
+  ],
+  "geometry_scope": "corrected-moving-jaw moving_parts=[node-4]; attachments and continuous 6-DOF motion not checked",
+  "result_provenance": "Final 13-step artifact constructed by build_vise_case_result.py from verified facts and interference report; not verified as a single autonomous online execution."
+}

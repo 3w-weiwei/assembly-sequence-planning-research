@@ -1,0 +1,87 @@
+{
+  "source_root": "D:\\文档\\论文备份\\0726补充案例与图\\案例原始资料\\02锂电池-产线组装资料",
+  "files": [
+    {
+      "relative_path": "zongzhuang.STEP",
+      "size_bytes": 631674,
+      "sha256": "131ec2b6b905e78949f0533cc6f819cfed259f00d5feadc583ac1684a7f5cc8e"
+    },
+    {
+      "relative_path": "作业指导书/step1.png",
+      "size_bytes": 307026,
+      "sha256": "afb3947fbdd1f108e7210df1f75dad49807f9184d8ca4d5dfa2343047c1aaad7"
+    },
+    {
+      "relative_path": "作业指导书/step10.png",
+      "size_bytes": 452357,
+      "sha256": "6d66986c8900494075ded77585b6a55f1f99ae581f128b0c6941fe8e26f7fa5c"
+    },
+    {
+      "relative_path": "作业指导书/step11.png",
+      "size_bytes": 153663,
+      "sha256": "65b7afa6825b3fe2316e9d2e6d10f1c8c840cdcb19e3cb5c310020f729e85dcb"
+    },
+    {
+      "relative_path": "作业指导书/step12.png",
+      "size_bytes": 388196,
+      "sha256": "611cb6bb564046006768a60e3728c5d9f98104a17f6b3b9304a14d2204bbf783"
+    },
+    {
+      "relative_path": "作业指导书/step2.png",
+      "size_bytes": 236991,
+      "sha256": "23a885429b0fe8ef0801ad6896e8fb878857d94e9c050164ca25b0a3da354861"
+    },
+    {
+      "relative_path": "作业指导书/step3.png",
+      "size_bytes": 177615,
+      "sha256": "6b9bca3c357731eeac0f8ccb856623719c396a0851bc493bb00d1af7a7cecb09"
+    },
+    {
+      "relative_path": "作业指导书/step4.png",
+      "size_bytes": 238393,
+      "sha256": "a5ee3ba68c46844c7fdcb05badf6a8603b8a1267de6b53f5a50070230b9a9437"
+    },
+    {
+      "relative_path": "作业指导书/step5.png",
+      "size_bytes": 217936,
+      "sha256": "b3cabad799d183c9139cfdd316d746ce5541bf200c7c476f2f6de827f6626f56"
+    },
+    {
+      "relative_path": "作业指导书/step6.png",
+      "size_bytes": 445991,
+      "sha256": "3a368f193dbdc27b6ad4def8ae26b3dbe680ec468089e7dedec3092c6d5065af"
+    },
+    {
+      "relative_path": "作业指导书/step7.png",
+      "size_bytes": 144104,
+      "sha256": "4f2b7cfadc52efaad4cdad336864f94d5e0a2dee0426d83149daa243966a0f92"
+    },
+    {
+      "relative_path": "作业指导书/step8.png",
+      "size_bytes": 300979,
+      "sha256": "b52a31dc6bd8b230d9510d807171667c6493fd8d6760e8b4475990634a3a5ebb"
+    },
+    {
+      "relative_path": "作业指导书/step9.png",
+      "size_bytes": 344604,
+      "sha256": "4550968595a009434ba7028f3b96f3c3e0c9f18907f2862eb487d719384adf66"
+    },
+    {
+      "relative_path": "作业指导书/作业指导书.html",
+      "size_bytes": 8683,
+      "sha256": "d8cb3d9bf66a959d65bb331a778f830b5a4d7b046219062461ac3e303e618c20"
+    },
+    {
+      "relative_path": "工艺文档.pdf",
+      "size_bytes": 107016,
+      "sha256": "1707e3aea71220d9e506c272a712cdd734125b4216b960289d82249b46889c8f"
+    }
+  ],
+  "derived_inputs": [
+    {
+      "path": "D:\\文档\\论文备份\\0726补充案例与图\\.superpowers\\worktrees\\battery-case-study\\案例研究工作区\\04_运行产物\\battery_complete_v1\\kg_step\\zongzhuang\\step_model.json",
+      "size_bytes": 620729,
+      "sha256": "8068fd3a4b1b0d8f4a0a035c54a2abd37ac90b423b5746409c0bb4eb5e595666"
+    }
+  ]
+}

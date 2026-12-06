@@ -1,0 +1,15 @@
+{
+  "database": "neo4j",
+  "created_at_utc": "2026-07-27T17:51:42.865516+00:00",
+  "counts": {
+    "nodes": 2249,
+    "relationships": 2466
+  },
+  "exported": {
+    "nodes": 2249,
+    "relationships": 2466,
+    "properties": 47341
+  },
+  "format": "apoc.export.cypher.all / cypher-shell",
+  "backup_file": "neo4j_before_complete_model_20260728.cypher"
+}

@@ -1,0 +1,191 @@
+{
+  "steps": {
+    "S1": {
+      "object": "固定钳座",
+      "primitive": "建立基准",
+      "label_position": [
+        205,
+        2023,
+        "start"
+      ]
+    },
+    "S2": {
+      "object": "固定侧钳口板",
+      "primitive": "定位/贴合",
+      "label_position": [
+        340,
+        1528,
+        "start"
+      ]
+    },
+    "S3": {
+      "object": "固定侧紧固螺钉组",
+      "primitive": "旋合紧固",
+      "label_position": [
+        550,
+        1030,
+        "start"
+      ]
+    },
+    "S4": {
+      "object": "活动侧钳口板",
+      "primitive": "定位/贴合",
+      "label_position": [
+        590,
+        2308,
+        "start"
+      ]
+    },
+    "S5": {
+      "object": "活动侧紧固螺钉组",
+      "primitive": "旋合紧固",
+      "label_position": [
+        1540,
+        2308,
+        "start"
+      ]
+    },
+    "S6": {
+      "object": "活动钳身",
+      "primitive": "导向装入",
+      "label_position": [
+        1520,
+        1963,
+        "start"
+      ]
+    },
+    "S7": {
+      "object": "螺母块",
+      "primitive": "插入/定位",
+      "label_position": [
+        1780,
+        1505,
+        "start"
+      ]
+    },
+    "S8": {
+      "object": "M10×1专用螺钉",
+      "primitive": "旋合保持",
+      "label_position": [
+        1730,
+        1260,
+        "start"
+      ]
+    },
+    "S9": {
+      "object": "大垫圈",
+      "primitive": "套装/贴靠",
+      "label_position": [
+        3090,
+        1763,
+        "end"
+      ]
+    },
+    "S10": {
+      "object": "螺杆",
+      "primitive": "插入并旋合",
+      "label_position": [
+        2370,
+        1115,
+        "start"
+      ]
+    },
+    "S11": {
+      "object": "小垫圈",
+      "primitive": "套装/贴靠",
+      "label_position": [
+        3105,
+        1073,
+        "end"
+      ]
+    },
+    "S12": {
+      "object": "圆环",
+      "primitive": "套装/对正",
+      "label_position": [
+        2960,
+        685,
+        "end"
+      ]
+    },
+    "S13": {
+      "object": "销",
+      "primitive": "插入",
+      "label_position": [
+        1350,
+        490,
+        "start"
+      ]
+    }
+  },
+  "key_semantics": {
+    "S6": "导向界面",
+    "S10": "轴孔支承 / 螺纹传动"
+  },
+  "node_geometry_unchanged": true,
+  "precedence_routes_unchanged": true,
+  "hard_edges": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      8,
+      10
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      12,
+      13
+    ]
+  ],
+  "soft_edges": [
+    [
+      6,
+      7
+    ]
+  ],
+  "recolored_illustrations": [
+    "S10: 已装大垫圈改灰色",
+    "S13: 灰色终态上下文，当前销为蓝色"
+  ],
+  "label_font_size": 36,
+  "step_id_font_size": 44,
+  "S3_correction": "两枚紧固螺钉从已安装钳口板外侧穿过板孔进入固定钳座；局部相机改为板面正侧视。",
+  "unchanged": "其余12个步骤图像、全部文字标签、图例和关系曲线与v4相同。"
+}

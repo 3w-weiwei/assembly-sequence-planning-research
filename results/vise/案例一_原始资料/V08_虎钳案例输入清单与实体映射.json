@@ -1,0 +1,214 @@
+{
+  "case_id": "vise_complete_v1",
+  "frozen_at": "2026-07-28",
+  "primary_step": {
+    "relative_path": "案例原始资料/01虎钳-设计资料/虎钳装配体_complete.STEP",
+    "sha256": "B34293B60F71B9A9109D7FD783D3DC783DC6D238570A29592BBB96F81FE28879",
+    "assembly_count": 1,
+    "component_count": 15
+  },
+  "sources": [
+    {
+      "relative_path": "设计说明书正文.pdf",
+      "size": 3009807,
+      "sha256": "3E03C9B03A2DD70F91C90B053454BE5E03906F35D586140312BD72E56D03DFD6"
+    },
+    {
+      "relative_path": "机用虎钳整套图纸/固定钳座零件工作图.png",
+      "size": 33534,
+      "sha256": "8C578599C8BDFB5A2C86011624BDC1B6A46878A4EEA794115F1CDDA74FB1B583"
+    },
+    {
+      "relative_path": "机用虎钳整套图纸/小零件图.png",
+      "size": 88589,
+      "sha256": "DDA580930D6B4ABE43463C238E6291D6F2726CF35CA36342A41EED6EE5A94DF2"
+    },
+    {
+      "relative_path": "机用虎钳整套图纸/机用虎钳装配图.png",
+      "size": 46361,
+      "sha256": "BA7B96545089AC4A7F162CFFF5479A6CD697003C9735D641AAF2A46A8B1DDB95"
+    },
+    {
+      "relative_path": "机用虎钳整套图纸/活动钳身零件图.PNG",
+      "size": 38809,
+      "sha256": "FB8EFC3110CDF060D26A70A5B64C370AACDB47ED42839FCCB8C97DA9643E6621"
+    },
+    {
+      "relative_path": "机用虎钳整套图纸/螺杆零件工作图.png",
+      "size": 30573,
+      "sha256": "DFA9A2DC56399B6C11E02C59BCBF6B322D52B025011618037A0769CC8E321D19"
+    },
+    {
+      "relative_path": "机用虎钳整套图纸/螺母块零件图.png",
+      "size": 27593,
+      "sha256": "3431010D086C9EE72B232331D0508B0EE46E8C6B26F023D5A830A3ED3E914051"
+    },
+    {
+      "relative_path": "机用虎钳整套图纸/钳口板零件工作图.png",
+      "size": 28281,
+      "sha256": "CA6A7821FFEFCB29E0554D4C2AC6189106E061FD42284328F13713C97EAAADB3"
+    }
+  ],
+  "component_mappings": [
+    {
+      "instance_no": 1,
+      "component_id": "step_component_46aa0e8681ad",
+      "entry": "0:1:1:1:1",
+      "source_name": "固定钳身",
+      "bom_item": 1,
+      "canonical_name": "固定钳座",
+      "status": "confirmed"
+    },
+    {
+      "instance_no": 2,
+      "component_id": "step_component_b2bc976c98a7",
+      "entry": "0:1:1:1:2",
+      "source_name": "螺母",
+      "bom_item": 9,
+      "canonical_name": "螺母块",
+      "status": "confirmed"
+    },
+    {
+      "instance_no": 3,
+      "component_id": "step_component_cd9ce1741e16",
+      "entry": "0:1:1:1:3",
+      "source_name": "活动钳身",
+      "bom_item": 4,
+      "canonical_name": "活动钳身",
+      "status": "confirmed"
+    },
+    {
+      "instance_no": 4,
+      "component_id": "step_component_2f0fb9b409bc",
+      "entry": "0:1:1:1:4",
+      "source_name": "护口板１",
+      "bom_item": 2,
+      "canonical_name": "钳口板A",
+      "status": "confirmed"
+    },
+    {
+      "instance_no": 5,
+      "component_id": "step_component_0330bc2e2928",
+      "entry": "0:1:1:1:5",
+      "source_name": "螺丝钉1",
+      "bom_item": 10,
+      "canonical_name": "内六角螺钉A",
+      "status": "confirmed"
+    },
+    {
+      "instance_no": 6,
+      "component_id": "step_component_6de73bb07bf8",
+      "entry": "0:1:1:1:6",
+      "source_name": "螺丝钉2",
+      "bom_item": 10,
+      "canonical_name": "内六角螺钉B",
+      "status": "confirmed"
+    },
+    {
+      "instance_no": 7,
+      "component_id": "step_component_c2bdf65da5ad",
+      "entry": "0:1:1:1:7",
+      "source_name": "护口板2",
+      "bom_item": 2,
+      "canonical_name": "钳口板B",
+      "status": "confirmed"
+    },
+    {
+      "instance_no": 8,
+      "component_id": "step_component_dfe85067068b",
+      "entry": "0:1:1:1:8",
+      "source_name": "螺丝钉3",
+      "bom_item": 10,
+      "canonical_name": "内六角螺钉C",
+      "status": "confirmed"
+    },
+    {
+      "instance_no": 9,
+      "component_id": "step_component_26da89c8bacc",
+      "entry": "0:1:1:1:9",
+      "source_name": "螺丝钉4",
+      "bom_item": 10,
+      "canonical_name": "内六角螺钉D",
+      "status": "confirmed"
+    },
+    {
+      "instance_no": 10,
+      "component_id": "step_component_f7ca289529ea",
+      "entry": "0:1:1:1:10",
+      "source_name": "螺钉",
+      "bom_item": 3,
+      "canonical_name": "专用螺钉",
+      "status": "confirmed"
+    },
+    {
+      "instance_no": 11,
+      "component_id": "step_component_c549fb7cb0dc",
+      "entry": "0:1:1:1:11",
+      "source_name": "螺杆",
+      "bom_item": 8,
+      "canonical_name": "螺杆",
+      "status": "confirmed"
+    },
+    {
+      "instance_no": 12,
+      "component_id": "step_component_668ccd49e293",
+      "entry": "0:1:1:1:12",
+      "source_name": "垫圈",
+      "bom_item": 11,
+      "canonical_name": "大垫圈",
+      "status": "confirmed_identity_parameter_conflict",
+      "geometry": {
+        "thickness_mm": 4.0,
+        "inner_diameter_mm": 19.0,
+        "outer_diameter_mm": 28.0
+      },
+      "drawing_specification": "φ30/φ19×4 mm"
+    },
+    {
+      "instance_no": 13,
+      "component_id": "step_component_53def4bf29ce",
+      "entry": "0:1:1:1:13",
+      "source_name": "圆环",
+      "bom_item": 6,
+      "canonical_name": "圆环",
+      "status": "confirmed"
+    },
+    {
+      "instance_no": 14,
+      "component_id": "step_component_47a50597d1ba",
+      "entry": "0:1:1:1:14",
+      "source_name": "Backup of 圆杆",
+      "bom_item": 7,
+      "canonical_name": "销4×20",
+      "status": "confirmed_by_position_and_mating_holes"
+    },
+    {
+      "instance_no": 15,
+      "component_id": "step_component_55c981fcbb38",
+      "entry": "0:1:1:1:15",
+      "source_name": "垫圈1",
+      "bom_item": 5,
+      "canonical_name": "小垫圈",
+      "status": "confirmed",
+      "geometry": {
+        "thickness_mm": 4.0,
+        "inner_diameter_mm": 13.0,
+        "outer_diameter_mm": 24.0
+      }
+    }
+  ],
+  "coverage": {
+    "bom_types_mapped": 11,
+    "bom_types_total": 11,
+    "instances_mapped": 15,
+    "instances_total": 15
+  },
+  "known_data_issues": [
+    {
+      "field": "大垫圈外径",
+      "step_value": "φ28 mm",
+      "drawing_value": "φ30 mm",
+      "handling": "保留冲突并绑定两侧来源，不据此否定零件身份"
+    }
+  ]
+}

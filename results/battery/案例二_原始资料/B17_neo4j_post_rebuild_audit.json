@@ -1,0 +1,661 @@
+{
+  "uri": "bolt://localhost:7687",
+  "database": "neo4j",
+  "database_state": {
+    "name": "neo4j",
+    "currentStatus": "online",
+    "default": true
+  },
+  "available_databases": [
+    {
+      "name": "neo4j",
+      "currentStatus": "online",
+      "default": true
+    },
+    {
+      "name": "system",
+      "currentStatus": "online",
+      "default": false
+    }
+  ],
+  "summary": {
+    "nodes": 1761,
+    "relationships": 4701
+  },
+  "labels": [
+    {
+      "label": "KGNode",
+      "count": 1761
+    },
+    {
+      "label": "TraceableTriple",
+      "count": 943
+    },
+    {
+      "label": "Face",
+      "count": 658
+    },
+    {
+      "label": "Source",
+      "count": 60
+    },
+    {
+      "label": "StepComponent",
+      "count": 38
+    },
+    {
+      "label": "Image",
+      "count": 24
+    },
+    {
+      "label": "Chunk",
+      "count": 23
+    },
+    {
+      "label": "Equipment",
+      "count": 20
+    },
+    {
+      "label": "Part",
+      "count": 19
+    },
+    {
+      "label": "Action",
+      "count": 13
+    },
+    {
+      "label": "Step",
+      "count": 12
+    },
+    {
+      "label": "Assembly",
+      "count": 2
+    },
+    {
+      "label": "Document",
+      "count": 2
+    },
+    {
+      "label": "StepFile",
+      "count": 2
+    },
+    {
+      "label": "Doc",
+      "count": 1
+    },
+    {
+      "label": "Product",
+      "count": 1
+    }
+  ],
+  "relationships": [
+    {
+      "type": "FROM_SOURCE",
+      "count": 1848
+    },
+    {
+      "type": "TRIPLE_HEAD",
+      "count": 943
+    },
+    {
+      "type": "TRIPLE_TAIL",
+      "count": 943
+    },
+    {
+      "type": "HAS_FACE",
+      "count": 658
+    },
+    {
+      "type": "HAS_MATING",
+      "count": 118
+    },
+    {
+      "type": "HAS_ACTION",
+      "count": 28
+    },
+    {
+      "type": "USES_EQUIPMENT",
+      "count": 24
+    },
+    {
+      "type": "USES_TOOL",
+      "count": 24
+    },
+    {
+      "type": "OPERATES_ON",
+      "count": 21
+    },
+    {
+      "type": "HAS_COMPONENT",
+      "count": 20
+    },
+    {
+      "type": "CONTAINS",
+      "count": 19
+    },
+    {
+      "type": "MAPS_TO",
+      "count": 19
+    },
+    {
+      "type": "HAS_STEP",
+      "count": 12
+    },
+    {
+      "type": "HAS_VISUAL_EVIDENCE",
+      "count": 12
+    },
+    {
+      "type": "PRECEDES",
+      "count": 11
+    },
+    {
+      "type": "HAS_ASSEMBLY",
+      "count": 1
+    }
+  ],
+  "constraints": [
+    {
+      "name": "constraint_3268056",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "StepComponent"
+      ],
+      "properties": [
+        "component_id"
+      ]
+    },
+    {
+      "name": "constraint_3f89e418",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "Face"
+      ],
+      "properties": [
+        "face_id"
+      ]
+    },
+    {
+      "name": "constraint_48d1ecdd",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "Action"
+      ],
+      "properties": [
+        "name"
+      ]
+    },
+    {
+      "name": "constraint_4fd95a28",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "Doc"
+      ],
+      "properties": [
+        "doc_id"
+      ]
+    },
+    {
+      "name": "constraint_56f2e1e7",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "Workstation"
+      ],
+      "properties": [
+        "name"
+      ]
+    },
+    {
+      "name": "constraint_77f2cf70",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "Material"
+      ],
+      "properties": [
+        "name"
+      ]
+    },
+    {
+      "name": "constraint_7886b4f5",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "JointType"
+      ],
+      "properties": [
+        "name"
+      ]
+    },
+    {
+      "name": "constraint_87f7788",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "Assembly"
+      ],
+      "properties": [
+        "assembly_id"
+      ]
+    },
+    {
+      "name": "constraint_9ffeb1f6",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "StepFile"
+      ],
+      "properties": [
+        "file_path"
+      ]
+    },
+    {
+      "name": "constraint_c0a14f5a",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "Part"
+      ],
+      "properties": [
+        "part_id"
+      ]
+    },
+    {
+      "name": "constraint_cd92349c",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "Step"
+      ],
+      "properties": [
+        "step_id"
+      ]
+    },
+    {
+      "name": "constraint_d46ef6f5",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "Chunk"
+      ],
+      "properties": [
+        "chunk_id"
+      ]
+    },
+    {
+      "name": "constraint_dc82b0c9",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "OntologyRelation"
+      ],
+      "properties": [
+        "name"
+      ]
+    },
+    {
+      "name": "constraint_e4c717e6",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "Product"
+      ],
+      "properties": [
+        "product_id"
+      ]
+    },
+    {
+      "name": "constraint_e62ea9a0",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "Image"
+      ],
+      "properties": [
+        "image_id"
+      ]
+    },
+    {
+      "name": "constraint_f27de33f",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "OntologyClass"
+      ],
+      "properties": [
+        "name"
+      ]
+    },
+    {
+      "name": "constraint_f6d7ddc5",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "Equipment"
+      ],
+      "properties": [
+        "name"
+      ]
+    },
+    {
+      "name": "constraint_fe416ccb",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "ImageExtract"
+      ],
+      "properties": [
+        "extract_id"
+      ]
+    },
+    {
+      "name": "kg_node_uid",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "KGNode"
+      ],
+      "properties": [
+        "uid"
+      ]
+    },
+    {
+      "name": "traceable_triple_uid",
+      "type": "NODE_PROPERTY_UNIQUENESS",
+      "labelsOrTypes": [
+        "TraceableTriple"
+      ],
+      "properties": [
+        "uid"
+      ]
+    }
+  ],
+  "indexes": [
+    {
+      "name": "constraint_3268056",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "StepComponent"
+      ],
+      "properties": [
+        "component_id"
+      ]
+    },
+    {
+      "name": "constraint_3f89e418",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "Face"
+      ],
+      "properties": [
+        "face_id"
+      ]
+    },
+    {
+      "name": "constraint_48d1ecdd",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "Action"
+      ],
+      "properties": [
+        "name"
+      ]
+    },
+    {
+      "name": "constraint_4fd95a28",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "Doc"
+      ],
+      "properties": [
+        "doc_id"
+      ]
+    },
+    {
+      "name": "constraint_56f2e1e7",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "Workstation"
+      ],
+      "properties": [
+        "name"
+      ]
+    },
+    {
+      "name": "constraint_77f2cf70",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "Material"
+      ],
+      "properties": [
+        "name"
+      ]
+    },
+    {
+      "name": "constraint_7886b4f5",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "JointType"
+      ],
+      "properties": [
+        "name"
+      ]
+    },
+    {
+      "name": "constraint_87f7788",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "Assembly"
+      ],
+      "properties": [
+        "assembly_id"
+      ]
+    },
+    {
+      "name": "constraint_9ffeb1f6",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "StepFile"
+      ],
+      "properties": [
+        "file_path"
+      ]
+    },
+    {
+      "name": "constraint_c0a14f5a",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "Part"
+      ],
+      "properties": [
+        "part_id"
+      ]
+    },
+    {
+      "name": "constraint_cd92349c",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "Step"
+      ],
+      "properties": [
+        "step_id"
+      ]
+    },
+    {
+      "name": "constraint_d46ef6f5",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "Chunk"
+      ],
+      "properties": [
+        "chunk_id"
+      ]
+    },
+    {
+      "name": "constraint_dc82b0c9",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "OntologyRelation"
+      ],
+      "properties": [
+        "name"
+      ]
+    },
+    {
+      "name": "constraint_e4c717e6",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "Product"
+      ],
+      "properties": [
+        "product_id"
+      ]
+    },
+    {
+      "name": "constraint_e62ea9a0",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "Image"
+      ],
+      "properties": [
+        "image_id"
+      ]
+    },
+    {
+      "name": "constraint_f27de33f",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "OntologyClass"
+      ],
+      "properties": [
+        "name"
+      ]
+    },
+    {
+      "name": "constraint_f6d7ddc5",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "Equipment"
+      ],
+      "properties": [
+        "name"
+      ]
+    },
+    {
+      "name": "constraint_fe416ccb",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "ImageExtract"
+      ],
+      "properties": [
+        "extract_id"
+      ]
+    },
+    {
+      "name": "index_1b9dcc97",
+      "type": "LOOKUP",
+      "state": "ONLINE",
+      "labelsOrTypes": null,
+      "properties": null
+    },
+    {
+      "name": "index_460996c0",
+      "type": "LOOKUP",
+      "state": "ONLINE",
+      "labelsOrTypes": null,
+      "properties": null
+    },
+    {
+      "name": "index_473ab822",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "Image"
+      ],
+      "properties": [
+        "semantic_category"
+      ]
+    },
+    {
+      "name": "index_8d2e77c5",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "Chunk"
+      ],
+      "properties": [
+        "page"
+      ]
+    },
+    {
+      "name": "index_bce064b9",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "Step"
+      ],
+      "properties": [
+        "sequence_index"
+      ]
+    },
+    {
+      "name": "index_fd55b3db",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "Part"
+      ],
+      "properties": [
+        "name"
+      ]
+    },
+    {
+      "name": "kg_node_name",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "KGNode"
+      ],
+      "properties": [
+        "name"
+      ]
+    },
+    {
+      "name": "kg_node_ontology_label",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "KGNode"
+      ],
+      "properties": [
+        "ontology_label"
+      ]
+    },
+    {
+      "name": "kg_node_uid",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "KGNode"
+      ],
+      "properties": [
+        "uid"
+      ]
+    },
+    {
+      "name": "traceable_triple_uid",
+      "type": "RANGE",
+      "state": "ONLINE",
+      "labelsOrTypes": [
+        "TraceableTriple"
+      ],
+      "properties": [
+        "uid"
+      ]
+    }
+  ]
+}

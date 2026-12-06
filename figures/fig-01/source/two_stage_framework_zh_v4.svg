@@ -1,0 +1,764 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="134.71mm" viewBox="0 0 1240 928" role="img" aria-labelledby="figure_title figure_description">
+  <title id="figure_title">两阶段装配序列规划总体框架：学术视觉层级优化版</title>
+  <desc id="figure_description">沿用当前SVG的全部方法逻辑、公式、条件分支和语义分组。阶段一呈现四个视觉区域；阶段二保留主从编排、CAD环境三项服务、半环形闭环及S/R分离输出。只调整视觉层级、工程示意、功能配色和图形权重。所有元素为原生可编辑矢量，不嵌入位图。</desc>
+  <defs>
+    <style>
+.text{font-family:Arial,"SimSun","Noto Serif CJK SC",serif;fill:#22313D}
+.title{font-size:26px;font-weight:700}
+.heading{font-size:24px;font-weight:700}
+.label,.body{font-size:22px}
+.muted{font-size:22px;fill:#556573}
+.math,.sub,.outputmath,.outputsub,.romanSub{font-family:"Cambria Math","STIX Two Math",serif}
+.math{font-size:26px;font-style:italic}
+.sub{font-size:17px;font-style:italic}
+.outputmath{font-size:30px;font-style:italic}
+.outputsub{font-size:18px;font-style:italic}
+.romanSub{font-size:18px;font-style:normal}
+.stage1,.stage2,.card,.agent,.validation,.tool,.neutral,.layer,.loopPanel{stroke-width:2;stroke-linejoin:round}
+.stage1{fill:#F0F5F9;stroke:#9BAEBD}
+.stage2{fill:#F7F4EF;stroke:#BFB5A8}
+.card,.layer{fill:#fff;stroke:#9BAEBD}
+.agent{fill:#E7EEF4;stroke:#55728A}
+.validation,.tool{fill:#F4EEE5;stroke:#94704C}
+.tool{stroke-dasharray:7 5}
+.neutral{fill:#F1F3F3;stroke:#98A2A9}
+.loopPanel{fill:none;stroke:#C2B8AA}
+.flow,.feedback{fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.flow{stroke:#55728A}.feedback{stroke:#94704C}
+.icon{fill:none;stroke:#55728A;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.divider{fill:none;stroke:#CCD3D8;stroke-width:1.5}
+.loopMask{fill:#F7F4EF}
+
+/* Coordinated visual categories, with shape cues as well as color. */
+.input-card{fill:#F1F7F6;stroke:#719498;stroke-width:2;stroke-linejoin:round}
+.input-fold{fill:none;stroke:#719498;stroke-width:1.7}
+.agent{fill:#E7EEF4;stroke:#55728A;stroke-width:2}
+.verifier{fill:#F3F0EA;stroke:#9C866A;stroke-width:2;stroke-linejoin:round}
+.knowledge{fill:#F2F0F5;stroke:#9691A7;stroke-width:2;stroke-linejoin:round}
+.layer-back{fill:#E7E5ED;stroke:#AAA5B7;stroke-width:1.5;stroke-linejoin:round}
+.layer-front{fill:#FAF9FC;stroke:#9691A7;stroke-width:2;stroke-linejoin:round}
+.process{fill:#FFFFFF;stroke:#9BAEBD;stroke-width:2}
+.validation{fill:#F5EEE5;stroke:#94704C;stroke-width:2}
+.loopPanel{fill:#FBF8F3;stroke:#C2B8AA;stroke-width:2}
+.loop-guide{fill:none;stroke:#D8C9B6;stroke-width:1.4;stroke-dasharray:4 5}
+.loopMask{fill:#FBF8F3}
+.nodeLabel,.note{font-size:20px}.small{font-size:18px}.micro{font-size:16px}
+.stepMath{font-size:22px;font-family:"Cambria Math",serif;font-style:italic}
+.stateMath{font-size:18px;font-family:"Cambria Math",serif;font-style:italic}
+.selected-step{fill:#F1E8DC;stroke:#94704C;stroke-width:2.2}
+.mini-step{fill:#FFFFFF;stroke:#7A91A3;stroke-width:1.5}
+.micro-line,.sketch-line{fill:none;stroke:#55728A;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+.micro-feedback{fill:none;stroke:#94704C;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+.network-node{fill:#FFFFFF;stroke:#55728A;stroke-width:1.8}
+.network-interface{fill:#EAF0F4;stroke:#55728A;stroke-width:1.8}
+.sketch-part{fill:#ECF1F4;stroke:#55728A;stroke-width:1.7;stroke-linejoin:round}
+.fixed-part{fill:#D9E2E8;stroke:#55728A;stroke-width:1.7}
+.moving-part{fill:#FFFFFF;stroke:#55728A;stroke-width:1.7}
+.face-line{fill:none;stroke:#94704C;stroke-width:2.1;stroke-linecap:round}
+.status-supported{fill:#688297;stroke:#688297;stroke-width:1.6}
+.status-partial{fill:#FFFFFF;stroke:#688297;stroke-width:1.6}
+.status-half{fill:#A7B6C2;stroke:none}
+.status-conflict{fill:#F3EADD;stroke:#94704C;stroke-width:1.6;stroke-linejoin:round}
+.status-gap{fill:#FFFFFF;stroke:#8E979E;stroke-width:1.6;stroke-dasharray:3 2}
+.status-mark-light{fill:none;stroke:#FFFFFF;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+.status-mark{fill:none;stroke:#8E979E;stroke-width:1.6;stroke-linecap:round}
+.conflict-line{fill:none;stroke:#94704C;stroke-width:1.1;stroke-linecap:round;marker-end:url(#arrow_conflict)}
+
+.verifier,.cad-environment{fill:#EAF1F1;stroke:#719498;stroke-width:2;stroke-linejoin:round}
+.unresolved-card{fill:#F2F3F3;stroke:#929BA2;stroke-width:2}
+.constraint-scope{fill:#EEEAF3;fill-opacity:.25;stroke:#B2A8BF;stroke-width:1.5;stroke-dasharray:5 4;stroke-linejoin:round}
+.constraint-link{fill:none;stroke:#9A8CA8;stroke-width:1.6;stroke-dasharray:4 3;stroke-linejoin:round;stroke-linecap:round;marker-end:url(#arrow_constraint)}
+.cad-link{fill:none;stroke:#719498;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;marker-end:url(#arrow_cad)}
+.unresolved-link{fill:none;stroke:#89939B;stroke-width:1.7;stroke-dasharray:5 3;stroke-linejoin:round;stroke-linecap:round;marker-end:url(#arrow_unresolved)}
+.crossing-gap{fill:none;stroke:#F7F4EF;stroke-width:5;stroke-linecap:round}
+.face-highlight{fill:none;stroke:#719498;stroke-width:2.1}
+.defMath{font-family:"Cambria Math",serif;font-size:22px;font-style:italic}
+.defMath2{font-family:"Cambria Math",serif;font-size:20px;font-style:italic}
+.defRoman{font-family:"Times New Roman",serif;font-size:20px;font-style:normal}
+.defSub{font-family:"Cambria Math",serif;font-size:14px;font-style:italic}
+.condition{font-size:16px;fill:#556573}
+.status-note{font-size:16px}
+.geo-badge{fill:#EAF1F1;stroke:#719498;stroke-width:1.2}
+.geo-text{font-size:14px;fill:#42656A;font-family:Arial,sans-serif}
+.legend-title{font-size:18px;font-weight:700}
+.definition-panel{fill:#FFFFFF;stroke:#9BAEBD;stroke-width:2}
+.legend-panel{fill:#FAFBFC;stroke:#BBC6CE;stroke-width:1.5}
+.micro-line,.sketch-line{stroke-width:1.8}
+
+/* V4: semantic regions, engineering diagrams and three explicit hierarchy levels. */
+.title{font-size:30px;font-weight:700}
+.region-title{font-size:24px;font-weight:700}
+.region-caption{font-size:16px;fill:#65667A}
+.region-input,.region-extraction,.region-alignment,.region-kg{stroke-width:1.8;stroke-linejoin:round}
+.region-input{fill:#FBFDFD;stroke:#B3C8C7}
+.region-extraction{fill:#FAFCFE;stroke:#B9C6D5}
+.region-alignment{fill:#FAF9FC;stroke:#B5ABC6}
+.region-kg{fill:#F7F7FD;stroke:#9D97B8}
+.cad-extract{fill:#E9F3F0;stroke:#5F928A;stroke-width:2}
+.llm-extract{fill:#EEF0FA;stroke:#8B91B7;stroke-width:2}
+.vlm-extract{fill:#EAF4F7;stroke:#729CA8;stroke-width:2}
+.extract-name{font-size:20px;font-weight:700}
+.extract-body{font-size:18px}
+.process-name{font-size:18px;font-weight:700}
+.process-count{fill:#E9E8F4;stroke:#9590B0;stroke-width:1.5}
+.process-number{font-size:16px;font-weight:700;fill:#66658B}
+.process-rule{fill:none;stroke:#D2CDDD;stroke-width:1.2}
+.hub{fill:#DDEFF1;stroke:#397A8B;stroke-width:2.8}
+.hub-title{font-size:28px;font-weight:700;fill:#245565}
+.hub-subtitle{font-size:20px;fill:#456D78}
+.agent{fill:#EDF6F8;stroke:#6F9FAE;stroke-width:2}
+.agent-name{font-size:24px;font-weight:700;fill:#346C7C}
+.agent-role{font-size:20px}
+.card-title{font-size:20px;font-weight:700}
+.cad-environment,.verifier{fill:#E7F2EF;stroke:#5C8F86;stroke-width:2.2}
+.knowledge{fill:#ECEAF7;stroke:#8D87AB;stroke-width:2}
+.layer-back{fill:#E5E4F1;stroke:#9C97B6;stroke-width:1.4}
+.layer-front{fill:#FDFCFF;stroke:#8B86AA;stroke-width:2}
+.selected-step{fill:#F5EADB;stroke:#A67A45;stroke-width:2.6}
+.validation{fill:#F6EDDF;stroke:#A67A45;stroke-width:2.4}
+.unresolved-card{fill:#F5F1F6;stroke:#9C91A6;stroke-width:2}
+.status-conflict{fill:#F0EAF2;stroke:#8E7C99;stroke-width:1.6}
+.conflict-line{stroke:#8E7C99}
+.flow{stroke:#55798D;stroke-width:2.6}
+.feedback{stroke:#A67A45;stroke-width:2.8}
+.micro-feedback{stroke:#A67A45;stroke-width:1.8}
+.constraint-link{stroke:#A093B3;stroke-width:1.4;stroke-dasharray:4 4}
+.unresolved-link{stroke:#948B9D;stroke-width:1.5;stroke-dasharray:4 4}
+.constraint-scope{fill:#EEEAF6;fill-opacity:.20;stroke:#B6AEC6;stroke-width:1.3;stroke-dasharray:5 5}
+.cad-link{stroke:#5C8F86;stroke-width:1.9}
+.crossing-gap{stroke:#F8F5F0}
+.stage1{fill:#EFF4F8;stroke:#A8BAC9;stroke-width:2}
+.stage2{fill:#F8F5F0;stroke:#BFB6A9;stroke-width:2}
+.loopPanel{fill:#FCF9F3;stroke:#B59C7D;stroke-width:2.3}
+.loopMask{fill:#FCF9F3}
+.loop-guide{stroke:#CFB594;stroke-width:11;stroke-opacity:.20;stroke-dasharray:none}
+.loop-title{font-size:24px;font-weight:700;fill:#785A36}
+.state-caption{font-size:13px;fill:#8A7B68;font-family:Arial,sans-serif}
+.state-aggregate{font-family:"Cambria Math",serif;font-size:18px;font-style:italic;fill:#7C6A52}
+.engineering-line{fill:none;stroke:#5D8792;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.engineering-solid{fill:#E6EFF0;stroke:#5D8792;stroke-width:1.8;stroke-linejoin:round}
+.axis-line{fill:none;stroke:#8AA6AE;stroke-width:1.2;stroke-dasharray:3 3}
+.interference-zone{fill:#D8B684;stroke:#A67A45;stroke-width:1.2}
+.output-title{font-size:24px;font-weight:700;fill:#5E556E}
+.small-strong{font-size:18px;font-weight:700}
+</style>
+    <marker id="arrow_flow" markerWidth="8" markerHeight="7" refX="7" refY="3.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 7 3.5 L 0 7 Z" fill="#55798D" />
+    </marker>
+    <marker id="arrow_feedback" markerWidth="8" markerHeight="7" refX="7" refY="3.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 7 3.5 L 0 7 Z" fill="#A67A45" />
+    </marker>
+    <symbol id="icon_cad" viewBox="0 0 46 46">
+      <g transform="translate(-62 -128)">
+        <path class="icon" d="M 66 140 L 85 130 L 104 140 L 104 162 L 85 172 L 66 162 Z" />
+        <polyline class="icon" points="66,140 85,150 104,140" />
+        <polyline class="icon" points="85,150 85,172" />
+      </g>
+    </symbol>
+    <symbol id="icon_docs" viewBox="0 0 46 46">
+      <g transform="translate(-62 -244)">
+        <path class="icon" d="M 71 248 L 91 248 L 100 257 L 100 286 L 71 286 Z" />
+        <polyline class="icon" points="91,248 91,257 100,257" />
+        <polyline class="icon" points="78,265 93,265" />
+        <polyline class="icon" points="78,272 93,272" />
+        <polyline class="icon" points="78,279 89,279" />
+        <polyline class="icon" points="66,254 66,290 94,290" />
+      </g>
+    </symbol>
+    <symbol id="icon_schema" viewBox="0 0 46 46">
+      <g transform="translate(-1156 -160)">
+        <polyline class="icon" points="1179,169 1179,183 1164,183 1164,194" />
+        <polyline class="icon" points="1179,183 1194,183 1194,194" />
+        <polyline class="icon" points="1179,183 1179,194" />
+        <rect class="icon" x="1173" y="161" width="12" height="10" rx="2" />
+        <rect class="icon" x="1158" y="194" width="12" height="10" rx="2" />
+        <rect class="icon" x="1173" y="194" width="12" height="10" rx="2" />
+        <rect class="icon" x="1188" y="194" width="12" height="10" rx="2" />
+      </g>
+    </symbol>
+    <symbol id="icon_graph" viewBox="0 0 46 46">
+      <g transform="translate(-64 -650)">
+        <polyline class="icon" points="71,674 87,656 103,674 87,691 71,674 103,674" />
+        <polyline class="icon" points="87,656 87,691" />
+        <circle class="icon" cx="71" cy="674" r="4" />
+        <circle class="icon" cx="87" cy="656" r="4" />
+        <circle class="icon" cx="103" cy="674" r="4" />
+        <circle class="icon" cx="87" cy="691" r="4" />
+      </g>
+    </symbol>
+    <symbol id="icon_feature" viewBox="0 0 46 46">
+      <g transform="translate(-428 -650)">
+        <path class="icon" d="M 432 654 L 470 654 L 470 692 L 432 692 Z" />
+        <circle class="icon" cx="451" cy="673" r="11" />
+        <circle class="icon" cx="451" cy="673" r="5" />
+        <polyline class="icon" points="432,673 440,673" />
+        <polyline class="icon" points="462,673 470,673" />
+        <polyline class="icon" points="451,654 451,662" />
+        <polyline class="icon" points="451,684 451,692" />
+      </g>
+    </symbol>
+    <symbol id="icon_eye" viewBox="0 0 46 46">
+      <g transform="translate(-792 -650)">
+        <path class="icon" d="M 794 673 C 804 658 826 658 836 673 C 826 688 804 688 794 673 Z" />
+        <circle class="icon" cx="815" cy="673" r="8" />
+        <circle class="icon" cx="815" cy="673" r="3" />
+      </g>
+    </symbol>
+    <symbol id="icon_link" viewBox="0 0 46 46">
+      <g transform="translate(-1156 -305)">
+        <path class="icon" d="M 1175 321 L 1180 316 C 1187 309 1199 318 1192 326 L 1184 334 C 1180 338 1175 336 1172 333" />
+        <path class="icon" d="M 1183 333 L 1178 338 C 1171 345 1159 336 1166 328 L 1174 320 C 1178 316 1183 318 1186 321" />
+      </g>
+    </symbol>
+    <marker id="arrow_micro" markerWidth="5" markerHeight="4" refX="4" refY="2" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 4 2 L 0 4 Z" fill="#55728A" />
+    </marker>
+    <marker id="arrow_conflict" markerWidth="3" markerHeight="3" refX="2.7" refY="1.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 2.7 1.5 L 0 3 Z" fill="#8E7C99" />
+    </marker>
+    <marker id="arrow_constraint" markerWidth="8" markerHeight="7" refX="7" refY="3.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L7 3.5 L0 7 Z" fill="#9A8CA8" />
+    </marker>
+    <marker id="arrow_cad" markerWidth="8" markerHeight="7" refX="7" refY="3.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L7 3.5 L0 7 Z" fill="#5C8F86" />
+    </marker>
+    <marker id="arrow_unresolved" markerWidth="8" markerHeight="7" refX="7" refY="3.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L7 3.5 L0 7 Z" fill="#948B9D" />
+    </marker>
+  </defs>
+  <rect width="1240" height="928" fill="white" />
+  <g id="figure">
+    <g id="stage1">
+      <rect class="stage1" x="20" y="20" width="1200" height="366" rx="10" />
+      <g id="stage1_visual_regions">
+        <g id="region_input_sources" data-box="32 80 254 300" aria-label="Input Sources">
+          <rect x="32" y="80" width="254" height="300" rx="10" class="region-input" />
+          <text x="48" y="105" class="text region-title" text-anchor="start">输入来源</text>
+        </g>
+        <g id="region_source_extraction" data-box="310 80 246 300" aria-label="Source-specific Extraction">
+          <rect x="310" y="80" width="246" height="300" rx="10" class="region-extraction" />
+          <text x="326" y="105" class="text region-title" text-anchor="start">来源专用解析</text>
+        </g>
+        <g id="region_alignment_reconciliation" data-box="592 80 228 300" aria-label="Alignment &amp; Reconciliation">
+          <rect x="592" y="80" width="228" height="300" rx="10" class="region-alignment" />
+          <text x="608" y="105" class="text region-title" text-anchor="start">关联与协调</text>
+        </g>
+        <g id="region_traceable_kg" data-box="858 80 350 300" aria-label="Traceable Knowledge Graph">
+          <rect x="858" y="80" width="350" height="300" rx="10" class="region-kg" />
+          <text x="874" y="105" class="text region-title" text-anchor="start">可追溯知识图谱</text>
+        </g>
+      </g>
+      <g id="schema_scope" data-role="ontology constrains semantic extraction, association and graph construction" transform="translate(0 36) ">
+        <path d="M312 172 H568 V80 H1208 V346 H312 Z" class="constraint-scope" />
+      </g>
+      <text class="text title" x="40" y="58" text-anchor="start">阶段一：可追溯知识图谱构建</text>
+      <g id="extraction" transform="translate(0 36) ">
+        <g id="CAD_parser" data-box="328 93 216 56">
+          <rect class="cad-extract" x="328" y="93" width="216" height="56" rx="6" />
+          <text x="405.0" y="116.0" class="text extract-name" text-anchor="start">CAD</text>
+          <text x="405.0" y="138.0" class="text extract-body" text-anchor="start">确定性解析</text>
+          <g id="CAD_parser_engineering_diagram">
+            <path d="M342.0 117.0 H350.0 V108.0 H367.0 V117.0 H383.0 V131.0 H367.0 V137.0 H350.0 V131.0 H342.0 Z" class="engineering-solid" />
+            <polyline points="338.0,124.0 387.0,124.0" class="axis-line" />
+            <circle cx="376.0" cy="124.0" r="5" class="network-node" />
+          </g>
+        </g>
+        <g id="LLM_extraction" data-box="328 185 216 56">
+          <rect class="llm-extract" x="328" y="185" width="216" height="56" rx="6" />
+          <text x="405.0" y="208.0" class="text extract-name" text-anchor="start">LLM 文本</text>
+          <text x="405.0" y="230.0" class="text extract-body" text-anchor="start">语义抽取</text>
+          <g id="LLM_extraction_engineering_diagram">
+            <path d="M341.0 195.0 H359.0 L366.0 202.0 V229.0 H341.0 Z" class="engineering-line" />
+            <polyline points="346.0,207.0 360.0,207.0" class="engineering-line" />
+            <polyline points="346.0,214.0 360.0,214.0" class="engineering-line" />
+            <polyline points="346.0,221.0 360.0,221.0" class="engineering-line" />
+            <polyline points="367.0,214.0 377.0,214.0" class="micro-line" marker-end="url(#arrow_micro)" />
+            <circle cx="381.0" cy="204.0" r="3" class="network-node" />
+            <circle cx="381.0" cy="224.0" r="3" class="network-node" />
+            <circle cx="394.0" cy="214.0" r="3" class="network-node" />
+            <polyline points="381.0,204.0 394.0,214.0 381.0,224.0" class="engineering-line" />
+          </g>
+        </g>
+        <g id="VLM_extraction" data-box="328 277 216 56">
+          <rect class="vlm-extract" x="328" y="277" width="216" height="56" rx="6" />
+          <text x="405.0" y="300.0" class="text extract-name" text-anchor="start">VLM 图像</text>
+          <text x="405.0" y="322.0" class="text extract-body" text-anchor="start">视觉语义抽取</text>
+          <g id="VLM_extraction_engineering_diagram">
+            <rect x="339.0" y="289.0" width="38" height="31" rx="3" class="network-node" />
+            <path d="M344.0 314.0 L352.0 304.0 L358.0 309.0 L365.0 298.0 L372.0 314.0 Z" class="engineering-line" />
+            <circle cx="349.0" cy="298.0" r="3" class="network-node" />
+            <polyline points="378.0,304.0 391.0,304.0" class="micro-line" marker-end="url(#arrow_micro)" />
+            <path d="M389.0 312.0 H397.0 V296.0 H389.0" class="engineering-line" />
+          </g>
+        </g>
+        <polyline class="flow" points="280,121 328,121" marker-end="url(#arrow_flow)" />
+        <polyline class="flow" points="280,213 328,213" marker-end="url(#arrow_flow)" />
+        <polyline class="flow" points="280,305 328,305" marker-end="url(#arrow_flow)" />
+        <polyline class="flow" points="544,121 565,121 565,305 544,305" />
+        <polyline class="flow" points="544,213 565,213" />
+        <polyline class="flow" points="565,190 609,190" marker-end="url(#arrow_flow)" />
+      </g>
+      <g id="ontology_constraints" data-box="609 88 196 46" transform="translate(0 36) ">
+        <rect class="knowledge" x="609" y="88" width="196" height="46" rx="10" />
+        <text class="text note" x="707" y="117" text-anchor="middle">本体 / 模式约束</text>
+      </g>
+      <g id="cross_source_fusion" transform="translate(0 36) ">
+        <g id="conflict_retention" data-box="609 228 196 48">
+          <circle cx="627" cy="251.0" r="11" class="process-count" />
+          <text x="627" y="257.0" class="text process-number" text-anchor="middle">2</text>
+          <text x="646" y="248.0" class="text process-name" text-anchor="start">多源冲突保留</text>
+          <rect x="651" y="257.0" width="31" height="15" rx="3" class="knowledge" />
+          <rect x="731" y="257.0" width="31" height="15" rx="3" class="knowledge" />
+          <text x="666" y="269.0" class="text stateMath" text-anchor="middle">v₁</text>
+          <text x="746" y="269.0" class="text stateMath" text-anchor="middle">v₂</text>
+          <g id="retained_conflict_example">
+            <title>conflict · 冲突</title>
+            <polygon points="706,256.0 714,264.0 706,272.0 698,264.0" class="status-conflict" />
+            <polyline points="702.5,262.6 709.15,262.6" class="conflict-line" marker-end="url(#arrow_flow)" />
+            <polyline points="709.5,266.1 702.85,266.1" class="conflict-line" marker-end="url(#arrow_flow)" />
+          </g>
+          <polyline points="683,264.0 697,264.0" class="micro-line" />
+          <polyline points="714,264.0 730,264.0" class="micro-line" />
+        </g>
+        <g id="source_binding" data-box="609 284 196 54">
+          <circle cx="627" cy="307.0" r="11" class="process-count" />
+          <text x="627" y="313.0" class="text process-number" text-anchor="middle">3</text>
+          <text x="646" y="304.0" class="text process-name" text-anchor="start">来源绑定与写入</text>
+          <rect x="651" y="315.0" width="22" height="14" rx="3" class="network-node" />
+          <polyline points="675,322.0 693,322.0" class="micro-line" marker-end="url(#arrow_micro)" />
+          <path d="M697 311.0 H709 L715 317.0 V330.0 H697 Z" class="engineering-line" />
+          <polyline points="702,320.0 710,320.0" class="engineering-line" />
+          <text x="720" y="333.0" class="text micro" text-anchor="start">一致性检查</text>
+        </g>
+        <polyline class="flow" points="707,214 707,228" marker-end="url(#arrow_flow)" />
+        <polyline points="707,276 707,284" class="flow" marker-end="url(#arrow_flow)" />
+        <g id="alignment">
+          <g id="component_association" data-box="609 166 196 48">
+            <circle cx="627" cy="189.0" r="11" class="process-count" />
+            <text x="627" y="195.0" class="text process-number" text-anchor="middle">1</text>
+            <text x="646" y="186.0" class="text process-name" text-anchor="start">跨源组件关联</text>
+            <rect x="651" y="195.0" width="28" height="15" rx="3" class="network-node" />
+            <rect x="716" y="195.0" width="28" height="15" rx="3" class="network-node" />
+            <text x="665" y="207.0" class="text micro" text-anchor="middle">A</text>
+            <text x="730" y="207.0" class="text micro" text-anchor="middle">A</text>
+            <polyline points="682,202.0 710,202.0" class="micro-line" marker-end="url(#arrow_micro)" />
+            <polyline points="654,198.0 675,198.0" class="axis-line" />
+          </g>
+        </g>
+      </g>
+      <polyline class="flow" points="805,314 870,314" marker-end="url(#arrow_flow)" transform="translate(0 36) " />
+      <g id="ontology_scope_links" transform="translate(0 36) ">
+        <polyline points="609,110 580,110 580,172 436,172 436,185" class="constraint-link" />
+        <polyline points="805,110 850,110 850,119 882,119" class="constraint-link" />
+      </g>
+      <g id="input_sources" transform="translate(0 36) ">
+        <g id="inputs">
+          <g id="CAD_input" data-box="40 88 240 66">
+            <path class="input-card" d="M40.0 88.0 H268.0 L280.0 100.0 V154.0 H40.0 Z" />
+            <use href="#icon_cad" x="54" y="100" width="40" height="40" />
+            <text class="text card-title" x="106" y="116" text-anchor="start">CAD/STEP 模型</text>
+            <text class="text note" x="106" y="142" text-anchor="start">基础产品信息</text>
+            <path d="M268.0 88.0 V100.0 H280.0" class="input-fold" />
+          </g>
+          <g id="engineering_records" data-box="40 166 240 172">
+            <path class="input-card" d="M40.0 166.0 H268.0 L280.0 178.0 V338.0 H40.0 Z" />
+            <use href="#icon_docs" x="54" y="214" width="40" height="40" />
+            <text class="text card-title" x="106" y="194" text-anchor="start">现有工程资料</text>
+            <text class="text note" x="106" y="226" text-anchor="start">设计图纸</text>
+            <text class="text note" x="106" y="254" text-anchor="start">工艺文件</text>
+            <text class="text note" x="106" y="282" text-anchor="start">作业指导书</text>
+            <text class="text note" x="106" y="310" text-anchor="start">其他现有资料</text>
+            <path d="M268.0 166.0 V178.0 H280.0" class="input-fold" />
+          </g>
+        </g>
+      </g>
+      <g id="traceable_kg" transform="translate(0 36) ">
+        <g id="knowledge_graph" data-box="870 80 330 258">
+          <text class="text region-caption" x="888" y="104" text-anchor="start">三层可追溯表示</text>
+          <g id="schema_layer" data-box="882 116 304 54">
+            <polygon points="889,110 1193,110 1193,164 1186,170 882,170 882,116" class="layer-back" />
+            <rect x="882" y="116" width="304" height="54" rx="4" class="layer-front" />
+            <text x="902" y="138" class="text nodeLabel" text-anchor="start">模式 / 本体层</text>
+            <text x="902" y="162" class="text small" text-anchor="start">类 · 关系 · 端点约束</text>
+            <polyline points="1124,127 1124,140 1104,140 1104,150" class="micro-line" />
+            <polyline points="1124,140 1144,140 1144,150" class="micro-line" />
+            <rect x="1118" y="121" width="12" height="9" rx="2" class="network-node" />
+            <rect x="1098" y="150" width="12" height="9" rx="2" class="network-node" />
+            <rect x="1138" y="150" width="12" height="9" rx="2" class="network-node" />
+          </g>
+          <g id="assertion_layer" data-box="888 181 298 91">
+            <polygon points="895,175 1193,175 1193,266 1186,272 888,272 888,181" class="layer-back" />
+            <rect x="888" y="181" width="298" height="91" rx="4" class="layer-front" />
+            <text x="902" y="205" class="text nodeLabel" text-anchor="start">实例 / 断言层</text>
+            <polyline points="952,245 993,245" class="micro-line" marker-end="url(#arrow_micro)" />
+            <polyline points="1126,245 1085,245" class="micro-line" marker-end="url(#arrow_micro)" />
+            <text x="972" y="234" class="text small" text-anchor="middle">关联</text>
+            <text x="1106" y="234" class="text small" text-anchor="middle">关联</text>
+            <circle cx="930" cy="245" r="22" class="network-node" />
+            <circle cx="1148" cy="245" r="22" class="network-node" />
+            <rect x="993" y="230" width="92" height="30" rx="7" class="network-interface" />
+            <text x="930" y="252" class="text small" text-anchor="middle">件A</text>
+            <text x="1039" y="252" class="text small" text-anchor="middle">装配界面</text>
+            <text x="1148" y="252" class="text small" text-anchor="middle">件B</text>
+          </g>
+          <g id="provenance_layer" data-box="894 283 292 51">
+            <polygon points="901,277 1193,277 1193,328 1186,334 894,334 894,283" class="layer-back" />
+            <rect x="894" y="283" width="292" height="51" rx="4" class="layer-front" />
+            <text x="908" y="305" class="text nodeLabel" text-anchor="start">来源追溯层</text>
+            <text x="908" y="328" class="text small" text-anchor="start">断言 → 文档 / 图面 / STEP组件</text>
+            <g id="provenance_conflict">
+              <title>conflict · 冲突</title>
+              <polygon points="1156,291 1164,299 1156,307 1148,299" class="status-conflict" />
+              <polyline points="1152.5,297.6 1159.15,297.6" class="conflict-line" marker-end="url(#arrow_flow)" />
+              <polyline points="1159.5,301.1 1152.85,301.1" class="conflict-line" marker-end="url(#arrow_flow)" />
+            </g>
+            <g id="provenance_source_objects">
+              <path d="M1025 289 H1036 L1042 295 V309 H1025 Z M1036 289 V295 H1042" class="engineering-line" />
+              <polyline points="1029,300 1038,300" class="engineering-line" />
+              <polyline points="1029,305 1037,305" class="engineering-line" />
+              <rect x="1060" y="290" width="22" height="19" rx="2" class="network-node" />
+              <circle cx="1071" cy="299" r="4" class="engineering-line" />
+              <polyline points="1063,293 1079,306" class="axis-line" />
+              <path d="M1106 295 L1116 290 L1126 295 V306 L1116 311 L1106 306 Z M1106 295 L1116 300 L1126 295 M1116 300 V311" class="engineering-line" />
+            </g>
+          </g>
+          <polyline points="1039,170 1039,181" class="micro-line" marker-end="url(#arrow_micro)" />
+          <polyline points="930,267 930,283" class="micro-line" marker-end="url(#arrow_micro)" />
+        </g>
+      </g>
+    </g>
+    <g id="stage2" transform="translate(0 36)">
+      <rect class="stage2" x="20" y="388" width="1200" height="484" rx="10" />
+      <text class="text title" x="40" y="420" text-anchor="start">阶段二：多智能体证据闭环装配序列规划</text>
+      <g id="planning_loop">
+        <rect class="loopPanel" x="40" y="634" width="778" height="138" rx="10" />
+        <path class="loop-guide" d="M134 718 C134 644 714 644 714 718 C714 776 134 776 134 718" />
+        <g id="candidate_generation" data-box="70 696 128 44">
+          <rect x="70" y="696" width="128" height="44" rx="8" class="process" />
+          <text x="134.0" y="725.0" class="text nodeLabel" text-anchor="middle">候选生成</text>
+        </g>
+        <g id="evidence_acquisition" data-box="230 658 132 44">
+          <rect x="230" y="658" width="132" height="44" rx="8" class="process" />
+          <text x="296.0" y="687.0" class="text nodeLabel" text-anchor="middle">证据获取</text>
+        </g>
+        <g id="step_semantic_validation" data-box="436 656 150 44">
+          <rect x="436" y="656" width="150" height="44" rx="8" class="validation" />
+          <text x="511.0" y="685.0" class="text nodeLabel" text-anchor="middle">步骤语义核验</text>
+        </g>
+        <g id="geometric_validator" data-box="620 696 188 56" data-role="deterministic CAD solid-interference and path checker; not an agent">
+          <rect x="620" y="696" width="188" height="56" rx="3" class="verifier" />
+          <text x="730" y="719" class="text small-strong" text-anchor="middle">几何可行性验证</text>
+          <text x="714" y="744" class="text small" text-anchor="middle">干涉 / 路径检查</text>
+          <g id="solid_interference_sketch">
+            <rect x="629" y="707" width="17" height="15" rx="1" class="engineering-solid" />
+            <rect x="639" y="701" width="17" height="15" rx="1" class="moving-part" />
+            <rect x="639" y="707" width="7" height="9" rx="0" class="interference-zone" />
+          </g>
+        </g>
+        <g id="candidate_revision" data-box="342 714 158 40">
+          <rect x="342" y="714" width="158" height="40" rx="8" class="validation" />
+          <text x="438" y="741.0" class="text nodeLabel" text-anchor="middle">候选修订</text>
+          <g id="precedence_edge_update">
+            <circle cx="354" cy="734" r="3" class="network-node" />
+            <circle cx="367" cy="724" r="3" class="network-node" />
+            <circle cx="384" cy="739" r="3" class="network-node" />
+            <polyline points="354,734 367,724" class="engineering-line" />
+            <polyline points="367,724 384,739" class="micro-feedback" marker-end="url(#arrow_feedback)" />
+            <polyline points="354,734 384,739" class="axis-line" />
+          </g>
+        </g>
+        <g id="CAD_geometry_input">
+          <g id="cad_environment" data-box="605 617 210 47" data-input-source="CAD_input" data-role="shared deterministic CAD/STEP geometry environment">
+            <rect x="605" y="617" width="210" height="47" rx="3" class="cad-environment" />
+            <use href="#icon_cad" x="615" y="627" width="26" height="26" />
+            <text x="650" y="638" class="text small" text-anchor="start">CAD/STEP 环境</text>
+            <text x="650" y="657" class="text micro" text-anchor="start">特征 · 视图 · 路径</text>
+          </g>
+        </g>
+        <text x="58" y="660" class="text loop-title" text-anchor="start">规划闭环</text>
+        <path d="M198 718 C224 718 208 680 230 680" class="flow" marker-end="url(#arrow_flow)" />
+        <path d="M362 680 C390 680 412 678 436 678" class="flow" marker-end="url(#arrow_flow)" />
+        <path d="M586 678 C626 678 648 680 648 696" class="feedback" marker-end="url(#arrow_feedback)" />
+        <g id="geometry_rejection_feedback" data-condition="Rejected AND explicit explainable correction relation">
+          <path d="M620 724 C594 748 562 734 500 734" class="feedback" marker-end="url(#arrow_feedback)" />
+          <rect x="506" y="706" width="108" height="48" rx="0" class="loopMask" />
+          <text x="560" y="724" class="text condition" text-anchor="middle">Rejected +</text>
+          <text x="560" y="744" class="text condition" text-anchor="middle">明确修正关系</text>
+        </g>
+        <path d="M342 734 C285 771 225 769 134 740" class="feedback" marker-end="url(#arrow_feedback)" />
+        <rect x="219" y="741" width="104" height="28" rx="0" class="loopMask" />
+        <text x="271" y="761" class="text nodeLabel" text-anchor="middle">更新候选</text>
+        <circle cx="808" cy="676" r="4" class="status-partial" />
+        <polyline points="812,676 838,676 838,476 818,476" class="feedback" marker-end="url(#arrow_feedback)" />
+        <g id="loop_state_aggregate">
+          <title>Planning State: G, S, Z, unresolved information</title>
+          <text x="280" y="731" class="text state-aggregate" text-anchor="middle">G · S · Z · ℛ</text>
+        </g>
+      </g>
+      <g id="agent_evidence_links">
+        <polyline points="161,596 161,600 610,600 610,596" class="flow" />
+        <polyline points="429,596 429,600" class="flow" />
+        <polyline points="296,600 296,658" class="flow" marker-end="url(#arrow_flow)" />
+      </g>
+      <g id="APO" data-box="40 442 778 68">
+        <rect x="40" y="442" width="778" height="68" rx="8" class="hub" />
+        <text x="60" y="468" class="text hub-title" text-anchor="start">APO · 主智能体</text>
+        <text x="60" y="497" class="text hub-subtitle" text-anchor="start">统一规划状态</text>
+        <polyline points="282,453 282,499" class="divider" />
+        <g id="planning_state">
+          <g id="constraint_graph_state">
+            <polyline points="326,474 351,459 383,474" class="micro-line" marker-end="url(#arrow_micro)" />
+            <polyline points="326,474 383,474" class="micro-line" marker-end="url(#arrow_micro)" />
+            <circle cx="326" cy="474" r="5" class="network-node" />
+            <circle cx="351" cy="459" r="5" class="network-node" />
+            <circle cx="383" cy="474" r="5" class="network-node" />
+            <text x="355" y="501" class="text small" text-anchor="middle">约束图</text>
+          </g>
+          <g id="candidate_state">
+            <rect x="447" y="459" width="20" height="17" rx="3" class="mini-step" />
+            <rect x="472" y="459" width="20" height="17" rx="3" class="mini-step" />
+            <rect x="497" y="459" width="20" height="17" rx="3" class="mini-step" />
+            <polyline points="467,467 472,467" class="micro-line" marker-end="url(#arrow_micro)" />
+            <polyline points="492,467 497,467" class="micro-line" marker-end="url(#arrow_micro)" />
+            <text x="482" y="501" class="text small" text-anchor="middle">候选方案</text>
+          </g>
+          <g id="evidence_state">
+            <use href="#icon_docs" x="578" y="454" width="27" height="27" />
+            <polyline points="604,468 618,468" class="micro-line" marker-end="url(#arrow_micro)" />
+            <rect x="620" y="456" width="25" height="23" rx="3" class="knowledge" />
+            <polyline points="626,463 639,463" class="micro-line" />
+            <polyline points="626,470 637,470" class="micro-line" />
+            <text x="615" y="501" class="text small" text-anchor="middle">证据链</text>
+          </g>
+          <g id="unresolved_state">
+            <g id="hub_partial">
+              <title>partial · 部分支持</title>
+              <circle cx="727" cy="468" r="6" class="status-partial" />
+              <path d="M 727 462 A 6 6 0 0 0 727 474 Z" class="status-half" />
+            </g>
+            <g id="hub_conflict">
+              <title>conflict · 冲突</title>
+              <polygon points="746,461 753,468 746,475 739,468" class="status-conflict" />
+              <polyline points="743.0,466.8 748.7,466.8" class="conflict-line" marker-end="url(#arrow_flow)" />
+              <polyline points="749.0,469.8 743.3,469.8" class="conflict-line" marker-end="url(#arrow_flow)" />
+            </g>
+            <g id="hub_gap">
+              <title>gap · 缺口</title>
+              <circle cx="765" cy="468" r="6" class="status-gap" />
+              <polyline points="762.6,468 767.4,468" class="status-mark" />
+            </g>
+            <text x="746" y="501" class="text small" text-anchor="middle">未决状态</text>
+          </g>
+        </g>
+      </g>
+      <polyline class="flow" points="161,510 161,532" marker-end="url(#arrow_flow)" marker-start="url(#arrow_flow)" />
+      <polyline class="flow" points="429,510 429,532" marker-end="url(#arrow_flow)" marker-start="url(#arrow_flow)" />
+      <polyline class="flow" points="697,510 697,532" marker-end="url(#arrow_flow)" marker-start="url(#arrow_flow)" />
+      <polyline class="flow" points="40,486 28,486 28,718 70,718" marker-end="url(#arrow_flow)" />
+      <g id="KRA" data-box="40 532 242 64">
+        <rect x="40" y="532" width="242" height="64" rx="8" class="agent" />
+        <text x="138" y="557" class="text agent-name" text-anchor="start">KRA</text>
+        <text x="138" y="584" class="text agent-role" text-anchor="start">知识检索</text>
+        <g id="KRA_sketch">
+          <polyline points="60,566 81,549 101,568 60,566" class="micro-line" />
+          <polyline points="81,549 81,583" class="micro-line" />
+          <circle cx="60" cy="566" r="4" class="network-node" />
+          <circle cx="81" cy="549" r="4" class="network-node" />
+          <circle cx="101" cy="568" r="4" class="network-node" />
+          <circle cx="81" cy="583" r="4" class="network-node" />
+          <circle cx="115" cy="553" r="8" class="sketch-line" />
+          <polyline points="120,559 128,567" class="sketch-line" />
+          <path d="M104 551 L109 551" class="micro-line" marker-end="url(#arrow_micro)" />
+          <polyline points="60,566 101,568" class="face-highlight" />
+          <rect x="113" y="570" width="14" height="17" rx="2" class="knowledge" />
+          <polyline points="117,575 123,575" class="micro-line" />
+          <polyline points="117,580 122,580" class="micro-line" />
+          <polyline points="102,569 113,577" class="micro-line" marker-end="url(#arrow_micro)" />
+        </g>
+      </g>
+      <g id="PFA" data-box="308 532 242 64">
+        <rect x="308" y="532" width="242" height="64" rx="8" class="agent" />
+        <text x="406" y="557" class="text agent-name" text-anchor="start">PFA</text>
+        <text x="406" y="584" class="text agent-role" text-anchor="start">零件特征分析</text>
+        <g id="PFA_sketch">
+          <path d="M322 556 H332 V548 H350 V556 H365 V571 H350 V579 H332 V571 H322 Z" class="engineering-solid" />
+          <polyline points="318,564 366,564" class="axis-line" />
+          <circle cx="378" cy="563" r="11" class="engineering-solid" />
+          <circle cx="378" cy="563" r="5" class="network-node" />
+          <polyline points="350,550 350,577" class="face-highlight" />
+        </g>
+      </g>
+      <g id="VES" data-box="576 532 242 64">
+        <rect x="576" y="532" width="242" height="64" rx="8" class="agent" />
+        <text x="674" y="557" class="text agent-name" text-anchor="start">VES</text>
+        <text x="674" y="584" class="text agent-role" text-anchor="start">视觉证据获取</text>
+        <g id="VES_sketch">
+          <rect x="589" y="542" width="30" height="25" rx="3" class="network-node" />
+          <rect x="625" y="542" width="30" height="25" rx="3" class="network-node" />
+          <circle cx="604" cy="554" r="7" class="engineering-line" />
+          <path d="M632 548 H648 V560 H632 Z" class="engineering-line" />
+          <polyline points="640,545 640,565" class="micro-feedback" />
+          <polyline points="631,560 636,549" class="engineering-line" />
+          <polyline points="638,560 643,549" class="engineering-line" />
+          <polyline points="645,560 650,549" class="engineering-line" />
+          <rect x="594" y="576" width="25" height="10" rx="1" class="fixed-part" />
+          <rect x="619" y="576" width="25" height="10" rx="1" class="moving-part" />
+          <polyline points="619,574 619,587" class="face-highlight" />
+        </g>
+      </g>
+      <g id="output" data-box="866 442 334 422">
+        <rect class="card" x="866" y="442" width="334" height="422" rx="10" />
+        <text class="text output-title" x="886" y="469" text-anchor="start">规划输出</text>
+        <g id="output_formula">
+          <text class="text outputmath" x="1033" y="511" text-anchor="middle"><tspan class="outputmath">𝒪</tspan><tspan class="romanSub" baseline-shift="-8px">out</tspan><tspan class="outputmath"> = (S, ℛ)</tspan></text>
+        </g>
+        <g id="unresolved_information">
+          <g id="unresolved_R" data-box="884 792 298 64">
+            <rect x="884" y="792" width="298" height="64" rx="8" class="unresolved-card" />
+            <text x="902" y="810" class="text small" text-anchor="start"><tspan class="small">未决信息 </tspan><tspan class="stateMath">ℛ</tspan></text>
+            <text x="902" y="830" class="text status-note" text-anchor="start">目标步骤/字段</text>
+            <text x="1054" y="830" class="text status-note" text-anchor="start">原因</text>
+            <text x="902" y="850" class="text status-note" text-anchor="start">当前证据</text>
+            <text x="1054" y="850" class="text status-note" text-anchor="start">需补充信息</text>
+          </g>
+        </g>
+        <polyline points="1027,582 1027,596" class="feedback" marker-end="url(#arrow_feedback)" />
+        <g id="output_S">
+          <g id="candidate_plan" data-box="884 526 298 60">
+            <rect x="884" y="526" width="298" height="60" rx="8" class="knowledge" />
+            <text x="902" y="548" class="text card-title" text-anchor="start">结构化候选装配方案</text>
+            <text x="902" y="576" class="text stepMath" text-anchor="start">S = ⟨</text>
+            <rect x="950" y="557" width="42" height="25" rx="4" class="mini-step" />
+            <text x="971" y="576" class="text stepMath" text-anchor="middle">s₁</text>
+            <rect x="1006" y="557" width="42" height="25" rx="4" class="selected-step" />
+            <text x="1027" y="576" class="text stepMath" text-anchor="middle">s₂</text>
+            <rect x="1062" y="557" width="42" height="25" rx="4" class="mini-step" />
+            <text x="1083" y="576" class="text stepMath" text-anchor="middle">…</text>
+            <rect x="1118" y="557" width="42" height="25" rx="4" class="mini-step" />
+            <text x="1139" y="576" class="text stepMath" text-anchor="middle">sᵢ</text>
+            <polyline points="992,570 1006,570" class="micro-line" marker-end="url(#arrow_micro)" />
+            <polyline points="1048,570 1062,570" class="micro-line" marker-end="url(#arrow_micro)" />
+            <polyline points="1104,570 1118,570" class="micro-line" marker-end="url(#arrow_micro)" />
+            <text x="1164" y="576" class="text stepMath" text-anchor="start">⟩</text>
+          </g>
+          <g id="expanded_semantic_step" data-box="884 596 298 188">
+            <rect x="884" y="596" width="298" height="188" rx="8" class="selected-step" />
+            <text x="902" y="620" class="text note" text-anchor="start"><tspan class="stepMath">s₂</tspan><tspan class="card-title">  展开步骤</tspan></text>
+            <text x="902" y="649" class="text note" text-anchor="start">装配原语</text>
+            <text x="902" y="673" class="text note" text-anchor="start">基座对象 / 移动对象</text>
+            <text x="902" y="697" class="text note" text-anchor="start">装配界面</text>
+            <text x="902" y="721" class="text note" text-anchor="start">接近 / 姿态要求</text>
+            <text x="902" y="745" class="text note" text-anchor="start">工装能力需求</text>
+            <g id="step_action">
+              <path d="M1104 636 H1117 V650 H1104 M1153 636 H1167 V650 H1153" class="sketch-line" />
+              <rect x="1130" y="639" width="14" height="9" rx="2" class="moving-part" />
+              <polyline points="1119,643 1129,643" class="micro-line" marker-end="url(#arrow_micro)" />
+            </g>
+            <g id="step_components">
+              <path d="M1104 669 V676 H1167 V669" class="sketch-line" />
+              <rect x="1133" y="658" width="16" height="10" rx="1" class="moving-part" />
+              <polyline points="1141,668 1141,674" class="micro-line" marker-end="url(#arrow_micro)" />
+              <text x="1106" y="672" class="text micro" text-anchor="start">B</text>
+              <text x="1154" y="667" class="text micro" text-anchor="start">M</text>
+            </g>
+            <g id="step_interface">
+              <rect x="1107" y="684" width="22" height="14" rx="1" class="fixed-part" />
+              <rect x="1146" y="684" width="22" height="14" rx="1" class="moving-part" />
+              <polyline points="1129,683 1129,699" class="face-line" />
+              <polyline points="1146,683 1146,699" class="face-line" />
+              <polyline points="1131,691 1144,691" class="micro-line" marker-end="url(#arrow_micro)" />
+            </g>
+            <g id="step_approach">
+              <path d="M1107 720 H1167 M1133 724 V705 H1148" class="sketch-line" />
+              <polyline points="1148,705 1158,705" class="micro-line" marker-end="url(#arrow_micro)" />
+              <path d="M1110 710 C1110 704 1117 702 1121 706" class="micro-feedback" marker-end="url(#arrow_feedback)" />
+            </g>
+            <g id="step_tooling">
+              <path d="M1111 733 V747 H1122 V740 M1164 733 V747 H1153 V740" class="sketch-line" />
+              <rect x="1130" y="734" width="15" height="10" rx="1" class="moving-part" />
+              <polyline points="1123,739 1130,739" class="micro-line" marker-end="url(#arrow_micro)" />
+              <polyline points="1153,739 1145,739" class="micro-line" marker-end="url(#arrow_micro)" />
+            </g>
+            <g id="geometry_status_gi" data-box="1063 605 107 21" data-semantic-field="g_i">
+              <rect x="1063" y="605" width="107" height="21" rx="4" class="geo-badge" />
+              <text x="1070" y="620" class="text geo-text" text-anchor="start">Geo: Accepted</text>
+            </g>
+            <g id="field_states_Z" data-semantic-field="Z_i">
+              <text x="902" y="774" class="text defMath2" text-anchor="start"><tspan class="defMath2">Z</tspan><tspan class="defSub" baseline-shift="-6px">i</tspan></text>
+              <g id="status_supported" transform="translate(51 -44)">
+                <title>supported · 已支持</title>
+                <circle cx="902" cy="813" r="8" class="status-supported" />
+                <path d="M 898.16 813 L 901.2 815.8 L 906.0 809.96" class="status-mark-light" />
+              </g>
+              <text x="964" y="775" class="text status-note" text-anchor="start">支持</text>
+              <g id="status_partial" transform="translate(38 -44)">
+                <title>partial · 部分支持</title>
+                <circle cx="973" cy="813" r="8" class="status-partial" />
+                <path d="M 973 805 A 8 8 0 0 0 973 821 Z" class="status-half" />
+              </g>
+              <text x="1022" y="775" class="text status-note" text-anchor="start">部分</text>
+              <g id="status_conflict" transform="translate(25 -44)">
+                <title>conflict · 冲突</title>
+                <polygon points="1044,804 1053,813 1044,822 1035,813" class="status-conflict" />
+                <polyline points="1040.0,811.4 1047.6,811.4" class="conflict-line" marker-end="url(#arrow_flow)" />
+                <polyline points="1048.0,815.4 1040.4,815.4" class="conflict-line" marker-end="url(#arrow_flow)" />
+              </g>
+              <text x="1080" y="775" class="text status-note" text-anchor="start">冲突</text>
+              <g id="status_gap" transform="translate(12 -44)">
+                <title>gap · 缺口</title>
+                <circle cx="1115" cy="813" r="8" class="status-gap" />
+                <polyline points="1111.8,813 1118.2,813" class="status-mark" />
+              </g>
+              <text x="1138" y="775" class="text status-note" text-anchor="start">缺口</text>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g id="candidate_step_semantics" data-box="40 780 778 84">
+        <g id="step_definition" data-box="40 780 470 84">
+          <rect x="40" y="780" width="470" height="84" rx="8" class="definition-panel" />
+          <text x="58" y="805" class="text note" text-anchor="start">步骤定义</text>
+          <text class="text defMath" x="154" y="805" text-anchor="start"><tspan class="defMath">s</tspan><tspan class="defSub" baseline-shift="-6px">i</tspan><tspan class="defMath"> = (n</tspan><tspan class="defSub" baseline-shift="-6px">π(i)</tspan><tspan class="defMath">, Ψ</tspan><tspan class="defSub" baseline-shift="-6px">i</tspan><tspan class="defMath">, ℰ</tspan><tspan class="defSub" baseline-shift="-6px">i</tspan><tspan class="defMath">, Z</tspan><tspan class="defSub" baseline-shift="-6px">i</tspan><tspan class="defMath">, g</tspan><tspan class="defSub" baseline-shift="-6px">i</tspan><tspan class="defMath">)</tspan></text>
+          <text x="58" y="846" class="text defMath2" text-anchor="start"><tspan class="defMath2">Ψ</tspan><tspan class="defSub" baseline-shift="-6px">i</tspan><tspan class="defMath2"> = (</tspan><tspan class="defRoman">prim</tspan><tspan class="defSub" baseline-shift="-6px">i</tspan><tspan class="defMath2">, (B</tspan><tspan class="defSub" baseline-shift="-6px">i</tspan><tspan class="defMath2">, M</tspan><tspan class="defSub" baseline-shift="-6px">i</tspan><tspan class="defMath2">), F</tspan><tspan class="defSub" baseline-shift="-6px">i</tspan><tspan class="defMath2">, Θ</tspan><tspan class="defSub" baseline-shift="-6px">i</tspan><tspan class="defMath2">, Γ</tspan><tspan class="defSub" baseline-shift="-6px">i</tspan><tspan class="defMath2">)</tspan></text>
+        </g>
+        <g id="visual_encoding">
+          <g id="legend" data-box="524 780 294 84">
+            <rect x="524" y="780" width="294" height="84" rx="8" class="legend-panel" />
+            <text x="540" y="801" class="text legend-title" text-anchor="start">Legend</text>
+            <rect x="542" y="814" width="16" height="15" rx="2" class="input-card" />
+            <text x="565" y="827" class="text small" text-anchor="start">输入</text>
+            <rect x="671" y="814" width="16" height="15" rx="2" class="agent" />
+            <text x="694" y="827" class="text small" text-anchor="start">智能体</text>
+            <rect x="542" y="838" width="16" height="15" rx="2" class="verifier" />
+            <text x="565" y="851" class="text small" text-anchor="start">CAD工具</text>
+            <rect x="671" y="838" width="16" height="15" rx="2" class="knowledge" />
+            <text x="694" y="851" class="text small" text-anchor="start">知识状态</text>
+            <path d="M658 798 C650 797 650 787 658 787 C665 787 668 793 665 798" class="feedback" marker-end="url(#arrow_feedback)" />
+            <text x="676" y="801" class="text small" text-anchor="start">验证反馈</text>
+          </g>
+        </g>
+      </g>
+      <g id="unresolved_branches">
+        <path d="M511 656 V612 H824 V812 H884" class="unresolved-link" marker-end="url(#arrow_flow)" id="semantic_to_R" data-source="step_semantic_validation" data-target="unresolved_R" data-condition="partial|conflict|gap" />
+        <rect x="428" y="629" width="169" height="25" rx="0" class="loopMask" />
+        <text x="440" y="648" class="text condition" text-anchor="start">partial/conflict/gap</text>
+        <path d="M808 724 H832 V831 H884" class="unresolved-link" marker-end="url(#arrow_flow)" id="geometry_to_R" data-source="geometric_validator" data-target="unresolved_R" data-condition="NeedsReview" />
+        <text x="851" y="817" class="text condition" text-anchor="start" transform="rotate(-90 851 817)">NeedsReview</text>
+      </g>
+      <g id="cad_environment_links">
+        <path d="M563 596 V616" class="crossing-gap" />
+        <polyline points="605,639 563,639 563,580 550,580" class="cad-link" />
+        <polyline points="815,639 829,639 829,568 818,568" class="cad-link" />
+        <polyline points="756,664 756,696" class="cad-link" />
+      </g>
+      <g id="report_current_plan" data-source="APO" data-target="output" data-report="O_out=(S,R)">
+        <polyline points="818,456 866,456" class="flow" marker-end="url(#arrow_flow)" />
+      </g>
+    </g>
+    <g id="stage_transition">
+      <polyline class="flow" points="1035,374 1035,418 28,418 28,500 40,500" marker-end="url(#arrow_flow)" />
+      <text class="text muted" x="625" y="411" text-anchor="middle">可追溯断言与来源证据</text>
+    </g>
+  </g>
+</svg>

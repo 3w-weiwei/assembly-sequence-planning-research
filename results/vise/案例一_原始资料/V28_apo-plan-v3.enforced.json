@@ -1,0 +1,2782 @@
+{
+  "schema_version": "step-to-process/assembly-plan/v1",
+  "project_id": "d4776414-f17a-4753-be40-39f28a973a01",
+  "model_summary": "",
+  "part_analyses": [
+    {
+      "part_id": "node-12",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": "unknown",
+      "candidate_grasp_surfaces": [
+        "side_wall_faces"
+      ],
+      "process_accessibility": "unknown",
+      "evidence_ids": [
+        "e-l1-pfa-node12",
+        "e-lkg-mating"
+      ],
+      "assumptions": [],
+      "confidence": "Medium"
+    },
+    {
+      "part_id": "node-2",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": "unknown",
+      "candidate_grasp_surfaces": [
+        "Large planar mounting face"
+      ],
+      "process_accessibility": "unknown",
+      "evidence_ids": [
+        "e-l1-pfa-node2",
+        "e-lkg-mating"
+      ],
+      "assumptions": [],
+      "confidence": "Medium"
+    },
+    {
+      "part_id": "node-3",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": "complex_freeform",
+      "candidate_grasp_surfaces": [
+        "Side planar faces"
+      ],
+      "process_accessibility": "unknown",
+      "evidence_ids": [
+        "e-l1-pfa-node3",
+        "e-lkg-mating",
+        "e-l2-contact-node12-node3"
+      ],
+      "assumptions": [],
+      "confidence": "Medium"
+    },
+    {
+      "part_id": "node-4",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": "unknown",
+      "candidate_grasp_surfaces": [
+        "Side wall planar faces"
+      ],
+      "process_accessibility": "unknown",
+      "evidence_ids": [
+        "e-l1-pfa-node4",
+        "e-lkg-mating",
+        "e-l2-contact-node3-node4"
+      ],
+      "assumptions": [],
+      "confidence": "Medium"
+    },
+    {
+      "part_id": "node-11",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": "short_thick_shaft",
+      "candidate_grasp_surfaces": [
+        "end_face_A/B"
+      ],
+      "process_accessibility": "unknown",
+      "evidence_ids": [
+        "e-l1-pfa-node11",
+        "e-lkg-mating"
+      ],
+      "assumptions": [],
+      "confidence": "Medium"
+    },
+    {
+      "part_id": "node-5",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": "unknown",
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [
+        "e-l1-parts",
+        "e-lkg-mating"
+      ],
+      "assumptions": [],
+      "confidence": "Low"
+    },
+    {
+      "part_id": "node-8",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": "unknown",
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [
+        "e-l1-parts",
+        "e-lkg-mating"
+      ],
+      "assumptions": [],
+      "confidence": "Low"
+    },
+    {
+      "part_id": "node-6",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": "unknown",
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [
+        "e-l1-parts",
+        "e-lkg-mating",
+        "e-lkg-auxiliary"
+      ],
+      "assumptions": [],
+      "confidence": "Low"
+    },
+    {
+      "part_id": "node-7",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": "unknown",
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [
+        "e-l1-parts",
+        "e-lkg-mating",
+        "e-lkg-auxiliary"
+      ],
+      "assumptions": [],
+      "confidence": "Low"
+    },
+    {
+      "part_id": "node-9",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": "unknown",
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [
+        "e-l1-parts",
+        "e-lkg-mating",
+        "e-lkg-auxiliary"
+      ],
+      "assumptions": [],
+      "confidence": "Low"
+    },
+    {
+      "part_id": "node-10",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": "unknown",
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [
+        "e-l1-parts",
+        "e-lkg-mating",
+        "e-lkg-auxiliary"
+      ],
+      "assumptions": [],
+      "confidence": "Low"
+    },
+    {
+      "part_id": "node-13",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": "unknown",
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [
+        "e-l1-parts",
+        "e-lkg-mating"
+      ],
+      "assumptions": [],
+      "confidence": "Low"
+    },
+    {
+      "part_id": "node-14",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": "unknown",
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [
+        "e-l1-parts",
+        "e-lkg-mating"
+      ],
+      "assumptions": [],
+      "confidence": "Low"
+    },
+    {
+      "part_id": "node-15",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": "unknown",
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [
+        "e-l1-parts",
+        "e-l3-contact-pairs"
+      ],
+      "assumptions": [],
+      "confidence": "Low"
+    }
+  ],
+  "evidence_trace": [
+    {
+      "evidence_id": "e-l0-model-summary",
+      "source_tool": "cad_get_model_summary",
+      "evidence_level": "L0_metadata_fact",
+      "summary": "Model: 装配图.STEP, unit=mm, 14 parts, 1 assembly, 1941 faces, triangulated mesh available",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": null,
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "e-l1-assembly-tree",
+      "source_tool": "cad_get_assembly_tree",
+      "evidence_level": "L1_geometry_fact",
+      "summary": "Flat assembly tree with 14 leaf parts under root node-1",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": null,
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "e-l1-parts",
+      "source_tool": "cad_get_parts",
+      "evidence_level": "L1_geometry_fact",
+      "summary": "14 parts with bounding boxes, face counts, colors, contact preview data",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": null,
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "e-l1-pfa-node2",
+      "source_tool": "part-feature-analyzer",
+      "evidence_level": "L1_geometry_fact",
+      "summary": "PFA node-2 fixed jaw: mixed geometry, 52 planar/16 cyl/26 freeform, main axis X, planar face 8132mm2",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": null,
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "e-l1-pfa-node12",
+      "source_tool": "part-feature-analyzer",
+      "evidence_level": "L1_geometry_fact",
+      "summary": "PFA node-12 vise body: mixed, 16 planar/3 cyl/63 freeform, bbox 210x22x22mm, guide bores R6/R8",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": null,
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "e-l1-pfa-node3",
+      "source_tool": "part-feature-analyzer",
+      "evidence_level": "L1_geometry_fact",
+      "summary": "PFA node-3 movable jaw body: mixed, 11 planar/6 cyl/47 freeform, bbox 38x40x46mm, main axis X",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": null,
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "e-l1-pfa-node4",
+      "source_tool": "part-feature-analyzer",
+      "evidence_level": "L1_geometry_fact",
+      "summary": "PFA node-4 movable jaw plate: block, 21 planar/10 cyl/16 freeform, bbox 64x90x36mm, thread hole R13.4",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": null,
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "e-l1-pfa-node11",
+      "source_tool": "part-feature-analyzer",
+      "evidence_level": "L1_geometry_fact",
+      "summary": "PFA node-11 lead screw: shaft, 4 planar/28 freeform, bbox 26x26x22mm, L/D=0.85",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": null,
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "e-lkg-mating",
+      "source_tool": "knowledge-retriever",
+      "evidence_level": "L_KG_traceable_triple",
+      "summary": "35+ HAS_MATING, FEATURE_MATES_WITH with H8/f7 tolerances (phi20H8/f7, 82H8/f7, phi18H8/f7), JOINED_BY (screw/pin connections)",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": null,
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "e-lkg-auxiliary",
+      "source_tool": "knowledge-retriever",
+      "evidence_level": "L_KG_traceable_triple",
+      "summary": "Auxiliary: smooth rotation ok-001, no striking ok-006, staggered tightening ok-007, protrusion 1-2 pitches ok-008, bearing contact ok-009",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": null,
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "e-l3-contact-pairs",
+      "source_tool": "cad_get_contact_pairs",
+      "evidence_level": "L3_heuristic_candidate",
+      "summary": "28 contact pairs. Top: node-12::node-3 (0.9346), node-5::node-7 (0.9337), node-3::node-4 (0.9139)",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": null,
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "e-l2-overview-iso",
+      "source_tool": "cad_render_view",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "Overall assembly isometric view",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\d4776414-f17a-4753-be40-39f28a973a01\\visual-evidence\\1785062695402-iso.png",
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": null,
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "e-l2-contact-node12-node3",
+      "source_tool": "visual-evidence-selector",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "Contact pair multiview node-12::node-3, overlap 0.93+, confirms sliding fit interface",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": null,
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "e-l2-base-screw-assembly",
+      "source_tool": "visual-evidence-selector",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "Three-part assembly view (node-12, node-2, node-11) quality 0.82, target_area 0.45, occlusion 0.15",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\d4776414-f17a-4753-be40-39f28a973a01\\visual-evidence\\1785062747217-iso_main.png",
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": null,
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "e-l2-contact-node3-node4",
+      "source_tool": "cad_render_contact_pair_multiview",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "Contact pair node-3::node-4, confidence 0.9139, overlap 0.7619, 8 views",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\d4776414-f17a-4753-be40-39f28a973a01\\visual-evidence\\1785062817061-node-3__node-4-front-1.png",
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": null,
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    }
+  ],
+  "knowledge_retrievals": [],
+  "constraint_dag": {
+    "nodes": [
+      {
+        "node_id": "n12",
+        "label": "vise_body_base",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "n2",
+        "label": "fixed_jaw_body",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "n3",
+        "label": "movable_jaw_body",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "n4",
+        "label": "movable_jaw_plate",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "n11",
+        "label": "lead_screw",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "n5",
+        "label": "jaw_plate_1_fixed",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "n8",
+        "label": "jaw_plate_2_fixed",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "n13",
+        "label": "washer",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "n14",
+        "label": "ring_collar",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "n15",
+        "label": "handle_rod",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "n6",
+        "label": "screw_1",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "n7",
+        "label": "screw_2",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "n9",
+        "label": "screw_3",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "n10",
+        "label": "screw_4",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "e-n12-n2",
+        "source": "n12",
+        "target": "n2",
+        "dependency_type": "spatial_precedence",
+        "rationale": "Fixed jaw body mounts on vise body base. KG HAS_MATING, contact pair 0.7941",
+        "evidence_ids": [
+          "e-l1-pfa-node12",
+          "e-l1-pfa-node2",
+          "e-lkg-mating",
+          "e-l3-contact-pairs"
+        ],
+        "source_rule": "phi_2_spatial_precedence",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L_KG_traceable_triple",
+          "L3_heuristic_candidate"
+        ],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "e-n12-n3",
+        "source": "n12",
+        "target": "n3",
+        "dependency_type": "spatial_precedence",
+        "rationale": "Movable jaw slides on vise body. KG FEATURE_MATES_WITH phi20H8/f7+82H8/f7. Contact 0.9346. Visual confirmed.",
+        "evidence_ids": [
+          "e-l1-pfa-node12",
+          "e-l1-pfa-node3",
+          "e-lkg-mating",
+          "e-l3-contact-pairs",
+          "e-l2-contact-node12-node3"
+        ],
+        "source_rule": "phi_2_spatial_precedence",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L_KG_traceable_triple",
+          "L2_visual_artifact",
+          "L3_heuristic_candidate"
+        ],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "e-n3-n4",
+        "source": "n3",
+        "target": "n4",
+        "dependency_type": "spatial_precedence",
+        "rationale": "Movable jaw plate mounts on movable jaw body. KG HAS_MATING. Contact 0.9139. Visual confirmed.",
+        "evidence_ids": [
+          "e-l1-pfa-node3",
+          "e-l1-pfa-node4",
+          "e-lkg-mating",
+          "e-l3-contact-pairs",
+          "e-l2-contact-node3-node4"
+        ],
+        "source_rule": "phi_2_spatial_precedence",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L_KG_traceable_triple",
+          "L2_visual_artifact",
+          "L3_heuristic_candidate"
+        ],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "e-n2-n11",
+        "source": "n2",
+        "target": "n11",
+        "dependency_type": "mating_sequence",
+        "rationale": "Lead screw passes through fixed jaw body. KG HAS_MATING, FEATURE_MATES_WITH phi18H8/f7",
+        "evidence_ids": [
+          "e-l1-pfa-node11",
+          "e-lkg-mating",
+          "e-l3-contact-pairs"
+        ],
+        "source_rule": "phi_7_mating_order",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L_KG_traceable_triple",
+          "L3_heuristic_candidate"
+        ],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "e-n3-n11",
+        "source": "n3",
+        "target": "n11",
+        "dependency_type": "mating_sequence",
+        "rationale": "Lead screw engages movable jaw nut interface. KG HAS_MATING movable_jaw->screw",
+        "evidence_ids": [
+          "e-l1-pfa-node3",
+          "e-l1-pfa-node11",
+          "e-lkg-mating"
+        ],
+        "source_rule": "phi_7_mating_order",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L_KG_traceable_triple"
+        ],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "e-n11-n13",
+        "source": "n11",
+        "target": "n13",
+        "dependency_type": "fastener_after",
+        "rationale": "Washer mounts on lead screw. KG HAS_MATING screw->washer",
+        "evidence_ids": [
+          "e-lkg-mating",
+          "e-l3-contact-pairs"
+        ],
+        "source_rule": "phi_3_fastener_after",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L_KG_traceable_triple",
+          "L3_heuristic_candidate"
+        ],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "e-n13-n14",
+        "source": "n13",
+        "target": "n14",
+        "dependency_type": "fastener_after",
+        "rationale": "Ring collar mounts after washer. KG HAS_MATING screw->ring",
+        "evidence_ids": [
+          "e-lkg-mating",
+          "e-l3-contact-pairs"
+        ],
+        "source_rule": "phi_3_fastener_after",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L_KG_traceable_triple",
+          "L3_heuristic_candidate"
+        ],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "e-n14-n15",
+        "source": "n14",
+        "target": "n15",
+        "dependency_type": "fastener_after",
+        "rationale": "Handle rod inserts into ring collar. Contact 0.8133. No KG support. Soft constraint.",
+        "evidence_ids": [
+          "e-l1-parts",
+          "e-l3-contact-pairs"
+        ],
+        "source_rule": "phi_3_fastener_after",
+        "constraint_strength": "soft",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L3_heuristic_candidate"
+        ],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "e-n2-n5",
+        "source": "n2",
+        "target": "n5",
+        "dependency_type": "enclosure_precedence",
+        "rationale": "Jaw plate 1 mounts on fixed jaw body. KG HAS_MATING",
+        "evidence_ids": [
+          "e-lkg-mating",
+          "e-l3-contact-pairs"
+        ],
+        "source_rule": "phi_1_enclosure_priority",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L_KG_traceable_triple",
+          "L3_heuristic_candidate"
+        ],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "e-n2-n8",
+        "source": "n2",
+        "target": "n8",
+        "dependency_type": "enclosure_precedence",
+        "rationale": "Jaw plate 2 mounts on fixed jaw body. KG HAS_MATING",
+        "evidence_ids": [
+          "e-lkg-mating",
+          "e-l3-contact-pairs"
+        ],
+        "source_rule": "phi_1_enclosure_priority",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L_KG_traceable_triple",
+          "L3_heuristic_candidate"
+        ],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "e-n5-n6",
+        "source": "n5",
+        "target": "n6",
+        "dependency_type": "fastening_prerequisite",
+        "rationale": "Screw 1 fastens jaw plate 1. KG JOINED_BY screw connection, ok-007 staggered tightening",
+        "evidence_ids": [
+          "e-lkg-mating",
+          "e-lkg-auxiliary",
+          "e-l3-contact-pairs"
+        ],
+        "source_rule": "phi_3_fastener_after",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L_KG_traceable_triple",
+          "L3_heuristic_candidate"
+        ],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "e-n5-n7",
+        "source": "n5",
+        "target": "n7",
+        "dependency_type": "fastening_prerequisite",
+        "rationale": "Screw 2 fastens jaw plate 1. KG JOINED_BY",
+        "evidence_ids": [
+          "e-lkg-mating",
+          "e-lkg-auxiliary",
+          "e-l3-contact-pairs"
+        ],
+        "source_rule": "phi_3_fastener_after",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L_KG_traceable_triple",
+          "L3_heuristic_candidate"
+        ],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "e-n8-n9",
+        "source": "n8",
+        "target": "n9",
+        "dependency_type": "fastening_prerequisite",
+        "rationale": "Screw 3 fastens jaw plate 2. KG JOINED_BY",
+        "evidence_ids": [
+          "e-lkg-mating",
+          "e-lkg-auxiliary",
+          "e-l3-contact-pairs"
+        ],
+        "source_rule": "phi_3_fastener_after",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L_KG_traceable_triple",
+          "L3_heuristic_candidate"
+        ],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "e-n8-n10",
+        "source": "n8",
+        "target": "n10",
+        "dependency_type": "fastening_prerequisite",
+        "rationale": "Screw 4 fastens jaw plate 2. KG JOINED_BY",
+        "evidence_ids": [
+          "e-lkg-mating",
+          "e-lkg-auxiliary",
+          "e-l3-contact-pairs"
+        ],
+        "source_rule": "phi_3_fastener_after",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L_KG_traceable_triple",
+          "L3_heuristic_candidate"
+        ],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      }
+    ],
+    "unresolved_cycles": []
+  },
+  "sequence_steps": [
+    {
+      "step_id": "step-1",
+      "label": "place_vise_body",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "unknown",
+      "operation": "loading",
+      "interface_spec": {
+        "process_primitive": "loading",
+        "base_part_ids": [],
+        "moving_part_ids": [
+          "node-12"
+        ],
+        "role_assignments": [
+          {
+            "part_id": "node-12",
+            "role": "base",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          }
+        ],
+        "assembly_surfaces": [
+          {
+            "surface_id": null,
+            "part_id": "node-12",
+            "role": "support_surface",
+            "geometry_type": "planar",
+            "description": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          }
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "node-12 bottom face contacts fixture surface",
+        "verification_need": [
+          "Verify X-axis orientation and stable positioning"
+        ],
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [
+        "e-l1-pfa-node12",
+        "e-lkg-mating",
+        "e-l2-base-screw-assembly"
+      ],
+      "visual_evidence_ids": [
+        "e-l2-base-screw-assembly"
+      ],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "High"
+    },
+    {
+      "step_id": "step-2",
+      "label": "install_fixed_jaw_body",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "unknown",
+      "operation": "planar_mating",
+      "interface_spec": {
+        "process_primitive": "planar_mating",
+        "base_part_ids": [
+          "node-12"
+        ],
+        "moving_part_ids": [
+          "node-2"
+        ],
+        "role_assignments": [
+          {
+            "part_id": "node-12",
+            "role": "base",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          {
+            "part_id": "node-2",
+            "role": "moving",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          }
+        ],
+        "assembly_surfaces": [
+          {
+            "surface_id": null,
+            "part_id": "node-2",
+            "role": "assembly_surface",
+            "geometry_type": "planar",
+            "description": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          {
+            "surface_id": null,
+            "part_id": "node-12",
+            "role": "assembly_surface",
+            "geometry_type": "planar",
+            "description": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          }
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "node-2 bottom planar face contacts node-12 top mounting surface",
+        "verification_need": [
+          "Verify X-axis alignment and seating contact"
+        ],
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [
+        "e-l1-pfa-node2",
+        "e-l1-pfa-node12",
+        "e-lkg-mating",
+        "e-l3-contact-pairs"
+      ],
+      "visual_evidence_ids": [
+        "e-l2-base-screw-assembly"
+      ],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "High"
+    },
+    {
+      "step_id": "step-3",
+      "label": "install_movable_jaw_body",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "unknown",
+      "operation": "cylindrical_insertion",
+      "interface_spec": {
+        "process_primitive": "cylindrical_insertion",
+        "base_part_ids": [
+          "node-12"
+        ],
+        "moving_part_ids": [
+          "node-3"
+        ],
+        "role_assignments": [
+          {
+            "part_id": "node-12",
+            "role": "base",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          {
+            "part_id": "node-3",
+            "role": "moving",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          }
+        ],
+        "assembly_surfaces": [
+          {
+            "surface_id": null,
+            "part_id": "node-3",
+            "role": "assembly_surface",
+            "geometry_type": "cylindrical",
+            "description": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          {
+            "surface_id": null,
+            "part_id": "node-12",
+            "role": "assembly_surface",
+            "geometry_type": "cylindrical",
+            "description": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          }
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "node-3 phi20H8 bore engages node-12 guide bore (H8/f7 sliding fit), 82H8/f7 guide rail contact",
+        "verification_need": [
+          "Verify smooth sliding motion along X-axis, no binding"
+        ],
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [
+        "e-l1-pfa-node3",
+        "e-l1-pfa-node12",
+        "e-lkg-mating",
+        "e-l3-contact-pairs",
+        "e-l2-contact-node12-node3"
+      ],
+      "visual_evidence_ids": [
+        "e-l2-contact-node12-node3"
+      ],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [
+        "High confidence step lacks tau evidence plus independent L1 support."
+      ],
+      "confidence": "Medium"
+    },
+    {
+      "step_id": "step-4",
+      "label": "install_movable_jaw_plate",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "unknown",
+      "operation": "planar_mating",
+      "interface_spec": {
+        "process_primitive": "planar_mating",
+        "base_part_ids": [
+          "node-3"
+        ],
+        "moving_part_ids": [
+          "node-4"
+        ],
+        "role_assignments": [
+          {
+            "part_id": "node-3",
+            "role": "base",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          {
+            "part_id": "node-4",
+            "role": "moving",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          }
+        ],
+        "assembly_surfaces": [
+          {
+            "surface_id": null,
+            "part_id": "node-4",
+            "role": "assembly_surface",
+            "geometry_type": "planar",
+            "description": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          }
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "node-4 base face contacts node-3 mounting surface",
+        "verification_need": [
+          "Verify jaw teeth orientation and seating contact"
+        ],
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [
+        "e-l1-pfa-node4",
+        "e-l1-pfa-node3",
+        "e-lkg-mating",
+        "e-l3-contact-pairs",
+        "e-l2-contact-node3-node4"
+      ],
+      "visual_evidence_ids": [
+        "e-l2-contact-node3-node4"
+      ],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "High"
+    },
+    {
+      "step_id": "step-5",
+      "label": "insert_lead_screw",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "unknown",
+      "operation": "shaft_hole_insertion",
+      "interface_spec": {
+        "process_primitive": "shaft_hole_insertion",
+        "base_part_ids": [
+          "node-2",
+          "node-3"
+        ],
+        "moving_part_ids": [
+          "node-11"
+        ],
+        "role_assignments": [
+          {
+            "part_id": "node-2",
+            "role": "support",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          {
+            "part_id": "node-3",
+            "role": "support",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          {
+            "part_id": "node-11",
+            "role": "moving",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          }
+        ],
+        "assembly_surfaces": [
+          {
+            "surface_id": null,
+            "part_id": "node-11",
+            "role": "assembly_surface",
+            "geometry_type": "freeform",
+            "description": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          }
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "node-11 journal in node-2 support bore (phi18H8/f7 fit), thread engages node-3 nut interface",
+        "verification_need": [
+          "Verify smooth rotation of screw after installation (auxiliary ok-001)"
+        ],
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [
+        "e-l1-pfa-node11",
+        "e-l1-pfa-node2",
+        "e-l1-pfa-node3",
+        "e-lkg-mating",
+        "e-l3-contact-pairs"
+      ],
+      "visual_evidence_ids": [
+        "e-l2-base-screw-assembly"
+      ],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "High"
+    },
+    {
+      "step_id": "step-6",
+      "label": "mount_jaw_plates_on_fixed_jaw",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "unknown",
+      "operation": "planar_mating",
+      "interface_spec": {
+        "process_primitive": "planar_mating",
+        "base_part_ids": [
+          "node-2"
+        ],
+        "moving_part_ids": [
+          "node-5",
+          "node-8"
+        ],
+        "role_assignments": [
+          {
+            "part_id": "node-2",
+            "role": "base",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          {
+            "part_id": "node-5",
+            "role": "moving",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          {
+            "part_id": "node-8",
+            "role": "moving",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          }
+        ],
+        "assembly_surfaces": [
+          {
+            "surface_id": null,
+            "part_id": "node-5",
+            "role": "assembly_surface",
+            "geometry_type": "planar",
+            "description": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          {
+            "surface_id": null,
+            "part_id": "node-8",
+            "role": "assembly_surface",
+            "geometry_type": "planar",
+            "description": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          }
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "node-5 and node-8 mounting faces contact node-2 clamping face surfaces",
+        "verification_need": [
+          "Verify plate positions align with screw holes"
+        ],
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [
+        "e-lkg-mating",
+        "e-l3-contact-pairs",
+        "e-l1-parts"
+      ],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [
+        "Step process intent does not meet tau=L2_or_LKG."
+      ],
+      "confidence": "Medium"
+    },
+    {
+      "step_id": "step-7",
+      "label": "install_washer",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "unknown",
+      "operation": "cylindrical_insertion",
+      "interface_spec": {
+        "process_primitive": "cylindrical_insertion",
+        "base_part_ids": [
+          "node-11"
+        ],
+        "moving_part_ids": [
+          "node-13"
+        ],
+        "role_assignments": [
+          {
+            "part_id": "node-11",
+            "role": "base",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          {
+            "part_id": "node-13",
+            "role": "moving",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          }
+        ],
+        "assembly_surfaces": [
+          {
+            "surface_id": null,
+            "part_id": "node-13",
+            "role": "assembly_surface",
+            "geometry_type": "planar",
+            "description": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          }
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "node-13 inner diameter fits on node-11 shaft end, flat face contacts screw shoulder",
+        "verification_need": [
+          "Verify washer is seated flat against screw shoulder"
+        ],
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [
+        "e-lkg-mating",
+        "e-l3-contact-pairs",
+        "e-l1-parts"
+      ],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [
+        "Step process intent does not meet tau=L2_or_LKG."
+      ],
+      "confidence": "Medium"
+    },
+    {
+      "step_id": "step-8",
+      "label": "install_ring_collar",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "unknown",
+      "operation": "cylindrical_insertion",
+      "interface_spec": {
+        "process_primitive": "cylindrical_insertion",
+        "base_part_ids": [
+          "node-11"
+        ],
+        "moving_part_ids": [
+          "node-14"
+        ],
+        "role_assignments": [
+          {
+            "part_id": "node-11",
+            "role": "base",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          {
+            "part_id": "node-14",
+            "role": "moving",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          }
+        ],
+        "assembly_surfaces": [
+          {
+            "surface_id": null,
+            "part_id": "node-14",
+            "role": "assembly_surface",
+            "geometry_type": "cylindrical",
+            "description": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          }
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "node-14 inner diameter fits on node-11 shaft, axial retention against washer",
+        "verification_need": [
+          "Verify ring collar is properly seated"
+        ],
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [
+        "e-lkg-mating",
+        "e-l3-contact-pairs",
+        "e-l1-parts"
+      ],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [
+        "Step process intent does not meet tau=L2_or_LKG."
+      ],
+      "confidence": "Medium"
+    },
+    {
+      "step_id": "step-9",
+      "label": "insert_handle_rod",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "unknown",
+      "operation": "pin_insertion",
+      "interface_spec": {
+        "process_primitive": "pin_insertion",
+        "base_part_ids": [
+          "node-14"
+        ],
+        "moving_part_ids": [
+          "node-15"
+        ],
+        "role_assignments": [
+          {
+            "part_id": "node-14",
+            "role": "base",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          {
+            "part_id": "node-15",
+            "role": "moving",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          }
+        ],
+        "assembly_surfaces": [
+          {
+            "surface_id": null,
+            "part_id": "node-15",
+            "role": "assembly_surface",
+            "geometry_type": "cylindrical",
+            "description": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          }
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "node-15 shank passes through node-14 radial hole for manual turning leverage",
+        "verification_need": [
+          "Verify handle rod is securely seated and can rotate freely"
+        ],
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [
+        "e-l3-contact-pairs",
+        "e-l1-parts"
+      ],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [
+        "Step process intent does not meet tau=L2_or_LKG."
+      ],
+      "confidence": "Medium"
+    },
+    {
+      "step_id": "step-10",
+      "label": "fasten_jaw_plate_screws",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "unknown",
+      "operation": "threaded_fastening",
+      "interface_spec": {
+        "process_primitive": "threaded_fastening",
+        "base_part_ids": [
+          "node-5",
+          "node-8"
+        ],
+        "moving_part_ids": [
+          "node-6",
+          "node-7",
+          "node-9",
+          "node-10"
+        ],
+        "role_assignments": [
+          {
+            "part_id": "node-5",
+            "role": "base",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          {
+            "part_id": "node-8",
+            "role": "base",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          {
+            "part_id": "node-6",
+            "role": "fastener_like",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          {
+            "part_id": "node-7",
+            "role": "fastener_like",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          {
+            "part_id": "node-9",
+            "role": "fastener_like",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          {
+            "part_id": "node-10",
+            "role": "fastener_like",
+            "reason": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          }
+        ],
+        "assembly_surfaces": [
+          {
+            "surface_id": null,
+            "part_id": "node-6",
+            "role": "assembly_surface",
+            "geometry_type": "cylindrical",
+            "description": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          {
+            "surface_id": null,
+            "part_id": "node-7",
+            "role": "assembly_surface",
+            "geometry_type": "cylindrical",
+            "description": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          {
+            "surface_id": null,
+            "part_id": "node-9",
+            "role": "assembly_surface",
+            "geometry_type": "cylindrical",
+            "description": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          {
+            "surface_id": null,
+            "part_id": "node-10",
+            "role": "assembly_surface",
+            "geometry_type": "cylindrical",
+            "description": "",
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          }
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "Screws thread into node-2 through jaw plates, bearing surfaces contact plates (ok-009)",
+        "verification_need": [
+          "Verify staggered symmetric tightening (ok-007)",
+          "Verify screw protrusion 1-2 pitches (ok-008)",
+          "Verify bearing surface contact (ok-009)"
+        ],
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [
+        "e-lkg-mating",
+        "e-lkg-auxiliary",
+        "e-l3-contact-pairs"
+      ],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [
+        "High confidence step lacks tau evidence plus independent L1 support."
+      ],
+      "confidence": "Medium"
+    }
+  ],
+  "subassemblies": [
+    {
+      "subassembly_id": "sub-1",
+      "label": "Sliding jaw sub-assembly on guide rails",
+      "parts": [
+        "node-12",
+        "node-3",
+        "node-4"
+      ],
+      "internal_step_ids": [],
+      "merge_step_id": null,
+      "rationale": "Core sliding jaw sub-assembly. node-3 slides on node-12 via phi20H8/f7 + 82H8/f7 fits; node-4 mounts on node-3.",
+      "evidence_ids": [
+        "e-lkg-mating",
+        "e-l3-contact-pairs",
+        "e-l2-contact-node12-node3",
+        "e-l2-contact-node3-node4"
+      ],
+      "confidence": "Unknown"
+    },
+    {
+      "subassembly_id": "sub-2",
+      "label": "Screw actuation and axial retention chain",
+      "parts": [
+        "node-11",
+        "node-13",
+        "node-14",
+        "node-15"
+      ],
+      "internal_step_ids": [],
+      "merge_step_id": null,
+      "rationale": "Axial retention and manual actuation chain on lead screw end.",
+      "evidence_ids": [
+        "e-lkg-mating",
+        "e-l3-contact-pairs"
+      ],
+      "confidence": "Unknown"
+    },
+    {
+      "subassembly_id": "sub-3",
+      "label": "Fixed jaw with bolted guard plates",
+      "parts": [
+        "node-2",
+        "node-5",
+        "node-8",
+        "node-6",
+        "node-7",
+        "node-9",
+        "node-10"
+      ],
+      "internal_step_ids": [],
+      "merge_step_id": null,
+      "rationale": "Jaw plates bolted onto fixed jaw body with 4 screws requiring staggered tightening.",
+      "evidence_ids": [
+        "e-lkg-mating",
+        "e-lkg-auxiliary",
+        "e-l3-contact-pairs"
+      ],
+      "confidence": "Unknown"
+    }
+  ],
+  "open_risks": [
+    {
+      "risk_id": "risk-1",
+      "description": "No process steps (Step/Action/Equipment nodes) in Neo4j KG. PRECEDES, HAS_ACTION, USES_TOOL, REQUIRES_FIXTURE relations absent. Sequence derived from geometric phi rules and auxiliary rules only.",
+      "affected_parts": [
+        "all"
+      ],
+      "affected_steps": [],
+      "evidence_ids": [],
+      "severity": "Medium",
+      "recommended_review": ""
+    },
+    {
+      "risk_id": "risk-2",
+      "description": "No quality gate nodes in KG. Inspection criteria not stored as process steps.",
+      "affected_parts": [
+        "node-3",
+        "node-11",
+        "node-12"
+      ],
+      "affected_steps": [],
+      "evidence_ids": [],
+      "severity": "Medium",
+      "recommended_review": ""
+    },
+    {
+      "risk_id": "risk-3",
+      "description": "Handle rod (node-15) named 'Backup of round rod' - may be incomplete model. No KG direct support. Contact pair 0.8133 is heuristic only.",
+      "affected_parts": [
+        "node-15"
+      ],
+      "affected_steps": [],
+      "evidence_ids": [],
+      "severity": "Low",
+      "recommended_review": ""
+    },
+    {
+      "risk_id": "risk-4",
+      "description": "Jaw guard plates (node-5, node-8) have 737 faces each suggesting complex geometry not fully characterized. No PFA analysis.",
+      "affected_parts": [
+        "node-5",
+        "node-8"
+      ],
+      "affected_steps": [],
+      "evidence_ids": [],
+      "severity": "Low",
+      "recommended_review": ""
+    },
+    {
+      "risk_id": "risk-5",
+      "description": "STEP part name encoding is garbled. Part identity mapping relies on geometry context, not name matching.",
+      "affected_parts": [
+        "all"
+      ],
+      "affected_steps": [],
+      "evidence_ids": [],
+      "severity": "Low",
+      "recommended_review": ""
+    },
+    {
+      "risk_id": "risk-6",
+      "description": "No process parameters (torque, force, cycle time) available from KG or geometry.",
+      "affected_parts": [
+        "node-6",
+        "node-7",
+        "node-9",
+        "node-10",
+        "node-11"
+      ],
+      "affected_steps": [],
+      "evidence_ids": [],
+      "severity": "Medium",
+      "recommended_review": ""
+    },
+    {
+      "risk_id": "risk-step-3-7",
+      "description": "High confidence step lacks tau evidence plus independent L1 support.",
+      "affected_parts": [],
+      "affected_steps": [
+        "step-3"
+      ],
+      "evidence_ids": [
+        "e-l1-pfa-node3",
+        "e-l1-pfa-node12",
+        "e-lkg-mating",
+        "e-l3-contact-pairs",
+        "e-l2-contact-node12-node3"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Check missing evidence before manufacturing use."
+    },
+    {
+      "risk_id": "risk-step-6-8",
+      "description": "Step process intent does not meet tau=L2_or_LKG.",
+      "affected_parts": [],
+      "affected_steps": [
+        "step-6"
+      ],
+      "evidence_ids": [
+        "e-lkg-mating",
+        "e-l3-contact-pairs",
+        "e-l1-parts"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Check missing evidence before manufacturing use."
+    },
+    {
+      "risk_id": "risk-step-7-9",
+      "description": "Step process intent does not meet tau=L2_or_LKG.",
+      "affected_parts": [],
+      "affected_steps": [
+        "step-7"
+      ],
+      "evidence_ids": [
+        "e-lkg-mating",
+        "e-l3-contact-pairs",
+        "e-l1-parts"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Check missing evidence before manufacturing use."
+    },
+    {
+      "risk_id": "risk-step-8-10",
+      "description": "Step process intent does not meet tau=L2_or_LKG.",
+      "affected_parts": [],
+      "affected_steps": [
+        "step-8"
+      ],
+      "evidence_ids": [
+        "e-lkg-mating",
+        "e-l3-contact-pairs",
+        "e-l1-parts"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Check missing evidence before manufacturing use."
+    },
+    {
+      "risk_id": "risk-step-9-11",
+      "description": "Step process intent does not meet tau=L2_or_LKG.",
+      "affected_parts": [],
+      "affected_steps": [
+        "step-9"
+      ],
+      "evidence_ids": [
+        "e-l3-contact-pairs",
+        "e-l1-parts"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Check missing evidence before manufacturing use."
+    },
+    {
+      "risk_id": "risk-step-10-12",
+      "description": "High confidence step lacks tau evidence plus independent L1 support.",
+      "affected_parts": [],
+      "affected_steps": [
+        "step-10"
+      ],
+      "evidence_ids": [
+        "e-lkg-mating",
+        "e-lkg-auxiliary",
+        "e-l3-contact-pairs"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Check missing evidence before manufacturing use."
+    }
+  ],
+  "knowledge_gaps": [
+    {
+      "gap_id": "gap-1",
+      "target": "Process sequence ordering",
+      "reason": "KG has no process sequence (no Step/Action nodes). No PRECEDES relations. Assembly ordering from geometric phi rules and auxiliary claims only.",
+      "current_best_level": null,
+      "evidence_ids": [],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-2",
+      "target": "Equipment and tooling requirements",
+      "reason": "No equipment/fixture/tool nodes in KG. USES_TOOL and REQUIRES_FIXTURE relations missing.",
+      "current_best_level": null,
+      "evidence_ids": [],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-3",
+      "target": "Quality gate definitions",
+      "reason": "No quality gate nodes. Inspection criteria exist in auxiliary claims but not as formal quality gates.",
+      "current_best_level": null,
+      "evidence_ids": [],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-4",
+      "target": "Handle rod assembly verification",
+      "reason": "Handle rod (node-15) has only L3 contact pair evidence. No KG support. Visual evidence not acquired.",
+      "current_best_level": null,
+      "evidence_ids": [],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-5",
+      "target": "Jaw plate mounting visual evidence",
+      "reason": "Jaw plate mounting steps lack L2 visual evidence. Confidence relies on KG JOINED_BY + auxiliary rules.",
+      "current_best_level": null,
+      "evidence_ids": [],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-step-step-3-1",
+      "target": "step-3",
+      "reason": "High confidence step lacks tau evidence plus independent L1 support.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "e-l1-pfa-node3",
+        "e-l1-pfa-node12",
+        "e-lkg-mating",
+        "e-l3-contact-pairs",
+        "e-l2-contact-node12-node3"
+      ],
+      "affected_parts": [],
+      "affected_steps": [
+        "step-3"
+      ],
+      "missing_evidence": [
+        "valid L2 visual artifact",
+        "L_KG traceable triple",
+        "L1 geometry support"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-step-step-6-2",
+      "target": "step-6",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "e-lkg-mating",
+        "e-l3-contact-pairs",
+        "e-l1-parts"
+      ],
+      "affected_parts": [],
+      "affected_steps": [
+        "step-6"
+      ],
+      "missing_evidence": [
+        "valid L2 visual artifact",
+        "L_KG traceable triple",
+        "L1 geometry support"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-step-step-7-3",
+      "target": "step-7",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "e-lkg-mating",
+        "e-l3-contact-pairs",
+        "e-l1-parts"
+      ],
+      "affected_parts": [],
+      "affected_steps": [
+        "step-7"
+      ],
+      "missing_evidence": [
+        "valid L2 visual artifact",
+        "L_KG traceable triple",
+        "L1 geometry support"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-step-step-8-4",
+      "target": "step-8",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "e-lkg-mating",
+        "e-l3-contact-pairs",
+        "e-l1-parts"
+      ],
+      "affected_parts": [],
+      "affected_steps": [
+        "step-8"
+      ],
+      "missing_evidence": [
+        "valid L2 visual artifact",
+        "L_KG traceable triple",
+        "L1 geometry support"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-step-step-9-5",
+      "target": "step-9",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "e-l3-contact-pairs",
+        "e-l1-parts"
+      ],
+      "affected_parts": [],
+      "affected_steps": [
+        "step-9"
+      ],
+      "missing_evidence": [
+        "valid L2 visual artifact",
+        "L_KG traceable triple",
+        "L1 geometry support"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-step-step-10-6",
+      "target": "step-10",
+      "reason": "High confidence step lacks tau evidence plus independent L1 support.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "e-lkg-mating",
+        "e-lkg-auxiliary",
+        "e-l3-contact-pairs"
+      ],
+      "affected_parts": [],
+      "affected_steps": [
+        "step-10"
+      ],
+      "missing_evidence": [
+        "valid L2 visual artifact",
+        "L_KG traceable triple",
+        "L1 geometry support"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    }
+  ],
+  "global_assumptions": [],
+  "human_review_items": [
+    "Process sequence validation: Verify derived assembly sequence against actual assembly drawing and process instructions. KG contains no process steps or PRECEDES relations.",
+    "Handle rod (node-15) identity and completeness: node-15 is named 'Backup of round rod' - confirm this is the correct handle rod model.",
+    "Jaw plate screw assignment: Verify which screws (node-6,7 vs node-9,10) fasten which jaw plate (node-5 vs node-8).",
+    "Assembly torque and clamping force specifications: No torque or force values available in KG or STEP model. Requires specification of tightening torque.",
+    "phi20H8/f7 and 82H8/f7 fit verification: KG specifies H8/f7 sliding fits but actual STEP geometry may not encode tolerances. Verify manufactured parts meet fit specifications.",
+    "Smooth rotation test (auxiliary ok-001): After assembly, verify lead screw rotates smoothly without binding. Documented quality requirement with no automated verification step."
+  ],
+  "metadata": {
+    "tau": "L2_or_LKG",
+    "Kmax": 2,
+    "q_min": 0.65,
+    "target_area_ratio_min": 0.15,
+    "occlusion_ratio_max": 0.4,
+    "kra_h_max": 2,
+    "pfa_render_size": 256,
+    "pfa_required_views": 8,
+    "generation_timestamp": "2025-01-24T00:00:00Z",
+    "skill_reference": "/skills/apo-process-intent-planning/SKILL.md",
+    "note": "Plan generated with EvidenceGate state machine. 14 candidates registered, visual evidence acquired for critical candidates. Steps 6,7,8,9 lack L2 visual evidence (Medium confidence). Step 10 has High confidence from strong KG auxiliary rule support.",
+    "evidence_gate": {
+      "tau": "L2_or_LKG",
+      "Kmax": 2,
+      "q_min": 0.65,
+      "valid": false,
+      "issue_count": 6
+    }
+  }
+}

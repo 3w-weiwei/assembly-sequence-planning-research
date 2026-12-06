@@ -1,0 +1,366 @@
+[
+  {
+    "alias": "B01",
+    "path": "results/battery/案例二_原始资料/B01_battery_complete_plan.json",
+    "original": "cases/案例研究工作区/07_锂电池执行轨迹/证据快照/battery_complete_plan.json",
+    "sha256": "850cf23e47d3d92b2f1dc3c1bf676153385e155a76922656697e556cdaaa1371",
+    "bytes": 140650
+  },
+  {
+    "alias": "B02",
+    "path": "results/battery/案例二_原始资料/B02_evaluation_metrics.json",
+    "original": "cases/案例研究工作区/07_锂电池执行轨迹/证据快照/evaluation_metrics.json",
+    "sha256": "11e872d7f5d57c25a2a9e25256186f02d02d44b196b43df2d2ef256e4bd91f10",
+    "bytes": 515
+  },
+  {
+    "alias": "B03",
+    "path": "results/battery/案例二_原始资料/B03_evidence_gate_report.json",
+    "original": "cases/案例研究工作区/07_锂电池执行轨迹/证据快照/evidence_gate_report.json",
+    "sha256": "d912f3d4e7c53e6a8b678ec68e52e34446cc790cd921bd40716e58db8cf293a7",
+    "bytes": 266
+  },
+  {
+    "alias": "B04",
+    "path": "results/battery/案例二_原始资料/B04_run_summary.json",
+    "original": "cases/案例研究工作区/07_锂电池执行轨迹/证据快照/run_summary.json",
+    "sha256": "264cd21be60454e9f59a01b86526256f13d3ed9c4c14128800eb427cf134ce64",
+    "bytes": 621
+  },
+  {
+    "alias": "B05",
+    "path": "results/battery/案例二_原始资料/B05_cad_evidence.json",
+    "original": "cases/案例研究工作区/07_锂电池执行轨迹/证据快照/cad_evidence.json",
+    "sha256": "3ca06899711feef235634853b90745f0092420110ff18dc2c5eceade9696d077",
+    "bytes": 131701
+  },
+  {
+    "alias": "B06",
+    "path": "results/battery/案例二_原始资料/B06_source_manifest.json",
+    "original": "cases/案例研究工作区/07_锂电池执行轨迹/证据快照/source_manifest.json",
+    "sha256": "fb9513c596a856368c767d9415dfe661928a04ca38661ca1c1b63702c6d235f8",
+    "bytes": 3221
+  },
+  {
+    "alias": "B07",
+    "path": "results/battery/案例二_原始资料/B07_锂电池_执行轨迹来源核验.json",
+    "original": "cases/案例研究工作区/07_锂电池执行轨迹/锂电池_执行轨迹来源核验.json",
+    "sha256": "0315d96c907121b0bb6e196fe96b995f2964d1898021085d4f40197f07c610b9",
+    "bytes": 8050
+  },
+  {
+    "alias": "B08",
+    "path": "results/battery/案例二_原始资料/B08_锂电池_在线取证事件索引.csv",
+    "original": "cases/案例研究工作区/07_锂电池执行轨迹/锂电池_在线取证事件索引.csv",
+    "sha256": "bbcea9e3f2f750bdad967a5f157615d1c79cb49186acae09fc6b4a93382e81d2",
+    "bytes": 18332
+  },
+  {
+    "alias": "B09",
+    "path": "results/battery/案例二_原始资料/B09_锂电池_CAD视图核对.json",
+    "original": "cases/案例研究工作区/07_锂电池执行轨迹/锂电池_CAD视图核对.json",
+    "sha256": "59a9ac7f6a5e3778a0268f55e076a65ad2eb70d6b037589fb41bc2cd2dbbf552",
+    "bytes": 4258
+  },
+  {
+    "alias": "B10",
+    "path": "results/battery/案例二_原始资料/B10_锂电池_图形核验记录.json",
+    "original": "cases/案例研究工作区/07_锂电池执行轨迹/锂电池_图形核验记录.json",
+    "sha256": "6064e6119601b5e816f9e3ef23f5b1d45ba4894089b41ecb3ba24ebe047bc698",
+    "bytes": 1634
+  },
+  {
+    "alias": "B11",
+    "path": "results/battery/案例二_原始资料/B11_作业指导书.html",
+    "original": "cases/案例原始资料/02锂电池-产线组装资料/作业指导书/作业指导书.html",
+    "sha256": "d8cb3d9bf66a959d65bb331a778f830b5a4d7b046219062461ac3e303e618c20",
+    "bytes": 8683
+  },
+  {
+    "alias": "B12",
+    "path": "results/battery/案例二_原始资料/B12_summary.json",
+    "original": "cases/.superpowers/worktrees/battery-case-study/案例研究工作区/04_运行产物/battery_complete_v1/kg_process/summary.json",
+    "sha256": "e0d270ffcd11ceb3a54bbc837d2c73f1a46b2cc3473dcffe2b479f92022e7997",
+    "bytes": 346
+  },
+  {
+    "alias": "B13",
+    "path": "results/battery/案例二_原始资料/B13_triples.jsonl",
+    "original": "cases/.superpowers/worktrees/battery-case-study/案例研究工作区/04_运行产物/battery_complete_v1/kg_process/triples.jsonl",
+    "sha256": "37fc73592930e6e556db0ce46db6ac2a1b18d433a6bc9ef410ec992991658e1c",
+    "bytes": 355047
+  },
+  {
+    "alias": "B14",
+    "path": "results/battery/案例二_原始资料/B14_pipeline_report.json",
+    "original": "cases/.superpowers/worktrees/battery-case-study/案例研究工作区/04_运行产物/battery_complete_v1/kg_step/pipeline_report.json",
+    "sha256": "301f8639e235e57cad0669d7809a64424ba2cc5acdae19ba4a5eb46541ca732e",
+    "bytes": 1286
+  },
+  {
+    "alias": "B15",
+    "path": "results/battery/案例二_原始资料/B15_step_model.json",
+    "original": "cases/.superpowers/worktrees/battery-case-study/案例研究工作区/04_运行产物/battery_complete_v1/kg_step/zongzhuang/step_model.json",
+    "sha256": "8068fd3a4b1b0d8f4a0a035c54a2abd37ac90b423b5746409c0bb4eb5e595666",
+    "bytes": 620729
+  },
+  {
+    "alias": "B16",
+    "path": "results/battery/案例二_原始资料/B16_triples.jsonl",
+    "original": "cases/.superpowers/worktrees/battery-case-study/案例研究工作区/04_运行产物/battery_complete_v1/kg_import_clean/step/triples.jsonl",
+    "sha256": "87e9a2b43bd5ea0f65d5fabddd6596d32e3a5e8c1aae2357712c1d277fb5dc48",
+    "bytes": 1547464
+  },
+  {
+    "alias": "B17",
+    "path": "results/battery/案例二_原始资料/B17_neo4j_post_rebuild_audit.json",
+    "original": "cases/.superpowers/worktrees/battery-case-study/案例研究工作区/04_运行产物/battery_complete_v1/neo4j_audit_final/neo4j_post_rebuild_audit.json",
+    "sha256": "fcff808fce6f33acef67b4cb0f38d9826493c6cc51bedc88d5820357f4f8cf5b",
+    "bytes": 12329
+  },
+  {
+    "alias": "B18",
+    "path": "results/battery/案例二_原始资料/B18_battery_case_result.py",
+    "original": "code-workspace/.worktrees/battery-case-study/harness/src/case_study/battery_case_result.py",
+    "sha256": "f191de692466167492a2ff204e59eaf23cb4683a2df6fda3587c522e60cb12cf",
+    "bytes": 25249
+  },
+  {
+    "alias": "B19",
+    "path": "results/battery/案例二_原始资料/B19_build_battery_case_result.py",
+    "original": "code-workspace/.worktrees/battery-case-study/harness/scripts/build_battery_case_result.py",
+    "sha256": "69cb411b234475ad0da325167c8e346c74d44f31073992ad977e2e43d4bfa56e",
+    "bytes": 12980
+  },
+  {
+    "alias": "B20",
+    "path": "results/battery/案例二_原始资料/B20_run_battery_case.py",
+    "original": "code-workspace/.worktrees/battery-case-study/harness/scripts/run_battery_case.py",
+    "sha256": "f60148e4b793cd78a94c52255fec5c88468117f1f115b5b761e3b0a35a658d3b",
+    "bytes": 5481
+  },
+  {
+    "alias": "B21",
+    "path": "results/battery/案例二_原始资料/B21_zongzhuang.STEP",
+    "original": "cases/案例原始资料/02锂电池-产线组装资料/zongzhuang.STEP",
+    "sha256": "131ec2b6b905e78949f0533cc6f819cfed259f00d5feadc583ac1684a7f5cc8e",
+    "bytes": 631674
+  },
+  {
+    "alias": "B22",
+    "path": "results/battery/案例二_原始资料/B22_validated_assembly_plan.json",
+    "original": "code-workspace/harness/experiments/run_records/assembly-run-20260630T143631Z-13a8df6c/validated_assembly_plan.json",
+    "sha256": "44a83aa6d589b5601b532012e60ae5b790222a68c3c545a2fed7747169c28f61",
+    "bytes": 77477
+  },
+  {
+    "alias": "B23",
+    "path": "results/battery/案例二_原始资料/B23_evidence_gate_report.json",
+    "original": "code-workspace/harness/experiments/run_records/assembly-run-20260630T143631Z-13a8df6c/evidence_gate_report.json",
+    "sha256": "0958dd17da64322c660f6cb886ab31d9c102cb40a54929911d220c861654b938",
+    "bytes": 4693
+  },
+  {
+    "alias": "B24",
+    "path": "results/battery/案例二_原始资料/B24_工艺文档.pdf",
+    "original": "cases/案例原始资料/02锂电池-产线组装资料/工艺文档.pdf",
+    "sha256": "1707e3aea71220d9e506c272a712cdd734125b4216b960289d82249b46889c8f",
+    "bytes": 107016
+  },
+  {
+    "alias": "B25",
+    "path": "results/battery/案例二_原始资料/B25_pipeline_report.json",
+    "original": "cases/.superpowers/worktrees/battery-case-study/案例研究工作区/04_运行产物/battery_complete_v1/kg_pdf/pipeline_report.json",
+    "sha256": "f81da8844580263d25478e0ee8af627819b2531fbfafecf409afe301d68d50e8",
+    "bytes": 1276
+  },
+  {
+    "alias": "B26",
+    "path": "results/battery/案例二_原始资料/B26_triples.jsonl",
+    "original": "cases/.superpowers/worktrees/battery-case-study/案例研究工作区/04_运行产物/battery_complete_v1/kg_pdf/工艺文档/triples.jsonl",
+    "sha256": "6344abb7ccfbc3f945801c8d944d6aa6ea901bf5d1586b2d5544afeee088cb9f",
+    "bytes": 10062
+  },
+  {
+    "alias": "BF1",
+    "path": "results/battery/案例二_原始资料/BF1_锂电池案例执行轨迹.svg",
+    "original": "cases/案例研究工作区/07_锂电池执行轨迹/锂电池案例执行轨迹.svg",
+    "sha256": "f38e2cf9ef7ac314abcdb5acd84581f5d27a8e870db8b7ddc09355bb2d304e4e",
+    "bytes": 1371203
+  },
+  {
+    "alias": "BF2",
+    "path": "results/battery/案例二_原始资料/BF2_锂电池案例执行轨迹.pdf",
+    "original": "cases/案例研究工作区/07_锂电池执行轨迹/锂电池案例执行轨迹.pdf",
+    "sha256": "6a56ff41d9e393643b1b79ed0648e5ca03e1f413a44d5085d4b49d3b1d3c5da0",
+    "bytes": 408645
+  },
+  {
+    "alias": "BF3",
+    "path": "results/battery/案例二_原始资料/BF3_锂电池案例执行轨迹_600dpi.png",
+    "original": "cases/案例研究工作区/07_锂电池执行轨迹/锂电池案例执行轨迹_600dpi.png",
+    "sha256": "719eee50fb29c2fac56d78f108856f4947c5005e91f8a9daa2a8dcba3fad7552",
+    "bytes": 1308237
+  },
+  {
+    "alias": "BF4",
+    "path": "results/battery/案例二_原始资料/BF4_锂电池执行轨迹_预览.png",
+    "original": "cases/案例研究工作区/07_锂电池执行轨迹/锂电池执行轨迹_预览.png",
+    "sha256": "29634c7103b1e498dcc5f374de381330b2cf5f13d4c3ea415e51815f8fdd3535",
+    "bytes": 400129
+  },
+  {
+    "alias": "BF5",
+    "path": "results/battery/案例二_原始资料/BF5_锂电池_STEP静态结构.svg",
+    "original": "cases/案例研究工作区/07_锂电池执行轨迹/锂电池_STEP静态结构.svg",
+    "sha256": "b3e105b55d60c6518efa3de3433f88cb90991a03a0be7d6adb06f70f7b0a2919",
+    "bytes": 1318294
+  },
+  {
+    "alias": "BL1",
+    "path": "results/battery/案例二_原始资料/BL1_events.jsonl",
+    "original": "code-workspace/harness/experiments/run_records/assembly-run-20260728T172840Z-b7b18409/events.jsonl",
+    "sha256": "666042d2de98b8e7bfac0291e0e324a32e8eefaca18f2a07b3021c56bbbe52bb",
+    "bytes": 2503941
+  },
+  {
+    "alias": "BL2",
+    "path": "results/battery/案例二_原始资料/BL2_events.jsonl",
+    "original": "code-workspace/harness/experiments/run_records/assembly-run-20260728T173721Z-a30766b1/events.jsonl",
+    "sha256": "0dde0d7fb80ecda62b0961a23d4386133e25171de8940c84fd26ef9ae69ff754",
+    "bytes": 2972210
+  },
+  {
+    "alias": "BL3",
+    "path": "results/battery/案例二_原始资料/BL3_events.jsonl",
+    "original": "code-workspace/harness/experiments/run_records/assembly-run-20260630T143631Z-13a8df6c/events.jsonl",
+    "sha256": "fc52cf06bc26012edee415c74ce78db069180427eeedcee7fb0ca3171526aeb2",
+    "bytes": 13787707
+  },
+  {
+    "alias": "BI01",
+    "path": "results/battery/案例二_原始资料/BI01_step1.png",
+    "original": "cases/案例原始资料/02锂电池-产线组装资料/作业指导书/step1.png",
+    "sha256": "afb3947fbdd1f108e7210df1f75dad49807f9184d8ca4d5dfa2343047c1aaad7",
+    "bytes": 307026
+  },
+  {
+    "alias": "BI02",
+    "path": "results/battery/案例二_原始资料/BI02_step2.png",
+    "original": "cases/案例原始资料/02锂电池-产线组装资料/作业指导书/step2.png",
+    "sha256": "23a885429b0fe8ef0801ad6896e8fb878857d94e9c050164ca25b0a3da354861",
+    "bytes": 236991
+  },
+  {
+    "alias": "BI03",
+    "path": "results/battery/案例二_原始资料/BI03_step3.png",
+    "original": "cases/案例原始资料/02锂电池-产线组装资料/作业指导书/step3.png",
+    "sha256": "6b9bca3c357731eeac0f8ccb856623719c396a0851bc493bb00d1af7a7cecb09",
+    "bytes": 177615
+  },
+  {
+    "alias": "BI04",
+    "path": "results/battery/案例二_原始资料/BI04_step4.png",
+    "original": "cases/案例原始资料/02锂电池-产线组装资料/作业指导书/step4.png",
+    "sha256": "a5ee3ba68c46844c7fdcb05badf6a8603b8a1267de6b53f5a50070230b9a9437",
+    "bytes": 238393
+  },
+  {
+    "alias": "BI05",
+    "path": "results/battery/案例二_原始资料/BI05_step5.png",
+    "original": "cases/案例原始资料/02锂电池-产线组装资料/作业指导书/step5.png",
+    "sha256": "b3cabad799d183c9139cfdd316d746ce5541bf200c7c476f2f6de827f6626f56",
+    "bytes": 217936
+  },
+  {
+    "alias": "BI06",
+    "path": "results/battery/案例二_原始资料/BI06_step6.png",
+    "original": "cases/案例原始资料/02锂电池-产线组装资料/作业指导书/step6.png",
+    "sha256": "3a368f193dbdc27b6ad4def8ae26b3dbe680ec468089e7dedec3092c6d5065af",
+    "bytes": 445991
+  },
+  {
+    "alias": "BI07",
+    "path": "results/battery/案例二_原始资料/BI07_step7.png",
+    "original": "cases/案例原始资料/02锂电池-产线组装资料/作业指导书/step7.png",
+    "sha256": "4f2b7cfadc52efaad4cdad336864f94d5e0a2dee0426d83149daa243966a0f92",
+    "bytes": 144104
+  },
+  {
+    "alias": "BI08",
+    "path": "results/battery/案例二_原始资料/BI08_step8.png",
+    "original": "cases/案例原始资料/02锂电池-产线组装资料/作业指导书/step8.png",
+    "sha256": "b52a31dc6bd8b230d9510d807171667c6493fd8d6760e8b4475990634a3a5ebb",
+    "bytes": 300979
+  },
+  {
+    "alias": "BI09",
+    "path": "results/battery/案例二_原始资料/BI09_step9.png",
+    "original": "cases/案例原始资料/02锂电池-产线组装资料/作业指导书/step9.png",
+    "sha256": "4550968595a009434ba7028f3b96f3c3e0c9f18907f2862eb487d719384adf66",
+    "bytes": 344604
+  },
+  {
+    "alias": "BI10",
+    "path": "results/battery/案例二_原始资料/BI10_step10.png",
+    "original": "cases/案例原始资料/02锂电池-产线组装资料/作业指导书/step10.png",
+    "sha256": "6d66986c8900494075ded77585b6a55f1f99ae581f128b0c6941fe8e26f7fa5c",
+    "bytes": 452357
+  },
+  {
+    "alias": "BI11",
+    "path": "results/battery/案例二_原始资料/BI11_step11.png",
+    "original": "cases/案例原始资料/02锂电池-产线组装资料/作业指导书/step11.png",
+    "sha256": "65b7afa6825b3fe2316e9d2e6d10f1c8c840cdcb19e3cb5c310020f729e85dcb",
+    "bytes": 153663
+  },
+  {
+    "alias": "BI12",
+    "path": "results/battery/案例二_原始资料/BI12_step12.png",
+    "original": "cases/案例原始资料/02锂电池-产线组装资料/作业指导书/step12.png",
+    "sha256": "611cb6bb564046006768a60e3728c5d9f98104a17f6b3b9304a14d2204bbf783",
+    "bytes": 388196
+  },
+  {
+    "alias": "BC01",
+    "path": "results/battery/案例二_原始资料/BC01_cell_representative.png",
+    "original": "cases/.superpowers/worktrees/battery-case-study/案例研究工作区/04_运行产物/battery_complete_v1/cad_evidence_v2/cell_representative.png",
+    "sha256": "b07716d7fea072d496f1d5470f9136b05b45d2cc6b8431ca4e3f0bb70a389e5d",
+    "bytes": 10591
+  },
+  {
+    "alias": "BC02",
+    "path": "results/battery/案例二_原始资料/BC02_insulation_plate_representative.png",
+    "original": "cases/.superpowers/worktrees/battery-case-study/案例研究工作区/04_运行产物/battery_complete_v1/cad_evidence_v2/insulation_plate_representative.png",
+    "sha256": "482e987352f4ae4a91c26e9aaca470243b39cfe43bfd50abc4d38d51b3ee9623",
+    "bytes": 9722
+  },
+  {
+    "alias": "BC03",
+    "path": "results/battery/案例二_原始资料/BC03_end_plate_representative.png",
+    "original": "cases/.superpowers/worktrees/battery-case-study/案例研究工作区/04_运行产物/battery_complete_v1/cad_evidence_v2/end_plate_representative.png",
+    "sha256": "9536408e822e4ae119966c72d1b193e98deb65274438a9f8717eb98d7707c760",
+    "bytes": 17024
+  },
+  {
+    "alias": "BC04",
+    "path": "results/battery/案例二_原始资料/BC04_side_plate_representative.png",
+    "original": "cases/.superpowers/worktrees/battery-case-study/案例研究工作区/04_运行产物/battery_complete_v1/cad_evidence_v2/side_plate_representative.png",
+    "sha256": "09844b7a81f88ff19c709edb8338ebf3d398df1f90db986d5303a954123dc91e",
+    "bytes": 15566
+  },
+  {
+    "alias": "BC05",
+    "path": "results/battery/案例二_原始资料/BC05_bottom_plate_representative.png",
+    "original": "cases/.superpowers/worktrees/battery-case-study/案例研究工作区/04_运行产物/battery_complete_v1/cad_evidence_v2/bottom_plate_representative.png",
+    "sha256": "74b6d559826feb8d4ef38beaee2a060a84fa51540775491e05f9b988f61c17c7",
+    "bytes": 13921
+  },
+  {
+    "alias": "BC06",
+    "path": "results/battery/案例二_原始资料/BC06_isolation_plate_representative.png",
+    "original": "cases/.superpowers/worktrees/battery-case-study/案例研究工作区/04_运行产物/battery_complete_v1/cad_evidence_v2/isolation_plate_representative.png",
+    "sha256": "c09714b2a3ece6148e439caf77675595eadfc9fa90a0b22e29480d56396abea6",
+    "bytes": 26990
+  }
+]

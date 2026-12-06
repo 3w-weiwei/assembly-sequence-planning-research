@@ -1,0 +1,403 @@
+{
+  "step_sha256": "131ec2b6b905e78949f0533cc6f819cfed259f00d5feadc583ac1684a7f5cc8e",
+  "viewer_step_identical": true,
+  "part_count": 19,
+  "mesh_count": 19,
+  "triangle_count": 10308,
+  "groups": [
+    [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    [
+      14,
+      15
+    ],
+    [
+      16,
+      17
+    ],
+    [
+      18,
+      19
+    ],
+    [
+      20
+    ],
+    [
+      21
+    ]
+  ],
+  "steps": [
+    {
+      "id": "S1",
+      "object": "电芯实例组",
+      "primitive": "顺序堆叠",
+      "source": "P4",
+      "new_ids": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13"
+      ],
+      "visible_ids": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13"
+      ],
+      "cumulative_count": 11,
+      "geometry_status": "NotTriggered"
+    },
+    {
+      "id": "S2",
+      "object": "绝缘板",
+      "primitive": "定位/贴合",
+      "source": "P5",
+      "new_ids": [
+        "node-14",
+        "node-15"
+      ],
+      "visible_ids": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15"
+      ],
+      "cumulative_count": 13,
+      "geometry_status": "NotTriggered"
+    },
+    {
+      "id": "S3",
+      "object": "端板",
+      "primitive": "定位/贴合",
+      "source": "P5",
+      "new_ids": [
+        "node-16",
+        "node-17"
+      ],
+      "visible_ids": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17"
+      ],
+      "cumulative_count": 15,
+      "geometry_status": "NotTriggered"
+    },
+    {
+      "id": "S4",
+      "object": "侧板",
+      "primitive": "贴合并焊接",
+      "source": "P6",
+      "new_ids": [
+        "node-18",
+        "node-19"
+      ],
+      "visible_ids": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17",
+        "node-18",
+        "node-19"
+      ],
+      "cumulative_count": 17,
+      "geometry_status": "NotTriggered"
+    },
+    {
+      "id": "S5",
+      "object": "底板",
+      "primitive": "压合组装",
+      "source": "P9",
+      "new_ids": [
+        "node-20"
+      ],
+      "visible_ids": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17",
+        "node-18",
+        "node-19",
+        "node-20"
+      ],
+      "cumulative_count": 18,
+      "geometry_status": "NotTriggered"
+    },
+    {
+      "id": "S6",
+      "object": "线束隔离板",
+      "primitive": "定位并激光焊接",
+      "source": "P10",
+      "new_ids": [
+        "node-21"
+      ],
+      "visible_ids": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17",
+        "node-18",
+        "node-19",
+        "node-20",
+        "node-21"
+      ],
+      "cumulative_count": 19,
+      "geometry_status": "NotTriggered"
+    }
+  ],
+  "edges": [
+    {
+      "from": "S1",
+      "to": "S2",
+      "strength": "hard",
+      "rationale": "源工序4先于源工序5。",
+      "evidence_ids": [
+        "E-KG-P04"
+      ]
+    },
+    {
+      "from": "S2",
+      "to": "S3",
+      "strength": "hard",
+      "rationale": "源工序5明确绝缘板先于端板依次放置。",
+      "evidence_ids": [
+        "E-KG-P05"
+      ]
+    },
+    {
+      "from": "S3",
+      "to": "S4",
+      "strength": "hard",
+      "rationale": "端板定位完成后进入端板—侧板组装与焊接。",
+      "evidence_ids": [
+        "E-KG-P06"
+      ]
+    },
+    {
+      "from": "S4",
+      "to": "S5",
+      "strength": "hard",
+      "rationale": "折叠焊缝清理和低压绝缘检测后，源工序9执行底板组装。",
+      "evidence_ids": [
+        "E-KG-P09"
+      ]
+    },
+    {
+      "from": "S5",
+      "to": "S6",
+      "strength": "hard",
+      "rationale": "源工序9先于源工序10。",
+      "evidence_ids": [
+        "E-KG-P10"
+      ]
+    }
+  ],
+  "instance_checks": [
+    {
+      "id": "node-3",
+      "name": "dianxin",
+      "bbox_error_mm": 3.552713678800501e-14,
+      "triangles": 220
+    },
+    {
+      "id": "node-4",
+      "name": "dianxin 2",
+      "bbox_error_mm": 4.263256414560601e-14,
+      "triangles": 220
+    },
+    {
+      "id": "node-5",
+      "name": "dianxin 3",
+      "bbox_error_mm": 4.263256414560601e-14,
+      "triangles": 220
+    },
+    {
+      "id": "node-6",
+      "name": "dianxin 4",
+      "bbox_error_mm": 4.263256414560601e-14,
+      "triangles": 220
+    },
+    {
+      "id": "node-7",
+      "name": "dianxin 5",
+      "bbox_error_mm": 2.842170943040401e-14,
+      "triangles": 220
+    },
+    {
+      "id": "node-8",
+      "name": "dianxin 6",
+      "bbox_error_mm": 2.842170943040401e-14,
+      "triangles": 220
+    },
+    {
+      "id": "node-9",
+      "name": "dianxin 7",
+      "bbox_error_mm": 5.684341886080802e-14,
+      "triangles": 220
+    },
+    {
+      "id": "node-10",
+      "name": "dianxin 8",
+      "bbox_error_mm": 2.842170943040401e-14,
+      "triangles": 220
+    },
+    {
+      "id": "node-11",
+      "name": "dianxin 9",
+      "bbox_error_mm": 5.684341886080802e-14,
+      "triangles": 220
+    },
+    {
+      "id": "node-12",
+      "name": "dianxin 10",
+      "bbox_error_mm": 5.684341886080802e-14,
+      "triangles": 220
+    },
+    {
+      "id": "node-13",
+      "name": "dianxin 11",
+      "bbox_error_mm": 1.7053025658242404e-13,
+      "triangles": 220
+    },
+    {
+      "id": "node-14",
+      "name": "jueyuanban",
+      "bbox_error_mm": 5.684341886080802e-14,
+      "triangles": 12
+    },
+    {
+      "id": "node-15",
+      "name": "jueyuanban",
+      "bbox_error_mm": 4.263256414560601e-14,
+      "triangles": 12
+    },
+    {
+      "id": "node-16",
+      "name": "duanban",
+      "bbox_error_mm": 6.394884621840902e-14,
+      "triangles": 492
+    },
+    {
+      "id": "node-17",
+      "name": "duanban",
+      "bbox_error_mm": 1.7053025658242404e-13,
+      "triangles": 492
+    },
+    {
+      "id": "node-18",
+      "name": "ceban",
+      "bbox_error_mm": 1.0302869668521453e-13,
+      "triangles": 3004
+    },
+    {
+      "id": "node-19",
+      "name": "ceban",
+      "bbox_error_mm": 1.0302869668521453e-13,
+      "triangles": 3004
+    },
+    {
+      "id": "node-20",
+      "name": "diban",
+      "bbox_error_mm": 1.7053025658242404e-13,
+      "triangles": 28
+    },
+    {
+      "id": "node-21",
+      "name": "geliban",
+      "bbox_error_mm": 5.684341886080802e-14,
+      "triangles": 844
+    }
+  ],
+  "geometry_source": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\assembly.json",
+  "plan_source": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例二_原始资料\\B01_battery_complete_plan.json",
+  "source_processes": [
+    4,
+    5,
+    5,
+    6,
+    9,
+    10
+  ],
+  "knowledge_gap_count": 7,
+  "geometry_checks_run": false,
+  "camera_policy": "same orthographic view, up=-Y, same camera and scale for all 6 stages",
+  "render_scope": "native STEP-derived triangulation, unchanged completed occurrence positions"
+}

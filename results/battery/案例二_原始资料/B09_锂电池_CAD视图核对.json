@@ -1,0 +1,189 @@
+{
+  "step_sha256": "131ec2b6b905e78949f0533cc6f819cfed259f00d5feadc583ac1684a7f5cc8e",
+  "parts": 19,
+  "triangles": 8046,
+  "matching": [
+    {
+      "id": "node-3",
+      "occurrence": "occurrence-1",
+      "bbox_error_mm": 1.0000003669574653e-07
+    },
+    {
+      "id": "node-4",
+      "occurrence": "occurrence-2",
+      "bbox_error_mm": 1.0000004380117389e-07
+    },
+    {
+      "id": "node-5",
+      "occurrence": "occurrence-3",
+      "bbox_error_mm": 1.0000003669574653e-07
+    },
+    {
+      "id": "node-6",
+      "occurrence": "occurrence-4",
+      "bbox_error_mm": 1.0000005090660125e-07
+    },
+    {
+      "id": "node-7",
+      "occurrence": "occurrence-5",
+      "bbox_error_mm": 1.0000003669574653e-07
+    },
+    {
+      "id": "node-8",
+      "occurrence": "occurrence-6",
+      "bbox_error_mm": 1.0000002248489182e-07
+    },
+    {
+      "id": "node-9",
+      "occurrence": "occurrence-7",
+      "bbox_error_mm": 1.0000005090660125e-07
+    },
+    {
+      "id": "node-10",
+      "occurrence": "occurrence-8",
+      "bbox_error_mm": 1.0000003669574653e-07
+    },
+    {
+      "id": "node-11",
+      "occurrence": "occurrence-9",
+      "bbox_error_mm": 1.0000005090660125e-07
+    },
+    {
+      "id": "node-12",
+      "occurrence": "occurrence-10",
+      "bbox_error_mm": 1.0000007932831068e-07
+    },
+    {
+      "id": "node-13",
+      "occurrence": "occurrence-11",
+      "bbox_error_mm": 1.000001930151484e-07
+    },
+    {
+      "id": "node-14",
+      "occurrence": "occurrence-12",
+      "bbox_error_mm": 1.0000007932831068e-07
+    },
+    {
+      "id": "node-15",
+      "occurrence": "occurrence-13",
+      "bbox_error_mm": 1.0000003669574653e-07
+    },
+    {
+      "id": "node-16",
+      "occurrence": "occurrence-14",
+      "bbox_error_mm": 1.0000006511745596e-07
+    },
+    {
+      "id": "node-17",
+      "occurrence": "occurrence-15",
+      "bbox_error_mm": 1.000001930151484e-07
+    },
+    {
+      "id": "node-18",
+      "occurrence": "occurrence-16",
+      "bbox_error_mm": 1.0000007932831068e-07
+    },
+    {
+      "id": "node-19",
+      "occurrence": "occurrence-17",
+      "bbox_error_mm": 1.0000007932831068e-07
+    },
+    {
+      "id": "node-20",
+      "occurrence": "occurrence-18",
+      "bbox_error_mm": 1.000001930151484e-07
+    },
+    {
+      "id": "node-21",
+      "occurrence": "occurrence-19",
+      "bbox_error_mm": 1.0000007932831068e-07
+    }
+  ],
+  "part_projected_centers": {
+    "node-3": [
+      721.3455568586645,
+      336.662680635026
+    ],
+    "node-4": [
+      677.0588013612355,
+      342.1757323280558
+    ],
+    "node-5": [
+      632.7720458638064,
+      347.6887840210856
+    ],
+    "node-6": [
+      588.4852903663773,
+      353.2018357141154
+    ],
+    "node-7": [
+      544.1985348689483,
+      358.7148874071452
+    ],
+    "node-8": [
+      499.9117793715192,
+      364.22793910017504
+    ],
+    "node-9": [
+      455.6250238740901,
+      369.74099079320484
+    ],
+    "node-10": [
+      411.33826837666106,
+      375.25404248623465
+    ],
+    "node-11": [
+      367.05151287923195,
+      380.7670941792644
+    ],
+    "node-12": [
+      322.7647573818029,
+      386.28014587229427
+    ],
+    "node-13": [
+      278.6544431413357,
+      391.77123321594945
+    ],
+    "node-14": [
+      243.366191748962,
+      391.7530716668268
+    ],
+    "node-15": [
+      756.6338082510383,
+      327.8587793360551
+    ],
+    "node-16": [
+      796.3330910674589,
+      322.9168007267655
+    ],
+    "node-17": [
+      203.66690893254145,
+      396.6950502761165
+    ],
+    "node-18": [
+      414.9094105355896,
+      279.84684442336146
+    ],
+    "node-19": [
+      585.0905894644108,
+      439.76500657952056
+    ],
+    "node-20": [
+      500.00000000000017,
+      208.0664445142338
+    ],
+    "node-21": [
+      500.00000000000017,
+      509.7809939190295
+    ]
+  },
+  "colors": {
+    "cells": "#5B8DB8",
+    "insulation": "#D5E4E9",
+    "end": "#68737D",
+    "side": "#98774C",
+    "bottom": "#4E836B",
+    "isolation": "#786F8C"
+  },
+  "scope": "Static designed assembly pose, no contact or motion feasibility verification."
+}

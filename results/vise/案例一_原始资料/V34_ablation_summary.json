@@ -1,0 +1,39 @@
+{
+  "full": {
+    "valid": true,
+    "issues": 0,
+    "added_gaps": 0,
+    "downgraded_steps": [],
+    "downgraded_edges": []
+  },
+  "no-kg": {
+    "valid": true,
+    "issues": 0,
+    "added_gaps": 0,
+    "downgraded_steps": [],
+    "downgraded_edges": []
+  },
+  "no-visual": {
+    "valid": false,
+    "issues": 10,
+    "added_gaps": 10,
+    "downgraded_steps": [
+      "S1",
+      "S5"
+    ],
+    "downgraded_edges": []
+  },
+  "geometry-only": {
+    "valid": false,
+    "issues": 12,
+    "added_gaps": 12,
+    "downgraded_steps": [
+      "S1",
+      "S5"
+    ],
+    "downgraded_edges": [
+      "e3",
+      "e5"
+    ]
+  }
+}

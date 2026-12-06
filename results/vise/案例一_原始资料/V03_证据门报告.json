@@ -1,0 +1,10 @@
+{
+  "schema_version": "step-to-process/evidence-gate-report/v1",
+  "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+  "valid": true,
+  "issues": [],
+  "added_gap_ids": [],
+  "downgraded_steps": [],
+  "downgraded_edges": [],
+  "candidate_states": {}
+}

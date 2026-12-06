@@ -1,0 +1,32 @@
+[
+  {
+    "name": "word/media/",
+    "length": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "word/media/image1.png",
+    "length": 1499829,
+    "sha256": "4c454ec60e63dd58616840bea832f7de5b3f79668b223d1cd20cce79f66ddc06"
+  },
+  {
+    "name": "word/media/image2.png",
+    "length": 817853,
+    "sha256": "090702f2ea907b053c8472bcc64ca3fa3bda0abc29f4ca2e507fc40d2317d074"
+  },
+  {
+    "name": "word/media/image3.png",
+    "length": 1333091,
+    "sha256": "6f398c9d0f6413ebe869575f1db886e775d4e7ccaf62031ce590f5c78dec730a"
+  },
+  {
+    "name": "word/media/image4.png",
+    "length": 1755851,
+    "sha256": "8a88f76112a764e0d87097f2952790ef69539996eaecd261e233d6e6da260054"
+  },
+  {
+    "name": "word/media/image5.png",
+    "length": 850591,
+    "sha256": "fc10c7f3d8baa6e4fe86c2e4adb6498729d9ccebcf19044ab43cfaf58b9a3966"
+  }
+]

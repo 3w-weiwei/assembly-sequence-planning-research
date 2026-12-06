@@ -1,0 +1,214 @@
+{
+  "paper_version": {
+    "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+    "plan_valid": true,
+    "gate_issue_count": 0,
+    "component_instance_coverage": {
+      "covered": 19,
+      "total": 19,
+      "rate": 1.0
+    },
+    "source_process_steps": 12,
+    "source_assembly_stages": 5,
+    "output_sequence_steps": 6,
+    "dag_nodes": 6,
+    "dag_edges": 5,
+    "unresolved_cycles": 0,
+    "semantic_field_slots": 30,
+    "semantic_field_evidence_bound": 30,
+    "semantic_field_evidence_rate": 1.0,
+    "knowledge_gaps": 7,
+    "open_risks": 2,
+    "confidence_counts": {
+      "Medium": 6
+    },
+    "cad_faces": 658,
+    "contact_candidates": 46
+  },
+  "source_files": [
+    {
+      "source": "D:\\文档\\论文备份\\0726补充案例与图\\.superpowers\\worktrees\\battery-case-study\\案例研究工作区\\04_运行产物\\battery_complete_v1\\paper_evidence\\battery_complete_plan.json",
+      "snapshot": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\07_锂电池执行轨迹\\证据快照\\battery_complete_plan.json",
+      "sha256": "850cf23e47d3d92b2f1dc3c1bf676153385e155a76922656697e556cdaaa1371"
+    },
+    {
+      "source": "D:\\文档\\论文备份\\0726补充案例与图\\.superpowers\\worktrees\\battery-case-study\\案例研究工作区\\04_运行产物\\battery_complete_v1\\paper_evidence\\evaluation_metrics.json",
+      "snapshot": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\07_锂电池执行轨迹\\证据快照\\evaluation_metrics.json",
+      "sha256": "11e872d7f5d57c25a2a9e25256186f02d02d44b196b43df2d2ef256e4bd91f10"
+    },
+    {
+      "source": "D:\\文档\\论文备份\\0726补充案例与图\\.superpowers\\worktrees\\battery-case-study\\案例研究工作区\\04_运行产物\\battery_complete_v1\\paper_evidence\\evidence_gate_report.json",
+      "snapshot": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\07_锂电池执行轨迹\\证据快照\\evidence_gate_report.json",
+      "sha256": "d912f3d4e7c53e6a8b678ec68e52e34446cc790cd921bd40716e58db8cf293a7"
+    },
+    {
+      "source": "D:\\文档\\论文备份\\0726补充案例与图\\.superpowers\\worktrees\\battery-case-study\\案例研究工作区\\04_运行产物\\battery_complete_v1\\paper_evidence\\run_summary.json",
+      "snapshot": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\07_锂电池执行轨迹\\证据快照\\run_summary.json",
+      "sha256": "264cd21be60454e9f59a01b86526256f13d3ed9c4c14128800eb427cf134ce64"
+    },
+    {
+      "source": "D:\\文档\\论文备份\\0726补充案例与图\\.superpowers\\worktrees\\battery-case-study\\案例研究工作区\\04_运行产物\\battery_complete_v1\\cad_evidence_v2\\cad_evidence.json",
+      "snapshot": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\07_锂电池执行轨迹\\证据快照\\cad_evidence.json",
+      "sha256": "3ca06899711feef235634853b90745f0092420110ff18dc2c5eceade9696d077"
+    },
+    {
+      "source": "D:\\文档\\论文备份\\0726补充案例与图\\.superpowers\\worktrees\\battery-case-study\\案例研究工作区\\04_运行产物\\battery_complete_v1\\kg_process\\source_manifest.json",
+      "snapshot": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\07_锂电池执行轨迹\\证据快照\\source_manifest.json",
+      "sha256": "fb9513c596a856368c767d9415dfe661928a04ca38661ca1c1b63702c6d235f8"
+    }
+  ],
+  "online_runs": [
+    {
+      "run": "assembly-run-20260728T172840Z-b7b18409",
+      "path": "D:\\0Learn\\myself\\paper\\code\\harness\\experiments\\run_records\\assembly-run-20260728T172840Z-b7b18409\\events.jsonl",
+      "sha256": "666042d2de98b8e7bfac0291e0e324a32e8eefaca18f2a07b3021c56bbbe52bb",
+      "valid_events": 352,
+      "invalid_lines": [
+        75
+      ],
+      "tool_start_counts": {
+        "write_todos": 2,
+        "read_file": 9,
+        "cad_get_model_summary": 1,
+        "cad_get_assembly_tree": 1,
+        "cad_get_parts": 1,
+        "cad_get_contact_pairs": 1,
+        "grep": 10,
+        "cad_get_part_faces": 1,
+        "task": 1,
+        "kg_health_check": 1,
+        "kg_schema_peek": 1,
+        "kg_get_graph_statistics": 2,
+        "kg_entity_resolve": 3,
+        "kg_get_product_process_steps": 1,
+        "kg_get_step_context": 5,
+        "kg_trace_part_to_process": 5,
+        "kg_search_open_knowledge": 1,
+        "kg_read_only_cypher": 5,
+        "kg_get_drawing_context": 5
+      },
+      "last_event": "chain_error"
+    },
+    {
+      "run": "assembly-run-20260728T173721Z-a30766b1",
+      "path": "D:\\0Learn\\myself\\paper\\code\\harness\\experiments\\run_records\\assembly-run-20260728T173721Z-a30766b1\\events.jsonl",
+      "sha256": "0dde0d7fb80ecda62b0961a23d4386133e25171de8940c84fd26ef9ae69ff754",
+      "valid_events": 410,
+      "invalid_lines": [],
+      "tool_start_counts": {
+        "write_todos": 6,
+        "read_file": 12,
+        "cad_get_model_summary": 1,
+        "cad_get_parts": 1,
+        "cad_get_assembly_tree": 1,
+        "cad_get_contact_pairs": 1,
+        "execute": 2,
+        "task": 1,
+        "kg_health_check": 1,
+        "kg_entity_resolve": 15,
+        "kg_schema_peek": 1,
+        "kg_get_graph_statistics": 1,
+        "kg_get_product_process_steps": 1,
+        "kg_trace_part_to_process": 6,
+        "kg_search_open_knowledge": 1,
+        "kg_get_drawing_context": 6,
+        "kg_get_step_context": 12
+      },
+      "last_event": "chain_error"
+    }
+  ],
+  "route": [
+    "19 STEP instances + 12 process stages",
+    "scope filtering: source stages 4/5/6/9/10",
+    "source stage 5 split into insulation then end-plate placement",
+    "six-step candidate + five source-backed hard edges",
+    "step evidence packages",
+    "EvidenceGate admission with zero issues",
+    "seven execution/geometric gaps retained",
+    "archived candidate"
+  ],
+  "provenance": "Six-step result is a deterministic evidence-package construction; online KRA attempts and separately captured CAD views are not one completed autonomous execution.",
+  "geometry_scope": "No recorded battery path collision report; exact contact and continuous motion remain G7.",
+  "historical_version_excluded": "June 30 ten-step, 16-edge result with seven EvidenceGate issues is not mixed into the six-step manuscript version.",
+  "final_sequence": [
+    {
+      "id": "S1",
+      "label": "电芯顺序堆叠",
+      "parts": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13"
+      ],
+      "primitive": "stacking",
+      "source_evidence": [
+        "E-KG-P04"
+      ]
+    },
+    {
+      "id": "S2",
+      "label": "两端绝缘板定位",
+      "parts": [
+        "node-14",
+        "node-15"
+      ],
+      "primitive": "planar_mating",
+      "source_evidence": [
+        "E-KG-P05"
+      ]
+    },
+    {
+      "id": "S3",
+      "label": "两端端板定位",
+      "parts": [
+        "node-16",
+        "node-17"
+      ],
+      "primitive": "planar_mating",
+      "source_evidence": [
+        "E-KG-P05"
+      ]
+    },
+    {
+      "id": "S4",
+      "label": "侧板贴合与焊接",
+      "parts": [
+        "node-18",
+        "node-19"
+      ],
+      "primitive": "welding",
+      "source_evidence": [
+        "E-KG-P06"
+      ]
+    },
+    {
+      "id": "S5",
+      "label": "底板压合组装",
+      "parts": [
+        "node-20"
+      ],
+      "primitive": "press_fit",
+      "source_evidence": [
+        "E-KG-P09"
+      ]
+    },
+    {
+      "id": "S6",
+      "label": "线束隔离板定位与激光焊接",
+      "parts": [
+        "node-21"
+      ],
+      "primitive": "laser_welding",
+      "source_evidence": [
+        "E-KG-P10"
+      ]
+    }
+  ]
+}

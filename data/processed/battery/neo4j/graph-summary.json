@@ -1,0 +1,41 @@
+{
+  "database": "neo4j",
+  "nodes": 1761,
+  "relationships": 4701,
+  "labels": {
+    "Part": 19,
+    "KGNode": 1761,
+    "TraceableTriple": 943,
+    "Source": 60,
+    "Product": 1,
+    "Assembly": 2,
+    "StepFile": 2,
+    "Document": 2,
+    "StepComponent": 38,
+    "Face": 658,
+    "Doc": 1,
+    "Step": 12,
+    "Chunk": 23,
+    "Action": 13,
+    "Equipment": 20,
+    "Image": 24
+  },
+  "relationship_types": {
+    "FROM_SOURCE": 1848,
+    "MAPS_TO": 19,
+    "HAS_FACE": 658,
+    "TRIPLE_HEAD": 943,
+    "HAS_MATING": 118,
+    "TRIPLE_TAIL": 943,
+    "HAS_ASSEMBLY": 1,
+    "HAS_COMPONENT": 20,
+    "CONTAINS": 19,
+    "HAS_STEP": 12,
+    "HAS_ACTION": 28,
+    "USES_TOOL": 24,
+    "PRECEDES": 11,
+    "USES_EQUIPMENT": 24,
+    "HAS_VISUAL_EVIDENCE": 12,
+    "OPERATES_ON": 21
+  }
+}

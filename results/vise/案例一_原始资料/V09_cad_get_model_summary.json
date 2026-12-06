@@ -1,0 +1,52 @@
+{
+  "schema_version": "cad-mcp/v1",
+  "project": {
+    "id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+    "name": "虎钳装配体_complete.STEP",
+    "source_file_name": "虎钳装配体_complete.STEP",
+    "status": "ready",
+    "parser_mode": "occt-sidecar",
+    "geometry_mode": "triangulated-mesh",
+    "unit": "mm"
+  },
+  "capabilities": {
+    "has_triangulated_mesh": true,
+    "has_brep_faces": true,
+    "has_exact_contact_solver": false,
+    "has_exact_motion_planner": false
+  },
+  "stats": {
+    "partCount": 15,
+    "assemblyCount": 1,
+    "faceCount": 1949,
+    "solidCount": 15,
+    "meshCount": 15,
+    "triangleCount": 44954
+  },
+  "bounds": {
+    "min": {
+      "x": -91,
+      "y": -73,
+      "z": -6
+    },
+    "max": {
+      "x": 119,
+      "y": 73,
+      "z": 58
+    },
+    "center": {
+      "x": 14,
+      "y": 0,
+      "z": 26
+    },
+    "size": {
+      "x": 210,
+      "y": 146,
+      "z": 64
+    }
+  },
+  "view_state": {
+    "color_mode": "part",
+    "exploded_view": null
+  }
+}

@@ -1,0 +1,4639 @@
+{
+  "model_summary": {
+    "schema_version": "cad-mcp/v1",
+    "project": {
+      "id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+      "name": "zongzhuang.STEP",
+      "source_file_name": "zongzhuang.STEP",
+      "status": "ready",
+      "parser_mode": "occt-sidecar",
+      "geometry_mode": "triangulated-mesh",
+      "unit": "mm"
+    },
+    "capabilities": {
+      "has_triangulated_mesh": true,
+      "has_brep_faces": true,
+      "has_exact_contact_solver": false,
+      "has_exact_motion_planner": false
+    },
+    "stats": {
+      "partCount": 19,
+      "assemblyCount": 2,
+      "faceCount": 658,
+      "solidCount": 19,
+      "meshCount": 19,
+      "triangleCount": 10308
+    },
+    "bounds": {
+      "min": {
+        "x": -135,
+        "y": -90,
+        "z": -335.9
+      },
+      "max": {
+        "x": 135,
+        "y": 92,
+        "z": 30
+      },
+      "center": {
+        "x": 0,
+        "y": 1,
+        "z": -152.95
+      },
+      "size": {
+        "x": 270,
+        "y": 182,
+        "z": 365.9
+      }
+    },
+    "view_state": {
+      "color_mode": "part",
+      "exploded_view": null
+    }
+  },
+  "assembly_tree": {
+    "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+    "root_id": "node-1",
+    "nodes": [
+      {
+        "id": "node-1",
+        "parent_id": null,
+        "kind": "assembly",
+        "name": "zongzhuang",
+        "children": [
+          "node-2",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19",
+          "node-20",
+          "node-21"
+        ],
+        "path": [
+          "zongzhuang"
+        ],
+        "bbox": {
+          "min": {
+            "x": -135,
+            "y": -90,
+            "z": -335.9
+          },
+          "max": {
+            "x": 135,
+            "y": 92,
+            "z": 30
+          },
+          "center": {
+            "x": 0,
+            "y": 1,
+            "z": -152.95
+          },
+          "size": {
+            "x": 270,
+            "y": 182,
+            "z": 365.9
+          }
+        },
+        "face_count": 658
+      },
+      {
+        "id": "node-2",
+        "parent_id": "node-1",
+        "kind": "assembly",
+        "name": "dianxinzongzhuang",
+        "children": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13"
+        ],
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang"
+        ],
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -290.9
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -15
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -152.95
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 275.9
+          }
+        },
+        "face_count": 330
+      },
+      {
+        "id": "node-3",
+        "parent_id": "node-2",
+        "kind": "part",
+        "name": "dianxin",
+        "children": [],
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang",
+          "dianxin"
+        ],
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -40
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -15
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -27.5
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 25
+          }
+        },
+        "face_count": 30
+      },
+      {
+        "id": "node-4",
+        "parent_id": "node-2",
+        "kind": "part",
+        "name": "dianxin 2",
+        "children": [],
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang",
+          "dianxin 2"
+        ],
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -65.1
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -40.1
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -52.6
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 25
+          }
+        },
+        "face_count": 30
+      },
+      {
+        "id": "node-5",
+        "parent_id": "node-2",
+        "kind": "part",
+        "name": "dianxin 3",
+        "children": [],
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang",
+          "dianxin 3"
+        ],
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -90.2
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -65.2
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -77.7
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 25
+          }
+        },
+        "face_count": 30
+      },
+      {
+        "id": "node-6",
+        "parent_id": "node-2",
+        "kind": "part",
+        "name": "dianxin 4",
+        "children": [],
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang",
+          "dianxin 4"
+        ],
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -115.3
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -90.3
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -102.8
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 25
+          }
+        },
+        "face_count": 30
+      },
+      {
+        "id": "node-7",
+        "parent_id": "node-2",
+        "kind": "part",
+        "name": "dianxin 5",
+        "children": [],
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang",
+          "dianxin 5"
+        ],
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -140.4
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -115.4
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -127.9
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 25
+          }
+        },
+        "face_count": 30
+      },
+      {
+        "id": "node-8",
+        "parent_id": "node-2",
+        "kind": "part",
+        "name": "dianxin 6",
+        "children": [],
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang",
+          "dianxin 6"
+        ],
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -165.5
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -140.5
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -153
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 25
+          }
+        },
+        "face_count": 30
+      },
+      {
+        "id": "node-9",
+        "parent_id": "node-2",
+        "kind": "part",
+        "name": "dianxin 7",
+        "children": [],
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang",
+          "dianxin 7"
+        ],
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -190.6
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -165.6
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -178.1
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 25
+          }
+        },
+        "face_count": 30
+      },
+      {
+        "id": "node-10",
+        "parent_id": "node-2",
+        "kind": "part",
+        "name": "dianxin 8",
+        "children": [],
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang",
+          "dianxin 8"
+        ],
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -215.7
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -190.7
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -203.2
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 25
+          }
+        },
+        "face_count": 30
+      },
+      {
+        "id": "node-11",
+        "parent_id": "node-2",
+        "kind": "part",
+        "name": "dianxin 9",
+        "children": [],
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang",
+          "dianxin 9"
+        ],
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -240.8
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -215.8
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -228.3
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 25
+          }
+        },
+        "face_count": 30
+      },
+      {
+        "id": "node-12",
+        "parent_id": "node-2",
+        "kind": "part",
+        "name": "dianxin 10",
+        "children": [],
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang",
+          "dianxin 10"
+        ],
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -265.9
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -240.9
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -253.4
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 25
+          }
+        },
+        "face_count": 30
+      },
+      {
+        "id": "node-13",
+        "parent_id": "node-2",
+        "kind": "part",
+        "name": "dianxin 11",
+        "children": [],
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang",
+          "dianxin 11"
+        ],
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -290.9
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -265.9
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -278.4
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 25
+          }
+        },
+        "face_count": 30
+      },
+      {
+        "id": "node-14",
+        "parent_id": "node-1",
+        "kind": "part",
+        "name": "jueyuanban",
+        "children": [],
+        "path": [
+          "zongzhuang",
+          "jueyuanban"
+        ],
+        "bbox": {
+          "min": {
+            "x": -130,
+            "y": -80,
+            "z": -305.9
+          },
+          "max": {
+            "x": 130,
+            "y": 80,
+            "z": -290.9
+          },
+          "center": {
+            "x": 0,
+            "y": 0,
+            "z": -298.4
+          },
+          "size": {
+            "x": 260,
+            "y": 160,
+            "z": 15
+          }
+        },
+        "face_count": 6
+      },
+      {
+        "id": "node-15",
+        "parent_id": "node-1",
+        "kind": "part",
+        "name": "jueyuanban",
+        "children": [],
+        "path": [
+          "zongzhuang",
+          "jueyuanban"
+        ],
+        "bbox": {
+          "min": {
+            "x": -130,
+            "y": -80,
+            "z": -15
+          },
+          "max": {
+            "x": 130,
+            "y": 80,
+            "z": 0
+          },
+          "center": {
+            "x": 0,
+            "y": 0,
+            "z": -7.5
+          },
+          "size": {
+            "x": 260,
+            "y": 160,
+            "z": 15
+          }
+        },
+        "face_count": 6
+      },
+      {
+        "id": "node-16",
+        "parent_id": "node-1",
+        "kind": "part",
+        "name": "duanban",
+        "children": [],
+        "path": [
+          "zongzhuang",
+          "duanban"
+        ],
+        "bbox": {
+          "min": {
+            "x": -130,
+            "y": -60,
+            "z": 0
+          },
+          "max": {
+            "x": 130,
+            "y": 60,
+            "z": 30
+          },
+          "center": {
+            "x": 0,
+            "y": 0,
+            "z": 15
+          },
+          "size": {
+            "x": 260,
+            "y": 120,
+            "z": 30
+          }
+        },
+        "face_count": 46
+      },
+      {
+        "id": "node-17",
+        "parent_id": "node-1",
+        "kind": "part",
+        "name": "duanban",
+        "children": [],
+        "path": [
+          "zongzhuang",
+          "duanban"
+        ],
+        "bbox": {
+          "min": {
+            "x": -130,
+            "y": -60,
+            "z": -335.9
+          },
+          "max": {
+            "x": 130,
+            "y": 60,
+            "z": -305.9
+          },
+          "center": {
+            "x": 0,
+            "y": 0,
+            "z": -320.9
+          },
+          "size": {
+            "x": 260,
+            "y": 120,
+            "z": 30
+          }
+        },
+        "face_count": 46
+      },
+      {
+        "id": "node-18",
+        "parent_id": "node-1",
+        "kind": "part",
+        "name": "ceban",
+        "children": [],
+        "path": [
+          "zongzhuang",
+          "ceban"
+        ],
+        "bbox": {
+          "min": {
+            "x": -135,
+            "y": -80,
+            "z": -332.95
+          },
+          "max": {
+            "x": -130,
+            "y": 80,
+            "z": 27.05
+          },
+          "center": {
+            "x": -132.5,
+            "y": 0,
+            "z": -152.95
+          },
+          "size": {
+            "x": 5,
+            "y": 160,
+            "z": 360
+          }
+        },
+        "face_count": 54
+      },
+      {
+        "id": "node-19",
+        "parent_id": "node-1",
+        "kind": "part",
+        "name": "ceban",
+        "children": [],
+        "path": [
+          "zongzhuang",
+          "ceban"
+        ],
+        "bbox": {
+          "min": {
+            "x": 130,
+            "y": -80,
+            "z": -332.95
+          },
+          "max": {
+            "x": 135,
+            "y": 80,
+            "z": 27.05
+          },
+          "center": {
+            "x": 132.5,
+            "y": 0,
+            "z": -152.95
+          },
+          "size": {
+            "x": 5,
+            "y": 160,
+            "z": 360
+          }
+        },
+        "face_count": 54
+      },
+      {
+        "id": "node-20",
+        "parent_id": "node-1",
+        "kind": "part",
+        "name": "diban",
+        "children": [],
+        "path": [
+          "zongzhuang",
+          "diban"
+        ],
+        "bbox": {
+          "min": {
+            "x": -130,
+            "y": 80,
+            "z": -307.95
+          },
+          "max": {
+            "x": 130,
+            "y": 92,
+            "z": 2.05
+          },
+          "center": {
+            "x": 0,
+            "y": 86,
+            "z": -152.95
+          },
+          "size": {
+            "x": 260,
+            "y": 12,
+            "z": 310
+          }
+        },
+        "face_count": 10
+      },
+      {
+        "id": "node-21",
+        "parent_id": "node-1",
+        "kind": "part",
+        "name": "geliban",
+        "children": [],
+        "path": [
+          "zongzhuang",
+          "geliban"
+        ],
+        "bbox": {
+          "min": {
+            "x": -130,
+            "y": -90,
+            "z": -302.95
+          },
+          "max": {
+            "x": 130,
+            "y": -80,
+            "z": -2.95
+          },
+          "center": {
+            "x": 0,
+            "y": -85,
+            "z": -152.95
+          },
+          "size": {
+            "x": 260,
+            "y": 10,
+            "z": 300
+          }
+        },
+        "face_count": 106
+      }
+    ]
+  },
+  "parts": {
+    "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+    "parts": [
+      {
+        "id": "node-3",
+        "name": "dianxin",
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang",
+          "dianxin"
+        ],
+        "color": "#B07AA1",
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -40
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -15
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -27.5
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 25
+          }
+        },
+        "face_count": 30,
+        "triangle_count": 220,
+        "solid_count": 1
+      },
+      {
+        "id": "node-4",
+        "name": "dianxin 2",
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang",
+          "dianxin 2"
+        ],
+        "color": "#76B7B2",
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -65.1
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -40.1
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -52.6
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 25
+          }
+        },
+        "face_count": 30,
+        "triangle_count": 220,
+        "solid_count": 1
+      },
+      {
+        "id": "node-5",
+        "name": "dianxin 3",
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang",
+          "dianxin 3"
+        ],
+        "color": "#F28E2B",
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -90.2
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -65.2
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -77.7
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 25
+          }
+        },
+        "face_count": 30,
+        "triangle_count": 220,
+        "solid_count": 1
+      },
+      {
+        "id": "node-6",
+        "name": "dianxin 4",
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang",
+          "dianxin 4"
+        ],
+        "color": "#499894",
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -115.3
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -90.3
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -102.8
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 25
+          }
+        },
+        "face_count": 30,
+        "triangle_count": 220,
+        "solid_count": 1
+      },
+      {
+        "id": "node-7",
+        "name": "dianxin 5",
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang",
+          "dianxin 5"
+        ],
+        "color": "#4E79A7",
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -140.4
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -115.4
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -127.9
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 25
+          }
+        },
+        "face_count": 30,
+        "triangle_count": 220,
+        "solid_count": 1
+      },
+      {
+        "id": "node-8",
+        "name": "dianxin 6",
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang",
+          "dianxin 6"
+        ],
+        "color": "#76B7B2",
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -165.5
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -140.5
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -153
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 25
+          }
+        },
+        "face_count": 30,
+        "triangle_count": 220,
+        "solid_count": 1
+      },
+      {
+        "id": "node-9",
+        "name": "dianxin 7",
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang",
+          "dianxin 7"
+        ],
+        "color": "#F28E2B",
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -190.6
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -165.6
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -178.1
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 25
+          }
+        },
+        "face_count": 30,
+        "triangle_count": 220,
+        "solid_count": 1
+      },
+      {
+        "id": "node-10",
+        "name": "dianxin 8",
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang",
+          "dianxin 8"
+        ],
+        "color": "#499894",
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -215.7
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -190.7
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -203.2
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 25
+          }
+        },
+        "face_count": 30,
+        "triangle_count": 220,
+        "solid_count": 1
+      },
+      {
+        "id": "node-11",
+        "name": "dianxin 9",
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang",
+          "dianxin 9"
+        ],
+        "color": "#4E79A7",
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -240.8
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -215.8
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -228.3
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 25
+          }
+        },
+        "face_count": 30,
+        "triangle_count": 220,
+        "solid_count": 1
+      },
+      {
+        "id": "node-12",
+        "name": "dianxin 10",
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang",
+          "dianxin 10"
+        ],
+        "color": "#5B8FF9",
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -265.9
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -240.9
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -253.4
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 25
+          }
+        },
+        "face_count": 30,
+        "triangle_count": 220,
+        "solid_count": 1
+      },
+      {
+        "id": "node-13",
+        "name": "dianxin 11",
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang",
+          "dianxin 11"
+        ],
+        "color": "#76B7B2",
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -290.9
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -265.9
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -278.4
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 25
+          }
+        },
+        "face_count": 30,
+        "triangle_count": 220,
+        "solid_count": 1
+      },
+      {
+        "id": "node-14",
+        "name": "jueyuanban",
+        "path": [
+          "zongzhuang",
+          "jueyuanban"
+        ],
+        "color": "#76B7B2",
+        "bbox": {
+          "min": {
+            "x": -130,
+            "y": -80,
+            "z": -305.9
+          },
+          "max": {
+            "x": 130,
+            "y": 80,
+            "z": -290.9
+          },
+          "center": {
+            "x": 0,
+            "y": 0,
+            "z": -298.4
+          },
+          "size": {
+            "x": 260,
+            "y": 160,
+            "z": 15
+          }
+        },
+        "face_count": 6,
+        "triangle_count": 12,
+        "solid_count": 1
+      },
+      {
+        "id": "node-15",
+        "name": "jueyuanban",
+        "path": [
+          "zongzhuang",
+          "jueyuanban"
+        ],
+        "color": "#76B7B2",
+        "bbox": {
+          "min": {
+            "x": -130,
+            "y": -80,
+            "z": -15
+          },
+          "max": {
+            "x": 130,
+            "y": 80,
+            "z": 0
+          },
+          "center": {
+            "x": 0,
+            "y": 0,
+            "z": -7.5
+          },
+          "size": {
+            "x": 260,
+            "y": 160,
+            "z": 15
+          }
+        },
+        "face_count": 6,
+        "triangle_count": 12,
+        "solid_count": 1
+      },
+      {
+        "id": "node-16",
+        "name": "duanban",
+        "path": [
+          "zongzhuang",
+          "duanban"
+        ],
+        "color": "#5B8FF9",
+        "bbox": {
+          "min": {
+            "x": -130,
+            "y": -60,
+            "z": 0
+          },
+          "max": {
+            "x": 130,
+            "y": 60,
+            "z": 30
+          },
+          "center": {
+            "x": 0,
+            "y": 0,
+            "z": 15
+          },
+          "size": {
+            "x": 260,
+            "y": 120,
+            "z": 30
+          }
+        },
+        "face_count": 46,
+        "triangle_count": 492,
+        "solid_count": 1
+      },
+      {
+        "id": "node-17",
+        "name": "duanban",
+        "path": [
+          "zongzhuang",
+          "duanban"
+        ],
+        "color": "#5B8FF9",
+        "bbox": {
+          "min": {
+            "x": -130,
+            "y": -60,
+            "z": -335.9
+          },
+          "max": {
+            "x": 130,
+            "y": 60,
+            "z": -305.9
+          },
+          "center": {
+            "x": 0,
+            "y": 0,
+            "z": -320.9
+          },
+          "size": {
+            "x": 260,
+            "y": 120,
+            "z": 30
+          }
+        },
+        "face_count": 46,
+        "triangle_count": 492,
+        "solid_count": 1
+      },
+      {
+        "id": "node-18",
+        "name": "ceban",
+        "path": [
+          "zongzhuang",
+          "ceban"
+        ],
+        "color": "#5B8FF9",
+        "bbox": {
+          "min": {
+            "x": -135,
+            "y": -80,
+            "z": -332.95
+          },
+          "max": {
+            "x": -130,
+            "y": 80,
+            "z": 27.05
+          },
+          "center": {
+            "x": -132.5,
+            "y": 0,
+            "z": -152.95
+          },
+          "size": {
+            "x": 5,
+            "y": 160,
+            "z": 360
+          }
+        },
+        "face_count": 54,
+        "triangle_count": 3004,
+        "solid_count": 1
+      },
+      {
+        "id": "node-19",
+        "name": "ceban",
+        "path": [
+          "zongzhuang",
+          "ceban"
+        ],
+        "color": "#5B8FF9",
+        "bbox": {
+          "min": {
+            "x": 130,
+            "y": -80,
+            "z": -332.95
+          },
+          "max": {
+            "x": 135,
+            "y": 80,
+            "z": 27.05
+          },
+          "center": {
+            "x": 132.5,
+            "y": 0,
+            "z": -152.95
+          },
+          "size": {
+            "x": 5,
+            "y": 160,
+            "z": 360
+          }
+        },
+        "face_count": 54,
+        "triangle_count": 3004,
+        "solid_count": 1
+      },
+      {
+        "id": "node-20",
+        "name": "diban",
+        "path": [
+          "zongzhuang",
+          "diban"
+        ],
+        "color": "#499894",
+        "bbox": {
+          "min": {
+            "x": -130,
+            "y": 80,
+            "z": -307.95
+          },
+          "max": {
+            "x": 130,
+            "y": 92,
+            "z": 2.05
+          },
+          "center": {
+            "x": 0,
+            "y": 86,
+            "z": -152.95
+          },
+          "size": {
+            "x": 260,
+            "y": 12,
+            "z": 310
+          }
+        },
+        "face_count": 10,
+        "triangle_count": 28,
+        "solid_count": 1
+      },
+      {
+        "id": "node-21",
+        "name": "geliban",
+        "path": [
+          "zongzhuang",
+          "geliban"
+        ],
+        "color": "#76B7B2",
+        "bbox": {
+          "min": {
+            "x": -130,
+            "y": -90,
+            "z": -302.95
+          },
+          "max": {
+            "x": 130,
+            "y": -80,
+            "z": -2.95
+          },
+          "center": {
+            "x": 0,
+            "y": -85,
+            "z": -152.95
+          },
+          "size": {
+            "x": 260,
+            "y": 10,
+            "z": 300
+          }
+        },
+        "face_count": 106,
+        "triangle_count": 844,
+        "solid_count": 1
+      }
+    ]
+  },
+  "contact_pairs": {
+    "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+    "method": "bbox_normal_area_heuristic",
+    "contact_pairs": [
+      {
+        "pair_id": "node-12::node-13",
+        "part_a": {
+          "id": "node-12",
+          "name": "dianxin 10"
+        },
+        "part_b": {
+          "id": "node-13",
+          "name": "dianxin 11"
+        },
+        "confidence": 0.8,
+        "relation_type": "parallel_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-9:face-1",
+            "other_face_id": "mesh-10:face-1",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.8,
+            "distance": 0,
+            "center_distance": 25,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          },
+          {
+            "face_id": "mesh-9:face-2",
+            "other_face_id": "mesh-10:face-6",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.8,
+            "distance": 0,
+            "center_distance": 12.5,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          },
+          {
+            "face_id": "mesh-9:face-5",
+            "other_face_id": "mesh-10:face-7",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.8,
+            "distance": 0,
+            "center_distance": 25,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          }
+        ]
+      },
+      {
+        "pair_id": "node-3::node-4",
+        "part_a": {
+          "id": "node-3",
+          "name": "dianxin"
+        },
+        "part_b": {
+          "id": "node-4",
+          "name": "dianxin 2"
+        },
+        "confidence": 0.7825,
+        "relation_type": "parallel_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-0:face-1",
+            "other_face_id": "mesh-1:face-1",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 25.1,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          },
+          {
+            "face_id": "mesh-0:face-2",
+            "other_face_id": "mesh-1:face-3",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 12.6,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          },
+          {
+            "face_id": "mesh-0:face-5",
+            "other_face_id": "mesh-1:face-5",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 25.1,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          }
+        ]
+      },
+      {
+        "pair_id": "node-4::node-5",
+        "part_a": {
+          "id": "node-4",
+          "name": "dianxin 2"
+        },
+        "part_b": {
+          "id": "node-5",
+          "name": "dianxin 3"
+        },
+        "confidence": 0.7825,
+        "relation_type": "parallel_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-1:face-1",
+            "other_face_id": "mesh-2:face-1",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 25.1,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          },
+          {
+            "face_id": "mesh-1:face-2",
+            "other_face_id": "mesh-2:face-3",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 12.6,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          },
+          {
+            "face_id": "mesh-1:face-5",
+            "other_face_id": "mesh-2:face-5",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 25.1,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          }
+        ]
+      },
+      {
+        "pair_id": "node-5::node-6",
+        "part_a": {
+          "id": "node-5",
+          "name": "dianxin 3"
+        },
+        "part_b": {
+          "id": "node-6",
+          "name": "dianxin 4"
+        },
+        "confidence": 0.7825,
+        "relation_type": "parallel_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-2:face-1",
+            "other_face_id": "mesh-3:face-1",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 25.1,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          },
+          {
+            "face_id": "mesh-2:face-2",
+            "other_face_id": "mesh-3:face-3",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 12.6,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          },
+          {
+            "face_id": "mesh-2:face-5",
+            "other_face_id": "mesh-3:face-5",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 25.1,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          }
+        ]
+      },
+      {
+        "pair_id": "node-6::node-7",
+        "part_a": {
+          "id": "node-6",
+          "name": "dianxin 4"
+        },
+        "part_b": {
+          "id": "node-7",
+          "name": "dianxin 5"
+        },
+        "confidence": 0.7825,
+        "relation_type": "parallel_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-3:face-1",
+            "other_face_id": "mesh-4:face-1",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 25.1,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          },
+          {
+            "face_id": "mesh-3:face-2",
+            "other_face_id": "mesh-4:face-3",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 12.6,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          },
+          {
+            "face_id": "mesh-3:face-5",
+            "other_face_id": "mesh-4:face-5",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 25.1,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          }
+        ]
+      },
+      {
+        "pair_id": "node-7::node-8",
+        "part_a": {
+          "id": "node-7",
+          "name": "dianxin 5"
+        },
+        "part_b": {
+          "id": "node-8",
+          "name": "dianxin 6"
+        },
+        "confidence": 0.7825,
+        "relation_type": "parallel_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-4:face-1",
+            "other_face_id": "mesh-5:face-1",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 25.1,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          },
+          {
+            "face_id": "mesh-4:face-2",
+            "other_face_id": "mesh-5:face-3",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 12.6,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          },
+          {
+            "face_id": "mesh-4:face-5",
+            "other_face_id": "mesh-5:face-5",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 25.1,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          }
+        ]
+      },
+      {
+        "pair_id": "node-8::node-9",
+        "part_a": {
+          "id": "node-8",
+          "name": "dianxin 6"
+        },
+        "part_b": {
+          "id": "node-9",
+          "name": "dianxin 7"
+        },
+        "confidence": 0.7825,
+        "relation_type": "parallel_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-5:face-1",
+            "other_face_id": "mesh-6:face-1",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 25.1,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          },
+          {
+            "face_id": "mesh-5:face-2",
+            "other_face_id": "mesh-6:face-3",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 12.6,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          },
+          {
+            "face_id": "mesh-5:face-5",
+            "other_face_id": "mesh-6:face-5",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 25.1,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          }
+        ]
+      },
+      {
+        "pair_id": "node-10::node-9",
+        "part_a": {
+          "id": "node-9",
+          "name": "dianxin 7"
+        },
+        "part_b": {
+          "id": "node-10",
+          "name": "dianxin 8"
+        },
+        "confidence": 0.7825,
+        "relation_type": "parallel_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-6:face-1",
+            "other_face_id": "mesh-7:face-1",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 25.1,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          },
+          {
+            "face_id": "mesh-6:face-2",
+            "other_face_id": "mesh-7:face-3",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 12.6,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          },
+          {
+            "face_id": "mesh-6:face-5",
+            "other_face_id": "mesh-7:face-5",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 25.1,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          }
+        ]
+      },
+      {
+        "pair_id": "node-10::node-11",
+        "part_a": {
+          "id": "node-10",
+          "name": "dianxin 8"
+        },
+        "part_b": {
+          "id": "node-11",
+          "name": "dianxin 9"
+        },
+        "confidence": 0.7825,
+        "relation_type": "parallel_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-7:face-1",
+            "other_face_id": "mesh-8:face-1",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 25.1,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          },
+          {
+            "face_id": "mesh-7:face-2",
+            "other_face_id": "mesh-8:face-3",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 12.6,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          },
+          {
+            "face_id": "mesh-7:face-5",
+            "other_face_id": "mesh-8:face-5",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 25.1,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          }
+        ]
+      },
+      {
+        "pair_id": "node-11::node-12",
+        "part_a": {
+          "id": "node-11",
+          "name": "dianxin 9"
+        },
+        "part_b": {
+          "id": "node-12",
+          "name": "dianxin 10"
+        },
+        "confidence": 0.7825,
+        "relation_type": "parallel_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-8:face-1",
+            "other_face_id": "mesh-9:face-1",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 25.1,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          },
+          {
+            "face_id": "mesh-8:face-2",
+            "other_face_id": "mesh-9:face-3",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 12.6,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          },
+          {
+            "face_id": "mesh-8:face-5",
+            "other_face_id": "mesh-9:face-5",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.7825,
+            "distance": 0.1,
+            "center_distance": 25.1,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 1
+          }
+        ]
+      },
+      {
+        "pair_id": "node-15::node-3",
+        "part_a": {
+          "id": "node-3",
+          "name": "dianxin"
+        },
+        "part_b": {
+          "id": "node-15",
+          "name": "jueyuanban"
+        },
+        "confidence": 0.7814,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-0:face-10",
+            "other_face_id": "mesh-12:face-5",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.7814,
+            "distance": 0,
+            "center_distance": 0,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.9069
+          },
+          {
+            "face_id": "mesh-0:face-0",
+            "other_face_id": "mesh-12:face-5",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.4751,
+            "distance": 0,
+            "center_distance": 140.5903,
+            "normal_angle_deg": 135,
+            "overlap_score": 0,
+            "area_ratio": 0.0005
+          },
+          {
+            "face_id": "mesh-0:face-10",
+            "other_face_id": "mesh-12:face-4",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.4314,
+            "distance": 15,
+            "center_distance": 15,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.9069
+          }
+        ]
+      },
+      {
+        "pair_id": "node-13::node-14",
+        "part_a": {
+          "id": "node-13",
+          "name": "dianxin 11"
+        },
+        "part_b": {
+          "id": "node-14",
+          "name": "jueyuanban"
+        },
+        "confidence": 0.7814,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-10:face-10",
+            "other_face_id": "mesh-11:face-4",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.7814,
+            "distance": 0,
+            "center_distance": 0,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.9069
+          },
+          {
+            "face_id": "mesh-10:face-0",
+            "other_face_id": "mesh-11:face-4",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.4751,
+            "distance": 0,
+            "center_distance": 140.5903,
+            "normal_angle_deg": 135,
+            "overlap_score": 0,
+            "area_ratio": 0.0005
+          },
+          {
+            "face_id": "mesh-10:face-10",
+            "other_face_id": "mesh-11:face-5",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.4314,
+            "distance": 15,
+            "center_distance": 15,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.9069
+          }
+        ]
+      },
+      {
+        "pair_id": "node-14::node-21",
+        "part_a": {
+          "id": "node-14",
+          "name": "jueyuanban"
+        },
+        "part_b": {
+          "id": "node-21",
+          "name": "geliban"
+        },
+        "confidence": 0.76,
+        "relation_type": "parallel_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-11:face-0",
+            "other_face_id": "mesh-18:face-32",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.76,
+            "distance": 0,
+            "center_distance": 168.4657,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.8
+          },
+          {
+            "face_id": "mesh-11:face-2",
+            "other_face_id": "mesh-18:face-30",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.76,
+            "distance": 0,
+            "center_distance": 168.4657,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.8
+          },
+          {
+            "face_id": "mesh-11:face-1",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.7031,
+            "distance": 0,
+            "center_distance": 145.45,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.5157
+          }
+        ]
+      },
+      {
+        "pair_id": "node-15::node-21",
+        "part_a": {
+          "id": "node-15",
+          "name": "jueyuanban"
+        },
+        "part_b": {
+          "id": "node-21",
+          "name": "geliban"
+        },
+        "confidence": 0.76,
+        "relation_type": "parallel_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-12:face-0",
+            "other_face_id": "mesh-18:face-32",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.76,
+            "distance": 0,
+            "center_distance": 168.4657,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.8
+          },
+          {
+            "face_id": "mesh-12:face-2",
+            "other_face_id": "mesh-18:face-30",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.76,
+            "distance": 0,
+            "center_distance": 168.4657,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.8
+          },
+          {
+            "face_id": "mesh-12:face-1",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.7031,
+            "distance": 0,
+            "center_distance": 145.45,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.5157
+          }
+        ]
+      },
+      {
+        "pair_id": "node-14::node-17",
+        "part_a": {
+          "id": "node-14",
+          "name": "jueyuanban"
+        },
+        "part_b": {
+          "id": "node-17",
+          "name": "duanban"
+        },
+        "confidence": 0.7477,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-11:face-5",
+            "other_face_id": "mesh-14:face-8",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.7477,
+            "distance": 0,
+            "center_distance": 0,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.7385
+          },
+          {
+            "face_id": "mesh-11:face-5",
+            "other_face_id": "mesh-14:face-42",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.4766,
+            "distance": 0,
+            "center_distance": 129.0039,
+            "normal_angle_deg": 135,
+            "overlap_score": 0,
+            "area_ratio": 0.0082
+          },
+          {
+            "face_id": "mesh-11:face-5",
+            "other_face_id": "mesh-14:face-44",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.4766,
+            "distance": 0,
+            "center_distance": 129.0039,
+            "normal_angle_deg": 135,
+            "overlap_score": 0,
+            "area_ratio": 0.0082
+          }
+        ]
+      },
+      {
+        "pair_id": "node-15::node-16",
+        "part_a": {
+          "id": "node-15",
+          "name": "jueyuanban"
+        },
+        "part_b": {
+          "id": "node-16",
+          "name": "duanban"
+        },
+        "confidence": 0.7477,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-12:face-4",
+            "other_face_id": "mesh-13:face-8",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.7477,
+            "distance": 0,
+            "center_distance": 0,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.7385
+          },
+          {
+            "face_id": "mesh-12:face-4",
+            "other_face_id": "mesh-13:face-42",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.4766,
+            "distance": 0,
+            "center_distance": 129.0039,
+            "normal_angle_deg": 135,
+            "overlap_score": 0,
+            "area_ratio": 0.0082
+          },
+          {
+            "face_id": "mesh-12:face-4",
+            "other_face_id": "mesh-13:face-44",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.4766,
+            "distance": 0,
+            "center_distance": 129.0039,
+            "normal_angle_deg": 135,
+            "overlap_score": 0,
+            "area_ratio": 0.0082
+          }
+        ]
+      },
+      {
+        "pair_id": "node-14::node-20",
+        "part_a": {
+          "id": "node-14",
+          "name": "jueyuanban"
+        },
+        "part_b": {
+          "id": "node-20",
+          "name": "diban"
+        },
+        "confidence": 0.729,
+        "relation_type": "parallel_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-11:face-0",
+            "other_face_id": "mesh-17:face-1",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.729,
+            "distance": 0,
+            "center_distance": 168.9725,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.6452
+          },
+          {
+            "face_id": "mesh-11:face-2",
+            "other_face_id": "mesh-17:face-3",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.729,
+            "distance": 0,
+            "center_distance": 168.9725,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.6452
+          },
+          {
+            "face_id": "mesh-11:face-3",
+            "other_face_id": "mesh-17:face-0",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.6477,
+            "distance": 0,
+            "center_distance": 194.0823,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.2385
+          }
+        ]
+      },
+      {
+        "pair_id": "node-15::node-20",
+        "part_a": {
+          "id": "node-15",
+          "name": "jueyuanban"
+        },
+        "part_b": {
+          "id": "node-20",
+          "name": "diban"
+        },
+        "confidence": 0.729,
+        "relation_type": "parallel_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-12:face-0",
+            "other_face_id": "mesh-17:face-1",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.729,
+            "distance": 0,
+            "center_distance": 168.9725,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.6452
+          },
+          {
+            "face_id": "mesh-12:face-2",
+            "other_face_id": "mesh-17:face-3",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.729,
+            "distance": 0,
+            "center_distance": 168.9725,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.6452
+          },
+          {
+            "face_id": "mesh-12:face-3",
+            "other_face_id": "mesh-17:face-0",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.6477,
+            "distance": 0,
+            "center_distance": 194.0823,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.2385
+          }
+        ]
+      },
+      {
+        "pair_id": "node-18::node-20",
+        "part_a": {
+          "id": "node-18",
+          "name": "ceban"
+        },
+        "part_b": {
+          "id": "node-20",
+          "name": "diban"
+        },
+        "confidence": 0.724,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-15:face-28",
+            "other_face_id": "mesh-17:face-0",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.724,
+            "distance": 0,
+            "center_distance": 4,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.62
+          },
+          {
+            "face_id": "mesh-15:face-33",
+            "other_face_id": "mesh-17:face-1",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.6136,
+            "distance": 0,
+            "center_distance": 86,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0679
+          },
+          {
+            "face_id": "mesh-15:face-28",
+            "other_face_id": "mesh-17:face-1",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.4306,
+            "distance": 0,
+            "center_distance": 6.5,
+            "normal_angle_deg": 90,
+            "overlap_score": 0,
+            "area_ratio": 0.4032
+          }
+        ]
+      },
+      {
+        "pair_id": "node-19::node-20",
+        "part_a": {
+          "id": "node-19",
+          "name": "ceban"
+        },
+        "part_b": {
+          "id": "node-20",
+          "name": "diban"
+        },
+        "confidence": 0.724,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-16:face-28",
+            "other_face_id": "mesh-17:face-5",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.724,
+            "distance": 0,
+            "center_distance": 4,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.62
+          },
+          {
+            "face_id": "mesh-16:face-32",
+            "other_face_id": "mesh-17:face-3",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.6136,
+            "distance": 0,
+            "center_distance": 86,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0679
+          },
+          {
+            "face_id": "mesh-16:face-28",
+            "other_face_id": "mesh-17:face-3",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.4306,
+            "distance": 0,
+            "center_distance": 6.5,
+            "normal_angle_deg": 90,
+            "overlap_score": 0,
+            "area_ratio": 0.4032
+          }
+        ]
+      },
+      {
+        "pair_id": "node-14::node-18",
+        "part_a": {
+          "id": "node-14",
+          "name": "jueyuanban"
+        },
+        "part_b": {
+          "id": "node-18",
+          "name": "ceban"
+        },
+        "confidence": 0.6769,
+        "relation_type": "parallel_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-11:face-1",
+            "other_face_id": "mesh-15:face-22",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.6769,
+            "distance": 0,
+            "center_distance": 196.7535,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.3846
+          },
+          {
+            "face_id": "mesh-11:face-3",
+            "other_face_id": "mesh-15:face-28",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.6769,
+            "distance": 0,
+            "center_distance": 196.7535,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.3846
+          },
+          {
+            "face_id": "mesh-11:face-0",
+            "other_face_id": "mesh-15:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.6088,
+            "distance": 0,
+            "center_distance": 145.45,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0438
+          }
+        ]
+      },
+      {
+        "pair_id": "node-14::node-19",
+        "part_a": {
+          "id": "node-14",
+          "name": "jueyuanban"
+        },
+        "part_b": {
+          "id": "node-19",
+          "name": "ceban"
+        },
+        "confidence": 0.6769,
+        "relation_type": "parallel_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-11:face-1",
+            "other_face_id": "mesh-16:face-22",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.6769,
+            "distance": 0,
+            "center_distance": 196.7535,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.3846
+          },
+          {
+            "face_id": "mesh-11:face-3",
+            "other_face_id": "mesh-16:face-28",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.6769,
+            "distance": 0,
+            "center_distance": 196.7535,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.3846
+          },
+          {
+            "face_id": "mesh-11:face-2",
+            "other_face_id": "mesh-16:face-32",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.6088,
+            "distance": 0,
+            "center_distance": 145.45,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0438
+          }
+        ]
+      },
+      {
+        "pair_id": "node-15::node-18",
+        "part_a": {
+          "id": "node-15",
+          "name": "jueyuanban"
+        },
+        "part_b": {
+          "id": "node-18",
+          "name": "ceban"
+        },
+        "confidence": 0.6769,
+        "relation_type": "parallel_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-12:face-1",
+            "other_face_id": "mesh-15:face-22",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.6769,
+            "distance": 0,
+            "center_distance": 196.7535,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.3846
+          },
+          {
+            "face_id": "mesh-12:face-3",
+            "other_face_id": "mesh-15:face-28",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.6769,
+            "distance": 0,
+            "center_distance": 196.7535,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.3846
+          },
+          {
+            "face_id": "mesh-12:face-0",
+            "other_face_id": "mesh-15:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.6088,
+            "distance": 0,
+            "center_distance": 145.45,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0438
+          }
+        ]
+      },
+      {
+        "pair_id": "node-15::node-19",
+        "part_a": {
+          "id": "node-15",
+          "name": "jueyuanban"
+        },
+        "part_b": {
+          "id": "node-19",
+          "name": "ceban"
+        },
+        "confidence": 0.6769,
+        "relation_type": "parallel_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-12:face-1",
+            "other_face_id": "mesh-16:face-22",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.6769,
+            "distance": 0,
+            "center_distance": 196.7535,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.3846
+          },
+          {
+            "face_id": "mesh-12:face-3",
+            "other_face_id": "mesh-16:face-28",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.6769,
+            "distance": 0,
+            "center_distance": 196.7535,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.3846
+          },
+          {
+            "face_id": "mesh-12:face-2",
+            "other_face_id": "mesh-16:face-32",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.6088,
+            "distance": 0,
+            "center_distance": 145.45,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0438
+          }
+        ]
+      },
+      {
+        "pair_id": "node-18::node-21",
+        "part_a": {
+          "id": "node-18",
+          "name": "ceban"
+        },
+        "part_b": {
+          "id": "node-21",
+          "name": "geliban"
+        },
+        "confidence": 0.6397,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-15:face-22",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.6397,
+            "distance": 0,
+            "center_distance": 132.5,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.1983
+          },
+          {
+            "face_id": "mesh-15:face-33",
+            "other_face_id": "mesh-18:face-32",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.6109,
+            "distance": 0,
+            "center_distance": 85,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0547
+          },
+          {
+            "face_id": "mesh-15:face-21",
+            "other_face_id": "mesh-18:face-31",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.6077,
+            "distance": 0,
+            "center_distance": 133.3464,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.0385
+          }
+        ]
+      },
+      {
+        "pair_id": "node-19::node-21",
+        "part_a": {
+          "id": "node-19",
+          "name": "ceban"
+        },
+        "part_b": {
+          "id": "node-21",
+          "name": "geliban"
+        },
+        "confidence": 0.6397,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-16:face-22",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.6397,
+            "distance": 0,
+            "center_distance": 132.5,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.1983
+          },
+          {
+            "face_id": "mesh-16:face-32",
+            "other_face_id": "mesh-18:face-30",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.6109,
+            "distance": 0,
+            "center_distance": 85,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0547
+          },
+          {
+            "face_id": "mesh-16:face-21",
+            "other_face_id": "mesh-18:face-31",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.6077,
+            "distance": 0,
+            "center_distance": 133.3464,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.0385
+          }
+        ]
+      },
+      {
+        "pair_id": "node-16::node-18",
+        "part_a": {
+          "id": "node-16",
+          "name": "duanban"
+        },
+        "part_b": {
+          "id": "node-18",
+          "name": "ceban"
+        },
+        "confidence": 0.6114,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-13:face-3",
+            "other_face_id": "mesh-15:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.6114,
+            "distance": 0,
+            "center_distance": 167.95,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0569
+          },
+          {
+            "face_id": "mesh-13:face-4",
+            "other_face_id": "mesh-15:face-24",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.6074,
+            "distance": 0,
+            "center_distance": 132.5328,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.0369
+          },
+          {
+            "face_id": "mesh-13:face-6",
+            "other_face_id": "mesh-15:face-26",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.6074,
+            "distance": 0,
+            "center_distance": 132.5328,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.0369
+          }
+        ]
+      },
+      {
+        "pair_id": "node-16::node-19",
+        "part_a": {
+          "id": "node-16",
+          "name": "duanban"
+        },
+        "part_b": {
+          "id": "node-19",
+          "name": "ceban"
+        },
+        "confidence": 0.6114,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-13:face-5",
+            "other_face_id": "mesh-16:face-32",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.6114,
+            "distance": 0,
+            "center_distance": 167.95,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0569
+          },
+          {
+            "face_id": "mesh-13:face-4",
+            "other_face_id": "mesh-16:face-24",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.6074,
+            "distance": 0,
+            "center_distance": 132.5328,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.0369
+          },
+          {
+            "face_id": "mesh-13:face-6",
+            "other_face_id": "mesh-16:face-26",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.6074,
+            "distance": 0,
+            "center_distance": 132.5328,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.0369
+          }
+        ]
+      },
+      {
+        "pair_id": "node-17::node-18",
+        "part_a": {
+          "id": "node-17",
+          "name": "duanban"
+        },
+        "part_b": {
+          "id": "node-18",
+          "name": "ceban"
+        },
+        "confidence": 0.6114,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-14:face-5",
+            "other_face_id": "mesh-15:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.6114,
+            "distance": 0,
+            "center_distance": 167.95,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0569
+          },
+          {
+            "face_id": "mesh-14:face-4",
+            "other_face_id": "mesh-15:face-20",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.6074,
+            "distance": 0,
+            "center_distance": 132.5328,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.0369
+          },
+          {
+            "face_id": "mesh-14:face-6",
+            "other_face_id": "mesh-15:face-30",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.6074,
+            "distance": 0,
+            "center_distance": 132.5328,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.0369
+          }
+        ]
+      },
+      {
+        "pair_id": "node-17::node-19",
+        "part_a": {
+          "id": "node-17",
+          "name": "duanban"
+        },
+        "part_b": {
+          "id": "node-19",
+          "name": "ceban"
+        },
+        "confidence": 0.6114,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-14:face-3",
+            "other_face_id": "mesh-16:face-32",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.6114,
+            "distance": 0,
+            "center_distance": 167.95,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0569
+          },
+          {
+            "face_id": "mesh-14:face-4",
+            "other_face_id": "mesh-16:face-20",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.6074,
+            "distance": 0,
+            "center_distance": 132.5328,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.0369
+          },
+          {
+            "face_id": "mesh-14:face-6",
+            "other_face_id": "mesh-16:face-30",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.6074,
+            "distance": 0,
+            "center_distance": 132.5328,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.0369
+          }
+        ]
+      },
+      {
+        "pair_id": "node-21::node-3",
+        "part_a": {
+          "id": "node-3",
+          "name": "dianxin"
+        },
+        "part_b": {
+          "id": "node-21",
+          "name": "geliban"
+        },
+        "confidence": 0.5194,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-0:face-29",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5194,
+            "distance": 0.5,
+            "center_distance": 125.451,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0344
+          },
+          {
+            "face_id": "mesh-0:face-17",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5185,
+            "distance": 0.5,
+            "center_distance": 168.5058,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0298
+          },
+          {
+            "face_id": "mesh-0:face-22",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5185,
+            "distance": 0.5,
+            "center_distance": 168.5058,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0298
+          }
+        ]
+      },
+      {
+        "pair_id": "node-21::node-4",
+        "part_a": {
+          "id": "node-4",
+          "name": "dianxin 2"
+        },
+        "part_b": {
+          "id": "node-21",
+          "name": "geliban"
+        },
+        "confidence": 0.5194,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-1:face-29",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5194,
+            "distance": 0.5,
+            "center_distance": 100.3512,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0344
+          },
+          {
+            "face_id": "mesh-1:face-17",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5185,
+            "distance": 0.5,
+            "center_distance": 150.7535,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0298
+          },
+          {
+            "face_id": "mesh-1:face-22",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5185,
+            "distance": 0.5,
+            "center_distance": 150.7535,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0298
+          }
+        ]
+      },
+      {
+        "pair_id": "node-21::node-5",
+        "part_a": {
+          "id": "node-5",
+          "name": "dianxin 3"
+        },
+        "part_b": {
+          "id": "node-21",
+          "name": "geliban"
+        },
+        "confidence": 0.5194,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-2:face-29",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5194,
+            "distance": 0.5,
+            "center_distance": 75.2517,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0344
+          },
+          {
+            "face_id": "mesh-2:face-17",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5185,
+            "distance": 0.5,
+            "center_distance": 135.3479,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0298
+          },
+          {
+            "face_id": "mesh-2:face-22",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5185,
+            "distance": 0.5,
+            "center_distance": 135.3479,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0298
+          }
+        ]
+      },
+      {
+        "pair_id": "node-21::node-6",
+        "part_a": {
+          "id": "node-6",
+          "name": "dianxin 4"
+        },
+        "part_b": {
+          "id": "node-21",
+          "name": "geliban"
+        },
+        "confidence": 0.5194,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-3:face-29",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5194,
+            "distance": 0.5,
+            "center_distance": 50.1525,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0344
+          },
+          {
+            "face_id": "mesh-3:face-17",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5185,
+            "distance": 0.5,
+            "center_distance": 123.1727,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0298
+          },
+          {
+            "face_id": "mesh-3:face-22",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5185,
+            "distance": 0.5,
+            "center_distance": 123.1727,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0298
+          }
+        ]
+      },
+      {
+        "pair_id": "node-21::node-7",
+        "part_a": {
+          "id": "node-7",
+          "name": "dianxin 5"
+        },
+        "part_b": {
+          "id": "node-21",
+          "name": "geliban"
+        },
+        "confidence": 0.5194,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-4:face-29",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5194,
+            "distance": 0.5,
+            "center_distance": 25.055,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0344
+          },
+          {
+            "face_id": "mesh-4:face-17",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5185,
+            "distance": 0.5,
+            "center_distance": 115.2562,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0298
+          },
+          {
+            "face_id": "mesh-4:face-22",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5185,
+            "distance": 0.5,
+            "center_distance": 115.2562,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0298
+          }
+        ]
+      },
+      {
+        "pair_id": "node-21::node-8",
+        "part_a": {
+          "id": "node-8",
+          "name": "dianxin 6"
+        },
+        "part_b": {
+          "id": "node-21",
+          "name": "geliban"
+        },
+        "confidence": 0.5194,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-5:face-29",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5194,
+            "distance": 0.5,
+            "center_distance": 0.5025,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0344
+          },
+          {
+            "face_id": "mesh-5:face-17",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5185,
+            "distance": 0.5,
+            "center_distance": 112.5011,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0298
+          },
+          {
+            "face_id": "mesh-5:face-22",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5185,
+            "distance": 0.5,
+            "center_distance": 112.5011,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0298
+          }
+        ]
+      },
+      {
+        "pair_id": "node-21::node-9",
+        "part_a": {
+          "id": "node-9",
+          "name": "dianxin 7"
+        },
+        "part_b": {
+          "id": "node-21",
+          "name": "geliban"
+        },
+        "confidence": 0.5194,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-6:face-29",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5194,
+            "distance": 0.5,
+            "center_distance": 25.155,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0344
+          },
+          {
+            "face_id": "mesh-6:face-17",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5185,
+            "distance": 0.5,
+            "center_distance": 115.278,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0298
+          },
+          {
+            "face_id": "mesh-6:face-22",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5185,
+            "distance": 0.5,
+            "center_distance": 115.278,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0298
+          }
+        ]
+      },
+      {
+        "pair_id": "node-10::node-21",
+        "part_a": {
+          "id": "node-10",
+          "name": "dianxin 8"
+        },
+        "part_b": {
+          "id": "node-21",
+          "name": "geliban"
+        },
+        "confidence": 0.5194,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-7:face-29",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5194,
+            "distance": 0.5,
+            "center_distance": 50.2525,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0344
+          },
+          {
+            "face_id": "mesh-7:face-17",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5185,
+            "distance": 0.5,
+            "center_distance": 123.2135,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0298
+          },
+          {
+            "face_id": "mesh-7:face-22",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5185,
+            "distance": 0.5,
+            "center_distance": 123.2135,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0298
+          }
+        ]
+      },
+      {
+        "pair_id": "node-11::node-21",
+        "part_a": {
+          "id": "node-11",
+          "name": "dianxin 9"
+        },
+        "part_b": {
+          "id": "node-21",
+          "name": "geliban"
+        },
+        "confidence": 0.5194,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-8:face-29",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5194,
+            "distance": 0.5,
+            "center_distance": 75.3517,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0344
+          },
+          {
+            "face_id": "mesh-8:face-17",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5185,
+            "distance": 0.5,
+            "center_distance": 135.4036,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0298
+          },
+          {
+            "face_id": "mesh-8:face-22",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5185,
+            "distance": 0.5,
+            "center_distance": 135.4036,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0298
+          }
+        ]
+      },
+      {
+        "pair_id": "node-12::node-21",
+        "part_a": {
+          "id": "node-12",
+          "name": "dianxin 10"
+        },
+        "part_b": {
+          "id": "node-21",
+          "name": "geliban"
+        },
+        "confidence": 0.5194,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-9:face-29",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5194,
+            "distance": 0.5,
+            "center_distance": 100.4512,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0344
+          },
+          {
+            "face_id": "mesh-9:face-17",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5185,
+            "distance": 0.5,
+            "center_distance": 150.8201,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0298
+          },
+          {
+            "face_id": "mesh-9:face-22",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5185,
+            "distance": 0.5,
+            "center_distance": 150.8201,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0298
+          }
+        ]
+      },
+      {
+        "pair_id": "node-13::node-21",
+        "part_a": {
+          "id": "node-13",
+          "name": "dianxin 11"
+        },
+        "part_b": {
+          "id": "node-21",
+          "name": "geliban"
+        },
+        "confidence": 0.5194,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 3,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-10:face-29",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5194,
+            "distance": 0.5,
+            "center_distance": 125.451,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0344
+          },
+          {
+            "face_id": "mesh-10:face-17",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5185,
+            "distance": 0.5,
+            "center_distance": 168.5058,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0298
+          },
+          {
+            "face_id": "mesh-10:face-22",
+            "other_face_id": "mesh-18:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.5185,
+            "distance": 0.5,
+            "center_distance": 168.5058,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0298
+          }
+        ]
+      },
+      {
+        "pair_id": "node-16::node-3",
+        "part_a": {
+          "id": "node-3",
+          "name": "dianxin"
+        },
+        "part_b": {
+          "id": "node-16",
+          "name": "duanban"
+        },
+        "confidence": 0.4129,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 1,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-0:face-10",
+            "other_face_id": "mesh-13:face-8",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.4129,
+            "distance": 15,
+            "center_distance": 15,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.8143
+          }
+        ]
+      },
+      {
+        "pair_id": "node-13::node-17",
+        "part_a": {
+          "id": "node-13",
+          "name": "dianxin 11"
+        },
+        "part_b": {
+          "id": "node-17",
+          "name": "duanban"
+        },
+        "confidence": 0.4129,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 1,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-10:face-10",
+            "other_face_id": "mesh-14:face-8",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.4129,
+            "distance": 15,
+            "center_distance": 15,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.8143
+          }
+        ]
+      },
+      {
+        "pair_id": "node-20::node-8",
+        "part_a": {
+          "id": "node-8",
+          "name": "dianxin 6"
+        },
+        "part_b": {
+          "id": "node-20",
+          "name": "diban"
+        },
+        "confidence": 0.2659,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 1,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-5:face-8",
+            "other_face_id": "mesh-17:face-9",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.2659,
+            "distance": 13.5,
+            "center_distance": 13.5001,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0794
+          }
+        ]
+      },
+      {
+        "pair_id": "node-18::node-8",
+        "part_a": {
+          "id": "node-8",
+          "name": "dianxin 6"
+        },
+        "part_b": {
+          "id": "node-18",
+          "name": "ceban"
+        },
+        "confidence": 0.2637,
+        "relation_type": "parallel_face_candidate",
+        "face_pair_count": 2,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-5:face-7",
+            "other_face_id": "mesh-15:face-32",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.2637,
+            "distance": 10,
+            "center_distance": 10.0126,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.0684
+          },
+          {
+            "face_id": "mesh-5:face-7",
+            "other_face_id": "mesh-15:face-33",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.2637,
+            "distance": 5,
+            "center_distance": 5.0252,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0684
+          }
+        ]
+      },
+      {
+        "pair_id": "node-19::node-8",
+        "part_a": {
+          "id": "node-8",
+          "name": "dianxin 6"
+        },
+        "part_b": {
+          "id": "node-19",
+          "name": "ceban"
+        },
+        "confidence": 0.2637,
+        "relation_type": "opposing_face_candidate",
+        "face_pair_count": 2,
+        "top_face_pairs": [
+          {
+            "face_id": "mesh-5:face-5",
+            "other_face_id": "mesh-16:face-32",
+            "relation_type": "opposing_face_candidate",
+            "confidence": 0.2637,
+            "distance": 5,
+            "center_distance": 5.0252,
+            "normal_angle_deg": 180,
+            "overlap_score": 0,
+            "area_ratio": 0.0684
+          },
+          {
+            "face_id": "mesh-5:face-5",
+            "other_face_id": "mesh-16:face-33",
+            "relation_type": "parallel_face_candidate",
+            "confidence": 0.2637,
+            "distance": 10,
+            "center_distance": 10.0126,
+            "normal_angle_deg": 0,
+            "overlap_score": 0,
+            "area_ratio": 0.0684
+          }
+        ]
+      }
+    ]
+  },
+  "renders": [
+    {
+      "label": "cell_representative",
+      "success": true,
+      "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+      "bbox": {
+        "min": {
+          "x": -125,
+          "y": -80.5,
+          "z": -40
+        },
+        "max": {
+          "x": 125,
+          "y": 75.5,
+          "z": -15
+        },
+        "center": {
+          "x": 0,
+          "y": -2.5,
+          "z": -27.5
+        },
+        "size": {
+          "x": 250,
+          "y": 156,
+          "z": 25
+        }
+      },
+      "part": {
+        "id": "node-3",
+        "name": "dianxin",
+        "path": [
+          "zongzhuang",
+          "dianxinzongzhuang",
+          "dianxin"
+        ],
+        "color": "#B07AA1",
+        "bbox": {
+          "min": {
+            "x": -125,
+            "y": -80.5,
+            "z": -40
+          },
+          "max": {
+            "x": 125,
+            "y": 75.5,
+            "z": -15
+          },
+          "center": {
+            "x": 0,
+            "y": -2.5,
+            "z": -27.5
+          },
+          "size": {
+            "x": 250,
+            "y": 156,
+            "z": 25
+          }
+        },
+        "face_count": 30,
+        "triangle_count": 220,
+        "solid_count": 1,
+        "total_face_count": 30,
+        "plane_face_count": 25,
+        "cylinder_face_count": 0,
+        "freeform_face_count": 5,
+        "max_plane_area": 37725,
+        "max_cylinder_length": 0,
+        "max_cylinder_radius": 0,
+        "cylinder_radii": [],
+        "has_main_axis": false,
+        "main_axis": null,
+        "classification_method": "mesh_heuristic"
+      },
+      "size": 512,
+      "views": [
+        {
+          "name": "front-1",
+          "label": "front-1",
+          "azimuth": 0,
+          "elevation": 10,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261313771-node-3-front-1.png"
+        },
+        {
+          "name": "front-2",
+          "label": "front-2",
+          "azimuth": 30,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261313773-node-3-front-2.png"
+        },
+        {
+          "name": "front-3",
+          "label": "front-3",
+          "azimuth": -30,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261313774-node-3-front-3.png"
+        },
+        {
+          "name": "front-4",
+          "label": "front-4",
+          "azimuth": 0,
+          "elevation": 35,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261313775-node-3-front-4.png"
+        },
+        {
+          "name": "back-1",
+          "label": "back-1",
+          "azimuth": 180,
+          "elevation": 10,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261313776-node-3-back-1.png"
+        },
+        {
+          "name": "back-2",
+          "label": "back-2",
+          "azimuth": 150,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261313776-node-3-back-2.png"
+        },
+        {
+          "name": "back-3",
+          "label": "back-3",
+          "azimuth": 210,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261313777-node-3-back-3.png"
+        },
+        {
+          "name": "back-4",
+          "label": "back-4",
+          "azimuth": 180,
+          "elevation": 35,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261313778-node-3-back-4.png"
+        }
+      ],
+      "selected_evidence_view": {
+        "name": "front-2",
+        "label": "front-2",
+        "azimuth": 30,
+        "elevation": 20,
+        "width": 512,
+        "height": 512,
+        "has_image": true,
+        "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261313773-node-3-front-2.png",
+        "copied_image_path": "D:\\文档\\论文备份\\0726补充案例与图\\.superpowers\\worktrees\\battery-case-study\\案例研究工作区\\04_运行产物\\battery_complete_v1\\cad_evidence_v2\\cell_representative.png"
+      }
+    },
+    {
+      "label": "insulation_plate_representative",
+      "success": true,
+      "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+      "bbox": {
+        "min": {
+          "x": -130,
+          "y": -80,
+          "z": -15
+        },
+        "max": {
+          "x": 130,
+          "y": 80,
+          "z": 0
+        },
+        "center": {
+          "x": 0,
+          "y": 0,
+          "z": -7.5
+        },
+        "size": {
+          "x": 260,
+          "y": 160,
+          "z": 15
+        }
+      },
+      "part": {
+        "id": "node-15",
+        "name": "jueyuanban",
+        "path": [
+          "zongzhuang",
+          "jueyuanban"
+        ],
+        "color": "#76B7B2",
+        "bbox": {
+          "min": {
+            "x": -130,
+            "y": -80,
+            "z": -15
+          },
+          "max": {
+            "x": 130,
+            "y": 80,
+            "z": 0
+          },
+          "center": {
+            "x": 0,
+            "y": 0,
+            "z": -7.5
+          },
+          "size": {
+            "x": 260,
+            "y": 160,
+            "z": 15
+          }
+        },
+        "face_count": 6,
+        "triangle_count": 12,
+        "solid_count": 1,
+        "total_face_count": 6,
+        "plane_face_count": 6,
+        "cylinder_face_count": 0,
+        "freeform_face_count": 0,
+        "max_plane_area": 41600,
+        "max_cylinder_length": 0,
+        "max_cylinder_radius": 0,
+        "cylinder_radii": [],
+        "has_main_axis": false,
+        "main_axis": null,
+        "classification_method": "mesh_heuristic"
+      },
+      "size": 512,
+      "views": [
+        {
+          "name": "front-1",
+          "label": "front-1",
+          "azimuth": 0,
+          "elevation": 10,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261314591-node-15-front-1.png"
+        },
+        {
+          "name": "front-2",
+          "label": "front-2",
+          "azimuth": 30,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261314592-node-15-front-2.png"
+        },
+        {
+          "name": "front-3",
+          "label": "front-3",
+          "azimuth": -30,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261314593-node-15-front-3.png"
+        },
+        {
+          "name": "front-4",
+          "label": "front-4",
+          "azimuth": 0,
+          "elevation": 35,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261314594-node-15-front-4.png"
+        },
+        {
+          "name": "back-1",
+          "label": "back-1",
+          "azimuth": 180,
+          "elevation": 10,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261314595-node-15-back-1.png"
+        },
+        {
+          "name": "back-2",
+          "label": "back-2",
+          "azimuth": 150,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261314596-node-15-back-2.png"
+        },
+        {
+          "name": "back-3",
+          "label": "back-3",
+          "azimuth": 210,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261314596-node-15-back-3.png"
+        },
+        {
+          "name": "back-4",
+          "label": "back-4",
+          "azimuth": 180,
+          "elevation": 35,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261314598-node-15-back-4.png"
+        }
+      ],
+      "selected_evidence_view": {
+        "name": "front-2",
+        "label": "front-2",
+        "azimuth": 30,
+        "elevation": 20,
+        "width": 512,
+        "height": 512,
+        "has_image": true,
+        "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261314592-node-15-front-2.png",
+        "copied_image_path": "D:\\文档\\论文备份\\0726补充案例与图\\.superpowers\\worktrees\\battery-case-study\\案例研究工作区\\04_运行产物\\battery_complete_v1\\cad_evidence_v2\\insulation_plate_representative.png"
+      }
+    },
+    {
+      "label": "end_plate_representative",
+      "success": true,
+      "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+      "bbox": {
+        "min": {
+          "x": -130,
+          "y": -60,
+          "z": 0
+        },
+        "max": {
+          "x": 130,
+          "y": 60,
+          "z": 30
+        },
+        "center": {
+          "x": 0,
+          "y": 0,
+          "z": 15
+        },
+        "size": {
+          "x": 260,
+          "y": 120,
+          "z": 30
+        }
+      },
+      "part": {
+        "id": "node-16",
+        "name": "duanban",
+        "path": [
+          "zongzhuang",
+          "duanban"
+        ],
+        "color": "#5B8FF9",
+        "bbox": {
+          "min": {
+            "x": -130,
+            "y": -60,
+            "z": 0
+          },
+          "max": {
+            "x": 130,
+            "y": 60,
+            "z": 30
+          },
+          "center": {
+            "x": 0,
+            "y": 0,
+            "z": 15
+          },
+          "size": {
+            "x": 260,
+            "y": 120,
+            "z": 30
+          }
+        },
+        "face_count": 46,
+        "triangle_count": 492,
+        "solid_count": 1,
+        "total_face_count": 46,
+        "plane_face_count": 39,
+        "cylinder_face_count": 0,
+        "freeform_face_count": 7,
+        "max_plane_area": 30720,
+        "max_cylinder_length": 0,
+        "max_cylinder_radius": 0,
+        "cylinder_radii": [],
+        "has_main_axis": false,
+        "main_axis": null,
+        "classification_method": "mesh_heuristic"
+      },
+      "size": 512,
+      "views": [
+        {
+          "name": "front-1",
+          "label": "front-1",
+          "azimuth": 0,
+          "elevation": 10,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261315356-node-16-front-1.png"
+        },
+        {
+          "name": "front-2",
+          "label": "front-2",
+          "azimuth": 30,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261315358-node-16-front-2.png"
+        },
+        {
+          "name": "front-3",
+          "label": "front-3",
+          "azimuth": -30,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261315358-node-16-front-3.png"
+        },
+        {
+          "name": "front-4",
+          "label": "front-4",
+          "azimuth": 0,
+          "elevation": 35,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261315360-node-16-front-4.png"
+        },
+        {
+          "name": "back-1",
+          "label": "back-1",
+          "azimuth": 180,
+          "elevation": 10,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261315361-node-16-back-1.png"
+        },
+        {
+          "name": "back-2",
+          "label": "back-2",
+          "azimuth": 150,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261315361-node-16-back-2.png"
+        },
+        {
+          "name": "back-3",
+          "label": "back-3",
+          "azimuth": 210,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261315362-node-16-back-3.png"
+        },
+        {
+          "name": "back-4",
+          "label": "back-4",
+          "azimuth": 180,
+          "elevation": 35,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261315363-node-16-back-4.png"
+        }
+      ],
+      "selected_evidence_view": {
+        "name": "front-2",
+        "label": "front-2",
+        "azimuth": 30,
+        "elevation": 20,
+        "width": 512,
+        "height": 512,
+        "has_image": true,
+        "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261315358-node-16-front-2.png",
+        "copied_image_path": "D:\\文档\\论文备份\\0726补充案例与图\\.superpowers\\worktrees\\battery-case-study\\案例研究工作区\\04_运行产物\\battery_complete_v1\\cad_evidence_v2\\end_plate_representative.png"
+      }
+    },
+    {
+      "label": "side_plate_representative",
+      "success": true,
+      "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+      "bbox": {
+        "min": {
+          "x": -135,
+          "y": -80,
+          "z": -332.95
+        },
+        "max": {
+          "x": -130,
+          "y": 80,
+          "z": 27.05
+        },
+        "center": {
+          "x": -132.5,
+          "y": 0,
+          "z": -152.95
+        },
+        "size": {
+          "x": 5,
+          "y": 160,
+          "z": 360
+        }
+      },
+      "part": {
+        "id": "node-18",
+        "name": "ceban",
+        "path": [
+          "zongzhuang",
+          "ceban"
+        ],
+        "color": "#5B8FF9",
+        "bbox": {
+          "min": {
+            "x": -135,
+            "y": -80,
+            "z": -332.95
+          },
+          "max": {
+            "x": -130,
+            "y": 80,
+            "z": 27.05
+          },
+          "center": {
+            "x": -132.5,
+            "y": 0,
+            "z": -152.95
+          },
+          "size": {
+            "x": 5,
+            "y": 160,
+            "z": 360
+          }
+        },
+        "face_count": 54,
+        "triangle_count": 3004,
+        "solid_count": 1,
+        "total_face_count": 54,
+        "plane_face_count": 14,
+        "cylinder_face_count": 0,
+        "freeform_face_count": 40,
+        "max_plane_area": 54809.2916,
+        "max_cylinder_length": 0,
+        "max_cylinder_radius": 0,
+        "cylinder_radii": [],
+        "has_main_axis": false,
+        "main_axis": null,
+        "classification_method": "mesh_heuristic"
+      },
+      "size": 512,
+      "views": [
+        {
+          "name": "front-1",
+          "label": "front-1",
+          "azimuth": 0,
+          "elevation": 10,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261316107-node-18-front-1.png"
+        },
+        {
+          "name": "front-2",
+          "label": "front-2",
+          "azimuth": 30,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261316109-node-18-front-2.png"
+        },
+        {
+          "name": "front-3",
+          "label": "front-3",
+          "azimuth": -30,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261316110-node-18-front-3.png"
+        },
+        {
+          "name": "front-4",
+          "label": "front-4",
+          "azimuth": 0,
+          "elevation": 35,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261316110-node-18-front-4.png"
+        },
+        {
+          "name": "back-1",
+          "label": "back-1",
+          "azimuth": 180,
+          "elevation": 10,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261316111-node-18-back-1.png"
+        },
+        {
+          "name": "back-2",
+          "label": "back-2",
+          "azimuth": 150,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261316113-node-18-back-2.png"
+        },
+        {
+          "name": "back-3",
+          "label": "back-3",
+          "azimuth": 210,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261316114-node-18-back-3.png"
+        },
+        {
+          "name": "back-4",
+          "label": "back-4",
+          "azimuth": 180,
+          "elevation": 35,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261316114-node-18-back-4.png"
+        }
+      ],
+      "selected_evidence_view": {
+        "name": "front-2",
+        "label": "front-2",
+        "azimuth": 30,
+        "elevation": 20,
+        "width": 512,
+        "height": 512,
+        "has_image": true,
+        "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261316109-node-18-front-2.png",
+        "copied_image_path": "D:\\文档\\论文备份\\0726补充案例与图\\.superpowers\\worktrees\\battery-case-study\\案例研究工作区\\04_运行产物\\battery_complete_v1\\cad_evidence_v2\\side_plate_representative.png"
+      }
+    },
+    {
+      "label": "bottom_plate_representative",
+      "success": true,
+      "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+      "bbox": {
+        "min": {
+          "x": -130,
+          "y": 80,
+          "z": -307.95
+        },
+        "max": {
+          "x": 130,
+          "y": 92,
+          "z": 2.05
+        },
+        "center": {
+          "x": 0,
+          "y": 86,
+          "z": -152.95
+        },
+        "size": {
+          "x": 260,
+          "y": 12,
+          "z": 310
+        }
+      },
+      "part": {
+        "id": "node-20",
+        "name": "diban",
+        "path": [
+          "zongzhuang",
+          "diban"
+        ],
+        "color": "#499894",
+        "bbox": {
+          "min": {
+            "x": -130,
+            "y": 80,
+            "z": -307.95
+          },
+          "max": {
+            "x": 130,
+            "y": 92,
+            "z": 2.05
+          },
+          "center": {
+            "x": 0,
+            "y": 86,
+            "z": -152.95
+          },
+          "size": {
+            "x": 260,
+            "y": 12,
+            "z": 310
+          }
+        },
+        "face_count": 10,
+        "triangle_count": 28,
+        "solid_count": 1,
+        "total_face_count": 10,
+        "plane_face_count": 8,
+        "cylinder_face_count": 0,
+        "freeform_face_count": 2,
+        "max_plane_area": 80600,
+        "max_cylinder_length": 0,
+        "max_cylinder_radius": 0,
+        "cylinder_radii": [],
+        "has_main_axis": false,
+        "main_axis": null,
+        "classification_method": "mesh_heuristic"
+      },
+      "size": 512,
+      "views": [
+        {
+          "name": "front-1",
+          "label": "front-1",
+          "azimuth": 0,
+          "elevation": 10,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261316913-node-20-front-1.png"
+        },
+        {
+          "name": "front-2",
+          "label": "front-2",
+          "azimuth": 30,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261316915-node-20-front-2.png"
+        },
+        {
+          "name": "front-3",
+          "label": "front-3",
+          "azimuth": -30,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261316916-node-20-front-3.png"
+        },
+        {
+          "name": "front-4",
+          "label": "front-4",
+          "azimuth": 0,
+          "elevation": 35,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261316917-node-20-front-4.png"
+        },
+        {
+          "name": "back-1",
+          "label": "back-1",
+          "azimuth": 180,
+          "elevation": 10,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261316918-node-20-back-1.png"
+        },
+        {
+          "name": "back-2",
+          "label": "back-2",
+          "azimuth": 150,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261316920-node-20-back-2.png"
+        },
+        {
+          "name": "back-3",
+          "label": "back-3",
+          "azimuth": 210,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261316921-node-20-back-3.png"
+        },
+        {
+          "name": "back-4",
+          "label": "back-4",
+          "azimuth": 180,
+          "elevation": 35,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261316922-node-20-back-4.png"
+        }
+      ],
+      "selected_evidence_view": {
+        "name": "front-2",
+        "label": "front-2",
+        "azimuth": 30,
+        "elevation": 20,
+        "width": 512,
+        "height": 512,
+        "has_image": true,
+        "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261316915-node-20-front-2.png",
+        "copied_image_path": "D:\\文档\\论文备份\\0726补充案例与图\\.superpowers\\worktrees\\battery-case-study\\案例研究工作区\\04_运行产物\\battery_complete_v1\\cad_evidence_v2\\bottom_plate_representative.png"
+      }
+    },
+    {
+      "label": "isolation_plate_representative",
+      "success": true,
+      "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+      "bbox": {
+        "min": {
+          "x": -130,
+          "y": -90,
+          "z": -302.95
+        },
+        "max": {
+          "x": 130,
+          "y": -80,
+          "z": -2.95
+        },
+        "center": {
+          "x": 0,
+          "y": -85,
+          "z": -152.95
+        },
+        "size": {
+          "x": 260,
+          "y": 10,
+          "z": 300
+        }
+      },
+      "part": {
+        "id": "node-21",
+        "name": "geliban",
+        "path": [
+          "zongzhuang",
+          "geliban"
+        ],
+        "color": "#76B7B2",
+        "bbox": {
+          "min": {
+            "x": -130,
+            "y": -90,
+            "z": -302.95
+          },
+          "max": {
+            "x": 130,
+            "y": -80,
+            "z": -2.95
+          },
+          "center": {
+            "x": 0,
+            "y": -85,
+            "z": -152.95
+          },
+          "size": {
+            "x": 260,
+            "y": 10,
+            "z": 300
+          }
+        },
+        "face_count": 106,
+        "triangle_count": 844,
+        "solid_count": 1,
+        "total_face_count": 106,
+        "plane_face_count": 89,
+        "cylinder_face_count": 0,
+        "freeform_face_count": 17,
+        "max_plane_area": 58512.9324,
+        "max_cylinder_length": 0,
+        "max_cylinder_radius": 0,
+        "cylinder_radii": [],
+        "has_main_axis": false,
+        "main_axis": null,
+        "classification_method": "mesh_heuristic"
+      },
+      "size": 512,
+      "views": [
+        {
+          "name": "front-1",
+          "label": "front-1",
+          "azimuth": 0,
+          "elevation": 10,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261317763-node-21-front-1.png"
+        },
+        {
+          "name": "front-2",
+          "label": "front-2",
+          "azimuth": 30,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261317765-node-21-front-2.png"
+        },
+        {
+          "name": "front-3",
+          "label": "front-3",
+          "azimuth": -30,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261317766-node-21-front-3.png"
+        },
+        {
+          "name": "front-4",
+          "label": "front-4",
+          "azimuth": 0,
+          "elevation": 35,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261317767-node-21-front-4.png"
+        },
+        {
+          "name": "back-1",
+          "label": "back-1",
+          "azimuth": 180,
+          "elevation": 10,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261317768-node-21-back-1.png"
+        },
+        {
+          "name": "back-2",
+          "label": "back-2",
+          "azimuth": 150,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261317769-node-21-back-2.png"
+        },
+        {
+          "name": "back-3",
+          "label": "back-3",
+          "azimuth": 210,
+          "elevation": 20,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261317770-node-21-back-3.png"
+        },
+        {
+          "name": "back-4",
+          "label": "back-4",
+          "azimuth": 180,
+          "elevation": 35,
+          "width": 512,
+          "height": 512,
+          "has_image": true,
+          "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261317770-node-21-back-4.png"
+        }
+      ],
+      "selected_evidence_view": {
+        "name": "front-2",
+        "label": "front-2",
+        "azimuth": 30,
+        "elevation": 20,
+        "width": 512,
+        "height": 512,
+        "has_image": true,
+        "image_path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\3f85f5b4-84d2-4670-b598-0e143402fcb2\\visual-evidence\\1785261317765-node-21-front-2.png",
+        "copied_image_path": "D:\\文档\\论文备份\\0726补充案例与图\\.superpowers\\worktrees\\battery-case-study\\案例研究工作区\\04_运行产物\\battery_complete_v1\\cad_evidence_v2\\isolation_plate_representative.png"
+      }
+    }
+  ]
+}

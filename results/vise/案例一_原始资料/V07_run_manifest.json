@@ -1,0 +1,59 @@
+{
+  "schema_version": "vise-interference-run-manifest/v1",
+  "step": {
+    "path": "D:\\0Learn\\myself\\paper\\code\\only_viewer\\project-data\\084e4a89-a29d-4bff-a3ab-1e34c640e3f7\\source.step",
+    "sha256": "B34293B60F71B9A9109D7FD783D3DC783DC6D238570A29592BBB96F81FE28879",
+    "size_bytes": 6598811
+  },
+  "config": {
+    "path": "D:\\0Learn\\myself\\paper\\code\\.worktrees\\vise-geometric-gate\\harness\\config\\vise_interference_candidates.json",
+    "sha256": "79D9C5FD0DFF6F0FC73B2DACFA96ACF3B16635174DA6DDD6DC5A8CD691F3B1E6"
+  },
+  "sampling": {
+    "start_offset_axis": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "assembly_direction": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "travel_mm": 160.0,
+    "step_mm": 1.0,
+    "threshold_mm3": 1e-06
+  },
+  "occurrence_count": 15,
+  "outputs": [
+    {
+      "path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\interference\\20260728T142950Z-paper-v2\\interference_report.json",
+      "sha256": "85C1BF1AC97D99E9112AB809D3A380C06941AE8D527C2D0D48144E8BDFC56E1F",
+      "size_bytes": 62703
+    },
+    {
+      "path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\interference\\20260728T142950Z-paper-v2\\interference_samples.csv",
+      "sha256": "F9AE7053B956CC6E8D02753D00D61E98714B2F299FC8F595587498AEBBCA8685",
+      "size_bytes": 15840
+    },
+    {
+      "path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\interference\\20260728T142950Z-paper-v2\\figures\\original-preassembly.svg",
+      "sha256": "59D70920C17A34098B2EC5D913BBC2E1AD31E770D7FF0F7BE61298C94D5B3D5D",
+      "size_bytes": 1373045
+    },
+    {
+      "path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\interference\\20260728T142950Z-paper-v2\\figures\\corrected-moving-jaw.svg",
+      "sha256": "E41E52DEC4BB737F9B66AFD054A94AFBAC2797E1F5DBE46BE12C878DE8856936",
+      "size_bytes": 416298
+    }
+  ],
+  "runtime": {
+    "started_utc": "2026-07-28T14:29:50.400982+00:00",
+    "finished_utc": "2026-07-28T14:31:17.088180+00:00",
+    "elapsed_seconds": 86.68736939999508,
+    "python_version": "3.12.9",
+    "pythonocc_version": "7.9.0",
+    "numpy_version": "2.3.4",
+    "matplotlib_version": "3.10.7"
+  }
+}

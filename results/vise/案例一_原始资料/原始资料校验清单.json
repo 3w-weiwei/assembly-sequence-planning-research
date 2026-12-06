@@ -1,0 +1,394 @@
+[
+  {
+    "alias": "V01",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\validated_result\\虎钳富语义装配序列.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V01_虎钳富语义装配序列.json",
+    "bytes": 160211,
+    "sha256": "3466b3d08972951bd56af60959c1218cfba590309c78d07669a76949e337dd5a",
+    "source_modified_utc": "2026-07-28T14:47:04.972461+00:00"
+  },
+  {
+    "alias": "V02",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\validated_result\\案例评价指标.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V02_案例评价指标.json",
+    "bytes": 2936,
+    "sha256": "0daf5f8ea9d8eef8556195f0ef4fced17c48672291596d4b0887eb8d11763e1c",
+    "source_modified_utc": "2026-07-28T14:47:04.977462+00:00"
+  },
+  {
+    "alias": "V03",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\validated_result\\证据门报告.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V03_证据门报告.json",
+    "bytes": 264,
+    "sha256": "01e3b8680915a2d895f795b6113a9e27d2fa0c0dc5a51a7dfe409b93b7ccc6fa",
+    "source_modified_utc": "2026-07-28T14:47:04.977462+00:00"
+  },
+  {
+    "alias": "V04",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\validated_result\\知识图谱证据消融.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V04_知识图谱证据消融.json",
+    "bytes": 3178,
+    "sha256": "1087116e4af27ac51266c36e8bddcb8346732804bd1f29d2a0e1e1c0774c119b",
+    "source_modified_utc": "2026-07-28T14:47:04.978460+00:00"
+  },
+  {
+    "alias": "V05",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\interference\\20260728T142950Z-paper-v2\\interference_report.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V05_interference_report.json",
+    "bytes": 62703,
+    "sha256": "85c1bf1ac97d99e9112ab809d3a380c06941ae8d527c2d0d48144e8bdfc56e1f",
+    "source_modified_utc": "2026-07-28T14:31:17.385389+00:00"
+  },
+  {
+    "alias": "V06",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\interference\\20260728T142950Z-paper-v2\\interference_samples.csv",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V06_interference_samples.csv",
+    "bytes": 15840,
+    "sha256": "f9ae7053b956cc6e8d02753d00d61e98714b2f299fc8f595587498aebbca8685",
+    "source_modified_utc": "2026-07-28T14:31:17.095708+00:00"
+  },
+  {
+    "alias": "V07",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\interference\\20260728T142950Z-paper-v2\\run_manifest.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V07_run_manifest.json",
+    "bytes": 2459,
+    "sha256": "010654145de0d2a9e58f02a739e1b7f904847394f9e98f9b1e37675d748d640e",
+    "source_modified_utc": "2026-07-28T14:31:17.434719+00:00"
+  },
+  {
+    "alias": "V08",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\虎钳案例输入清单与实体映射.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V08_虎钳案例输入清单与实体映射.json",
+    "bytes": 6232,
+    "sha256": "4c2a032a5a439a83a43e312734000e297abcdbcc3058813823ce147256352528",
+    "source_modified_utc": "2026-07-27T17:48:16.985613+00:00"
+  },
+  {
+    "alias": "V09",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v1\\cad_preflight\\cad_get_model_summary.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V09_cad_get_model_summary.json",
+    "bytes": 1054,
+    "sha256": "de3f60086345bdecbd389449e8ba1d4f786dc384ef1ec300559c863efe776979",
+    "source_modified_utc": "2026-07-27T18:12:15.327341+00:00"
+  },
+  {
+    "alias": "V10",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v1\\cad_preflight\\cad_get_parts.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V10_cad_get_parts.json",
+    "bytes": 10171,
+    "sha256": "88c48e17c168f124ff844f4f0114dce9e7d05a8c423ae271a1073bc04d76163a",
+    "source_modified_utc": "2026-07-27T18:12:16.228695+00:00"
+  },
+  {
+    "alias": "V11",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v1\\cad_preflight\\cad_get_contact_pairs.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V11_cad_get_contact_pairs.json",
+    "bytes": 35389,
+    "sha256": "f50665e75e16acf53a6d9d8f22c46ccf21ffb74173d8ce2e8f0e63e1449e4f91",
+    "source_modified_utc": "2026-07-27T18:12:16.895508+00:00"
+  },
+  {
+    "alias": "V12",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V12_triples.jsonl",
+    "bytes": 20165,
+    "sha256": "80322c0e4e757f0456072f1d67cd4937c1668cb6f255e479d1bb4d5293958097",
+    "source_modified_utc": "2026-07-27T18:39:28.798573+00:00"
+  },
+  {
+    "alias": "V13",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v1\\kg_multisource_v5\\设计说明书_装配相关页27-29\\triples.jsonl",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V13_triples.jsonl",
+    "bytes": 30165,
+    "sha256": "85ebc218f538787d9ec22ce8b32c1f368493b246733c8327c613dd429da9d1e9",
+    "source_modified_utc": "2026-07-27T18:28:51.704605+00:00"
+  },
+  {
+    "alias": "V14",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v1\\kg_multisource_v5\\设计说明书_装配相关页27-29\\open_knowledge.jsonl",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V14_open_knowledge.jsonl",
+    "bytes": 15797,
+    "sha256": "f9a40084a10d09806e8e747029c9d0bf85c9374c788f1c63e520f1b650cf0dcf",
+    "source_modified_utc": "2026-07-27T18:28:51.705611+00:00"
+  },
+  {
+    "alias": "V15",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v1\\kg_multisource_v5\\pipeline_report.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V15_pipeline_report.json",
+    "bytes": 1279,
+    "sha256": "345963b345e976a3874ed517356b09cd1e2b9cc17f8642a41f9af92852da51d6",
+    "source_modified_utc": "2026-07-27T18:28:51.706613+00:00"
+  },
+  {
+    "alias": "V16",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\06_虎钳章节重组\\图6_执行轨迹\\图6_数据核对.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V16_图6_数据核对.json",
+    "bytes": 1774,
+    "sha256": "a5a7b316dd2aba479cf3989b495fb8c3eb1a893242918ce7bd0afd4fddc4e68f",
+    "source_modified_utc": "2026-10-06T18:14:56.576153+00:00"
+  },
+  {
+    "alias": "V17",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\06_虎钳章节重组\\图6_执行轨迹\\图6_真实干涉区域投影.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V17_图6_真实干涉区域投影.json",
+    "bytes": 149376,
+    "sha256": "5461ceadb90c979c25586c7fc997eed75c8a639f3fa37c9fbf4ac4c308006765",
+    "source_modified_utc": "2026-10-07T04:48:05.102285+00:00"
+  },
+  {
+    "alias": "V18",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\06_虎钳章节重组\\图6_执行轨迹\\图6_机制链核验记录.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V18_图6_机制链核验记录.json",
+    "bytes": 1897,
+    "sha256": "59d245384cf4c850b396c332233b04412cd5bdb7e9b85371a6813319b03adca1",
+    "source_modified_utc": "2026-10-07T06:04:35.736706+00:00"
+  },
+  {
+    "alias": "V19",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\06_虎钳章节重组\\4.2_核验摘要.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V19_4.2_核验摘要.json",
+    "bytes": 4766,
+    "sha256": "cc2628228a6d0a756b7873c78d717f317cc6e07e6793f3ca7ef64281aa3f340f",
+    "source_modified_utc": "2026-10-06T17:54:14.037358+00:00"
+  },
+  {
+    "alias": "V20",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\06_虎钳章节重组\\4.2_实际调用与候选事件索引.csv",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V20_4.2_实际调用与候选事件索引.csv",
+    "bytes": 85582,
+    "sha256": "bffbfc3380295ee9bb1c3ec30258a8603844e760b8b320f2b6199e5193ab9fe0",
+    "source_modified_utc": "2026-10-06T17:54:14.017289+00:00"
+  },
+  {
+    "alias": "V21",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\06_虎钳章节重组\\4.2_调用原始事件摘录.jsonl",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V21_4.2_调用原始事件摘录.jsonl",
+    "bytes": 194284,
+    "sha256": "c10e03a5b8a18809659117bf97e176d199c86b60a053586da974332864f71398",
+    "source_modified_utc": "2026-10-06T17:54:14.029708+00:00"
+  },
+  {
+    "alias": "V22",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_baseline\\planning\\corrected-name\\run_metrics_corrected.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V22_run_metrics_corrected.json",
+    "bytes": 2914,
+    "sha256": "b2968292b654620805f3f1181a939b0da8cc9f53fbd7e1f502d0b06534fd3ea1",
+    "source_modified_utc": "2026-07-26T12:22:24.563483+00:00"
+  },
+  {
+    "alias": "V23",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_baseline\\planning\\baseline-name-corrupted\\run_metrics.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V23_run_metrics.json",
+    "bytes": 1805,
+    "sha256": "d9f8b058a648397d55d9d98153cb03a8567d5ca3aeb85eb8715dcefff370c04d",
+    "source_modified_utc": "2026-07-26T11:23:43.296797+00:00"
+  },
+  {
+    "alias": "V24",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_baseline\\运行记录.md",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V24_运行记录.md",
+    "bytes": 4370,
+    "sha256": "f037124e1cd84a82ca75a67e653d711b89f0f22625235f3de9b0391e90238a4c",
+    "source_modified_utc": "2026-07-26T12:38:21.266282+00:00"
+  },
+  {
+    "alias": "V25",
+    "original_path": "D:\\0Learn\\myself\\paper\\code\\.worktrees\\vise-geometric-gate\\harness\\scripts\\build_vise_case_result.py",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V25_build_vise_case_result.py",
+    "bytes": 56276,
+    "sha256": "061ed81b4b38a3a0c21b10df9680a92bd217ab39a7c734c85c04d97f1575d0c7",
+    "source_modified_utc": "2026-07-28T14:40:14.706601+00:00"
+  },
+  {
+    "alias": "V26",
+    "original_path": "D:\\0Learn\\myself\\paper\\code\\.worktrees\\vise-geometric-gate\\harness\\config\\vise_interference_candidates.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V26_vise_interference_candidates.json",
+    "bytes": 1295,
+    "sha256": "79d9c5fd0dff6f0fc73b2dacfa96acf3b16635174da6ddd6dc5a8cd691f3b1e6",
+    "source_modified_utc": "2026-07-28T14:27:39.567138+00:00"
+  },
+  {
+    "alias": "V27",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例原始资料\\01虎钳-设计资料\\虎钳装配体_complete.STEP",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V27_虎钳装配体_complete.STEP",
+    "bytes": 6598811,
+    "sha256": "b34293b60f71b9a9109d7fd783d3dc783dc6d238570a29592bbb96f81fe28879",
+    "source_modified_utc": "2026-07-27T17:05:23.356493+00:00"
+  },
+  {
+    "alias": "V28",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_baseline\\planning\\baseline-name-corrupted\\apo-plan-v3.enforced.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V28_apo-plan-v3.enforced.json",
+    "bytes": 86401,
+    "sha256": "738c98e2097361a646f30be1207cf6ac986cc2d6e1099046820a5461284d4bf4",
+    "source_modified_utc": "2026-07-26T11:20:39.771868+00:00"
+  },
+  {
+    "alias": "V29",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_baseline\\planning\\corrected-name\\huqian-a0-corrected-raw.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V29_huqian-a0-corrected-raw.json",
+    "bytes": 40647,
+    "sha256": "ac71894913a1f02fa9046b922a6db70a70f58c0ba534bf4f7ae3093c067a7fae",
+    "source_modified_utc": "2026-07-26T12:09:40.449281+00:00"
+  },
+  {
+    "alias": "V30",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_baseline\\planning\\corrected-name\\huqian-a0-corrected-schema-normalized.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V30_huqian-a0-corrected-schema-normalized.json",
+    "bytes": 73673,
+    "sha256": "c096dc6f47f6e2da5299f85f8d71f09ad1b2e3641709d466328b8df370020f58",
+    "source_modified_utc": "2026-07-26T12:15:52.334126+00:00"
+  },
+  {
+    "alias": "V31",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_baseline\\planning\\corrected-name\\huqian-a0-corrected-enforced.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V31_huqian-a0-corrected-enforced.json",
+    "bytes": 95983,
+    "sha256": "d5361372de5434f6603623e9073f9a051c0acf71c66a323da9c24582c9cc38b2",
+    "source_modified_utc": "2026-07-26T12:16:11.317863+00:00"
+  },
+  {
+    "alias": "V32",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_baseline\\planning\\corrected-name\\silver_standard_audit.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V32_silver_standard_audit.json",
+    "bytes": 3765,
+    "sha256": "c24ee8b8d406dbc22497d5236e7158ab734d6b7c8f58786605e617ee541ea05e",
+    "source_modified_utc": "2026-07-26T12:22:24.586658+00:00"
+  },
+  {
+    "alias": "V33",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_baseline\\planning\\corrected-name\\evidence_gate_report.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V33_evidence_gate_report.json",
+    "bytes": 264,
+    "sha256": "43e7c03f36097ed8e702ebf2ca2164cf0a400a68f796671afcf51e1a1b38bd53",
+    "source_modified_utc": "2026-07-26T12:16:11.318863+00:00"
+  },
+  {
+    "alias": "V34",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_baseline\\planning\\corrected-name\\ablation_summary.json",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V34_ablation_summary.json",
+    "bytes": 661,
+    "sha256": "6bd08cb8cc1c5ac98d25df35a181719dc2765aaa529a8520651ccaea99800078",
+    "source_modified_utc": "2026-07-26T12:22:24.586658+00:00"
+  },
+  {
+    "alias": "V35",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例原始资料\\01虎钳-设计资料\\装配图.STEP",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\V35_装配图.STEP",
+    "bytes": 6534741,
+    "sha256": "111665663b14171884bfcf3ab995a1deaf36adfa70038e91cfa69715baf86e50",
+    "source_modified_utc": "2026-07-26T06:23:07.979919+00:00"
+  },
+  {
+    "alias": "VD1",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例原始资料\\01虎钳-设计资料\\设计说明书正文.pdf",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\VD1_设计说明书正文.pdf",
+    "bytes": 3009807,
+    "sha256": "3e03c9b03a2dd70f91c90b053454be5e03906f35d586140312bd72e56d03dfd6",
+    "source_modified_utc": "2026-07-26T06:25:55.898320+00:00"
+  },
+  {
+    "alias": "VF1",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\06_虎钳章节重组\\图6_执行轨迹\\图6_虎钳案例运行路线.svg",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\VF1_图6_虎钳案例运行路线.svg",
+    "bytes": 2027467,
+    "sha256": "a4a8930ac8bd73f538d6d48445a7703feb24049a6065128508c89ed73b860997",
+    "source_modified_utc": "2026-10-07T06:04:33.585252+00:00"
+  },
+  {
+    "alias": "VF2",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\06_虎钳章节重组\\图6_执行轨迹\\图6_虎钳案例执行轨迹.pdf",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\VF2_图6_虎钳案例执行轨迹.pdf",
+    "bytes": 400755,
+    "sha256": "ad1bf264ed5e6a1377464131057226235601ff59df620a5c9d69d64af64bbf10",
+    "source_modified_utc": "2026-10-07T06:04:35.105916+00:00"
+  },
+  {
+    "alias": "VF3",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\06_虎钳章节重组\\图6_执行轨迹\\图6_虎钳案例执行轨迹_600dpi.png",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\VF3_图6_虎钳案例执行轨迹_600dpi.png",
+    "bytes": 1136332,
+    "sha256": "e8c5e5c0adac0b2a749f4d781f4ccdcdf6ff6db3318821aa502627adfca54947",
+    "source_modified_utc": "2026-10-07T06:04:35.475233+00:00"
+  },
+  {
+    "alias": "VF4",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\06_虎钳章节重组\\图6_执行轨迹\\图6_预览.png",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\VF4_图6_预览.png",
+    "bytes": 358909,
+    "sha256": "906aa126c171f0c5e57905a9295494fda40cb7f02c5c102daef7c7616bebc314",
+    "source_modified_utc": "2026-10-07T06:04:35.589631+00:00"
+  },
+  {
+    "alias": "VI1",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例原始资料\\01虎钳-设计资料\\机用虎钳整套图纸\\机用虎钳装配图.png",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\VI1_机用虎钳装配图.png",
+    "bytes": 46361,
+    "sha256": "ba7b96545089ac4a7f162cfff5479a6cd697003c9735d641aaf2a46a8b1ddb95",
+    "source_modified_utc": "2013-04-23T07:40:13+00:00"
+  },
+  {
+    "alias": "VI2",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例原始资料\\01虎钳-设计资料\\机用虎钳整套图纸\\固定钳座零件工作图.png",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\VI2_固定钳座零件工作图.png",
+    "bytes": 33534,
+    "sha256": "8c578599c8bdfb5a2c86011624bdc1b6a46878a4eea794115f1cdda74fb1b583",
+    "source_modified_utc": "2013-04-23T07:40:13+00:00"
+  },
+  {
+    "alias": "VI3",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例原始资料\\01虎钳-设计资料\\机用虎钳整套图纸\\活动钳身零件图.PNG",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\VI3_活动钳身零件图.PNG",
+    "bytes": 38809,
+    "sha256": "fb8efc3110cdf060d26a70a5b64c370aacdb47ed42839fccb8c97da9643e6621",
+    "source_modified_utc": "2013-04-23T07:40:13+00:00"
+  },
+  {
+    "alias": "VI4",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例原始资料\\01虎钳-设计资料\\机用虎钳整套图纸\\螺杆零件工作图.png",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\VI4_螺杆零件工作图.png",
+    "bytes": 30573,
+    "sha256": "dfa9a2dc56399b6c11e02c59bcbf6b322d52b025011618037a0769cc8e321d19",
+    "source_modified_utc": "2013-04-23T07:40:13+00:00"
+  },
+  {
+    "alias": "VI5",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例原始资料\\01虎钳-设计资料\\机用虎钳整套图纸\\螺母块零件图.png",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\VI5_螺母块零件图.png",
+    "bytes": 27593,
+    "sha256": "3431010d086c9ee72b232331d0508b0ee46e8c6b26f023d5a830a3ed3e914051",
+    "source_modified_utc": "2013-04-23T07:40:13+00:00"
+  },
+  {
+    "alias": "VI6",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例原始资料\\01虎钳-设计资料\\机用虎钳整套图纸\\钳口板零件工作图.png",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\VI6_钳口板零件工作图.png",
+    "bytes": 28281,
+    "sha256": "ca6a7821ffefcb29e0554d4c2ac6189106e061fd42284328f13713c97eaaadb3",
+    "source_modified_utc": "2013-04-23T07:40:13+00:00"
+  },
+  {
+    "alias": "VI7",
+    "original_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例原始资料\\01虎钳-设计资料\\机用虎钳整套图纸\\小零件图.png",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\VI7_小零件图.png",
+    "bytes": 88589,
+    "sha256": "dda580930d6b4abe43463c238e6291d6f2726cf35ca36342a41eed6ee5a94df2",
+    "source_modified_utc": "2013-04-23T07:40:13+00:00"
+  },
+  {
+    "alias": "VL1",
+    "original_path": "D:\\0Learn\\myself\\paper\\code\\harness\\experiments\\run_records\\assembly-run-20260727T184604Z-d5d6e4cd\\events.jsonl",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\VL1_events.jsonl",
+    "bytes": 5604624,
+    "sha256": "40a87d4da53fc2ae0a03ac2260a90d0cb84475450f896c21f550d26fbc05146b",
+    "source_modified_utc": "2026-07-27T18:55:42.980664+00:00"
+  },
+  {
+    "alias": "VL2",
+    "original_path": "D:\\0Learn\\myself\\paper\\code\\harness\\experiments\\run_records\\assembly-run-20260727T185958Z-a5cb5236\\events.jsonl",
+    "snapshot_path": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\08_两案例完整流程资料\\案例一_原始资料\\VL2_events.jsonl",
+    "bytes": 7450390,
+    "sha256": "86b9c6167ffa82dae2432a5284dc0d40910f83d352923d3c0b51d17721875a0e",
+    "source_modified_utc": "2026-07-27T19:15:20.418462+00:00"
+  }
+]

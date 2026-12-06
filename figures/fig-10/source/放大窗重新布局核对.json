@@ -1,0 +1,719 @@
+{
+  "node_information_unchanged": true,
+  "source_graphs_unchanged": true,
+  "no_external_text": true,
+  "windows": [
+    {
+      "title": "装配层次与部件实例",
+      "nodes": 22,
+      "relationships": 21,
+      "positions": {
+        "0": [
+          180.0,
+          544.0,
+          50
+        ],
+        "2": [
+          252.8,
+          356.8,
+          50
+        ],
+        "4": [
+          1222.342032197675,
+          893.4257598139709,
+          50
+        ],
+        "7": [
+          1176.7203621570782,
+          998.0442772110434,
+          50
+        ],
+        "9": [
+          1094.16401543321,
+          1089.2404156330208,
+          50
+        ],
+        "11": [
+          981.0691777492918,
+          1159.9486076010196,
+          50
+        ],
+        "16": [
+          846.1980535253364,
+          1204.6906222348236,
+          50
+        ],
+        "18": [
+          700.0,
+          1220.0,
+          50
+        ],
+        "20": [
+          553.8019464746637,
+          1204.6906222348236,
+          50
+        ],
+        "23": [
+          418.93082225070816,
+          1159.9486076010196,
+          50
+        ],
+        "26": [
+          700.0,
+          159.19999999999993,
+          62
+        ],
+        "27": [
+          700.0,
+          419.2,
+          62
+        ],
+        "30": [
+          700.0,
+          824.8,
+          62
+        ],
+        "1948": [
+          305.83598456679016,
+          1089.2404156330208,
+          50
+        ],
+        "1951": [
+          223.27963784292177,
+          998.0442772110433,
+          50
+        ],
+        "1953": [
+          177.65796780232483,
+          893.4257598139709,
+          50
+        ],
+        "1955": [
+          408.8,
+          200.79999999999995,
+          50
+        ],
+        "1957": [
+          991.2,
+          200.79999999999995,
+          50
+        ],
+        "1959": [
+          1147.2,
+          356.8,
+          50
+        ],
+        "1961": [
+          1220.0,
+          544.0,
+          50
+        ],
+        "1963": [
+          211.2,
+          762.4,
+          50
+        ],
+        "1965": [
+          1188.8,
+          762.4,
+          50
+        ]
+      },
+      "routes": [
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1152921504606847002",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1168686302325899291",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1170938102139584539",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917531226664337438",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1155175503443787803",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1157427303257473051",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1159679103071158299",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1161930902884843547",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1164182702698528795",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1166434502512214043",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1155175503443787806",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1157427303257473054",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1159679103071158302",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1161930902884843550",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1164182702698528798",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1166434502512214046",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1168686302325899294",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1170938102139584542",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1173189901953269790",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1175441701766955038",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1177693501580640286",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        }
+      ]
+    },
+    {
+      "title": "关键装配任务与动作",
+      "nodes": 20,
+      "relationships": 23,
+      "positions": {
+        "1808": [
+          3292.0,
+          575.2,
+          57
+        ],
+        "1822": [
+          3500.0,
+          460.79999999999995,
+          57
+        ],
+        "1836": [
+          3728.8,
+          616.8,
+          57
+        ],
+        "1876": [
+          3531.2,
+          939.2,
+          57
+        ],
+        "1889": [
+          3271.2,
+          835.2,
+          57
+        ],
+        "1812": [
+          3198.4,
+          346.4,
+          48
+        ],
+        "1788": [
+          3453.2,
+          694.8,
+          48
+        ],
+        "1800": [
+          3427.2,
+          554.4,
+          48
+        ],
+        "1839": [
+          3947.2,
+          492.0,
+          48
+        ],
+        "1842": [
+          3593.6,
+          710.4,
+          48
+        ],
+        "1881": [
+          3676.8,
+          1157.6,
+          48
+        ],
+        "1892": [
+          3052.8,
+          960.0,
+          48
+        ],
+        "1815": [
+          3000.8,
+          544.0,
+          50
+        ],
+        "1829": [
+          3562.4,
+          159.19999999999993,
+          50
+        ],
+        "1844": [
+          3916.0,
+          304.8,
+          50
+        ],
+        "1884": [
+          3936.8,
+          908.0,
+          50
+        ],
+        "1896": [
+          3312.8,
+          1230.4,
+          50
+        ],
+        "1848": [
+          4040.8,
+          731.2,
+          52
+        ],
+        "1886": [
+          3520.8,
+          1240.8000000000002,
+          52
+        ],
+        "1900": [
+          2969.6,
+          752.0,
+          52
+        ]
+      },
+      "routes": [
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1155183200025184016",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917538923245733652",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917541122268989207",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1155187598071695120",
+          "curve_offset": -35,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1157434999838869278",
+          "curve_offset": -35,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1159686799652554526",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1155183200025184030",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917541122268989221",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1152935798258009886",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917538923245733679",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917538923245733682",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917541122268989236",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917547719338755896",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1152931400211498836",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1155183200025184084",
+          "curve_offset": 110,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917538923245733721",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917541122268989276",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1152935798258009940",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917547719338755934",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1157434999838869345",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917538923245733732",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917541122268989288",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917547719338755948",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        }
+      ]
+    },
+    {
+      "title": "工位图与来源追溯",
+      "nodes": 20,
+      "relationships": 31,
+      "positions": {
+        "1863": [
+          3312.8,
+          2092.8,
+          57
+        ],
+        "1864": [
+          3042.4,
+          2207.2,
+          50
+        ],
+        "1873": [
+          3500.0,
+          1739.1999999999998,
+          52
+        ],
+        "1875": [
+          3146.4,
+          1926.4,
+          48
+        ],
+        "1874": [
+          3271.2,
+          1749.6,
+          50
+        ],
+        "1876": [
+          3687.2,
+          2092.8,
+          57
+        ],
+        "1877": [
+          3572.8,
+          1822.4,
+          50
+        ],
+        "1886": [
+          4040.8,
+          2280.0,
+          52
+        ],
+        "1888": [
+          3853.6,
+          1926.4,
+          48
+        ],
+        "1887": [
+          4030.4,
+          2051.2,
+          50
+        ],
+        "1889": [
+          3687.2,
+          2467.2,
+          57
+        ],
+        "1890": [
+          3957.6,
+          2352.8,
+          50
+        ],
+        "1900": [
+          3500.0,
+          2820.8,
+          52
+        ],
+        "1902": [
+          3853.6,
+          2633.6,
+          48
+        ],
+        "1901": [
+          3728.8,
+          2810.4,
+          50
+        ],
+        "1903": [
+          3312.8,
+          2467.2,
+          57
+        ],
+        "1904": [
+          3427.2,
+          2737.6,
+          50
+        ],
+        "1910": [
+          2959.2,
+          2280.0,
+          52
+        ],
+        "1912": [
+          3146.4,
+          2633.6,
+          48
+        ],
+        "1911": [
+          2969.6,
+          2508.8,
+          50
+        ]
+      },
+      "routes": [
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6919781926966396744",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917530127152711506",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1155187598071695175",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917544420803872595",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917547719338755921",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6919781926966396754",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1152922604118476627",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1152937997281265491",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6919781926966396757",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917530127152711519",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1152935798258009940",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917544420803872608",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917547719338755934",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6919781926966396767",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1152922604118476640",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1152937997281265504",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6919781926966396770",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917530127152711533",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1155187598071695201",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917544420803872622",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917547719338755948",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6919781926966396781",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1152922604118476654",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1152937997281265518",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6919781926966396784",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917530127152711543",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917544420803872632",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6917547719338755958",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:6919781926966396791",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1152922604118476664",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        },
+        {
+          "id": "5:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1152937997281265528",
+          "curve_offset": 0,
+          "node_obstructions": 0
+        }
+      ]
+    }
+  ]
+}

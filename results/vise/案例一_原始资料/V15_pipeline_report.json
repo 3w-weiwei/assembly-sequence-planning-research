@@ -1,0 +1,50 @@
+{
+  "total_files": 1,
+  "success_count": 1,
+  "error_count": 0,
+  "neo4j_exported": false,
+  "validation_summary": {
+    "fixed_triples": {
+      "accepted": 31,
+      "rejected": 0,
+      "merged_count": 4,
+      "generated_count": 0
+    },
+    "open_knowledge": {
+      "accepted": 17,
+      "rejected": 0,
+      "merged_count": 0
+    }
+  },
+  "started_at": "2026-07-28T02:27:49.567448",
+  "finished_at": "2026-07-28T02:28:51.706613",
+  "artifacts_summary": [
+    {
+      "source_file": "D:\\文档\\论文备份\\0726补充案例与图\\tmp\\pdfs\\vise_design\\设计说明书_装配相关页27-29.pdf",
+      "doc_id": "7fc29eebb2f76b394ea42d07e05b1ed8",
+      "num_chunks": 3,
+      "num_images": 0,
+      "num_components": 0,
+      "num_extractions": 42,
+      "num_workflow_steps": 1,
+      "num_triples": 31,
+      "num_open_knowledge": 17,
+      "validation_report": {
+        "fixed_triples": {
+          "accepted": 31,
+          "rejected": 0,
+          "merged_count": 4,
+          "generated_count": 0,
+          "issues": []
+        },
+        "open_knowledge": {
+          "accepted": 17,
+          "rejected": 0,
+          "merged_count": 0,
+          "issues": []
+        }
+      },
+      "errors": 0
+    }
+  ]
+}

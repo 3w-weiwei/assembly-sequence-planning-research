@@ -1,0 +1,49 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#fff;overflow:hidden}canvas{display:block}</style></head><body>
+<script type="module">
+import * as THREE from 'file:///D:/0Learn/myself/paper/code/only_viewer/node_modules/three/build/three.module.js';
+const fs=require('fs');
+const path=require('path');
+const data=JSON.parse(fs.readFileSync(path.join(__dirname,'render_data.json'),'utf8'));
+const WIDTH=1800,HEIGHT=1200;
+const renderer=new THREE.WebGLRenderer({antialias:true,alpha:false,preserveDrawingBuffer:true});
+renderer.setSize(WIDTH,HEIGHT);renderer.setPixelRatio(1);renderer.setClearColor(0xffffff,1);
+renderer.outputColorSpace=THREE.SRGBColorSpace;
+renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.95;
+document.body.appendChild(renderer.domElement);
+const scene=new THREE.Scene();scene.background=new THREE.Color('white');
+const center=new THREE.Vector3(0,1,-152.95);
+const camera=new THREE.OrthographicCamera(-300,300,200,-200,1,5000);
+camera.up.set(0,-1,0);
+camera.position.copy(center).add(new THREE.Vector3(560,-430,670));camera.lookAt(center);
+scene.add(new THREE.AmbientLight(0xffffff,.55));
+const key=new THREE.DirectionalLight(0xffffff,1.35);key.position.set(300,-700,500);scene.add(key);
+const fill=new THREE.DirectionalLight(0xffffff,.45);fill.position.set(-500,-150,-250);scene.add(fill);
+const rim=new THREE.DirectionalLight(0xffffff,.30);rim.position.set(150,400,-400);scene.add(rim);
+const objects=[];
+for(const m of data.meshes){
+ const geo=new THREE.BufferGeometry();
+ geo.setAttribute('position',new THREE.Float32BufferAttribute(m.position,3));
+ geo.setAttribute('normal',new THREE.Float32BufferAttribute(m.normal,3));
+ geo.setIndex(m.index);geo.computeBoundingSphere();
+ const material=new THREE.MeshPhongMaterial({color:0xb3b8bd,specular:0x3d4247,shininess:36,side:THREE.DoubleSide});
+ const mesh=new THREE.Mesh(geo,material);mesh.userData.partId=m.id;scene.add(mesh);
+ const line=new THREE.LineSegments(new THREE.EdgesGeometry(geo,22),new THREE.LineBasicMaterial({color:0x303b43,transparent:true,opacity:.70}));
+ scene.add(line);objects.push({id:m.id,mesh,line});
+}
+window.renderStage=(index,ghost=false)=>{
+ const step=data.steps[index-1];const visible=new Set(step.visible_ids),blue=new Set(step.new_ids);
+ for(const o of objects){
+  const on=visible.has(o.id),highlight=blue.has(o.id);o.mesh.visible=o.line.visible=on;
+  o.mesh.material.color.set(highlight?'#00B6D0':'#A9AEB3');
+  o.mesh.material.transparent=ghost&&!highlight;
+  o.mesh.material.opacity=ghost&&!highlight?.48:1;
+  o.mesh.material.depthWrite=!(ghost&&!highlight);
+  o.mesh.material.needsUpdate=true;
+  o.line.material.opacity=highlight?.82:ghost?.16:.68;
+  o.line.material.depthWrite=false;
+ }
+ renderer.render(scene,camera);
+ return {png:renderer.domElement.toDataURL('image/png'),step:step.id,visible:[...visible],highlighted:[...blue],camera:{position:camera.position.toArray(),up:camera.up.toArray(),left:camera.left,right:camera.right,top:camera.top,bottom:camera.bottom},ghost};
+};
+window.assetRendererReady=true;
+</script></body></html>

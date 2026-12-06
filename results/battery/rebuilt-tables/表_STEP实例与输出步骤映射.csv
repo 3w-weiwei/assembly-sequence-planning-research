@@ -1,0 +1,20 @@
+﻿STEP实例ID,规范名称,STEP原始名称,所属输出步骤,包围盒尺寸(mm),面数
+node-3,电芯1,dianxin,S1,250×156×25,30
+node-4,电芯2,dianxin 2,S1,250×156×25,30
+node-5,电芯3,dianxin 3,S1,250×156×25,30
+node-6,电芯4,dianxin 4,S1,250×156×25,30
+node-7,电芯5,dianxin 5,S1,250×156×25,30
+node-8,电芯6,dianxin 6,S1,250×156×25,30
+node-9,电芯7,dianxin 7,S1,250×156×25,30
+node-10,电芯8,dianxin 8,S1,250×156×25,30
+node-11,电芯9,dianxin 9,S1,250×156×25,30
+node-12,电芯10,dianxin 10,S1,250×156×25,30
+node-13,电芯11,dianxin 11,S1,250×156×25,30
+node-14,绝缘板1,jueyuanban,S2,260×160×15,6
+node-15,绝缘板2,jueyuanban,S2,260×160×15,6
+node-16,端板1,duanban,S3,260×120×30,46
+node-17,端板2,duanban,S3,260×120×30,46
+node-18,侧板1,ceban,S4,5×160×360,54
+node-19,侧板2,ceban,S4,5×160×360,54
+node-20,底板,diban,S5,260×12×310,10
+node-21,线束隔离板,geliban,S6,260×10×300,106

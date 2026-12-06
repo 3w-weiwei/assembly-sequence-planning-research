@@ -1,0 +1,648 @@
+TY  - JOUR
+ID  - jimenez2013
+AU  - Jiménez, P.
+TI  - Survey on assembly sequencing: a combinatorial and geometrical perspective
+PY  - 2013
+JO  - Journal of Intelligent Manufacturing
+VL  - 24
+IS  - 2
+DO  - 10.1007/s10845-011-0578-5
+UR  - https://doi.org/10.1007/s10845-011-0578-5
+SP  - 235
+EP  - 250
+ER  - 
+
+TY  - JOUR
+ID  - wilson1994
+AU  - Wilson, Randall H.
+AU  - Latombe, Jean-Claude
+TI  - Geometric reasoning about mechanical assembly
+PY  - 1994
+JO  - Artificial Intelligence
+VL  - 71
+IS  - 2
+DO  - 10.1016/0004-3702(94)90048-5
+UR  - https://doi.org/10.1016/0004-3702(94)90048-5
+SP  - 371
+EP  - 396
+ER  - 
+
+TY  - JOUR
+ID  - bao2022workstep
+AU  - Bao, Qiangwei
+AU  - Zhao, Gang
+AU  - Yu, Yong
+AU  - Dai, Sheng
+TI  - Ontology-based Assembly Process Modeling with Element Extraction and Reasoning
+PY  - 2022
+JO  - Computer-Aided Design and Applications
+VL  - 19
+IS  - 2
+DO  - 10.14733/cadaps.2022.280-292
+UR  - https://doi.org/10.14733/cadaps.2022.280-292
+SP  - 280
+EP  - 292
+ER  - 
+
+TY  - JOUR
+ID  - koren1999
+AU  - Koren, Y.
+AU  - Heisel, U.
+AU  - Jovane, F.
+AU  - Moriwaki, T.
+AU  - Pritschow, G.
+AU  - Ulsoy, G.
+AU  - Van Brussel, H.
+TI  - Reconfigurable Manufacturing Systems
+PY  - 1999
+JO  - CIRP Annals
+VL  - 48
+IS  - 2
+DO  - 10.1016/S0007-8506(07)63232-6
+UR  - https://doi.org/10.1016/S0007-8506(07)63232-6
+SP  - 527
+EP  - 540
+ER  - 
+
+TY  - JOUR
+ID  - elmaraghy2016
+AU  - ElMaraghy, H.
+AU  - ElMaraghy, W.
+TI  - Smart Adaptable Assembly Systems
+PY  - 2016
+JO  - Procedia CIRP
+VL  - 44
+DO  - 10.1016/j.procir.2016.04.107
+UR  - https://doi.org/10.1016/j.procir.2016.04.107
+SP  - 4
+EP  - 13
+ER  - 
+
+TY  - JOUR
+ID  - reaminango2023
+AU  - Rea Minango, Nathaly
+AU  - Maffei, Antonio
+TI  - Beyond assembly features: systematic review of the core concepts and perspectives towards a unified approach to assembly information representation
+PY  - 2023
+JO  - Research in Engineering Design
+VL  - 34
+IS  - 1
+DO  - 10.1007/s00163-022-00400-4
+UR  - https://doi.org/10.1007/s00163-022-00400-4
+SP  - 3
+EP  - 38
+ER  - 
+
+TY  - JOUR
+ID  - mohammed2021
+AU  - Mohammed, Shafi K.
+AU  - Arbo, Mathias H.
+AU  - Tingelstad, Lars
+TI  - Leveraging model based definition and STEP AP242 in task specification for robotic assembly
+PY  - 2021
+JO  - Procedia CIRP
+VL  - 97
+DO  - 10.1016/j.procir.2020.05.209
+UR  - https://doi.org/10.1016/j.procir.2020.05.209
+SP  - 92
+EP  - 97
+ER  - 
+
+TY  - JOUR
+ID  - mohammed2024
+AU  - Mohammed, Shafi Khurieshi
+AU  - Arbo, Mathias Hauan
+AU  - Tingelstad, Lars
+TI  - Using semantic Geometric Dimensioning and Tolerancing (GD&T) information from STEP AP242 neutral exchange files for robotic applications
+PY  - 2024
+JO  - International Journal on Interactive Design and Manufacturing (IJIDeM)
+VL  - 18
+IS  - 9
+DO  - 10.1007/s12008-023-01242-7
+UR  - https://doi.org/10.1007/s12008-023-01242-7
+SP  - 6587
+EP  - 6603
+ER  - 
+
+TY  - JOUR
+ID  - ou2013
+AU  - Ou, Li-Ming
+AU  - Xu, Xun
+TI  - Relationship matrix based automatic assembly sequence generation from a CAD model
+PY  - 2013
+JO  - Computer-Aided Design
+VL  - 45
+IS  - 7
+DO  - 10.1016/j.cad.2013.04.002
+UR  - https://doi.org/10.1016/j.cad.2013.04.002
+SP  - 1053
+EP  - 1067
+ER  - 
+
+TY  - CONF
+ID  - shu2025
+AU  - Shu, Chang
+AU  - Kim, Anton
+AU  - Park, Shinkyu
+TI  - Subassembly to Full Assembly: Effective Assembly Sequence Planning Through Graph-Based Reinforcement Learning
+PY  - 2025
+T2  - 2025 IEEE International Conference on Robotics and Automation (ICRA)
+DO  - 10.1109/ICRA55743.2025.11127710
+UR  - https://doi.org/10.1109/icra55743.2025.11127710
+SP  - 14946
+EP  - 14952
+ER  - 
+
+TY  - JOUR
+ID  - tian2022
+AU  - Tian, Yunsheng
+AU  - Xu, Jie
+AU  - Li, Yichen
+AU  - Luo, Jieliang
+AU  - Sueda, Shinjiro
+AU  - Li, Hui
+AU  - Willis, Karl D. D.
+AU  - Matusik, Wojciech
+TI  - Assemble Them All: Physics-Based Planning for Generalizable Assembly by Disassembly
+PY  - 2022
+JO  - ACM Transactions on Graphics
+VL  - 41
+IS  - 6
+DO  - 10.1145/3550454.3555525
+UR  - https://doi.org/10.1145/3550454.3555525
+SP  - 278
+ER  - 
+
+TY  - CONF
+ID  - tian2024
+AU  - Tian, Yunsheng
+AU  - Willis, Karl D. D.
+AU  - Al Omari, Bassel
+AU  - Luo, Jieliang
+AU  - Ma, Pingchuan
+AU  - Li, Yichen
+AU  - Javid, Farhad
+AU  - Gu, Edward
+AU  - Jacob, Joshua
+AU  - Sueda, Shinjiro
+AU  - Li, Hui
+AU  - Chitta, Sachin
+AU  - Matusik, Wojciech
+TI  - ASAP: Automated Sequence Planning for Complex Robotic Assembly with Physical Feasibility
+PY  - 2024
+T2  - 2024 IEEE International Conference on Robotics and Automation (ICRA)
+DO  - 10.1109/icra57147.2024.10611595
+UR  - https://doi.org/10.1109/icra57147.2024.10611595
+SP  - 4380
+EP  - 4386
+ER  - 
+
+TY  - JOUR
+ID  - chen2020kgam
+AU  - Chen, Zhiyu
+AU  - Bao, Jinsong
+AU  - Zheng, Xiaohu
+AU  - Liu, Tianyuan
+TI  - Assembly Information Model Based on Knowledge Graph
+PY  - 2020
+JO  - Journal of Shanghai Jiaotong University (Science)
+VL  - 25
+IS  - 5
+DO  - 10.1007/s12204-020-2179-y
+UR  - https://doi.org/10.1007/s12204-020-2179-y
+SP  - 578
+EP  - 588
+ER  - 
+
+TY  - JOUR
+ID  - zhou2022
+AU  - Zhou, Bin
+AU  - Bao, Jinsong
+AU  - Chen, Zhiyu
+AU  - Liu, Yahui
+TI  - KGAssembly: Knowledge graph-driven assembly process generation and evaluation for complex components
+PY  - 2022
+JO  - International Journal of Computer Integrated Manufacturing
+VL  - 35
+IS  - 10-11
+DO  - 10.1080/0951192X.2021.1891572
+UR  - https://doi.org/10.1080/0951192X.2021.1891572
+SP  - 1151
+EP  - 1171
+ER  - 
+
+TY  - JOUR
+ID  - ahmad2018
+AU  - Ahmad, Mussawar
+AU  - Ferrer, Borja Ramis
+AU  - Ahmad, Bilal
+AU  - Vera, Daniel
+AU  - Martinez Lastra, Jose L.
+AU  - Harrison, Robert
+TI  - Knowledge-based PPR modelling for assembly automation
+PY  - 2018
+JO  - CIRP Journal of Manufacturing Science and Technology
+VL  - 21
+DO  - 10.1016/j.cirpj.2018.01.001
+UR  - https://doi.org/10.1016/j.cirpj.2018.01.001
+SP  - 33
+EP  - 46
+ER  - 
+
+TY  - JOUR
+ID  - liu2025step
+AU  - Liu, Yazui
+AU  - Shen, Haodong
+AU  - Zhao, Gang
+AU  - Du, Xiaoxiao
+AU  - Jing, Xishuang
+TI  - Digital twin-based assembly process framework utilizing STEP and knowledge graph
+PY  - 2025
+JO  - Advanced Engineering Informatics
+VL  - 67
+DO  - 10.1016/j.aei.2025.103502
+UR  - https://doi.org/10.1016/j.aei.2025.103502
+SP  - 103502
+ER  - 
+
+TY  - UNPB
+ID  - zheng2025
+AU  - Zheng, Qi
+AU  - Zhang, Chaoran
+AU  - Liang, Zijian
+AU  - Lin, EnTe
+AU  - Cui, Shubo
+AU  - Xie, Qinghongbing
+AU  - Xu, Zhaobo
+AU  - Zeng, Long
+TI  - AssemMate: Graph-Based LLM for Robotic Assembly Assistance
+PY  - 2026
+DO  - 10.48550/arXiv.2509.11617
+UR  - https://arxiv.org/abs/2509.11617v2
+N1  - Version 2, revised 1 March 2026
+T2  - arXiv preprint
+M1  - arXiv:2509.11617v2
+ER  - 
+
+TY  - CONF
+ID  - tie2025
+AU  - Tie, Chenrui
+AU  - Sun, Shengxiang
+AU  - Zhu, Jinxuan
+AU  - Liu, Yiwei
+AU  - Guo, Jingxiang
+AU  - Hu, Yue
+AU  - Chen, Haonan
+AU  - Chen, Junting
+AU  - Wu, Ruihai
+AU  - Shao, Lin
+TI  - Manual2Skill: Learning to Read Manuals and Acquire Robotic Skills for Furniture Assembly Using Vision-Language Models
+PY  - 2025
+T2  - Proceedings of Robotics: Science and Systems XXI
+DO  - 10.15607/RSS.2025.XXI.150
+UR  - https://doi.org/10.15607/rss.2025.xxi.150
+ER  - 
+
+TY  - UNPB
+ID  - jing2026
+AU  - Jing, Zhi
+AU  - Qiao, Jinbin
+AU  - Lu, Ouyang
+AU  - Ao, Jicong
+AU  - Qiu, Shuang
+AU  - Xu, Huazhe
+AU  - Jiang, Yu-Gang
+AU  - Bai, Chenjia
+TI  - AssemLM: A Spatial Reasoning Multimodal Large Language Model for Robotic Assembly
+PY  - 2026
+DO  - 10.48550/arXiv.2604.08983
+UR  - https://arxiv.org/abs/2604.08983v2
+N1  - Version 2, revised 11 June 2026
+T2  - arXiv preprint
+M1  - arXiv:2604.08983v2
+ER  - 
+
+TY  - CONF
+ID  - yao2023
+AU  - Yao, Shunyu
+AU  - Zhao, Jeffrey
+AU  - Yu, Dian
+AU  - Du, Nan
+AU  - Shafran, Izhak
+AU  - Narasimhan, Karthik
+AU  - Cao, Yuan
+TI  - ReAct: Synergizing Reasoning and Acting in Language Models
+PY  - 2023
+T2  - The Eleventh International Conference on Learning Representations
+UR  - https://arxiv.org/abs/2210.03629
+ER  - 
+
+TY  - CONF
+ID  - shinn2023
+AU  - Shinn, Noah
+AU  - Cassano, Federico
+AU  - Gopinath, Ashwin
+AU  - Narasimhan, Karthik
+AU  - Yao, Shunyu
+TI  - Reflexion: Language Agents with Verbal Reinforcement Learning
+PY  - 2023
+T2  - Advances in Neural Information Processing Systems
+VL  - 36
+PB  - Curran Associates, Inc.
+DO  - 10.52202/075280-0377
+UR  - https://proceedings.neurips.cc/paper_files/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html
+SP  - 8634
+EP  - 8652
+ER  - 
+
+TY  - CONF
+ID  - kambhampati2024
+AU  - Kambhampati, Subbarao
+AU  - Valmeekam, Karthik
+AU  - Guan, Lin
+AU  - Verma, Mudit
+AU  - Stechly, Kaya
+AU  - Bhambri, Siddhant
+AU  - Saldyt, Lucas Paul
+AU  - B Murthy, Anil
+TI  - Position: LLMs Can’t Plan, But Can Help Planning in LLM-Modulo Frameworks
+PY  - 2024
+T2  - Proceedings of the 41st International Conference on Machine Learning
+VL  - 235
+PB  - PMLR
+UR  - https://proceedings.mlr.press/v235/kambhampati24a.html
+SP  - 22895
+EP  - 22907
+ER  - 
+
+TY  - JOUR
+ID  - marian2003
+AU  - Marian, Romeo M.
+AU  - Luong, Lee H.S.
+AU  - Abhary, Kazem
+TI  - Assembly sequence planning and optimisation using genetic algorithms: Part I. Automatic generation of feasible assembly sequences
+PY  - 2003
+JO  - Applied Soft Computing
+VL  - 2
+IS  - 3
+DO  - 10.1016/S1568-4946(02)00064-9
+UR  - https://doi.org/10.1016/s1568-4946(02)00064-9
+SP  - 223
+EP  - 253
+ER  - 
+
+TY  - JOUR
+ID  - choi2009
+AU  - Choi, Young-Keun
+AU  - Lee, Dong Myung
+AU  - Cho, Yeong Bin
+TI  - An approach to multi-criteria assembly sequence planning using genetic algorithms
+PY  - 2009
+JO  - The International Journal of Advanced Manufacturing Technology
+VL  - 42
+IS  - 1-2
+DO  - 10.1007/s00170-008-1576-4
+UR  - https://doi.org/10.1007/s00170-008-1576-4
+SP  - 180
+EP  - 188
+ER  - 
+
+TY  - JOUR
+ID  - jiang2024
+AU  - Jiang, Mingjie
+AU  - Guo, Yu
+AU  - Huang, Shaohua
+AU  - Pu, Jun
+AU  - Zhang, Litong
+AU  - Wang, Shengbo
+TI  - A novel fine-grained assembly sequence planning method based on knowledge graph and deep reinforcement learning
+PY  - 2024
+JO  - Journal of Manufacturing Systems
+VL  - 76
+DO  - 10.1016/j.jmsy.2024.08.001
+UR  - https://doi.org/10.1016/j.jmsy.2024.08.001
+SP  - 371
+EP  - 384
+ER  - 
+
+TY  - JOUR
+ID  - vanholland2000
+AU  - van Holland, Winfried
+AU  - Bronsvoort, Willem F
+TI  - Assembly features in modeling and planning
+PY  - 2000
+JO  - Robotics and Computer-Integrated Manufacturing
+VL  - 16
+IS  - 4
+DO  - 10.1016/s0736-5845(00)00014-4
+UR  - https://doi.org/10.1016/s0736-5845(00)00014-4
+SP  - 277
+EP  - 294
+ER  - 
+
+TY  - CONF
+ID  - lohse2005
+AU  - Lohse, Niels
+AU  - Hirani, Hitendra
+AU  - Ratchev, Svetan
+AU  - Turitto, Michele
+TI  - An ontology for the definition and validation of assembly processes for evolvable assembly systems
+PY  - 2005
+T2  - The 6th IEEE International Symposium on Assembly and Task Planning: From Nano to Macro Assembly and Manufacturing (ISATP 2005)
+DO  - 10.1109/isatp.2005.1511480
+UR  - https://doi.org/10.1109/isatp.2005.1511480
+SP  - 242
+EP  - 247
+ER  - 
+
+TY  - JOUR
+ID  - bao2022node2vec
+AU  - Bao, Qiangwei
+AU  - Zhao, Gang
+AU  - Yu, Yong
+AU  - Zheng, Pai
+TI  - A node2vec-based graph embedding approach for unified assembly process information modeling and workstep execution time prediction
+PY  - 2022
+JO  - Computers & Industrial Engineering
+VL  - 163
+DO  - 10.1016/j.cie.2021.107864
+UR  - https://doi.org/10.1016/j.cie.2021.107864
+SP  - 107864
+ER  - 
+
+TY  - JOUR
+ID  - swain2014
+AU  - Swain, Abinash Kumar
+AU  - Sen, Dibakar
+AU  - Gurumoorthy, B.
+TI  - Extended liaison as an interface between product and process model in assembly
+PY  - 2014
+JO  - Robotics and Computer-Integrated Manufacturing
+VL  - 30
+IS  - 5
+DO  - 10.1016/j.rcim.2014.02.005
+UR  - https://doi.org/10.1016/j.rcim.2014.02.005
+SP  - 527
+EP  - 545
+ER  - 
+
+TY  - JOUR
+ID  - vilmart2018
+AU  - Vilmart, Harold
+AU  - Léon, Jean-Claude
+AU  - Ulliana, Federico
+TI  - From CAD assemblies toward knowledge-based assemblies using an intrinsic knowledge-based assembly model
+PY  - 2018
+JO  - Computer-Aided Design and Applications
+VL  - 15
+IS  - 3
+DO  - 10.1080/16864360.2017.1397882
+UR  - https://doi.org/10.1080/16864360.2017.1397882
+SP  - 300
+EP  - 317
+ER  - 
+
+TY  - CHAP
+ID  - hasan2017
+AU  - Hasan, Baha
+AU  - Wikander, Jan
+A2  - Camarinha-Matos, Luis M.
+A2  - Parreira-Rocha, Mafalda
+A2  - Ramezani, Javaneh
+TI  - Features Extraction from CAD as a Basis for Assembly Process Planning
+PY  - 2017
+T2  - Technological Innovation for Smart Systems
+VL  - 499
+PB  - Springer
+DO  - 10.1007/978-3-319-56077-9_13
+UR  - https://doi.org/10.1007/978-3-319-56077-9_13
+SP  - 144
+EP  - 153
+ER  - 
+
+TY  - RPRT
+ID  - fiorentini2007
+AU  - Fiorentini, Xenia
+AU  - Gambino, Iacopo
+AU  - Liang, Vei-Chung
+AU  - Rachuri, Sudarsan
+AU  - Mani, Mahesh
+AU  - Bock, Conrad
+TI  - An ontology for assembly representation
+PY  - 2007
+M1  - NISTIR 7436
+PB  - National Institute of Standards and Technology
+DO  - 10.6028/NIST.IR.7436
+UR  - https://doi.org/10.6028/nist.ir.7436
+ER  - 
+
+TY  - JOUR
+ID  - pu2026
+AU  - Pu, Jun
+AU  - Guo, Yu
+AU  - Huang, Shaohua
+AU  - Zhou, ChenXin
+AU  - Tian, JiaJun
+AU  - Ma, Lijun
+TI  - MA-APKG: A multi-agent LLM-based method for construction aviation product assembly process knowledge graph
+PY  - 2026
+JO  - Journal of Manufacturing Systems
+VL  - 86
+DO  - 10.1016/j.jmsy.2026.04.031
+UR  - https://doi.org/10.1016/j.jmsy.2026.04.031
+SP  - 1112
+EP  - 1138
+ER  - 
+
+TY  - JOUR
+ID  - ma2026
+AU  - Ma, Yunfei
+AU  - Zheng, Shuai
+AU  - Yang, Zheng
+AU  - Zheng, Pai
+AU  - Leng, Jiewu
+AU  - Hong, Jun
+TI  - Aircraft assembly process planning based on knowledge graph constructed by integrating LLMs and SLMs
+PY  - 2026
+JO  - Journal of Manufacturing Systems
+VL  - 84
+DO  - 10.1016/j.jmsy.2025.11.016
+UR  - https://doi.org/10.1016/j.jmsy.2025.11.016
+SP  - 1
+EP  - 19
+ER  - 
+
+TY  - JOUR
+ID  - xie2025
+AU  - Xie, Yanling
+AU  - Liu, Jihong
+AU  - Wang, Ruiwen
+AU  - Wang, Zuoxu
+AU  - Yu, Kai
+AU  - Song, Ziming
+TI  - Rapid generation method of process routes based on multi-agent collaboration with LLMs
+PY  - 2025
+JO  - Advanced Engineering Informatics
+VL  - 68
+DO  - 10.1016/j.aei.2025.103733
+UR  - https://doi.org/10.1016/j.aei.2025.103733
+SP  - 103733
+ER  - 
+
+TY  - JOUR
+ID  - hua2025
+AU  - Hua, Yiwei
+AU  - Li, Kerun
+AU  - Wang, Ru
+AU  - Li, Yingjie
+AU  - Wang, Guoxin
+AU  - Yan, Yan
+TI  - Integration of dynamic knowledge and LLM for adaptive human-robot collaborative assembly solution generation
+PY  - 2025
+JO  - Advanced Engineering Informatics
+VL  - 68
+DO  - 10.1016/j.aei.2025.103613
+UR  - https://doi.org/10.1016/j.aei.2025.103613
+SP  - 103613
+ER  - 
+
+TY  - JOUR
+ID  - huang2025
+AU  - Huang, Lei
+AU  - Yu, Weijiang
+AU  - Ma, Weitao
+AU  - Zhong, Weihong
+AU  - Feng, Zhangyin
+AU  - Wang, Haotian
+AU  - Chen, Qianglong
+AU  - Peng, Weihua
+AU  - Feng, Xiaocheng
+AU  - Qin, Bing
+AU  - Liu, Ting
+TI  - A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions
+PY  - 2025
+JO  - ACM Transactions on Information Systems
+VL  - 43
+IS  - 2
+DO  - 10.1145/3703155
+UR  - https://doi.org/10.1145/3703155
+SP  - 1
+EP  - 55
+ER  - 
+
+TY  - JOUR
+ID  - antonelli2026
+AU  - Antonelli, Dario
+AU  - Yang, Xiaolang
+AU  - Urbani, Leonardo
+AU  - Liu, Xuemei
+AU  - Yang, Bo
+TI  - A Neuro-Symbolic Framework for LLM-Driven Task Planning and Execution in Industrial Assembly
+PY  - 2026
+JO  - AI
+VL  - 7
+IS  - 10
+DO  - 10.3390/ai7100395
+UR  - https://doi.org/10.3390/ai7100395
+SP  - 395
+ER  - 
