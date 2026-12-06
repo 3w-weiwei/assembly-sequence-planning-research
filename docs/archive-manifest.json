@@ -596,13 +596,13 @@
   },
   {
     "path": "figures/index.json",
-    "bytes": 7477,
-    "sha256": "7bc876bbb3d1b4cbf247ab4e9fd918c8dcb0696303d0965e25b818b07a4d0dfd"
+    "bytes": 12118,
+    "sha256": "203f9f172fa69da1750176990337a8cb10ef4f1497221a9bc0391f51f46bc1d0"
   },
   {
     "path": "figures/README.md",
-    "bytes": 1217,
-    "sha256": "6a543718426cd5a6c068165271be9fd22882ac8a349704805f360455b6d26f4c"
+    "bytes": 2066,
+    "sha256": "eda02c9cd4fb9556fa29e1265f7422dc4701444754b93fcf4948c44251c0dbc7"
   },
   {
     "path": "figures/supplement-battery-sequence/CAD阶段素材/S1_完成位姿.png",
@@ -1596,8 +1596,8 @@
   },
   {
     "path": "scripts/verify_archive.py",
-    "bytes": 6503,
-    "sha256": "a8e9e197a172834dc87f46738228361f69b2f4bb576399ad85927ca38b4e82f5"
+    "bytes": 9146,
+    "sha256": "8b7255747d5b7f407323a9c29ffba7605779649a6b7604c728a3bb91027e89d0"
   },
   {
     "path": "src/battery/docs/superpowers/plans/2026-07-28-vise-geometric-feasibility-gate.md",

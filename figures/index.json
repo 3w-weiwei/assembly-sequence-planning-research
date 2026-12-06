@@ -11,6 +11,13 @@
       "figures/fig-01/source/two_stage_framework_zh_v4.pdf",
       "figures/fig-01/source/two_stage_framework_zh_v4_600dpi.png",
       "figures/fig-01/source/export_figure_zh_v4.ps1"
+    ],
+    "word_media_path": "word/media/image1.png",
+    "manuscript_caption": "图1 两阶段装配序列规划总体框架。",
+    "embedded_sha256": "eea1b364f7fb6f05988c87e02b27560e9b6f2276ff7c4055a2349f5e39dd86b4",
+    "embedded_size_px": [
+      1386,
+      780
     ]
   },
   {
@@ -32,6 +39,13 @@
       "figures/fig-02/source/test_renderer.cjs",
       "figures/fig-02/source/cuboid_geometry.json",
       "figures/fig-02/source/装配知识图谱_长方体交互预览.html"
+    ],
+    "word_media_path": "word/media/image2.png",
+    "manuscript_caption": "图2 面向装配规划的知识模式与三层知识图谱结构。以定位销组件示例说明模式、实例与来源之间的关系。",
+    "embedded_sha256": "b9f82023d22613195b308728858eda8ee39c44923e4a685b827e10d975f3e13e",
+    "embedded_size_px": [
+      1386,
+      974
     ]
   },
   {
@@ -50,6 +64,13 @@
       "figures/fig-03/source/图3_审阅修订候选.png",
       "figures/fig-03/source/Fig3_online_planning_workflow_zh.svg",
       "figures/fig-03/source/Fig3_online_planning_workflow_zh.pdf"
+    ],
+    "word_media_path": "word/media/image3.png",
+    "manuscript_caption": "图3 在线多智能体证据闭环装配规划流程。（a）候选装配约束获取与初始候选生成；（b）基于证据的候选关系与步骤工艺语义核验；（c）约束更新与装配序列综合；（d）关键装入路径几何可行性验证。",
+    "embedded_sha256": "1c73aade21e51f33bde7769629919ab6c7f1e8a8bb95334c232116ea8f137721",
+    "embedded_size_px": [
+      1384,
+      779
     ]
   },
   {
@@ -66,6 +87,13 @@
       "figures/fig-04/source/Fig4_specialized_agents_source.svg",
       "figures/fig-04/source/Fig4_specialized_agents.pdf",
       "figures/fig-04/source/Fig4_design_notes.md"
+    ],
+    "word_media_path": "word/media/image4.png",
+    "manuscript_caption": "图4 专业智能体职责与工作机制示意图。（a）KRA基于知识模式和统一组件身份查询可追溯产品与工艺知识；（b）PFA从CAD模型和多视角表示中分析零件几何、候选装配特征、对称性及方向性信息；（c）VES根据待核验空间断言选择合适的CAD观察方式并返回视觉证据。三个专业智能体仅返回局部证据或分析结果，全局规划状态由APO统一维护。",
+    "embedded_sha256": "5fd5f409a0689902efed215ed8fae6d83404b13d315db036745d818558401bc3",
+    "embedded_size_px": [
+      1386,
+      924
     ]
   },
   {
@@ -78,6 +106,13 @@
     "support_files": [
       "figures/fig-05/source/案例一_虎钳原始材料.svg",
       "figures/fig-05/source/案例一_虎钳原始材料.pdf"
+    ],
+    "word_media_path": "word/media/image5.png",
+    "manuscript_caption": "图5 机用虎钳产品及案例输入资料",
+    "embedded_sha256": "f3f9f60324049effa735094d4829e73484b3d9258e08bcef152a714c3d120c9c",
+    "embedded_size_px": [
+      1188,
+      1083
     ]
   },
   {
@@ -93,6 +128,13 @@
       "figures/fig-06/source/放大窗重新布局核对.json",
       "figures/fig-06/source/素材与放大区核对.json",
       "figures/fig-06/source/说明.txt"
+    ],
+    "word_media_path": "word/media/image6.png",
+    "manuscript_caption": "图6 机用虎钳可追溯知识图谱的全局结构与关键局部子图。 全局网络展示产品与工艺知识的关联，四处局部放大呈现组件身份、几何与连接信息、装配工艺要求及来源之间的关系。",
+    "embedded_sha256": "a00cef2ab4409d0c9e3283f15009965d40a139578ee5971a3333a4ba333ca67e",
+    "embedded_size_px": [
+      1386,
+      924
     ]
   },
   {
@@ -111,6 +153,13 @@
       "figures/fig-07/source/图6_图题与正文说明.md",
       "figures/fig-07/source/图6_审阅修订候选.svg",
       "figures/fig-07/source/图6_审阅修订候选.png"
+    ],
+    "word_media_path": "word/media/image7.png",
+    "manuscript_caption": "图7 机用虎钳案例的局部证据与几何反馈过程。 八个阶段节点组织知识、局部候选及两组预设路径检查结果；几何反馈在结果整理阶段用于候选顺序调整。",
+    "embedded_sha256": "4e1ebcc25d2ac0ce35cbfc92e6b246c77db4eaaf7a8c5a6385ce8f5d5d439272",
+    "embedded_size_px": [
+      1386,
+      980
     ]
   },
   {
@@ -127,6 +176,13 @@
       "figures/fig-08/source/约束核对.json",
       "figures/fig-08/source/步骤语义与标签.json",
       "figures/fig-08/source/S3_钳口板侧紧固.png"
+    ],
+    "word_media_path": "word/media/image8.png",
+    "manuscript_caption": "图8 机用虎钳结构化候选装配序列及简要步骤工艺语义。 展示符合当前约束的一种候选拓扑展开；虚线S6→S7为策略相关软约束。图中已装配上下文不代表全部随动范围均已通过几何验证。",
+    "embedded_sha256": "3535c5de03f3a6e4bb0da699cc5d4dd4e2bc096bd358ca01bbaeaa1b36cb305a",
+    "embedded_size_px": [
+      1384,
+      973
     ]
   },
   {
@@ -140,6 +196,13 @@
       "figures/fig-09/source/案例二_锂电池原始材料.svg",
       "figures/fig-09/source/案例二_锂电池原始材料.pdf",
       "figures/fig-09/source/材料来源与使用说明.txt"
+    ],
+    "word_media_path": "word/media/image9.png",
+    "manuscript_caption": "图9 锂电池模组产品及案例输入资料",
+    "embedded_sha256": "5db2a2c161e5255239baf85fdacd7dfec2fae43519d60b35f4e143c305e753c9",
+    "embedded_size_px": [
+      1188,
+      1083
     ]
   },
   {
@@ -153,6 +216,13 @@
       "figures/fig-10/source/锂电池知识图谱_全局与关键子图.svg",
       "figures/fig-10/source/锂电池知识图谱_全局与关键子图.pdf",
       "figures/fig-10/source/放大窗重新布局核对.json"
+    ],
+    "word_media_path": "word/media/image10.png",
+    "manuscript_caption": "图10 锂电池模组可追溯知识图谱的全局结构与关键局部子图。 左侧局部展示模组与组件实例的关联，右侧局部展示源工序、动作、设备及相应工艺顺序与来源关系。",
+    "embedded_sha256": "025431cc14d07f5dfff9c94c4fac07cef2065eb096311717f14b70b72d9b6cc1",
+    "embedded_size_px": [
+      1386,
+      990
     ]
   },
   {
@@ -171,6 +241,13 @@
       "figures/fig-11/source/锂电池执行轨迹_整理与图注.md",
       "figures/fig-11/source/图8_审阅修订候选.svg",
       "figures/fig-11/source/图8_审阅修订候选.png"
+    ],
+    "word_media_path": "word/media/image11.png",
+    "manuscript_caption": "图11 锂电池模组案例的工序映射与候选构建过程。 六步映射与七类未决信息对应已保存的阶段性结果；G1—G7在候选构建时预登记，后续门控复核保留。",
+    "embedded_sha256": "d36d5bdacc10384a4ac85d28e53f8754aade046197fb3f9621fe4cabc054c81e",
+    "embedded_size_px": [
+      1386,
+      866
     ]
   }
 ]

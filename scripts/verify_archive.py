@@ -6,6 +6,10 @@ from hashlib import sha256
 import json
 from math import isclose
 from pathlib import Path
+import posixpath
+import re
+import struct
+from xml.etree import ElementTree
 from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -97,17 +101,66 @@ def verify_vise_samples():
     print(f"Vise geometry: {len(rows)} archived CSV samples agree with the report")
 
 
+WORD_NAMESPACES = {
+    "a": "http://schemas.openxmlformats.org/drawingml/2006/main",
+    "m": "http://schemas.openxmlformats.org/officeDocument/2006/math",
+    "r": "http://schemas.openxmlformats.org/officeDocument/2006/relationships",
+    "w": "http://schemas.openxmlformats.org/wordprocessingml/2006/main",
+}
+
+
+def word_figures(manuscript):
+    """Resolve each numbered caption to the Word image that precedes it."""
+    relationships = ElementTree.fromstring(manuscript.read("word/_rels/document.xml.rels"))
+    targets = {
+        relation.attrib["Id"]: relation.attrib["Target"]
+        for relation in relationships
+        if relation.attrib["Type"].endswith("/image")
+    }
+    document = ElementTree.fromstring(manuscript.read("word/document.xml"))
+    embed = "{" + WORD_NAMESPACES["r"] + "}embed"
+    text_tags = {"{" + WORD_NAMESPACES[ns] + "}t" for ns in ("w", "m")}
+    pictures = {}
+    preceding_image = None
+    for paragraph in document.findall(".//w:p", WORD_NAMESPACES):
+        images = paragraph.findall(".//a:blip", WORD_NAMESPACES)
+        if images:
+            check(len(images) == 1 and preceding_image is None, "Ambiguous image before caption")
+            target = targets[images[0].attrib[embed]]
+            preceding_image = (target.lstrip("/") if target.startswith("/") else
+                               posixpath.normpath(posixpath.join("word", target)))
+        caption = "".join(t.text or "" for t in paragraph.iter() if t.tag in text_tags).strip()
+        number = re.match(r"^图\s*(\d+)(?=\s|[.．、:：])", caption)
+        if number:
+            number = int(number[1])
+            check(preceding_image is not None and number not in pictures, f"Ambiguous caption {number}")
+            pictures[number] = (preceding_image, caption)
+            preceding_image = None
+    check(preceding_image is None, "The Word package contains an unassigned image")
+    return pictures
+
+
 def verify_figures():
     figures = load_json(ROOT / "figures/index.json")
-    check([row["figure"] for row in figures] == list(range(1, 12)), "Expected eleven numbered figures")
+    numbers = [row["figure"] for row in figures]
+    check(numbers == list(range(1, 12)), "Expected eleven numbered figures")
     with ZipFile(ROOT / "manuscript/current/2026-11-03-annotated.docx") as manuscript:
+        matches = word_figures(manuscript)
+        check(sorted(matches) == numbers, "Word captions do not match the figure index")
         for row in figures:
-            check((ROOT / row["embedded"]).read_bytes() ==
-                  manuscript.read(f"word/media/image{row['figure']}.png"),
-                  f"Figure {row['figure']} differs from the current manuscript")
+            number = row["figure"]
+            media, caption = matches[number]
+            blob = manuscript.read(media)
+            check(row["word_media_path"] == media, f"Figure {number} Word relationship changed")
+            check(row["manuscript_caption"] == caption, f"Figure {number} Word caption changed")
+            check((ROOT / row["embedded"]).read_bytes() == blob,
+                  f"Figure {number} differs from the current manuscript")
+            check(sha256(blob).hexdigest() == row["embedded_sha256"], f"Figure {number} SHA-256 mismatch")
+            check(list(struct.unpack(">2I", blob[16:24])) == row["embedded_size_px"],
+                  f"Figure {number} dimensions changed")
             check(any((ROOT / path).is_file() for path in row["editable_candidates"]),
-                  f"Missing source candidate for figure {row['figure']}")
-    print(f"All {len(figures)} archived manuscript images match the Word package")
+                  f"Missing source candidate for figure {number}")
+    print(f"All {len(figures)} manuscript images match their Word captions and embedded PNGs")
 
 
 def main():
