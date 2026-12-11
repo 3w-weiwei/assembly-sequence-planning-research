@@ -1,0 +1,19 @@
+[
+    {
+        "run":  "original V-G4a serial run (after completed V-G3)",
+        "status":  "stopped after replacement result",
+        "observation":  "No finalized V-G4a report before the parallel retry completed",
+        "wall_s":  1273.5714756
+    },
+    {
+        "run":  "V-G4a serial diagnostic with offsets",
+        "status":  "stopped after replacement result",
+        "observation":  "No finalized V-G4a report before the parallel retry completed",
+        "wall_s":  787.13068219999991
+    },
+    {
+        "run":  "V-G1 offset logging diagnostic",
+        "status":  "stopped after primary run completed",
+        "observation":  "offset log records attempted poses only, primary report has all 161 results"
+    }
+]

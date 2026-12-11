@@ -1,0 +1,9 @@
+run_id,status,wall_s,sample_count,minimum_gap_mm,max_interference_volume_mm3,first_offset_mm,first_pairs
+V-G1,Rejected,857.9625175999972,161,0.0,4403.510286442836,74.0,"[[""node-2"", ""node-3""]]"
+V-G2,Accepted,23.428772300001583,161,0.0,0.0,,
+V-G3,Accepted,140.3962853999983,161,0.0,0.0,,
+V-G4a,Accepted,37.46174769999925,61,0.0,0.0,,
+V-G4b,Accepted,364.81828819999646,121,0.0,0.0,,
+B-G1-S3,Accepted,0.48914560000412166,31,0.0,0.0,,
+B-G1-S4,Accepted,1.4388938999909442,31,0.0,0.0,,
+B-G1-S5,Accepted,1.023331499993219,31,1.4210854715202004e-14,0.0,,

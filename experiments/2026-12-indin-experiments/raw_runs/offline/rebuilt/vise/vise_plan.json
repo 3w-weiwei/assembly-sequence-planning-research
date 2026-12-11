@@ -1,0 +1,5330 @@
+{
+  "schema_version": "step-to-process/assembly-plan/v1",
+  "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+  "model_summary": "完整机用虎钳STEP：1个装配体、15个独立零件实例、1949个面；与11类BOM完成跨源映射。",
+  "part_analyses": [
+    {
+      "part_id": "node-2",
+      "name": "固定钳座",
+      "basic_features": [
+        "STEP实例已映射",
+        "装配关系由几何与图纸联合约束"
+      ],
+      "geometry_summary": "完整STEP中的独立零件实例；详细几何统计见CAD预检产物。",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "requires_human_review",
+      "evidence_ids": [
+        "E-MAP",
+        "E-GEOM"
+      ],
+      "assumptions": [],
+      "confidence": "Medium"
+    },
+    {
+      "part_id": "node-3",
+      "name": "螺母块",
+      "basic_features": [
+        "STEP实例已映射",
+        "装配关系由几何与图纸联合约束"
+      ],
+      "geometry_summary": "完整STEP中的独立零件实例；详细几何统计见CAD预检产物。",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "requires_human_review",
+      "evidence_ids": [
+        "E-MAP",
+        "E-GEOM"
+      ],
+      "assumptions": [],
+      "confidence": "Medium"
+    },
+    {
+      "part_id": "node-4",
+      "name": "活动钳身",
+      "basic_features": [
+        "STEP实例已映射",
+        "装配关系由几何与图纸联合约束"
+      ],
+      "geometry_summary": "完整STEP中的独立零件实例；详细几何统计见CAD预检产物。",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "requires_human_review",
+      "evidence_ids": [
+        "E-MAP",
+        "E-GEOM"
+      ],
+      "assumptions": [],
+      "confidence": "Medium"
+    },
+    {
+      "part_id": "node-5",
+      "name": "钳口板A",
+      "basic_features": [
+        "STEP实例已映射",
+        "装配关系由几何与图纸联合约束"
+      ],
+      "geometry_summary": "完整STEP中的独立零件实例；详细几何统计见CAD预检产物。",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "requires_human_review",
+      "evidence_ids": [
+        "E-MAP",
+        "E-GEOM"
+      ],
+      "assumptions": [],
+      "confidence": "Medium"
+    },
+    {
+      "part_id": "node-6",
+      "name": "内六角螺钉A",
+      "basic_features": [
+        "STEP实例已映射",
+        "装配关系由几何与图纸联合约束"
+      ],
+      "geometry_summary": "完整STEP中的独立零件实例；详细几何统计见CAD预检产物。",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "requires_human_review",
+      "evidence_ids": [
+        "E-MAP",
+        "E-GEOM"
+      ],
+      "assumptions": [],
+      "confidence": "Medium"
+    },
+    {
+      "part_id": "node-7",
+      "name": "内六角螺钉B",
+      "basic_features": [
+        "STEP实例已映射",
+        "装配关系由几何与图纸联合约束"
+      ],
+      "geometry_summary": "完整STEP中的独立零件实例；详细几何统计见CAD预检产物。",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "requires_human_review",
+      "evidence_ids": [
+        "E-MAP",
+        "E-GEOM"
+      ],
+      "assumptions": [],
+      "confidence": "Medium"
+    },
+    {
+      "part_id": "node-8",
+      "name": "钳口板B",
+      "basic_features": [
+        "STEP实例已映射",
+        "装配关系由几何与图纸联合约束"
+      ],
+      "geometry_summary": "完整STEP中的独立零件实例；详细几何统计见CAD预检产物。",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "requires_human_review",
+      "evidence_ids": [
+        "E-MAP",
+        "E-GEOM"
+      ],
+      "assumptions": [],
+      "confidence": "Medium"
+    },
+    {
+      "part_id": "node-9",
+      "name": "内六角螺钉C",
+      "basic_features": [
+        "STEP实例已映射",
+        "装配关系由几何与图纸联合约束"
+      ],
+      "geometry_summary": "完整STEP中的独立零件实例；详细几何统计见CAD预检产物。",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "requires_human_review",
+      "evidence_ids": [
+        "E-MAP",
+        "E-GEOM"
+      ],
+      "assumptions": [],
+      "confidence": "Medium"
+    },
+    {
+      "part_id": "node-10",
+      "name": "内六角螺钉D",
+      "basic_features": [
+        "STEP实例已映射",
+        "装配关系由几何与图纸联合约束"
+      ],
+      "geometry_summary": "完整STEP中的独立零件实例；详细几何统计见CAD预检产物。",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "requires_human_review",
+      "evidence_ids": [
+        "E-MAP",
+        "E-GEOM"
+      ],
+      "assumptions": [],
+      "confidence": "Medium"
+    },
+    {
+      "part_id": "node-11",
+      "name": "专用螺钉",
+      "basic_features": [
+        "STEP实例已映射",
+        "装配关系由几何与图纸联合约束"
+      ],
+      "geometry_summary": "完整STEP中的独立零件实例；详细几何统计见CAD预检产物。",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "requires_human_review",
+      "evidence_ids": [
+        "E-MAP",
+        "E-GEOM"
+      ],
+      "assumptions": [],
+      "confidence": "Medium"
+    },
+    {
+      "part_id": "node-12",
+      "name": "螺杆",
+      "basic_features": [
+        "STEP实例已映射",
+        "装配关系由几何与图纸联合约束"
+      ],
+      "geometry_summary": "完整STEP中的独立零件实例；详细几何统计见CAD预检产物。",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "requires_human_review",
+      "evidence_ids": [
+        "E-MAP",
+        "E-GEOM"
+      ],
+      "assumptions": [],
+      "confidence": "Medium"
+    },
+    {
+      "part_id": "node-13",
+      "name": "大垫圈",
+      "basic_features": [
+        "STEP实例已映射",
+        "装配关系由几何与图纸联合约束"
+      ],
+      "geometry_summary": "完整STEP中的独立零件实例；详细几何统计见CAD预检产物。",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "requires_human_review",
+      "evidence_ids": [
+        "E-MAP",
+        "E-GEOM"
+      ],
+      "assumptions": [],
+      "confidence": "Medium"
+    },
+    {
+      "part_id": "node-14",
+      "name": "圆环",
+      "basic_features": [
+        "STEP实例已映射",
+        "装配关系由几何与图纸联合约束"
+      ],
+      "geometry_summary": "完整STEP中的独立零件实例；详细几何统计见CAD预检产物。",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "requires_human_review",
+      "evidence_ids": [
+        "E-MAP",
+        "E-GEOM"
+      ],
+      "assumptions": [],
+      "confidence": "Medium"
+    },
+    {
+      "part_id": "node-15",
+      "name": "销4×20",
+      "basic_features": [
+        "STEP实例已映射",
+        "装配关系由几何与图纸联合约束"
+      ],
+      "geometry_summary": "完整STEP中的独立零件实例；详细几何统计见CAD预检产物。",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "requires_human_review",
+      "evidence_ids": [
+        "E-MAP",
+        "E-GEOM"
+      ],
+      "assumptions": [],
+      "confidence": "Medium"
+    },
+    {
+      "part_id": "node-16",
+      "name": "小垫圈",
+      "basic_features": [
+        "STEP实例已映射",
+        "装配关系由几何与图纸联合约束"
+      ],
+      "geometry_summary": "完整STEP中的独立零件实例；详细几何统计见CAD预检产物。",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "requires_human_review",
+      "evidence_ids": [
+        "E-MAP",
+        "E-GEOM"
+      ],
+      "assumptions": [],
+      "confidence": "Medium"
+    }
+  ],
+  "evidence_trace": [
+    {
+      "evidence_id": "E-SCOPE",
+      "source_tool": "verified-case-evidence",
+      "evidence_level": "L0_metadata_fact",
+      "summary": "完整STEP包含1个装配体、15个零件实例、1949个几何面。",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\cad_preflight\\cad_get_model_summary.json",
+      "source_label": "虎钳装配体_complete.STEP",
+      "source_locator": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\cad_preflight\\cad_get_model_summary.json",
+      "cypher_query_id": null,
+      "confidence": "High",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "E-MAP",
+      "source_tool": "verified-case-evidence",
+      "evidence_level": "L_KG_traceable_triple",
+      "summary": "11类BOM物料与15个STEP实例完成一一可追踪映射。",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "part_ids": [
+        "node-2",
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16"
+      ],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\虎钳案例输入清单与实体映射.json",
+      "source_label": "跨源零件映射",
+      "source_locator": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\虎钳案例输入清单与实体映射.json",
+      "cypher_query_id": null,
+      "confidence": "High",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "E-GEOM",
+      "source_tool": "verified-case-evidence",
+      "evidence_level": "L1_geometry_fact",
+      "summary": "STEP装配树、包围盒、面统计与33组压缩接触候选提供几何关系。",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "part_ids": [
+        "node-2",
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16"
+      ],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v1\\cad_preflight\\cad_get_contact_pairs.json",
+      "source_label": "CAD几何与接触候选",
+      "source_locator": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v1\\cad_preflight\\cad_get_contact_pairs.json",
+      "cypher_query_id": null,
+      "confidence": "High",
+      "method": "bbox_normal_area_heuristic",
+      "limitations": [
+        "接触候选为启发式结果，不等同于精确接触或完整运动学证明。"
+      ]
+    },
+    {
+      "evidence_id": "E-GUIDE",
+      "source_tool": "verified-case-evidence",
+      "evidence_level": "L_KG_traceable_triple",
+      "summary": "固定钳座与活动钳身构成导向移动副。",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "part_ids": [
+        "node-2",
+        "node-4"
+      ],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl#HAS_MATING(1,4)",
+      "source_label": "机用虎钳装配图",
+      "source_locator": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl#HAS_MATING(1,4)",
+      "cypher_query_id": null,
+      "confidence": "High",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "E-NUT-JAW",
+      "source_tool": "verified-case-evidence",
+      "evidence_level": "L_KG_traceable_triple",
+      "summary": "螺母块位于活动钳身内部安装位。",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "part_ids": [
+        "node-3",
+        "node-4"
+      ],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl#HAS_MATING(4,9)",
+      "source_label": "机用虎钳装配图",
+      "source_locator": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl#HAS_MATING(4,9)",
+      "cypher_query_id": null,
+      "confidence": "High",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "E-SPECIAL",
+      "source_tool": "verified-case-evidence",
+      "evidence_level": "L_KG_traceable_triple",
+      "summary": "M10×1专用螺钉连接并保持螺母块与活动钳身。",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "part_ids": [
+        "node-3",
+        "node-4",
+        "node-11"
+      ],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl#HAS_MATING(4,3);HAS_MATING(9,3)",
+      "source_label": "装配图与小零件图",
+      "source_locator": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl#HAS_MATING(4,3);HAS_MATING(9,3)",
+      "cypher_query_id": null,
+      "confidence": "High",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "E-SCREW-SUPPORT",
+      "source_tool": "verified-case-evidence",
+      "evidence_level": "L_KG_traceable_triple",
+      "summary": "螺杆与固定钳座形成φ18H8/f7轴孔支承配合。",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "part_ids": [
+        "node-2",
+        "node-12"
+      ],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl#HAS_MATING(1,8)",
+      "source_label": "机用虎钳装配图",
+      "source_locator": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl#HAS_MATING(1,8)",
+      "cypher_query_id": null,
+      "confidence": "High",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "E-THREAD",
+      "source_tool": "verified-case-evidence",
+      "evidence_level": "L_KG_traceable_triple",
+      "summary": "螺杆与螺母块构成螺纹传动副。",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "part_ids": [
+        "node-3",
+        "node-12"
+      ],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl#HAS_MATING(9,8)",
+      "source_label": "机用虎钳装配图",
+      "source_locator": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl#HAS_MATING(9,8)",
+      "cypher_query_id": null,
+      "confidence": "High",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "E-LARGE-WASHER",
+      "source_tool": "verified-case-evidence",
+      "evidence_level": "L_KG_traceable_triple",
+      "summary": "大垫圈位于螺杆右端轴肩与固定钳座右端面之间。",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "part_ids": [
+        "node-2",
+        "node-12",
+        "node-13"
+      ],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl#HAS_MATING(8,11);HAS_MATING(1,11)",
+      "source_label": "机用虎钳装配图",
+      "source_locator": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl#HAS_MATING(8,11);HAS_MATING(1,11)",
+      "cypher_query_id": null,
+      "confidence": "High",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "E-SMALL-WASHER",
+      "source_tool": "verified-case-evidence",
+      "evidence_level": "L_KG_traceable_triple",
+      "summary": "小垫圈φ24/φ13×4 mm套装于螺杆左端并与固定钳座左端面贴合。",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "part_ids": [
+        "node-2",
+        "node-12",
+        "node-16"
+      ],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl#HAS_MATING(8,5);HAS_PARAMETER(5)",
+      "source_label": "装配图与小零件图",
+      "source_locator": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl#HAS_MATING(8,5);HAS_PARAMETER(5)",
+      "cypher_query_id": null,
+      "confidence": "High",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "E-RING",
+      "source_tool": "verified-case-evidence",
+      "evidence_level": "L_KG_traceable_triple",
+      "summary": "圆环套装于螺杆左端。",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "part_ids": [
+        "node-12",
+        "node-14"
+      ],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl#HAS_MATING(8,6)",
+      "source_label": "机用虎钳装配图",
+      "source_locator": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl#HAS_MATING(8,6)",
+      "cypher_query_id": null,
+      "confidence": "High",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "E-PIN",
+      "source_tool": "verified-case-evidence",
+      "evidence_level": "L_KG_traceable_triple",
+      "summary": "销4×20经配作φ4孔连接圆环与螺杆端部。",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "part_ids": [
+        "node-12",
+        "node-14",
+        "node-15"
+      ],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl#HAS_MATING(6,7);HAS_MATING(8,7)",
+      "source_label": "小零件图、螺杆图与装配图",
+      "source_locator": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl#HAS_MATING(6,7);HAS_MATING(8,7)",
+      "cypher_query_id": null,
+      "confidence": "High",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "E-JAW-A",
+      "source_tool": "verified-case-evidence",
+      "evidence_level": "L_KG_traceable_triple",
+      "summary": "钳口板A定位于活动钳身，并由内六角螺钉A、B紧固。",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "part_ids": [
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7"
+      ],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl#HAS_MATING(4,2);HAS_MATING(2,10)",
+      "source_label": "装配图、活动钳身图与钳口板图",
+      "source_locator": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl#HAS_MATING(4,2);HAS_MATING(2,10)",
+      "cypher_query_id": null,
+      "confidence": "High",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "E-JAW-B",
+      "source_tool": "verified-case-evidence",
+      "evidence_level": "L_KG_traceable_triple",
+      "summary": "钳口板B定位于固定钳座，并由内六角螺钉C、D紧固。",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "part_ids": [
+        "node-2",
+        "node-8",
+        "node-9",
+        "node-10"
+      ],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl#HAS_MATING(1,2);HAS_MATING(2,10)",
+      "source_label": "装配图、固定钳座图与钳口板图",
+      "source_locator": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl#HAS_MATING(1,2);HAS_MATING(2,10)",
+      "cypher_query_id": null,
+      "confidence": "High",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "E-GEOMETRY-GATE",
+      "source_tool": "verified-case-evidence",
+      "evidence_level": "L1_geometry_fact",
+      "summary": "关键装入路径的离散干涉检验拒绝原活动钳身预装方案（最大干涉体积4403.510286442836 mm³，首次干涉位置74.0 mm），并接受活动钳身单独进入固定钳座的修正方案（最大干涉体积0.0 mm³）。",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "part_ids": [
+        "node-2",
+        "node-3",
+        "node-4",
+        "node-11"
+      ],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": "C:\\Users\\vv339\\orca\\workspaces\\assembly-sequence-planning-research\\indin-experiments\\results\\vise\\案例一_原始资料\\V05_interference_report.json",
+      "source_label": "完整STEP模型关键装入路径干涉检验",
+      "source_locator": "C:\\Users\\vv339\\orca\\workspaces\\assembly-sequence-planning-research\\indin-experiments\\results\\vise\\案例一_原始资料\\V05_interference_report.json",
+      "cypher_query_id": null,
+      "confidence": "High",
+      "method": "基于OpenCascade布尔交集的1 mm离散平移路径采样",
+      "limitations": [
+        "Result is limited to the recorded discrete translation path and sampling interval."
+      ]
+    },
+    {
+      "evidence_id": "E-RULES",
+      "source_tool": "verified-case-evidence",
+      "evidence_level": "L_KG_traceable_triple",
+      "summary": "装配前保持零件清洁；运动接触面润滑；多螺钉对称、交错、逐步紧固；紧固后检查贴合。",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\kg_multisource_v5\\设计说明书_装配相关页27-29\\triples.jsonl",
+      "source_label": "设计说明书装配相关页",
+      "source_locator": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\kg_multisource_v5\\设计说明书_装配相关页27-29\\triples.jsonl",
+      "cypher_query_id": null,
+      "confidence": "High",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "E-CONFLICT",
+      "source_tool": "verified-case-evidence",
+      "evidence_level": "L_KG_traceable_triple",
+      "summary": "大垫圈图纸外径φ30 mm，STEP几何外径φ28 mm；身份映射确定但参数冲突保留。",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "part_ids": [
+        "node-13"
+      ],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\虎钳案例输入清单与实体映射.json#known_data_issues[0]",
+      "source_label": "小零件图与STEP几何",
+      "source_locator": "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\虎钳案例输入清单与实体映射.json#known_data_issues[0]",
+      "cypher_query_id": null,
+      "confidence": "High",
+      "method": null,
+      "limitations": []
+    }
+  ],
+  "knowledge_retrievals": [
+    {
+      "status": "verified",
+      "fixed_triples": 69,
+      "open_claims": 17,
+      "scope": "STEP实例映射、产品图纸配合/参数/连接关系及说明书装配规则",
+      "source_files": [
+        "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\01_虎钳基准包\\curated_evidence\\triples.jsonl",
+        "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\kg_multisource_v5\\设计说明书_装配相关页27-29\\triples.jsonl"
+      ]
+    }
+  ],
+  "constraint_dag": {
+    "nodes": [
+      {
+        "node_id": "S1",
+        "label": "建立装配基准",
+        "parts": [
+          "node-2"
+        ],
+        "subassembly_id": null,
+        "assembly_type": "base_placement",
+        "interface_spec": {
+          "process_primitive": "loading",
+          "field_evidence_ids": {
+            "prim": [
+              "E-SCOPE",
+              "E-MAP",
+              "E-GEOM"
+            ],
+            "B_M": [
+              "E-SCOPE",
+              "E-MAP",
+              "E-GEOM"
+            ],
+            "F": [
+              "E-SCOPE",
+              "E-MAP",
+              "E-GEOM"
+            ],
+            "Theta": [
+              "E-SCOPE",
+              "E-MAP",
+              "E-GEOM"
+            ],
+            "Gamma": [
+              "E-SCOPE",
+              "E-MAP",
+              "E-GEOM"
+            ]
+          },
+          "base_part_ids": [
+            "external-fixture"
+          ],
+          "moving_part_ids": [
+            "node-2"
+          ],
+          "role_assignments": [
+            {
+              "part_id": "node-2",
+              "role": "moving",
+              "reason": "固定钳座在该步骤中承担moving角色",
+              "evidence_ids": [
+                "E-SCOPE",
+                "E-MAP",
+                "E-GEOM"
+              ],
+              "confidence": "High"
+            }
+          ],
+          "assembly_surfaces": [
+            {
+              "surface_id": null,
+              "part_id": "node-2",
+              "role": "assembly_surface",
+              "geometry_type": "planar",
+              "description": "固定钳座底部支承面（候选）",
+              "evidence_ids": [
+                "E-GEOM"
+              ],
+              "confidence": "Medium"
+            }
+          ],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [
+              "固定钳座底面朝向装配基准",
+              "导向区域保持可达"
+            ],
+            "pose_confidence": "Medium",
+            "evidence_ids": [
+              "E-SCOPE",
+              "E-MAP",
+              "E-GEOM"
+            ]
+          },
+          "tooling_requirement": {
+            "gripper_type": "manual_or_unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [
+              "稳定支承",
+              "保持导向区域可达"
+            ],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": "固定钳座底部基准面与外部装配基准贴合",
+          "verification_need": [
+            "确认装配基准面与夹持区域"
+          ],
+          "evidence_ids": [
+            "E-SCOPE",
+            "E-MAP",
+            "E-GEOM"
+          ],
+          "confidence": "Medium"
+        },
+        "evidence_ids": [
+          "E-SCOPE",
+          "E-MAP",
+          "E-GEOM"
+        ],
+        "confidence": "Medium"
+      },
+      {
+        "node_id": "S2",
+        "label": "定位固定侧钳口板",
+        "parts": [
+          "node-2",
+          "node-8"
+        ],
+        "subassembly_id": null,
+        "assembly_type": "stacking",
+        "interface_spec": {
+          "process_primitive": "planar_mating",
+          "field_evidence_ids": {
+            "prim": [
+              "E-GEOM",
+              "E-JAW-B"
+            ],
+            "B_M": [
+              "E-GEOM",
+              "E-JAW-B"
+            ],
+            "F": [
+              "E-GEOM",
+              "E-JAW-B"
+            ],
+            "Theta": [
+              "E-GEOM",
+              "E-JAW-B"
+            ],
+            "Gamma": [
+              "E-GEOM",
+              "E-JAW-B"
+            ]
+          },
+          "base_part_ids": [
+            "node-2"
+          ],
+          "moving_part_ids": [
+            "node-8"
+          ],
+          "role_assignments": [
+            {
+              "part_id": "node-2",
+              "role": "base",
+              "reason": "固定钳座在该步骤中承担base角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-JAW-B"
+              ],
+              "confidence": "High"
+            },
+            {
+              "part_id": "node-8",
+              "role": "moving",
+              "reason": "钳口板B在该步骤中承担moving角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-JAW-B"
+              ],
+              "confidence": "High"
+            }
+          ],
+          "assembly_surfaces": [
+            {
+              "surface_id": null,
+              "part_id": "node-2",
+              "role": "assembly_surface",
+              "geometry_type": "planar",
+              "description": "固定钳座钳口安装面与2×M8孔系",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-JAW-B"
+              ],
+              "confidence": "Medium"
+            },
+            {
+              "surface_id": null,
+              "part_id": "node-8",
+              "role": "assembly_surface",
+              "geometry_type": "planar",
+              "description": "钳口板B背面与沉孔组",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-JAW-B"
+              ],
+              "confidence": "Medium"
+            }
+          ],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [
+              "钳口工作面朝向夹持区域",
+              "两沉孔与M8孔系对正"
+            ],
+            "pose_confidence": "Medium",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-B"
+            ]
+          },
+          "tooling_requirement": {
+            "gripper_type": "manual_or_unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [
+              "平面贴合",
+              "孔系对正"
+            ],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": "钳口板B安装面与固定钳座对应平面贴合，孔系对正",
+          "verification_need": [
+            "检查钳口板方向和贴合状态"
+          ],
+          "evidence_ids": [
+            "E-GEOM",
+            "E-JAW-B"
+          ],
+          "confidence": "High"
+        },
+        "evidence_ids": [
+          "E-GEOM",
+          "E-JAW-B"
+        ],
+        "confidence": "High"
+      },
+      {
+        "node_id": "S3",
+        "label": "紧固固定侧钳口板",
+        "parts": [
+          "node-2",
+          "node-8",
+          "node-9",
+          "node-10"
+        ],
+        "subassembly_id": null,
+        "assembly_type": "fastening_like",
+        "interface_spec": {
+          "process_primitive": "threaded_fastening",
+          "field_evidence_ids": {
+            "prim": [
+              "E-GEOM",
+              "E-JAW-B",
+              "E-RULES"
+            ],
+            "B_M": [
+              "E-GEOM",
+              "E-JAW-B",
+              "E-RULES"
+            ],
+            "F": [
+              "E-GEOM",
+              "E-JAW-B",
+              "E-RULES"
+            ],
+            "Theta": [
+              "E-GEOM",
+              "E-JAW-B",
+              "E-RULES"
+            ],
+            "Gamma": [
+              "E-GEOM",
+              "E-JAW-B",
+              "E-RULES"
+            ]
+          },
+          "base_part_ids": [
+            "node-2",
+            "node-8"
+          ],
+          "moving_part_ids": [
+            "node-9",
+            "node-10"
+          ],
+          "role_assignments": [
+            {
+              "part_id": "node-2",
+              "role": "base",
+              "reason": "固定钳座在该步骤中承担base角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-JAW-B",
+                "E-RULES"
+              ],
+              "confidence": "High"
+            },
+            {
+              "part_id": "node-8",
+              "role": "base",
+              "reason": "钳口板B在该步骤中承担base角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-JAW-B",
+                "E-RULES"
+              ],
+              "confidence": "High"
+            },
+            {
+              "part_id": "node-9",
+              "role": "moving",
+              "reason": "内六角螺钉C在该步骤中承担moving角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-JAW-B",
+                "E-RULES"
+              ],
+              "confidence": "High"
+            },
+            {
+              "part_id": "node-10",
+              "role": "moving",
+              "reason": "内六角螺钉D在该步骤中承担moving角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-JAW-B",
+                "E-RULES"
+              ],
+              "confidence": "High"
+            }
+          ],
+          "assembly_surfaces": [
+            {
+              "surface_id": null,
+              "part_id": "node-9",
+              "role": "assembly_surface",
+              "geometry_type": "unknown",
+              "description": "内六角螺钉C螺纹与头部支承面",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-JAW-B"
+              ],
+              "confidence": "Medium"
+            },
+            {
+              "surface_id": null,
+              "part_id": "node-10",
+              "role": "assembly_surface",
+              "geometry_type": "unknown",
+              "description": "内六角螺钉D螺纹与头部支承面",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-JAW-B"
+              ],
+              "confidence": "Medium"
+            }
+          ],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": "按对称、交错、逐步方式拧紧；扭矩未给定",
+            "orientation_constraints": [
+              "沿两孔轴分别旋入"
+            ],
+            "pose_confidence": "Medium",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-B",
+              "E-RULES"
+            ]
+          },
+          "tooling_requirement": {
+            "gripper_type": "manual_or_unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [
+              "内六角旋转驱动",
+              "逐步交错紧固"
+            ],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": "两枚独立M8紧固件通过钳口板沉孔旋入固定钳座螺纹孔",
+          "verification_need": [
+            "紧固后检查钳口板贴合",
+            "扭矩需由企业规范补充"
+          ],
+          "evidence_ids": [
+            "E-GEOM",
+            "E-JAW-B",
+            "E-RULES"
+          ],
+          "confidence": "High"
+        },
+        "evidence_ids": [
+          "E-GEOM",
+          "E-JAW-B",
+          "E-RULES"
+        ],
+        "confidence": "High"
+      },
+      {
+        "node_id": "S4",
+        "label": "定位活动侧钳口板",
+        "parts": [
+          "node-4",
+          "node-5"
+        ],
+        "subassembly_id": null,
+        "assembly_type": "stacking",
+        "interface_spec": {
+          "process_primitive": "planar_mating",
+          "field_evidence_ids": {
+            "prim": [
+              "E-GEOM",
+              "E-JAW-A"
+            ],
+            "B_M": [
+              "E-GEOM",
+              "E-JAW-A"
+            ],
+            "F": [
+              "E-GEOM",
+              "E-JAW-A"
+            ],
+            "Theta": [
+              "E-GEOM",
+              "E-JAW-A"
+            ],
+            "Gamma": [
+              "E-GEOM",
+              "E-JAW-A"
+            ]
+          },
+          "base_part_ids": [
+            "node-4"
+          ],
+          "moving_part_ids": [
+            "node-5"
+          ],
+          "role_assignments": [
+            {
+              "part_id": "node-4",
+              "role": "base",
+              "reason": "活动钳身在该步骤中承担base角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-JAW-A"
+              ],
+              "confidence": "High"
+            },
+            {
+              "part_id": "node-5",
+              "role": "moving",
+              "reason": "钳口板A在该步骤中承担moving角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-JAW-A"
+              ],
+              "confidence": "High"
+            }
+          ],
+          "assembly_surfaces": [
+            {
+              "surface_id": null,
+              "part_id": "node-4",
+              "role": "assembly_surface",
+              "geometry_type": "planar",
+              "description": "活动钳身钳口安装面与2×M8孔系",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-JAW-A"
+              ],
+              "confidence": "Medium"
+            },
+            {
+              "surface_id": null,
+              "part_id": "node-5",
+              "role": "assembly_surface",
+              "geometry_type": "planar",
+              "description": "钳口板A背面与沉孔组",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-JAW-A"
+              ],
+              "confidence": "Medium"
+            }
+          ],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [
+              "钳口工作面朝向夹持区域",
+              "两沉孔与M8孔系对正"
+            ],
+            "pose_confidence": "Medium",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-A"
+            ]
+          },
+          "tooling_requirement": {
+            "gripper_type": "manual_or_unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [
+              "平面贴合",
+              "孔系对正"
+            ],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": "钳口板A安装面与活动钳身对应平面贴合，孔系对正",
+          "verification_need": [
+            "检查钳口板方向和贴合状态"
+          ],
+          "evidence_ids": [
+            "E-GEOM",
+            "E-JAW-A"
+          ],
+          "confidence": "High"
+        },
+        "evidence_ids": [
+          "E-GEOM",
+          "E-JAW-A"
+        ],
+        "confidence": "High"
+      },
+      {
+        "node_id": "S5",
+        "label": "紧固活动侧钳口板",
+        "parts": [
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7"
+        ],
+        "subassembly_id": null,
+        "assembly_type": "fastening_like",
+        "interface_spec": {
+          "process_primitive": "threaded_fastening",
+          "field_evidence_ids": {
+            "prim": [
+              "E-GEOM",
+              "E-JAW-A",
+              "E-RULES"
+            ],
+            "B_M": [
+              "E-GEOM",
+              "E-JAW-A",
+              "E-RULES"
+            ],
+            "F": [
+              "E-GEOM",
+              "E-JAW-A",
+              "E-RULES"
+            ],
+            "Theta": [
+              "E-GEOM",
+              "E-JAW-A",
+              "E-RULES"
+            ],
+            "Gamma": [
+              "E-GEOM",
+              "E-JAW-A",
+              "E-RULES"
+            ]
+          },
+          "base_part_ids": [
+            "node-4",
+            "node-5"
+          ],
+          "moving_part_ids": [
+            "node-6",
+            "node-7"
+          ],
+          "role_assignments": [
+            {
+              "part_id": "node-4",
+              "role": "base",
+              "reason": "活动钳身在该步骤中承担base角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-JAW-A",
+                "E-RULES"
+              ],
+              "confidence": "High"
+            },
+            {
+              "part_id": "node-5",
+              "role": "base",
+              "reason": "钳口板A在该步骤中承担base角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-JAW-A",
+                "E-RULES"
+              ],
+              "confidence": "High"
+            },
+            {
+              "part_id": "node-6",
+              "role": "moving",
+              "reason": "内六角螺钉A在该步骤中承担moving角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-JAW-A",
+                "E-RULES"
+              ],
+              "confidence": "High"
+            },
+            {
+              "part_id": "node-7",
+              "role": "moving",
+              "reason": "内六角螺钉B在该步骤中承担moving角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-JAW-A",
+                "E-RULES"
+              ],
+              "confidence": "High"
+            }
+          ],
+          "assembly_surfaces": [
+            {
+              "surface_id": null,
+              "part_id": "node-6",
+              "role": "assembly_surface",
+              "geometry_type": "unknown",
+              "description": "内六角螺钉A螺纹与头部支承面",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-JAW-A"
+              ],
+              "confidence": "Medium"
+            },
+            {
+              "surface_id": null,
+              "part_id": "node-7",
+              "role": "assembly_surface",
+              "geometry_type": "unknown",
+              "description": "内六角螺钉B螺纹与头部支承面",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-JAW-A"
+              ],
+              "confidence": "Medium"
+            }
+          ],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": "按对称、交错、逐步方式拧紧；扭矩未给定",
+            "orientation_constraints": [
+              "沿两孔轴分别旋入"
+            ],
+            "pose_confidence": "Medium",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-A",
+              "E-RULES"
+            ]
+          },
+          "tooling_requirement": {
+            "gripper_type": "manual_or_unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [
+              "内六角旋转驱动",
+              "逐步交错紧固"
+            ],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": "两枚独立M8紧固件通过钳口板沉孔旋入活动钳身螺纹孔",
+          "verification_need": [
+            "紧固后检查钳口板贴合",
+            "扭矩需由企业规范补充"
+          ],
+          "evidence_ids": [
+            "E-GEOM",
+            "E-JAW-A",
+            "E-RULES"
+          ],
+          "confidence": "High"
+        },
+        "evidence_ids": [
+          "E-GEOM",
+          "E-JAW-A",
+          "E-RULES"
+        ],
+        "confidence": "High"
+      },
+      {
+        "node_id": "S6",
+        "label": "装入活动钳身",
+        "parts": [
+          "node-2",
+          "node-4"
+        ],
+        "subassembly_id": null,
+        "assembly_type": "insertion",
+        "interface_spec": {
+          "process_primitive": "cylindrical_insertion",
+          "field_evidence_ids": {
+            "prim": [
+              "E-GEOM",
+              "E-GUIDE",
+              "E-GEOMETRY-GATE"
+            ],
+            "B_M": [
+              "E-GEOM",
+              "E-GUIDE",
+              "E-GEOMETRY-GATE"
+            ],
+            "F": [
+              "E-GEOM",
+              "E-GUIDE",
+              "E-GEOMETRY-GATE"
+            ],
+            "Theta": [
+              "E-GEOM",
+              "E-GUIDE",
+              "E-GEOMETRY-GATE"
+            ],
+            "Gamma": [
+              "E-GEOM",
+              "E-GUIDE",
+              "E-GEOMETRY-GATE"
+            ]
+          },
+          "base_part_ids": [
+            "node-2"
+          ],
+          "moving_part_ids": [
+            "node-4"
+          ],
+          "role_assignments": [
+            {
+              "part_id": "node-2",
+              "role": "base",
+              "reason": "固定钳座在该步骤中承担base角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-GUIDE",
+                "E-GEOMETRY-GATE"
+              ],
+              "confidence": "High"
+            },
+            {
+              "part_id": "node-4",
+              "role": "moving",
+              "reason": "活动钳身在该步骤中承担moving角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-GUIDE",
+                "E-GEOMETRY-GATE"
+              ],
+              "confidence": "High"
+            }
+          ],
+          "assembly_surfaces": [
+            {
+              "surface_id": null,
+              "part_id": "node-2",
+              "role": "assembly_surface",
+              "geometry_type": "unknown",
+              "description": "固定钳座导向面",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-GUIDE"
+              ],
+              "confidence": "Medium"
+            },
+            {
+              "surface_id": null,
+              "part_id": "node-4",
+              "role": "assembly_surface",
+              "geometry_type": "unknown",
+              "description": "活动钳身导向配合面",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-GUIDE"
+              ],
+              "confidence": "Medium"
+            }
+          ],
+          "pose_requirement": {
+            "approach_direction": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "insertion_axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [
+              "从固定钳座左侧沿导向轴线正X方向装入"
+            ],
+            "pose_confidence": "Medium",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-GUIDE",
+              "E-GEOMETRY-GATE"
+            ]
+          },
+          "tooling_requirement": {
+            "gripper_type": "manual_or_unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [
+              "导向对正"
+            ],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": "固定钳座与活动钳身形成导向移动副",
+          "verification_need": [
+            "确认活动钳身能够沿导向结构移动"
+          ],
+          "evidence_ids": [
+            "E-GEOM",
+            "E-GUIDE",
+            "E-GEOMETRY-GATE"
+          ],
+          "confidence": "High"
+        },
+        "evidence_ids": [
+          "E-GEOM",
+          "E-GUIDE",
+          "E-GEOMETRY-GATE"
+        ],
+        "confidence": "High"
+      },
+      {
+        "node_id": "S7",
+        "label": "装入螺母块",
+        "parts": [
+          "node-3",
+          "node-4"
+        ],
+        "subassembly_id": null,
+        "assembly_type": "insertion",
+        "interface_spec": {
+          "process_primitive": "cylindrical_insertion",
+          "field_evidence_ids": {
+            "prim": [
+              "E-GEOM",
+              "E-NUT-JAW"
+            ],
+            "B_M": [
+              "E-GEOM",
+              "E-NUT-JAW"
+            ],
+            "F": [
+              "E-GEOM",
+              "E-NUT-JAW"
+            ],
+            "Theta": [
+              "E-GEOM",
+              "E-NUT-JAW"
+            ],
+            "Gamma": [
+              "E-GEOM",
+              "E-NUT-JAW"
+            ]
+          },
+          "base_part_ids": [
+            "node-4"
+          ],
+          "moving_part_ids": [
+            "node-3"
+          ],
+          "role_assignments": [
+            {
+              "part_id": "node-4",
+              "role": "base",
+              "reason": "活动钳身在该步骤中承担base角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-NUT-JAW"
+              ],
+              "confidence": "High"
+            },
+            {
+              "part_id": "node-3",
+              "role": "moving",
+              "reason": "螺母块在该步骤中承担moving角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-NUT-JAW"
+              ],
+              "confidence": "High"
+            }
+          ],
+          "assembly_surfaces": [
+            {
+              "surface_id": null,
+              "part_id": "node-3",
+              "role": "assembly_surface",
+              "geometry_type": "unknown",
+              "description": "螺母块外部定位面",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-NUT-JAW"
+              ],
+              "confidence": "Medium"
+            },
+            {
+              "surface_id": null,
+              "part_id": "node-4",
+              "role": "assembly_surface",
+              "geometry_type": "unknown",
+              "description": "活动钳身内部安装面",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-NUT-JAW"
+              ],
+              "confidence": "Medium"
+            }
+          ],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [
+              "对准活动钳身内部安装位",
+              "保持专用螺钉孔可达"
+            ],
+            "pose_confidence": "Medium",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-NUT-JAW"
+            ]
+          },
+          "tooling_requirement": {
+            "gripper_type": "manual_or_unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [
+              "受控插入",
+              "姿态对正"
+            ],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": "螺母块与活动钳身内部安装位形成嵌套定位",
+          "verification_need": [
+            "检查螺母块定位与专用螺钉孔对正"
+          ],
+          "evidence_ids": [
+            "E-GEOM",
+            "E-NUT-JAW"
+          ],
+          "confidence": "High"
+        },
+        "evidence_ids": [
+          "E-GEOM",
+          "E-NUT-JAW"
+        ],
+        "confidence": "High"
+      },
+      {
+        "node_id": "S8",
+        "label": "安装专用螺钉",
+        "parts": [
+          "node-3",
+          "node-4",
+          "node-11"
+        ],
+        "subassembly_id": null,
+        "assembly_type": "retention",
+        "interface_spec": {
+          "process_primitive": "threaded_fastening",
+          "field_evidence_ids": {
+            "prim": [
+              "E-GEOM",
+              "E-SPECIAL",
+              "E-GEOMETRY-GATE"
+            ],
+            "B_M": [
+              "E-GEOM",
+              "E-SPECIAL",
+              "E-GEOMETRY-GATE"
+            ],
+            "F": [
+              "E-GEOM",
+              "E-SPECIAL",
+              "E-GEOMETRY-GATE"
+            ],
+            "Theta": [
+              "E-GEOM",
+              "E-SPECIAL",
+              "E-GEOMETRY-GATE"
+            ],
+            "Gamma": [
+              "E-GEOM",
+              "E-SPECIAL",
+              "E-GEOMETRY-GATE"
+            ]
+          },
+          "base_part_ids": [
+            "node-4",
+            "node-3"
+          ],
+          "moving_part_ids": [
+            "node-11"
+          ],
+          "role_assignments": [
+            {
+              "part_id": "node-4",
+              "role": "base",
+              "reason": "活动钳身在该步骤中承担base角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-SPECIAL",
+                "E-GEOMETRY-GATE"
+              ],
+              "confidence": "High"
+            },
+            {
+              "part_id": "node-3",
+              "role": "base",
+              "reason": "螺母块在该步骤中承担base角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-SPECIAL",
+                "E-GEOMETRY-GATE"
+              ],
+              "confidence": "High"
+            },
+            {
+              "part_id": "node-11",
+              "role": "moving",
+              "reason": "专用螺钉在该步骤中承担moving角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-SPECIAL",
+                "E-GEOMETRY-GATE"
+              ],
+              "confidence": "High"
+            }
+          ],
+          "assembly_surfaces": [
+            {
+              "surface_id": null,
+              "part_id": "node-11",
+              "role": "assembly_surface",
+              "geometry_type": "thread_like",
+              "description": "M10×1外螺纹",
+              "evidence_ids": [
+                "E-SPECIAL"
+              ],
+              "confidence": "Medium"
+            },
+            {
+              "surface_id": null,
+              "part_id": "node-3",
+              "role": "assembly_surface",
+              "geometry_type": "thread_like",
+              "description": "对应内螺纹",
+              "evidence_ids": [
+                "E-SPECIAL"
+              ],
+              "confidence": "Medium"
+            }
+          ],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [
+              "M10×1螺纹轴线对正"
+            ],
+            "pose_confidence": "Medium",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-SPECIAL",
+              "E-GEOMETRY-GATE"
+            ]
+          },
+          "tooling_requirement": {
+            "gripper_type": "manual_or_unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [
+              "螺纹旋合"
+            ],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": "专用螺钉外螺纹与螺母块对应螺纹形成保持连接",
+          "verification_need": [
+            "确认螺母块与活动钳身的保持关系"
+          ],
+          "evidence_ids": [
+            "E-GEOM",
+            "E-SPECIAL",
+            "E-GEOMETRY-GATE"
+          ],
+          "confidence": "High"
+        },
+        "evidence_ids": [
+          "E-GEOM",
+          "E-SPECIAL",
+          "E-GEOMETRY-GATE"
+        ],
+        "confidence": "High"
+      },
+      {
+        "node_id": "S9",
+        "label": "预装大垫圈",
+        "parts": [
+          "node-12",
+          "node-13"
+        ],
+        "subassembly_id": null,
+        "assembly_type": "stacking",
+        "interface_spec": {
+          "process_primitive": "stacking",
+          "field_evidence_ids": {
+            "prim": [
+              "E-GEOM",
+              "E-LARGE-WASHER",
+              "E-CONFLICT"
+            ],
+            "B_M": [
+              "E-GEOM",
+              "E-LARGE-WASHER",
+              "E-CONFLICT"
+            ],
+            "F": [
+              "E-GEOM",
+              "E-LARGE-WASHER",
+              "E-CONFLICT"
+            ],
+            "Theta": [
+              "E-GEOM",
+              "E-LARGE-WASHER",
+              "E-CONFLICT"
+            ],
+            "Gamma": [
+              "E-GEOM",
+              "E-LARGE-WASHER",
+              "E-CONFLICT"
+            ]
+          },
+          "base_part_ids": [
+            "node-12"
+          ],
+          "moving_part_ids": [
+            "node-13"
+          ],
+          "role_assignments": [
+            {
+              "part_id": "node-12",
+              "role": "base",
+              "reason": "螺杆在该步骤中承担base角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-LARGE-WASHER",
+                "E-CONFLICT"
+              ],
+              "confidence": "High"
+            },
+            {
+              "part_id": "node-13",
+              "role": "moving",
+              "reason": "大垫圈在该步骤中承担moving角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-LARGE-WASHER",
+                "E-CONFLICT"
+              ],
+              "confidence": "High"
+            }
+          ],
+          "assembly_surfaces": [
+            {
+              "surface_id": null,
+              "part_id": "node-12",
+              "role": "assembly_surface",
+              "geometry_type": "unknown",
+              "description": "螺杆右端轴肩",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-LARGE-WASHER"
+              ],
+              "confidence": "Medium"
+            },
+            {
+              "surface_id": null,
+              "part_id": "node-13",
+              "role": "assembly_surface",
+              "geometry_type": "unknown",
+              "description": "大垫圈端面与内孔",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-LARGE-WASHER",
+                "E-CONFLICT"
+              ],
+              "confidence": "Medium"
+            }
+          ],
+          "pose_requirement": {
+            "approach_direction": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [
+              "沿螺杆轴线套装",
+              "垫圈端面贴靠轴肩"
+            ],
+            "pose_confidence": "Medium",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-LARGE-WASHER",
+              "E-CONFLICT"
+            ]
+          },
+          "tooling_requirement": {
+            "gripper_type": "manual_or_unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [
+              "同轴套装"
+            ],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": "大垫圈内孔套入螺杆并贴靠右端轴肩",
+          "verification_need": [
+            "装配前核对大垫圈外径φ30（图纸）/φ28（STEP）冲突"
+          ],
+          "evidence_ids": [
+            "E-GEOM",
+            "E-LARGE-WASHER",
+            "E-CONFLICT"
+          ],
+          "confidence": "Medium"
+        },
+        "evidence_ids": [
+          "E-GEOM",
+          "E-LARGE-WASHER",
+          "E-CONFLICT"
+        ],
+        "confidence": "Medium"
+      },
+      {
+        "node_id": "S10",
+        "label": "装入并旋合螺杆",
+        "parts": [
+          "node-2",
+          "node-3",
+          "node-12",
+          "node-13"
+        ],
+        "subassembly_id": null,
+        "assembly_type": "insertion",
+        "interface_spec": {
+          "process_primitive": "shaft_hole_insertion",
+          "field_evidence_ids": {
+            "prim": [
+              "E-GEOM",
+              "E-SCREW-SUPPORT",
+              "E-THREAD",
+              "E-LARGE-WASHER"
+            ],
+            "B_M": [
+              "E-GEOM",
+              "E-SCREW-SUPPORT",
+              "E-THREAD",
+              "E-LARGE-WASHER"
+            ],
+            "F": [
+              "E-GEOM",
+              "E-SCREW-SUPPORT",
+              "E-THREAD",
+              "E-LARGE-WASHER"
+            ],
+            "Theta": [
+              "E-GEOM",
+              "E-SCREW-SUPPORT",
+              "E-THREAD",
+              "E-LARGE-WASHER"
+            ],
+            "Gamma": [
+              "E-GEOM",
+              "E-SCREW-SUPPORT",
+              "E-THREAD",
+              "E-LARGE-WASHER"
+            ]
+          },
+          "base_part_ids": [
+            "node-2",
+            "node-3"
+          ],
+          "moving_part_ids": [
+            "node-12",
+            "node-13"
+          ],
+          "role_assignments": [
+            {
+              "part_id": "node-2",
+              "role": "base",
+              "reason": "固定钳座在该步骤中承担base角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-SCREW-SUPPORT",
+                "E-THREAD",
+                "E-LARGE-WASHER"
+              ],
+              "confidence": "High"
+            },
+            {
+              "part_id": "node-3",
+              "role": "base",
+              "reason": "螺母块在该步骤中承担base角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-SCREW-SUPPORT",
+                "E-THREAD",
+                "E-LARGE-WASHER"
+              ],
+              "confidence": "High"
+            },
+            {
+              "part_id": "node-12",
+              "role": "moving",
+              "reason": "螺杆在该步骤中承担moving角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-SCREW-SUPPORT",
+                "E-THREAD",
+                "E-LARGE-WASHER"
+              ],
+              "confidence": "High"
+            },
+            {
+              "part_id": "node-13",
+              "role": "moving",
+              "reason": "大垫圈在该步骤中承担moving角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-SCREW-SUPPORT",
+                "E-THREAD",
+                "E-LARGE-WASHER"
+              ],
+              "confidence": "High"
+            }
+          ],
+          "assembly_surfaces": [
+            {
+              "surface_id": null,
+              "part_id": "node-2",
+              "role": "assembly_surface",
+              "geometry_type": "cylindrical",
+              "description": "φ18H8支承孔",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-SCREW-SUPPORT"
+              ],
+              "confidence": "Medium"
+            },
+            {
+              "surface_id": null,
+              "part_id": "node-12",
+              "role": "assembly_surface",
+              "geometry_type": "cylindrical",
+              "description": "φ18f7轴颈与传动螺纹",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-SCREW-SUPPORT",
+                "E-THREAD"
+              ],
+              "confidence": "Medium"
+            },
+            {
+              "surface_id": null,
+              "part_id": "node-3",
+              "role": "assembly_surface",
+              "geometry_type": "thread_like",
+              "description": "螺母块传动内螺纹",
+              "evidence_ids": [
+                "E-THREAD"
+              ],
+              "confidence": "Medium"
+            }
+          ],
+          "pose_requirement": {
+            "approach_direction": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "insertion_axis": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "rotation_axis": null,
+            "required_rotation": "进入螺母块后绕主轴旋合；圈数未由资料给定",
+            "orientation_constraints": [
+              "从右端沿主轴负X方向装入",
+              "保持螺杆与支承孔、螺母块同轴"
+            ],
+            "pose_confidence": "Medium",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-SCREW-SUPPORT",
+              "E-THREAD",
+              "E-LARGE-WASHER"
+            ]
+          },
+          "tooling_requirement": {
+            "gripper_type": "manual_or_unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [
+              "轴向插入",
+              "同轴对正",
+              "旋转驱动"
+            ],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": "螺杆—固定钳座形成轴孔支承，螺杆—螺母块形成螺纹传动副",
+          "verification_need": [
+            "检查支承配合、传动灵活性及轴向端部位置"
+          ],
+          "evidence_ids": [
+            "E-GEOM",
+            "E-SCREW-SUPPORT",
+            "E-THREAD",
+            "E-LARGE-WASHER"
+          ],
+          "confidence": "High"
+        },
+        "evidence_ids": [
+          "E-GEOM",
+          "E-SCREW-SUPPORT",
+          "E-THREAD",
+          "E-LARGE-WASHER"
+        ],
+        "confidence": "High"
+      },
+      {
+        "node_id": "S11",
+        "label": "安装小垫圈",
+        "parts": [
+          "node-2",
+          "node-12",
+          "node-16"
+        ],
+        "subassembly_id": null,
+        "assembly_type": "stacking",
+        "interface_spec": {
+          "process_primitive": "stacking",
+          "field_evidence_ids": {
+            "prim": [
+              "E-GEOM",
+              "E-SMALL-WASHER"
+            ],
+            "B_M": [
+              "E-GEOM",
+              "E-SMALL-WASHER"
+            ],
+            "F": [
+              "E-GEOM",
+              "E-SMALL-WASHER"
+            ],
+            "Theta": [
+              "E-GEOM",
+              "E-SMALL-WASHER"
+            ],
+            "Gamma": [
+              "E-GEOM",
+              "E-SMALL-WASHER"
+            ]
+          },
+          "base_part_ids": [
+            "node-2",
+            "node-12"
+          ],
+          "moving_part_ids": [
+            "node-16"
+          ],
+          "role_assignments": [
+            {
+              "part_id": "node-2",
+              "role": "base",
+              "reason": "固定钳座在该步骤中承担base角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-SMALL-WASHER"
+              ],
+              "confidence": "High"
+            },
+            {
+              "part_id": "node-12",
+              "role": "base",
+              "reason": "螺杆在该步骤中承担base角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-SMALL-WASHER"
+              ],
+              "confidence": "High"
+            },
+            {
+              "part_id": "node-16",
+              "role": "moving",
+              "reason": "小垫圈在该步骤中承担moving角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-SMALL-WASHER"
+              ],
+              "confidence": "High"
+            }
+          ],
+          "assembly_surfaces": [
+            {
+              "surface_id": null,
+              "part_id": "node-16",
+              "role": "assembly_surface",
+              "geometry_type": "unknown",
+              "description": "小垫圈端面与φ13内孔",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-SMALL-WASHER"
+              ],
+              "confidence": "Medium"
+            },
+            {
+              "surface_id": null,
+              "part_id": "node-2",
+              "role": "assembly_surface",
+              "geometry_type": "planar",
+              "description": "固定钳座左端支承面",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-SMALL-WASHER"
+              ],
+              "confidence": "Medium"
+            }
+          ],
+          "pose_requirement": {
+            "approach_direction": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [
+              "由左端沿正X方向套装"
+            ],
+            "pose_confidence": "Medium",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-SMALL-WASHER"
+            ]
+          },
+          "tooling_requirement": {
+            "gripper_type": "manual_or_unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [
+              "同轴套装"
+            ],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": "小垫圈φ13内孔套入螺杆左端并与固定钳座左端面贴合",
+          "verification_need": [
+            "确认小垫圈尺寸φ24/φ13×4 mm及贴合状态"
+          ],
+          "evidence_ids": [
+            "E-GEOM",
+            "E-SMALL-WASHER"
+          ],
+          "confidence": "High"
+        },
+        "evidence_ids": [
+          "E-GEOM",
+          "E-SMALL-WASHER"
+        ],
+        "confidence": "High"
+      },
+      {
+        "node_id": "S12",
+        "label": "安装圆环",
+        "parts": [
+          "node-12",
+          "node-14",
+          "node-16"
+        ],
+        "subassembly_id": null,
+        "assembly_type": "retention",
+        "interface_spec": {
+          "process_primitive": "shaft_hole_insertion",
+          "field_evidence_ids": {
+            "prim": [
+              "E-GEOM",
+              "E-RING",
+              "E-PIN"
+            ],
+            "B_M": [
+              "E-GEOM",
+              "E-RING",
+              "E-PIN"
+            ],
+            "F": [
+              "E-GEOM",
+              "E-RING",
+              "E-PIN"
+            ],
+            "Theta": [
+              "E-GEOM",
+              "E-RING",
+              "E-PIN"
+            ],
+            "Gamma": [
+              "E-GEOM",
+              "E-RING",
+              "E-PIN"
+            ]
+          },
+          "base_part_ids": [
+            "node-12",
+            "node-16"
+          ],
+          "moving_part_ids": [
+            "node-14"
+          ],
+          "role_assignments": [
+            {
+              "part_id": "node-12",
+              "role": "base",
+              "reason": "螺杆在该步骤中承担base角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-RING",
+                "E-PIN"
+              ],
+              "confidence": "High"
+            },
+            {
+              "part_id": "node-16",
+              "role": "base",
+              "reason": "小垫圈在该步骤中承担base角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-RING",
+                "E-PIN"
+              ],
+              "confidence": "High"
+            },
+            {
+              "part_id": "node-14",
+              "role": "moving",
+              "reason": "圆环在该步骤中承担moving角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-RING",
+                "E-PIN"
+              ],
+              "confidence": "High"
+            }
+          ],
+          "assembly_surfaces": [
+            {
+              "surface_id": null,
+              "part_id": "node-14",
+              "role": "assembly_surface",
+              "geometry_type": "unknown",
+              "description": "圆环内孔与φ4配作销孔",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-RING",
+                "E-PIN"
+              ],
+              "confidence": "Medium"
+            },
+            {
+              "surface_id": null,
+              "part_id": "node-12",
+              "role": "assembly_surface",
+              "geometry_type": "unknown",
+              "description": "螺杆左端轴段与φ4横孔",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-RING",
+                "E-PIN"
+              ],
+              "confidence": "Medium"
+            }
+          ],
+          "pose_requirement": {
+            "approach_direction": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "insertion_axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [
+              "由左端沿正X方向套装",
+              "绕主轴调整至φ4孔对正"
+            ],
+            "pose_confidence": "Medium",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-RING",
+              "E-PIN"
+            ]
+          },
+          "tooling_requirement": {
+            "gripper_type": "manual_or_unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [
+              "同轴套装",
+              "孔位对正"
+            ],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": "圆环内孔套装于螺杆端部，横向销孔与螺杆端孔对正",
+          "verification_need": [
+            "确认圆环与螺杆配作孔贯通"
+          ],
+          "evidence_ids": [
+            "E-GEOM",
+            "E-RING",
+            "E-PIN"
+          ],
+          "confidence": "High"
+        },
+        "evidence_ids": [
+          "E-GEOM",
+          "E-RING",
+          "E-PIN"
+        ],
+        "confidence": "High"
+      },
+      {
+        "node_id": "S13",
+        "label": "安装销4×20",
+        "parts": [
+          "node-12",
+          "node-14",
+          "node-15"
+        ],
+        "subassembly_id": null,
+        "assembly_type": "retention",
+        "interface_spec": {
+          "process_primitive": "pin_insertion",
+          "field_evidence_ids": {
+            "prim": [
+              "E-GEOM",
+              "E-PIN"
+            ],
+            "B_M": [
+              "E-GEOM",
+              "E-PIN"
+            ],
+            "F": [
+              "E-GEOM",
+              "E-PIN"
+            ],
+            "Theta": [
+              "E-GEOM",
+              "E-PIN"
+            ],
+            "Gamma": [
+              "E-GEOM",
+              "E-PIN"
+            ]
+          },
+          "base_part_ids": [
+            "node-12",
+            "node-14"
+          ],
+          "moving_part_ids": [
+            "node-15"
+          ],
+          "role_assignments": [
+            {
+              "part_id": "node-12",
+              "role": "base",
+              "reason": "螺杆在该步骤中承担base角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-PIN"
+              ],
+              "confidence": "High"
+            },
+            {
+              "part_id": "node-14",
+              "role": "base",
+              "reason": "圆环在该步骤中承担base角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-PIN"
+              ],
+              "confidence": "High"
+            },
+            {
+              "part_id": "node-15",
+              "role": "moving",
+              "reason": "销4×20在该步骤中承担moving角色",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-PIN"
+              ],
+              "confidence": "High"
+            }
+          ],
+          "assembly_surfaces": [
+            {
+              "surface_id": null,
+              "part_id": "node-15",
+              "role": "assembly_surface",
+              "geometry_type": "cylindrical",
+              "description": "销外圆柱面",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-PIN"
+              ],
+              "confidence": "Medium"
+            },
+            {
+              "surface_id": null,
+              "part_id": "node-14",
+              "role": "assembly_surface",
+              "geometry_type": "cylindrical",
+              "description": "圆环φ4配作孔",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-PIN"
+              ],
+              "confidence": "Medium"
+            },
+            {
+              "surface_id": null,
+              "part_id": "node-12",
+              "role": "assembly_surface",
+              "geometry_type": "cylindrical",
+              "description": "螺杆端部φ4横孔",
+              "evidence_ids": [
+                "E-GEOM",
+                "E-PIN"
+              ],
+              "confidence": "Medium"
+            }
+          ],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [
+              "圆环与螺杆φ4孔同轴"
+            ],
+            "pose_confidence": "Medium",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-PIN"
+            ]
+          },
+          "tooling_requirement": {
+            "gripper_type": "manual_or_unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [
+              "孔位对正"
+            ],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": "销4×20连接圆环与螺杆端部的对正φ4孔",
+          "verification_need": [
+            "确认圆环—螺杆—销连接关系形成"
+          ],
+          "evidence_ids": [
+            "E-GEOM",
+            "E-PIN"
+          ],
+          "confidence": "High"
+        },
+        "evidence_ids": [
+          "E-GEOM",
+          "E-PIN"
+        ],
+        "confidence": "High"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "E01",
+        "source": "S1",
+        "target": "S2",
+        "dependency_type": "spatial_precedence",
+        "rationale": "固定钳座先于固定侧钳口板。",
+        "evidence_ids": [
+          "E-GEOM",
+          "E-JAW-B"
+        ],
+        "source_rule": "phi_2_spatial_precedence",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L_KG_traceable_triple"
+        ],
+        "is_hard_constraint": true,
+        "confidence": "High"
+      },
+      {
+        "edge_id": "E02",
+        "source": "S2",
+        "target": "S3",
+        "dependency_type": "fastener_after",
+        "rationale": "钳口板B先定位后紧固。",
+        "evidence_ids": [
+          "E-GEOM",
+          "E-JAW-B",
+          "E-RULES"
+        ],
+        "source_rule": "phi_3_fastener_after",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L_KG_traceable_triple"
+        ],
+        "is_hard_constraint": true,
+        "confidence": "High"
+      },
+      {
+        "edge_id": "E03",
+        "source": "S4",
+        "target": "S5",
+        "dependency_type": "fastener_after",
+        "rationale": "钳口板A先定位后紧固。",
+        "evidence_ids": [
+          "E-GEOM",
+          "E-JAW-A",
+          "E-RULES"
+        ],
+        "source_rule": "phi_3_fastener_after",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L_KG_traceable_triple"
+        ],
+        "is_hard_constraint": true,
+        "confidence": "High"
+      },
+      {
+        "edge_id": "E04",
+        "source": "S1",
+        "target": "S6",
+        "dependency_type": "fixture_before",
+        "rationale": "固定钳座先于活动钳身装入。",
+        "evidence_ids": [
+          "E-GEOM",
+          "E-GUIDE"
+        ],
+        "source_rule": "phi_6_fixture_before",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L_KG_traceable_triple"
+        ],
+        "is_hard_constraint": true,
+        "confidence": "High"
+      },
+      {
+        "edge_id": "E05",
+        "source": "S5",
+        "target": "S6",
+        "dependency_type": "subassembly_merge",
+        "rationale": "活动侧钳口板支路在活动钳身进入固定钳座前完成。",
+        "evidence_ids": [
+          "E-GEOM",
+          "E-JAW-A"
+        ],
+        "source_rule": "phi_5_subassembly_merge",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L_KG_traceable_triple"
+        ],
+        "is_hard_constraint": true,
+        "confidence": "High"
+      },
+      {
+        "edge_id": "E06",
+        "source": "S6",
+        "target": "S7",
+        "dependency_type": "spatial_precedence",
+        "rationale": "几何可行性门拒绝预装子装配，要求活动钳身先装入，再安装螺母块。",
+        "evidence_ids": [
+          "E-GEOM",
+          "E-GEOMETRY-GATE"
+        ],
+        "source_rule": "phi_2_spatial_precedence",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L1_geometry_fact"
+        ],
+        "is_hard_constraint": true,
+        "confidence": "High"
+      },
+      {
+        "edge_id": "E07",
+        "source": "S7",
+        "target": "S8",
+        "dependency_type": "fastener_after",
+        "rationale": "螺母块定位后安装专用螺钉。",
+        "evidence_ids": [
+          "E-GEOM",
+          "E-SPECIAL"
+        ],
+        "source_rule": "phi_3_fastener_after",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L_KG_traceable_triple"
+        ],
+        "is_hard_constraint": true,
+        "confidence": "High"
+      },
+      {
+        "edge_id": "E08",
+        "source": "S9",
+        "target": "S10",
+        "dependency_type": "mating_sequence",
+        "rationale": "大垫圈在螺杆从右端装入前预装。",
+        "evidence_ids": [
+          "E-GEOM",
+          "E-LARGE-WASHER"
+        ],
+        "source_rule": "phi_7_mating_order",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L_KG_traceable_triple"
+        ],
+        "is_hard_constraint": true,
+        "confidence": "High"
+      },
+      {
+        "edge_id": "E09",
+        "source": "S6",
+        "target": "S10",
+        "dependency_type": "mating_order",
+        "rationale": "活动钳身就位后才能装入螺杆。",
+        "evidence_ids": [
+          "E-GEOM",
+          "E-GUIDE",
+          "E-THREAD"
+        ],
+        "source_rule": "phi_7_mating_order",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L_KG_traceable_triple"
+        ],
+        "is_hard_constraint": true,
+        "confidence": "High"
+      },
+      {
+        "edge_id": "E10",
+        "source": "S8",
+        "target": "S10",
+        "dependency_type": "mating_order",
+        "rationale": "螺母块保持后才能与螺杆形成传动副。",
+        "evidence_ids": [
+          "E-GEOM",
+          "E-SPECIAL",
+          "E-THREAD"
+        ],
+        "source_rule": "phi_7_mating_order",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L_KG_traceable_triple"
+        ],
+        "is_hard_constraint": true,
+        "confidence": "High"
+      },
+      {
+        "edge_id": "E11",
+        "source": "S10",
+        "target": "S11",
+        "dependency_type": "mating_sequence",
+        "rationale": "螺杆左端露出后安装小垫圈。",
+        "evidence_ids": [
+          "E-GEOM",
+          "E-SMALL-WASHER"
+        ],
+        "source_rule": "phi_2_spatial_precedence",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L_KG_traceable_triple"
+        ],
+        "is_hard_constraint": true,
+        "confidence": "High"
+      },
+      {
+        "edge_id": "E12",
+        "source": "S11",
+        "target": "S12",
+        "dependency_type": "mating_sequence",
+        "rationale": "小垫圈先于外侧圆环。",
+        "evidence_ids": [
+          "E-GEOM",
+          "E-SMALL-WASHER",
+          "E-RING"
+        ],
+        "source_rule": "phi_7_mating_order",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L_KG_traceable_triple"
+        ],
+        "is_hard_constraint": true,
+        "confidence": "High"
+      },
+      {
+        "edge_id": "E13",
+        "source": "S12",
+        "target": "S13",
+        "dependency_type": "fastener_after",
+        "rationale": "圆环与螺杆φ4孔对正后安装销。",
+        "evidence_ids": [
+          "E-GEOM",
+          "E-PIN"
+        ],
+        "source_rule": "phi_3_fastener_after",
+        "constraint_strength": "hard",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L_KG_traceable_triple"
+        ],
+        "is_hard_constraint": true,
+        "confidence": "High"
+      }
+    ],
+    "unresolved_cycles": []
+  },
+  "sequence_steps": [
+    {
+      "step_id": "S1",
+      "label": "建立装配基准",
+      "parts": [
+        "node-2"
+      ],
+      "subassembly_id": null,
+      "assembly_type": "base_placement",
+      "process_primitive": "loading",
+      "operation": "将固定钳座置于稳定装配基准上，并保持导向区域可达。",
+      "interface_spec": {
+        "process_primitive": "loading",
+        "field_evidence_ids": {
+          "prim": [
+            "E-SCOPE",
+            "E-MAP",
+            "E-GEOM"
+          ],
+          "B_M": [
+            "E-SCOPE",
+            "E-MAP",
+            "E-GEOM"
+          ],
+          "F": [
+            "E-SCOPE",
+            "E-MAP",
+            "E-GEOM"
+          ],
+          "Theta": [
+            "E-SCOPE",
+            "E-MAP",
+            "E-GEOM"
+          ],
+          "Gamma": [
+            "E-SCOPE",
+            "E-MAP",
+            "E-GEOM"
+          ]
+        },
+        "base_part_ids": [
+          "external-fixture"
+        ],
+        "moving_part_ids": [
+          "node-2"
+        ],
+        "role_assignments": [
+          {
+            "part_id": "node-2",
+            "role": "moving",
+            "reason": "固定钳座在该步骤中承担moving角色",
+            "evidence_ids": [
+              "E-SCOPE",
+              "E-MAP",
+              "E-GEOM"
+            ],
+            "confidence": "High"
+          }
+        ],
+        "assembly_surfaces": [
+          {
+            "surface_id": null,
+            "part_id": "node-2",
+            "role": "assembly_surface",
+            "geometry_type": "planar",
+            "description": "固定钳座底部支承面（候选）",
+            "evidence_ids": [
+              "E-GEOM"
+            ],
+            "confidence": "Medium"
+          }
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [
+            "固定钳座底面朝向装配基准",
+            "导向区域保持可达"
+          ],
+          "pose_confidence": "Medium",
+          "evidence_ids": [
+            "E-SCOPE",
+            "E-MAP",
+            "E-GEOM"
+          ]
+        },
+        "tooling_requirement": {
+          "gripper_type": "manual_or_unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [
+            "稳定支承",
+            "保持导向区域可达"
+          ],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "固定钳座底部基准面与外部装配基准贴合",
+        "verification_need": [
+          "确认装配基准面与夹持区域"
+        ],
+        "evidence_ids": [
+          "E-SCOPE",
+          "E-MAP",
+          "E-GEOM"
+        ],
+        "confidence": "Medium"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [
+        "E-SCOPE",
+        "E-MAP",
+        "E-GEOM"
+      ],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "Medium",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S2",
+      "label": "定位固定侧钳口板",
+      "parts": [
+        "node-2",
+        "node-8"
+      ],
+      "subassembly_id": null,
+      "assembly_type": "stacking",
+      "process_primitive": "planar_mating",
+      "operation": "将钳口板B贴合并定位于固定钳座的钳口安装面。",
+      "interface_spec": {
+        "process_primitive": "planar_mating",
+        "field_evidence_ids": {
+          "prim": [
+            "E-GEOM",
+            "E-JAW-B"
+          ],
+          "B_M": [
+            "E-GEOM",
+            "E-JAW-B"
+          ],
+          "F": [
+            "E-GEOM",
+            "E-JAW-B"
+          ],
+          "Theta": [
+            "E-GEOM",
+            "E-JAW-B"
+          ],
+          "Gamma": [
+            "E-GEOM",
+            "E-JAW-B"
+          ]
+        },
+        "base_part_ids": [
+          "node-2"
+        ],
+        "moving_part_ids": [
+          "node-8"
+        ],
+        "role_assignments": [
+          {
+            "part_id": "node-2",
+            "role": "base",
+            "reason": "固定钳座在该步骤中承担base角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-B"
+            ],
+            "confidence": "High"
+          },
+          {
+            "part_id": "node-8",
+            "role": "moving",
+            "reason": "钳口板B在该步骤中承担moving角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-B"
+            ],
+            "confidence": "High"
+          }
+        ],
+        "assembly_surfaces": [
+          {
+            "surface_id": null,
+            "part_id": "node-2",
+            "role": "assembly_surface",
+            "geometry_type": "planar",
+            "description": "固定钳座钳口安装面与2×M8孔系",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-B"
+            ],
+            "confidence": "Medium"
+          },
+          {
+            "surface_id": null,
+            "part_id": "node-8",
+            "role": "assembly_surface",
+            "geometry_type": "planar",
+            "description": "钳口板B背面与沉孔组",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-B"
+            ],
+            "confidence": "Medium"
+          }
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [
+            "钳口工作面朝向夹持区域",
+            "两沉孔与M8孔系对正"
+          ],
+          "pose_confidence": "Medium",
+          "evidence_ids": [
+            "E-GEOM",
+            "E-JAW-B"
+          ]
+        },
+        "tooling_requirement": {
+          "gripper_type": "manual_or_unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [
+            "平面贴合",
+            "孔系对正"
+          ],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "钳口板B安装面与固定钳座对应平面贴合，孔系对正",
+        "verification_need": [
+          "检查钳口板方向和贴合状态"
+        ],
+        "evidence_ids": [
+          "E-GEOM",
+          "E-JAW-B"
+        ],
+        "confidence": "High"
+      },
+      "direction": null,
+      "prerequisites": [
+        "S1"
+      ],
+      "blockers_resolved": [],
+      "data_evidence_ids": [
+        "E-GEOM",
+        "E-JAW-B"
+      ],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "High",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S3",
+      "label": "紧固固定侧钳口板",
+      "parts": [
+        "node-2",
+        "node-8",
+        "node-9",
+        "node-10"
+      ],
+      "subassembly_id": null,
+      "assembly_type": "fastening_like",
+      "process_primitive": "threaded_fastening",
+      "operation": "安装内六角螺钉C、D，固定钳口板B。",
+      "interface_spec": {
+        "process_primitive": "threaded_fastening",
+        "field_evidence_ids": {
+          "prim": [
+            "E-GEOM",
+            "E-JAW-B",
+            "E-RULES"
+          ],
+          "B_M": [
+            "E-GEOM",
+            "E-JAW-B",
+            "E-RULES"
+          ],
+          "F": [
+            "E-GEOM",
+            "E-JAW-B",
+            "E-RULES"
+          ],
+          "Theta": [
+            "E-GEOM",
+            "E-JAW-B",
+            "E-RULES"
+          ],
+          "Gamma": [
+            "E-GEOM",
+            "E-JAW-B",
+            "E-RULES"
+          ]
+        },
+        "base_part_ids": [
+          "node-2",
+          "node-8"
+        ],
+        "moving_part_ids": [
+          "node-9",
+          "node-10"
+        ],
+        "role_assignments": [
+          {
+            "part_id": "node-2",
+            "role": "base",
+            "reason": "固定钳座在该步骤中承担base角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-B",
+              "E-RULES"
+            ],
+            "confidence": "High"
+          },
+          {
+            "part_id": "node-8",
+            "role": "base",
+            "reason": "钳口板B在该步骤中承担base角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-B",
+              "E-RULES"
+            ],
+            "confidence": "High"
+          },
+          {
+            "part_id": "node-9",
+            "role": "moving",
+            "reason": "内六角螺钉C在该步骤中承担moving角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-B",
+              "E-RULES"
+            ],
+            "confidence": "High"
+          },
+          {
+            "part_id": "node-10",
+            "role": "moving",
+            "reason": "内六角螺钉D在该步骤中承担moving角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-B",
+              "E-RULES"
+            ],
+            "confidence": "High"
+          }
+        ],
+        "assembly_surfaces": [
+          {
+            "surface_id": null,
+            "part_id": "node-9",
+            "role": "assembly_surface",
+            "geometry_type": "unknown",
+            "description": "内六角螺钉C螺纹与头部支承面",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-B"
+            ],
+            "confidence": "Medium"
+          },
+          {
+            "surface_id": null,
+            "part_id": "node-10",
+            "role": "assembly_surface",
+            "geometry_type": "unknown",
+            "description": "内六角螺钉D螺纹与头部支承面",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-B"
+            ],
+            "confidence": "Medium"
+          }
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": "按对称、交错、逐步方式拧紧；扭矩未给定",
+          "orientation_constraints": [
+            "沿两孔轴分别旋入"
+          ],
+          "pose_confidence": "Medium",
+          "evidence_ids": [
+            "E-GEOM",
+            "E-JAW-B",
+            "E-RULES"
+          ]
+        },
+        "tooling_requirement": {
+          "gripper_type": "manual_or_unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [
+            "内六角旋转驱动",
+            "逐步交错紧固"
+          ],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "两枚独立M8紧固件通过钳口板沉孔旋入固定钳座螺纹孔",
+        "verification_need": [
+          "紧固后检查钳口板贴合",
+          "扭矩需由企业规范补充"
+        ],
+        "evidence_ids": [
+          "E-GEOM",
+          "E-JAW-B",
+          "E-RULES"
+        ],
+        "confidence": "High"
+      },
+      "direction": null,
+      "prerequisites": [
+        "S2"
+      ],
+      "blockers_resolved": [],
+      "data_evidence_ids": [
+        "E-GEOM",
+        "E-JAW-B",
+        "E-RULES"
+      ],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "High",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S4",
+      "label": "定位活动侧钳口板",
+      "parts": [
+        "node-4",
+        "node-5"
+      ],
+      "subassembly_id": null,
+      "assembly_type": "stacking",
+      "process_primitive": "planar_mating",
+      "operation": "将钳口板A贴合并定位于活动钳身的钳口安装面。",
+      "interface_spec": {
+        "process_primitive": "planar_mating",
+        "field_evidence_ids": {
+          "prim": [
+            "E-GEOM",
+            "E-JAW-A"
+          ],
+          "B_M": [
+            "E-GEOM",
+            "E-JAW-A"
+          ],
+          "F": [
+            "E-GEOM",
+            "E-JAW-A"
+          ],
+          "Theta": [
+            "E-GEOM",
+            "E-JAW-A"
+          ],
+          "Gamma": [
+            "E-GEOM",
+            "E-JAW-A"
+          ]
+        },
+        "base_part_ids": [
+          "node-4"
+        ],
+        "moving_part_ids": [
+          "node-5"
+        ],
+        "role_assignments": [
+          {
+            "part_id": "node-4",
+            "role": "base",
+            "reason": "活动钳身在该步骤中承担base角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-A"
+            ],
+            "confidence": "High"
+          },
+          {
+            "part_id": "node-5",
+            "role": "moving",
+            "reason": "钳口板A在该步骤中承担moving角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-A"
+            ],
+            "confidence": "High"
+          }
+        ],
+        "assembly_surfaces": [
+          {
+            "surface_id": null,
+            "part_id": "node-4",
+            "role": "assembly_surface",
+            "geometry_type": "planar",
+            "description": "活动钳身钳口安装面与2×M8孔系",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-A"
+            ],
+            "confidence": "Medium"
+          },
+          {
+            "surface_id": null,
+            "part_id": "node-5",
+            "role": "assembly_surface",
+            "geometry_type": "planar",
+            "description": "钳口板A背面与沉孔组",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-A"
+            ],
+            "confidence": "Medium"
+          }
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [
+            "钳口工作面朝向夹持区域",
+            "两沉孔与M8孔系对正"
+          ],
+          "pose_confidence": "Medium",
+          "evidence_ids": [
+            "E-GEOM",
+            "E-JAW-A"
+          ]
+        },
+        "tooling_requirement": {
+          "gripper_type": "manual_or_unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [
+            "平面贴合",
+            "孔系对正"
+          ],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "钳口板A安装面与活动钳身对应平面贴合，孔系对正",
+        "verification_need": [
+          "检查钳口板方向和贴合状态"
+        ],
+        "evidence_ids": [
+          "E-GEOM",
+          "E-JAW-A"
+        ],
+        "confidence": "High"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [
+        "E-GEOM",
+        "E-JAW-A"
+      ],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "High",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S5",
+      "label": "紧固活动侧钳口板",
+      "parts": [
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7"
+      ],
+      "subassembly_id": null,
+      "assembly_type": "fastening_like",
+      "process_primitive": "threaded_fastening",
+      "operation": "安装内六角螺钉A、B，固定钳口板A。",
+      "interface_spec": {
+        "process_primitive": "threaded_fastening",
+        "field_evidence_ids": {
+          "prim": [
+            "E-GEOM",
+            "E-JAW-A",
+            "E-RULES"
+          ],
+          "B_M": [
+            "E-GEOM",
+            "E-JAW-A",
+            "E-RULES"
+          ],
+          "F": [
+            "E-GEOM",
+            "E-JAW-A",
+            "E-RULES"
+          ],
+          "Theta": [
+            "E-GEOM",
+            "E-JAW-A",
+            "E-RULES"
+          ],
+          "Gamma": [
+            "E-GEOM",
+            "E-JAW-A",
+            "E-RULES"
+          ]
+        },
+        "base_part_ids": [
+          "node-4",
+          "node-5"
+        ],
+        "moving_part_ids": [
+          "node-6",
+          "node-7"
+        ],
+        "role_assignments": [
+          {
+            "part_id": "node-4",
+            "role": "base",
+            "reason": "活动钳身在该步骤中承担base角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-A",
+              "E-RULES"
+            ],
+            "confidence": "High"
+          },
+          {
+            "part_id": "node-5",
+            "role": "base",
+            "reason": "钳口板A在该步骤中承担base角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-A",
+              "E-RULES"
+            ],
+            "confidence": "High"
+          },
+          {
+            "part_id": "node-6",
+            "role": "moving",
+            "reason": "内六角螺钉A在该步骤中承担moving角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-A",
+              "E-RULES"
+            ],
+            "confidence": "High"
+          },
+          {
+            "part_id": "node-7",
+            "role": "moving",
+            "reason": "内六角螺钉B在该步骤中承担moving角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-A",
+              "E-RULES"
+            ],
+            "confidence": "High"
+          }
+        ],
+        "assembly_surfaces": [
+          {
+            "surface_id": null,
+            "part_id": "node-6",
+            "role": "assembly_surface",
+            "geometry_type": "unknown",
+            "description": "内六角螺钉A螺纹与头部支承面",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-A"
+            ],
+            "confidence": "Medium"
+          },
+          {
+            "surface_id": null,
+            "part_id": "node-7",
+            "role": "assembly_surface",
+            "geometry_type": "unknown",
+            "description": "内六角螺钉B螺纹与头部支承面",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-JAW-A"
+            ],
+            "confidence": "Medium"
+          }
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": "按对称、交错、逐步方式拧紧；扭矩未给定",
+          "orientation_constraints": [
+            "沿两孔轴分别旋入"
+          ],
+          "pose_confidence": "Medium",
+          "evidence_ids": [
+            "E-GEOM",
+            "E-JAW-A",
+            "E-RULES"
+          ]
+        },
+        "tooling_requirement": {
+          "gripper_type": "manual_or_unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [
+            "内六角旋转驱动",
+            "逐步交错紧固"
+          ],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "两枚独立M8紧固件通过钳口板沉孔旋入活动钳身螺纹孔",
+        "verification_need": [
+          "紧固后检查钳口板贴合",
+          "扭矩需由企业规范补充"
+        ],
+        "evidence_ids": [
+          "E-GEOM",
+          "E-JAW-A",
+          "E-RULES"
+        ],
+        "confidence": "High"
+      },
+      "direction": null,
+      "prerequisites": [
+        "S4"
+      ],
+      "blockers_resolved": [],
+      "data_evidence_ids": [
+        "E-GEOM",
+        "E-JAW-A",
+        "E-RULES"
+      ],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "High",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S6",
+      "label": "装入活动钳身",
+      "parts": [
+        "node-2",
+        "node-4"
+      ],
+      "subassembly_id": null,
+      "assembly_type": "insertion",
+      "process_primitive": "cylindrical_insertion",
+      "operation": "将活动钳身装入固定钳座导向结构。",
+      "interface_spec": {
+        "process_primitive": "cylindrical_insertion",
+        "field_evidence_ids": {
+          "prim": [
+            "E-GEOM",
+            "E-GUIDE",
+            "E-GEOMETRY-GATE"
+          ],
+          "B_M": [
+            "E-GEOM",
+            "E-GUIDE",
+            "E-GEOMETRY-GATE"
+          ],
+          "F": [
+            "E-GEOM",
+            "E-GUIDE",
+            "E-GEOMETRY-GATE"
+          ],
+          "Theta": [
+            "E-GEOM",
+            "E-GUIDE",
+            "E-GEOMETRY-GATE"
+          ],
+          "Gamma": [
+            "E-GEOM",
+            "E-GUIDE",
+            "E-GEOMETRY-GATE"
+          ]
+        },
+        "base_part_ids": [
+          "node-2"
+        ],
+        "moving_part_ids": [
+          "node-4"
+        ],
+        "role_assignments": [
+          {
+            "part_id": "node-2",
+            "role": "base",
+            "reason": "固定钳座在该步骤中承担base角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-GUIDE",
+              "E-GEOMETRY-GATE"
+            ],
+            "confidence": "High"
+          },
+          {
+            "part_id": "node-4",
+            "role": "moving",
+            "reason": "活动钳身在该步骤中承担moving角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-GUIDE",
+              "E-GEOMETRY-GATE"
+            ],
+            "confidence": "High"
+          }
+        ],
+        "assembly_surfaces": [
+          {
+            "surface_id": null,
+            "part_id": "node-2",
+            "role": "assembly_surface",
+            "geometry_type": "unknown",
+            "description": "固定钳座导向面",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-GUIDE"
+            ],
+            "confidence": "Medium"
+          },
+          {
+            "surface_id": null,
+            "part_id": "node-4",
+            "role": "assembly_surface",
+            "geometry_type": "unknown",
+            "description": "活动钳身导向配合面",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-GUIDE"
+            ],
+            "confidence": "Medium"
+          }
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "insertion_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [
+            "从固定钳座左侧沿导向轴线正X方向装入"
+          ],
+          "pose_confidence": "Medium",
+          "evidence_ids": [
+            "E-GEOM",
+            "E-GUIDE",
+            "E-GEOMETRY-GATE"
+          ]
+        },
+        "tooling_requirement": {
+          "gripper_type": "manual_or_unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [
+            "导向对正"
+          ],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "固定钳座与活动钳身形成导向移动副",
+        "verification_need": [
+          "确认活动钳身能够沿导向结构移动"
+        ],
+        "evidence_ids": [
+          "E-GEOM",
+          "E-GUIDE",
+          "E-GEOMETRY-GATE"
+        ],
+        "confidence": "High"
+      },
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "prerequisites": [
+        "S1",
+        "S5"
+      ],
+      "blockers_resolved": [],
+      "data_evidence_ids": [
+        "E-GEOM",
+        "E-GUIDE",
+        "E-GEOMETRY-GATE"
+      ],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "High",
+      "requires_geometric_validation": true,
+      "geometric_feasibility": {
+        "candidate_id": "corrected-moving-jaw",
+        "status": "Accepted",
+        "checked_path": true,
+        "max_interference_volume_mm3": 0.0,
+        "first_interference_offset_mm": null,
+        "threshold_mm3": 1e-06,
+        "interfering_pairs": [],
+        "sample_count": 161,
+        "report_path": "C:\\Users\\vv339\\orca\\workspaces\\assembly-sequence-planning-research\\indin-experiments\\results\\vise\\案例一_原始资料\\V05_interference_report.json",
+        "figure_paths": [
+          "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\interference\\20260728T142950Z-paper-v2\\figures\\corrected-moving-jaw.svg"
+        ],
+        "limitations": [
+          "Result is limited to the recorded discrete translation path and sampling interval."
+        ]
+      }
+    },
+    {
+      "step_id": "S7",
+      "label": "装入螺母块",
+      "parts": [
+        "node-3",
+        "node-4"
+      ],
+      "subassembly_id": null,
+      "assembly_type": "insertion",
+      "process_primitive": "cylindrical_insertion",
+      "operation": "将螺母块装入活动钳身内部安装位并完成定位。",
+      "interface_spec": {
+        "process_primitive": "cylindrical_insertion",
+        "field_evidence_ids": {
+          "prim": [
+            "E-GEOM",
+            "E-NUT-JAW"
+          ],
+          "B_M": [
+            "E-GEOM",
+            "E-NUT-JAW"
+          ],
+          "F": [
+            "E-GEOM",
+            "E-NUT-JAW"
+          ],
+          "Theta": [
+            "E-GEOM",
+            "E-NUT-JAW"
+          ],
+          "Gamma": [
+            "E-GEOM",
+            "E-NUT-JAW"
+          ]
+        },
+        "base_part_ids": [
+          "node-4"
+        ],
+        "moving_part_ids": [
+          "node-3"
+        ],
+        "role_assignments": [
+          {
+            "part_id": "node-4",
+            "role": "base",
+            "reason": "活动钳身在该步骤中承担base角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-NUT-JAW"
+            ],
+            "confidence": "High"
+          },
+          {
+            "part_id": "node-3",
+            "role": "moving",
+            "reason": "螺母块在该步骤中承担moving角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-NUT-JAW"
+            ],
+            "confidence": "High"
+          }
+        ],
+        "assembly_surfaces": [
+          {
+            "surface_id": null,
+            "part_id": "node-3",
+            "role": "assembly_surface",
+            "geometry_type": "unknown",
+            "description": "螺母块外部定位面",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-NUT-JAW"
+            ],
+            "confidence": "Medium"
+          },
+          {
+            "surface_id": null,
+            "part_id": "node-4",
+            "role": "assembly_surface",
+            "geometry_type": "unknown",
+            "description": "活动钳身内部安装面",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-NUT-JAW"
+            ],
+            "confidence": "Medium"
+          }
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [
+            "对准活动钳身内部安装位",
+            "保持专用螺钉孔可达"
+          ],
+          "pose_confidence": "Medium",
+          "evidence_ids": [
+            "E-GEOM",
+            "E-NUT-JAW"
+          ]
+        },
+        "tooling_requirement": {
+          "gripper_type": "manual_or_unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [
+            "受控插入",
+            "姿态对正"
+          ],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "螺母块与活动钳身内部安装位形成嵌套定位",
+        "verification_need": [
+          "检查螺母块定位与专用螺钉孔对正"
+        ],
+        "evidence_ids": [
+          "E-GEOM",
+          "E-NUT-JAW"
+        ],
+        "confidence": "High"
+      },
+      "direction": null,
+      "prerequisites": [
+        "S6"
+      ],
+      "blockers_resolved": [],
+      "data_evidence_ids": [
+        "E-GEOM",
+        "E-NUT-JAW"
+      ],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "High",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S8",
+      "label": "安装专用螺钉",
+      "parts": [
+        "node-3",
+        "node-4",
+        "node-11"
+      ],
+      "subassembly_id": null,
+      "assembly_type": "retention",
+      "process_primitive": "threaded_fastening",
+      "operation": "安装M10×1专用螺钉，连接并保持螺母块与活动钳身。",
+      "interface_spec": {
+        "process_primitive": "threaded_fastening",
+        "field_evidence_ids": {
+          "prim": [
+            "E-GEOM",
+            "E-SPECIAL",
+            "E-GEOMETRY-GATE"
+          ],
+          "B_M": [
+            "E-GEOM",
+            "E-SPECIAL",
+            "E-GEOMETRY-GATE"
+          ],
+          "F": [
+            "E-GEOM",
+            "E-SPECIAL",
+            "E-GEOMETRY-GATE"
+          ],
+          "Theta": [
+            "E-GEOM",
+            "E-SPECIAL",
+            "E-GEOMETRY-GATE"
+          ],
+          "Gamma": [
+            "E-GEOM",
+            "E-SPECIAL",
+            "E-GEOMETRY-GATE"
+          ]
+        },
+        "base_part_ids": [
+          "node-4",
+          "node-3"
+        ],
+        "moving_part_ids": [
+          "node-11"
+        ],
+        "role_assignments": [
+          {
+            "part_id": "node-4",
+            "role": "base",
+            "reason": "活动钳身在该步骤中承担base角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-SPECIAL",
+              "E-GEOMETRY-GATE"
+            ],
+            "confidence": "High"
+          },
+          {
+            "part_id": "node-3",
+            "role": "base",
+            "reason": "螺母块在该步骤中承担base角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-SPECIAL",
+              "E-GEOMETRY-GATE"
+            ],
+            "confidence": "High"
+          },
+          {
+            "part_id": "node-11",
+            "role": "moving",
+            "reason": "专用螺钉在该步骤中承担moving角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-SPECIAL",
+              "E-GEOMETRY-GATE"
+            ],
+            "confidence": "High"
+          }
+        ],
+        "assembly_surfaces": [
+          {
+            "surface_id": null,
+            "part_id": "node-11",
+            "role": "assembly_surface",
+            "geometry_type": "thread_like",
+            "description": "M10×1外螺纹",
+            "evidence_ids": [
+              "E-SPECIAL"
+            ],
+            "confidence": "Medium"
+          },
+          {
+            "surface_id": null,
+            "part_id": "node-3",
+            "role": "assembly_surface",
+            "geometry_type": "thread_like",
+            "description": "对应内螺纹",
+            "evidence_ids": [
+              "E-SPECIAL"
+            ],
+            "confidence": "Medium"
+          }
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [
+            "M10×1螺纹轴线对正"
+          ],
+          "pose_confidence": "Medium",
+          "evidence_ids": [
+            "E-GEOM",
+            "E-SPECIAL",
+            "E-GEOMETRY-GATE"
+          ]
+        },
+        "tooling_requirement": {
+          "gripper_type": "manual_or_unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [
+            "螺纹旋合"
+          ],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "专用螺钉外螺纹与螺母块对应螺纹形成保持连接",
+        "verification_need": [
+          "确认螺母块与活动钳身的保持关系"
+        ],
+        "evidence_ids": [
+          "E-GEOM",
+          "E-SPECIAL",
+          "E-GEOMETRY-GATE"
+        ],
+        "confidence": "High"
+      },
+      "direction": null,
+      "prerequisites": [
+        "S7"
+      ],
+      "blockers_resolved": [],
+      "data_evidence_ids": [
+        "E-GEOM",
+        "E-SPECIAL",
+        "E-GEOMETRY-GATE"
+      ],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "High",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S9",
+      "label": "预装大垫圈",
+      "parts": [
+        "node-12",
+        "node-13"
+      ],
+      "subassembly_id": null,
+      "assembly_type": "stacking",
+      "process_primitive": "stacking",
+      "operation": "将大垫圈预装至螺杆右端轴肩位置，保留其外径跨源冲突。",
+      "interface_spec": {
+        "process_primitive": "stacking",
+        "field_evidence_ids": {
+          "prim": [
+            "E-GEOM",
+            "E-LARGE-WASHER",
+            "E-CONFLICT"
+          ],
+          "B_M": [
+            "E-GEOM",
+            "E-LARGE-WASHER",
+            "E-CONFLICT"
+          ],
+          "F": [
+            "E-GEOM",
+            "E-LARGE-WASHER",
+            "E-CONFLICT"
+          ],
+          "Theta": [
+            "E-GEOM",
+            "E-LARGE-WASHER",
+            "E-CONFLICT"
+          ],
+          "Gamma": [
+            "E-GEOM",
+            "E-LARGE-WASHER",
+            "E-CONFLICT"
+          ]
+        },
+        "base_part_ids": [
+          "node-12"
+        ],
+        "moving_part_ids": [
+          "node-13"
+        ],
+        "role_assignments": [
+          {
+            "part_id": "node-12",
+            "role": "base",
+            "reason": "螺杆在该步骤中承担base角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-LARGE-WASHER",
+              "E-CONFLICT"
+            ],
+            "confidence": "High"
+          },
+          {
+            "part_id": "node-13",
+            "role": "moving",
+            "reason": "大垫圈在该步骤中承担moving角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-LARGE-WASHER",
+              "E-CONFLICT"
+            ],
+            "confidence": "High"
+          }
+        ],
+        "assembly_surfaces": [
+          {
+            "surface_id": null,
+            "part_id": "node-12",
+            "role": "assembly_surface",
+            "geometry_type": "unknown",
+            "description": "螺杆右端轴肩",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-LARGE-WASHER"
+            ],
+            "confidence": "Medium"
+          },
+          {
+            "surface_id": null,
+            "part_id": "node-13",
+            "role": "assembly_surface",
+            "geometry_type": "unknown",
+            "description": "大垫圈端面与内孔",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-LARGE-WASHER",
+              "E-CONFLICT"
+            ],
+            "confidence": "Medium"
+          }
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [
+            "沿螺杆轴线套装",
+            "垫圈端面贴靠轴肩"
+          ],
+          "pose_confidence": "Medium",
+          "evidence_ids": [
+            "E-GEOM",
+            "E-LARGE-WASHER",
+            "E-CONFLICT"
+          ]
+        },
+        "tooling_requirement": {
+          "gripper_type": "manual_or_unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [
+            "同轴套装"
+          ],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "大垫圈内孔套入螺杆并贴靠右端轴肩",
+        "verification_need": [
+          "装配前核对大垫圈外径φ30（图纸）/φ28（STEP）冲突"
+        ],
+        "evidence_ids": [
+          "E-GEOM",
+          "E-LARGE-WASHER",
+          "E-CONFLICT"
+        ],
+        "confidence": "Medium"
+      },
+      "direction": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [
+        "E-GEOM",
+        "E-LARGE-WASHER",
+        "E-CONFLICT"
+      ],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "Medium",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S10",
+      "label": "装入并旋合螺杆",
+      "parts": [
+        "node-2",
+        "node-3",
+        "node-12",
+        "node-13"
+      ],
+      "subassembly_id": null,
+      "assembly_type": "insertion",
+      "process_primitive": "shaft_hole_insertion",
+      "operation": "由固定钳座右端沿主轴方向装入螺杆，使其通过支承孔并与螺母块旋合；大垫圈位于轴肩与固定钳座之间。",
+      "interface_spec": {
+        "process_primitive": "shaft_hole_insertion",
+        "field_evidence_ids": {
+          "prim": [
+            "E-GEOM",
+            "E-SCREW-SUPPORT",
+            "E-THREAD",
+            "E-LARGE-WASHER"
+          ],
+          "B_M": [
+            "E-GEOM",
+            "E-SCREW-SUPPORT",
+            "E-THREAD",
+            "E-LARGE-WASHER"
+          ],
+          "F": [
+            "E-GEOM",
+            "E-SCREW-SUPPORT",
+            "E-THREAD",
+            "E-LARGE-WASHER"
+          ],
+          "Theta": [
+            "E-GEOM",
+            "E-SCREW-SUPPORT",
+            "E-THREAD",
+            "E-LARGE-WASHER"
+          ],
+          "Gamma": [
+            "E-GEOM",
+            "E-SCREW-SUPPORT",
+            "E-THREAD",
+            "E-LARGE-WASHER"
+          ]
+        },
+        "base_part_ids": [
+          "node-2",
+          "node-3"
+        ],
+        "moving_part_ids": [
+          "node-12",
+          "node-13"
+        ],
+        "role_assignments": [
+          {
+            "part_id": "node-2",
+            "role": "base",
+            "reason": "固定钳座在该步骤中承担base角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-SCREW-SUPPORT",
+              "E-THREAD",
+              "E-LARGE-WASHER"
+            ],
+            "confidence": "High"
+          },
+          {
+            "part_id": "node-3",
+            "role": "base",
+            "reason": "螺母块在该步骤中承担base角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-SCREW-SUPPORT",
+              "E-THREAD",
+              "E-LARGE-WASHER"
+            ],
+            "confidence": "High"
+          },
+          {
+            "part_id": "node-12",
+            "role": "moving",
+            "reason": "螺杆在该步骤中承担moving角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-SCREW-SUPPORT",
+              "E-THREAD",
+              "E-LARGE-WASHER"
+            ],
+            "confidence": "High"
+          },
+          {
+            "part_id": "node-13",
+            "role": "moving",
+            "reason": "大垫圈在该步骤中承担moving角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-SCREW-SUPPORT",
+              "E-THREAD",
+              "E-LARGE-WASHER"
+            ],
+            "confidence": "High"
+          }
+        ],
+        "assembly_surfaces": [
+          {
+            "surface_id": null,
+            "part_id": "node-2",
+            "role": "assembly_surface",
+            "geometry_type": "cylindrical",
+            "description": "φ18H8支承孔",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-SCREW-SUPPORT"
+            ],
+            "confidence": "Medium"
+          },
+          {
+            "surface_id": null,
+            "part_id": "node-12",
+            "role": "assembly_surface",
+            "geometry_type": "cylindrical",
+            "description": "φ18f7轴颈与传动螺纹",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-SCREW-SUPPORT",
+              "E-THREAD"
+            ],
+            "confidence": "Medium"
+          },
+          {
+            "surface_id": null,
+            "part_id": "node-3",
+            "role": "assembly_surface",
+            "geometry_type": "thread_like",
+            "description": "螺母块传动内螺纹",
+            "evidence_ids": [
+              "E-THREAD"
+            ],
+            "confidence": "Medium"
+          }
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "insertion_axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "rotation_axis": null,
+          "required_rotation": "进入螺母块后绕主轴旋合；圈数未由资料给定",
+          "orientation_constraints": [
+            "从右端沿主轴负X方向装入",
+            "保持螺杆与支承孔、螺母块同轴"
+          ],
+          "pose_confidence": "Medium",
+          "evidence_ids": [
+            "E-GEOM",
+            "E-SCREW-SUPPORT",
+            "E-THREAD",
+            "E-LARGE-WASHER"
+          ]
+        },
+        "tooling_requirement": {
+          "gripper_type": "manual_or_unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [
+            "轴向插入",
+            "同轴对正",
+            "旋转驱动"
+          ],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "螺杆—固定钳座形成轴孔支承，螺杆—螺母块形成螺纹传动副",
+        "verification_need": [
+          "检查支承配合、传动灵活性及轴向端部位置"
+        ],
+        "evidence_ids": [
+          "E-GEOM",
+          "E-SCREW-SUPPORT",
+          "E-THREAD",
+          "E-LARGE-WASHER"
+        ],
+        "confidence": "High"
+      },
+      "direction": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "prerequisites": [
+        "S6",
+        "S8",
+        "S9"
+      ],
+      "blockers_resolved": [],
+      "data_evidence_ids": [
+        "E-GEOM",
+        "E-SCREW-SUPPORT",
+        "E-THREAD",
+        "E-LARGE-WASHER"
+      ],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "High",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S11",
+      "label": "安装小垫圈",
+      "parts": [
+        "node-2",
+        "node-12",
+        "node-16"
+      ],
+      "subassembly_id": null,
+      "assembly_type": "stacking",
+      "process_primitive": "stacking",
+      "operation": "将小垫圈套装于螺杆左端并贴靠固定钳座左端面。",
+      "interface_spec": {
+        "process_primitive": "stacking",
+        "field_evidence_ids": {
+          "prim": [
+            "E-GEOM",
+            "E-SMALL-WASHER"
+          ],
+          "B_M": [
+            "E-GEOM",
+            "E-SMALL-WASHER"
+          ],
+          "F": [
+            "E-GEOM",
+            "E-SMALL-WASHER"
+          ],
+          "Theta": [
+            "E-GEOM",
+            "E-SMALL-WASHER"
+          ],
+          "Gamma": [
+            "E-GEOM",
+            "E-SMALL-WASHER"
+          ]
+        },
+        "base_part_ids": [
+          "node-2",
+          "node-12"
+        ],
+        "moving_part_ids": [
+          "node-16"
+        ],
+        "role_assignments": [
+          {
+            "part_id": "node-2",
+            "role": "base",
+            "reason": "固定钳座在该步骤中承担base角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-SMALL-WASHER"
+            ],
+            "confidence": "High"
+          },
+          {
+            "part_id": "node-12",
+            "role": "base",
+            "reason": "螺杆在该步骤中承担base角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-SMALL-WASHER"
+            ],
+            "confidence": "High"
+          },
+          {
+            "part_id": "node-16",
+            "role": "moving",
+            "reason": "小垫圈在该步骤中承担moving角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-SMALL-WASHER"
+            ],
+            "confidence": "High"
+          }
+        ],
+        "assembly_surfaces": [
+          {
+            "surface_id": null,
+            "part_id": "node-16",
+            "role": "assembly_surface",
+            "geometry_type": "unknown",
+            "description": "小垫圈端面与φ13内孔",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-SMALL-WASHER"
+            ],
+            "confidence": "Medium"
+          },
+          {
+            "surface_id": null,
+            "part_id": "node-2",
+            "role": "assembly_surface",
+            "geometry_type": "planar",
+            "description": "固定钳座左端支承面",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-SMALL-WASHER"
+            ],
+            "confidence": "Medium"
+          }
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [
+            "由左端沿正X方向套装"
+          ],
+          "pose_confidence": "Medium",
+          "evidence_ids": [
+            "E-GEOM",
+            "E-SMALL-WASHER"
+          ]
+        },
+        "tooling_requirement": {
+          "gripper_type": "manual_or_unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [
+            "同轴套装"
+          ],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "小垫圈φ13内孔套入螺杆左端并与固定钳座左端面贴合",
+        "verification_need": [
+          "确认小垫圈尺寸φ24/φ13×4 mm及贴合状态"
+        ],
+        "evidence_ids": [
+          "E-GEOM",
+          "E-SMALL-WASHER"
+        ],
+        "confidence": "High"
+      },
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "prerequisites": [
+        "S10"
+      ],
+      "blockers_resolved": [],
+      "data_evidence_ids": [
+        "E-GEOM",
+        "E-SMALL-WASHER"
+      ],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "High",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S12",
+      "label": "安装圆环",
+      "parts": [
+        "node-12",
+        "node-14",
+        "node-16"
+      ],
+      "subassembly_id": null,
+      "assembly_type": "retention",
+      "process_primitive": "shaft_hole_insertion",
+      "operation": "将圆环套装于螺杆左端，并使配作φ4销孔对正。",
+      "interface_spec": {
+        "process_primitive": "shaft_hole_insertion",
+        "field_evidence_ids": {
+          "prim": [
+            "E-GEOM",
+            "E-RING",
+            "E-PIN"
+          ],
+          "B_M": [
+            "E-GEOM",
+            "E-RING",
+            "E-PIN"
+          ],
+          "F": [
+            "E-GEOM",
+            "E-RING",
+            "E-PIN"
+          ],
+          "Theta": [
+            "E-GEOM",
+            "E-RING",
+            "E-PIN"
+          ],
+          "Gamma": [
+            "E-GEOM",
+            "E-RING",
+            "E-PIN"
+          ]
+        },
+        "base_part_ids": [
+          "node-12",
+          "node-16"
+        ],
+        "moving_part_ids": [
+          "node-14"
+        ],
+        "role_assignments": [
+          {
+            "part_id": "node-12",
+            "role": "base",
+            "reason": "螺杆在该步骤中承担base角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-RING",
+              "E-PIN"
+            ],
+            "confidence": "High"
+          },
+          {
+            "part_id": "node-16",
+            "role": "base",
+            "reason": "小垫圈在该步骤中承担base角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-RING",
+              "E-PIN"
+            ],
+            "confidence": "High"
+          },
+          {
+            "part_id": "node-14",
+            "role": "moving",
+            "reason": "圆环在该步骤中承担moving角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-RING",
+              "E-PIN"
+            ],
+            "confidence": "High"
+          }
+        ],
+        "assembly_surfaces": [
+          {
+            "surface_id": null,
+            "part_id": "node-14",
+            "role": "assembly_surface",
+            "geometry_type": "unknown",
+            "description": "圆环内孔与φ4配作销孔",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-RING",
+              "E-PIN"
+            ],
+            "confidence": "Medium"
+          },
+          {
+            "surface_id": null,
+            "part_id": "node-12",
+            "role": "assembly_surface",
+            "geometry_type": "unknown",
+            "description": "螺杆左端轴段与φ4横孔",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-RING",
+              "E-PIN"
+            ],
+            "confidence": "Medium"
+          }
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "insertion_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [
+            "由左端沿正X方向套装",
+            "绕主轴调整至φ4孔对正"
+          ],
+          "pose_confidence": "Medium",
+          "evidence_ids": [
+            "E-GEOM",
+            "E-RING",
+            "E-PIN"
+          ]
+        },
+        "tooling_requirement": {
+          "gripper_type": "manual_or_unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [
+            "同轴套装",
+            "孔位对正"
+          ],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "圆环内孔套装于螺杆端部，横向销孔与螺杆端孔对正",
+        "verification_need": [
+          "确认圆环与螺杆配作孔贯通"
+        ],
+        "evidence_ids": [
+          "E-GEOM",
+          "E-RING",
+          "E-PIN"
+        ],
+        "confidence": "High"
+      },
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "prerequisites": [
+        "S11"
+      ],
+      "blockers_resolved": [],
+      "data_evidence_ids": [
+        "E-GEOM",
+        "E-RING",
+        "E-PIN"
+      ],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "High",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S13",
+      "label": "安装销4×20",
+      "parts": [
+        "node-12",
+        "node-14",
+        "node-15"
+      ],
+      "subassembly_id": null,
+      "assembly_type": "retention",
+      "process_primitive": "pin_insertion",
+      "operation": "在圆环与螺杆端部的φ4孔对正后安装销4×20。",
+      "interface_spec": {
+        "process_primitive": "pin_insertion",
+        "field_evidence_ids": {
+          "prim": [
+            "E-GEOM",
+            "E-PIN"
+          ],
+          "B_M": [
+            "E-GEOM",
+            "E-PIN"
+          ],
+          "F": [
+            "E-GEOM",
+            "E-PIN"
+          ],
+          "Theta": [
+            "E-GEOM",
+            "E-PIN"
+          ],
+          "Gamma": [
+            "E-GEOM",
+            "E-PIN"
+          ]
+        },
+        "base_part_ids": [
+          "node-12",
+          "node-14"
+        ],
+        "moving_part_ids": [
+          "node-15"
+        ],
+        "role_assignments": [
+          {
+            "part_id": "node-12",
+            "role": "base",
+            "reason": "螺杆在该步骤中承担base角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-PIN"
+            ],
+            "confidence": "High"
+          },
+          {
+            "part_id": "node-14",
+            "role": "base",
+            "reason": "圆环在该步骤中承担base角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-PIN"
+            ],
+            "confidence": "High"
+          },
+          {
+            "part_id": "node-15",
+            "role": "moving",
+            "reason": "销4×20在该步骤中承担moving角色",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-PIN"
+            ],
+            "confidence": "High"
+          }
+        ],
+        "assembly_surfaces": [
+          {
+            "surface_id": null,
+            "part_id": "node-15",
+            "role": "assembly_surface",
+            "geometry_type": "cylindrical",
+            "description": "销外圆柱面",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-PIN"
+            ],
+            "confidence": "Medium"
+          },
+          {
+            "surface_id": null,
+            "part_id": "node-14",
+            "role": "assembly_surface",
+            "geometry_type": "cylindrical",
+            "description": "圆环φ4配作孔",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-PIN"
+            ],
+            "confidence": "Medium"
+          },
+          {
+            "surface_id": null,
+            "part_id": "node-12",
+            "role": "assembly_surface",
+            "geometry_type": "cylindrical",
+            "description": "螺杆端部φ4横孔",
+            "evidence_ids": [
+              "E-GEOM",
+              "E-PIN"
+            ],
+            "confidence": "Medium"
+          }
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [
+            "圆环与螺杆φ4孔同轴"
+          ],
+          "pose_confidence": "Medium",
+          "evidence_ids": [
+            "E-GEOM",
+            "E-PIN"
+          ]
+        },
+        "tooling_requirement": {
+          "gripper_type": "manual_or_unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [
+            "孔位对正"
+          ],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "销4×20连接圆环与螺杆端部的对正φ4孔",
+        "verification_need": [
+          "确认圆环—螺杆—销连接关系形成"
+        ],
+        "evidence_ids": [
+          "E-GEOM",
+          "E-PIN"
+        ],
+        "confidence": "High"
+      },
+      "direction": null,
+      "prerequisites": [
+        "S12"
+      ],
+      "blockers_resolved": [],
+      "data_evidence_ids": [
+        "E-GEOM",
+        "E-PIN"
+      ],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "High",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    }
+  ],
+  "subassemblies": [
+    {
+      "subassembly_id": "SA-FIXED-JAW-PLATE",
+      "label": "固定侧钳口板支路",
+      "parts": [
+        "node-2",
+        "node-8",
+        "node-9",
+        "node-10"
+      ],
+      "internal_step_ids": [
+        "S2",
+        "S3"
+      ],
+      "merge_step_id": null,
+      "rationale": "固定侧钳口板及其紧固件在传动机构装配前完成。",
+      "evidence_ids": [
+        "E-GEOM",
+        "E-JAW-B",
+        "E-RULES"
+      ],
+      "confidence": "High"
+    },
+    {
+      "subassembly_id": "SA-MOVING-JAW-PLATE",
+      "label": "活动侧钳口板支路",
+      "parts": [
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7"
+      ],
+      "internal_step_ids": [
+        "S4",
+        "S5"
+      ],
+      "merge_step_id": "S6",
+      "rationale": "活动侧钳口板先固定于活动钳身，再将活动钳身装入固定钳座。",
+      "evidence_ids": [
+        "E-GEOM",
+        "E-JAW-A",
+        "E-GEOMETRY-GATE"
+      ],
+      "confidence": "High"
+    }
+  ],
+  "open_risks": [
+    {
+      "risk_id": "R1",
+      "description": "大垫圈外径存在φ30 mm（图纸）与φ28 mm（STEP）的跨源冲突。",
+      "affected_parts": [
+        "node-13"
+      ],
+      "affected_steps": [
+        "S5",
+        "S6"
+      ],
+      "evidence_ids": [
+        "E-CONFLICT"
+      ],
+      "severity": "High",
+      "recommended_review": "装配执行前核对设计更改单、实物或受控BOM版本。"
+    },
+    {
+      "risk_id": "R2",
+      "description": "关键装入路径采用1 mm间隔的离散平移采样，结论不等同于连续六自由度机器人轨迹验证。",
+      "affected_parts": [
+        "node-2",
+        "node-3",
+        "node-4",
+        "node-11",
+        "node-12"
+      ],
+      "affected_steps": [
+        "S6",
+        "S10"
+      ],
+      "evidence_ids": [
+        "E-GEOM",
+        "E-GEOMETRY-GATE"
+      ],
+      "severity": "Low",
+      "recommended_review": "若后续扩展到执行级规划，再补充连续碰撞检测和机器人可达性验证。"
+    }
+  ],
+  "knowledge_gaps": [
+    {
+      "gap_id": "G1",
+      "target": "node-13.outer_diameter",
+      "reason": "大垫圈外径的STEP几何值与图纸标注不一致。",
+      "current_best_level": "L_KG_traceable_triple",
+      "evidence_ids": [
+        "E-CONFLICT"
+      ],
+      "affected_parts": [
+        "node-13"
+      ],
+      "affected_steps": [
+        "S5",
+        "S6"
+      ],
+      "missing_evidence": [
+        "受控设计版本、实物测量或更改单"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "G2",
+      "target": "assembly_surfaces",
+      "reason": "多数工艺接口已形成文字级配合语义，但尚未完成全部语义特征到唯一CAD面标识的绑定。",
+      "current_best_level": "L1_geometry_fact",
+      "evidence_ids": [
+        "E-GEOM"
+      ],
+      "affected_parts": [
+        "node-2",
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16"
+      ],
+      "affected_steps": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ],
+      "missing_evidence": [
+        "经审核的CAD面级装配标注"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "G3",
+      "target": "execution_motion_path",
+      "reason": "当前案例验证装配先后关系与关键直线装入路径；连续六自由度机器人轨迹不属于本案例输出边界。",
+      "current_best_level": "L1_geometry_fact",
+      "evidence_ids": [
+        "E-GEOM",
+        "E-GEOMETRY-GATE"
+      ],
+      "affected_parts": [
+        "node-2",
+        "node-3",
+        "node-4",
+        "node-11",
+        "node-12"
+      ],
+      "affected_steps": [
+        "S6",
+        "S10"
+      ],
+      "missing_evidence": [
+        "连续碰撞检测、机器人运动学与可达性验证"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "future_execution_level_validation",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "G4",
+      "target": "visual_evidence",
+      "reason": "已归档由精确几何检验生成的路径对比图，但其作为L1几何证据的可视化，不重复计为独立L2视觉证据。",
+      "current_best_level": "L1_geometry_fact",
+      "evidence_ids": [
+        "E-GEOM",
+        "E-GUIDE",
+        "E-THREAD",
+        "E-GEOMETRY-GATE"
+      ],
+      "affected_parts": [
+        "node-2",
+        "node-3",
+        "node-4",
+        "node-11",
+        "node-12"
+      ],
+      "affected_steps": [
+        "S6",
+        "S7",
+        "S8",
+        "S10"
+      ],
+      "missing_evidence": [
+        "由独立视觉取证与质量评估模块生成的合格L2制品"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "optional_visual_cross_check",
+      "human_review_required": true
+    }
+  ],
+  "global_assumptions": [
+    "输出是富语义零件装配序列，不是详细装配工艺卡、唯一最优序列或机器人轨迹。",
+    "清洗、润滑和终检作为前置/验证要求，不单列为零件装配节点。",
+    "装配力、扭矩和具体工装型号不属于本案例的序列评价范围。",
+    "设计说明书第8页通用虎钳示意不作为本产品专属结构证据。"
+  ],
+  "human_review_items": [
+    "核对大垫圈外径跨源冲突。",
+    "确认关键语义配合面与唯一CAD面标识的绑定。",
+    "若扩展到执行级规划，再补充连续碰撞检测和机器人可达性验证。"
+  ],
+  "metadata": {
+    "case_id": "vise_complete_v2",
+    "source_step_sha256": "B34293B60F71B9A9109D7FD783D3DC783DC6D238570A29592BBB96F81FE28879",
+    "bom_type_coverage": "11/11",
+    "instance_coverage": "15/15",
+    "qualified_visual_evidence_count": 0,
+    "geometric_gate_report": "C:\\Users\\vv339\\orca\\workspaces\\assembly-sequence-planning-research\\indin-experiments\\results\\vise\\案例一_原始资料\\V05_interference_report.json",
+    "rejected_candidate": {
+      "candidate_id": "original-preassembly",
+      "status": "Rejected",
+      "checked_path": true,
+      "max_interference_volume_mm3": 4403.510286442836,
+      "first_interference_offset_mm": 74.0,
+      "threshold_mm3": 1e-06,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-3"
+        ]
+      ],
+      "sample_count": 161,
+      "report_path": "C:\\Users\\vv339\\orca\\workspaces\\assembly-sequence-planning-research\\indin-experiments\\results\\vise\\案例一_原始资料\\V05_interference_report.json",
+      "figure_paths": [
+        "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\interference\\20260728T142950Z-paper-v2\\figures\\original-preassembly.svg"
+      ],
+      "limitations": [
+        "Result is limited to the recorded discrete translation path and sampling interval."
+      ]
+    },
+    "replanning": {
+      "iterations": 1,
+      "rejected_candidate_ids": [
+        "original-preassembly"
+      ],
+      "feedback_constraint": [
+        "node-4",
+        "node-3",
+        "node-11"
+      ],
+      "interference_report": "C:\\Users\\vv339\\orca\\workspaces\\assembly-sequence-planning-research\\indin-experiments\\results\\vise\\案例一_原始资料\\V05_interference_report.json"
+    },
+    "evidence_gate": {
+      "tau": "L2_or_LKG",
+      "Kmax": 2,
+      "q_min": 0.65,
+      "valid": true,
+      "issue_count": 0
+    }
+  }
+}

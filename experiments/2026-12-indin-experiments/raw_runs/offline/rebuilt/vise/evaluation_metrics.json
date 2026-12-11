@@ -1,0 +1,124 @@
+{
+  "component_coverage": {
+    "covered": 15,
+    "total": 15,
+    "rate": 1.0
+  },
+  "dag": {
+    "nodes": 13,
+    "edges": 13,
+    "has_cycle": false,
+    "unresolved_cycles": 0
+  },
+  "sequence_steps": 13,
+  "semantic_field_completion": {
+    "prim": {
+      "filled": 13,
+      "total": 13,
+      "rate": 1.0
+    },
+    "B_M": {
+      "filled": 13,
+      "total": 13,
+      "rate": 1.0
+    },
+    "F": {
+      "filled": 13,
+      "total": 13,
+      "rate": 1.0
+    },
+    "Theta": {
+      "filled": 13,
+      "total": 13,
+      "rate": 1.0
+    },
+    "Gamma": {
+      "filled": 13,
+      "total": 13,
+      "rate": 1.0
+    }
+  },
+  "interface_evidence_binding": {
+    "steps_with_evidence": 13,
+    "total": 13,
+    "rate": 1.0
+  },
+  "strict_field_evidence_coverage": {
+    "prim": {
+      "covered": 13,
+      "total": 13,
+      "rate": 1.0
+    },
+    "B_M": {
+      "covered": 13,
+      "total": 13,
+      "rate": 1.0
+    },
+    "F": {
+      "covered": 13,
+      "total": 13,
+      "rate": 1.0
+    },
+    "Theta": {
+      "covered": 13,
+      "total": 13,
+      "rate": 1.0
+    },
+    "Gamma": {
+      "covered": 13,
+      "total": 13,
+      "rate": 1.0
+    }
+  },
+  "exact_face_id_binding": {
+    "steps_with_unique_face_ids": 0,
+    "total": 13,
+    "rate": 0.0
+  },
+  "qualified_visual_evidence": 0,
+  "geometric_feasibility_gate": {
+    "required_steps": 1,
+    "accepted_steps": 1,
+    "rejected_initial_candidate": {
+      "candidate_id": "original-preassembly",
+      "status": "Rejected",
+      "checked_path": true,
+      "max_interference_volume_mm3": 4403.510286442836,
+      "first_interference_offset_mm": 74.0,
+      "threshold_mm3": 1e-06,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-3"
+        ]
+      ],
+      "sample_count": 161,
+      "report_path": "C:\\Users\\vv339\\orca\\workspaces\\assembly-sequence-planning-research\\indin-experiments\\results\\vise\\案例一_原始资料\\V05_interference_report.json",
+      "figure_paths": [
+        "D:\\文档\\论文备份\\0726补充案例与图\\案例研究工作区\\04_运行产物\\huqian_complete_v2\\interference\\20260728T142950Z-paper-v2\\figures\\original-preassembly.svg"
+      ],
+      "limitations": [
+        "Result is limited to the recorded discrete translation path and sampling interval."
+      ]
+    }
+  },
+  "confidence_distribution": {
+    "High": 11,
+    "Medium": 2,
+    "Low": 0,
+    "Unknown": 0
+  },
+  "knowledge_gaps": 4,
+  "open_risks": 2,
+  "human_review_items": 3,
+  "evidence_gate": {
+    "schema_version": "step-to-process/evidence-gate-report/v1",
+    "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+    "valid": true,
+    "issues": [],
+    "added_gap_ids": [],
+    "downgraded_steps": [],
+    "downgraded_edges": [],
+    "candidate_states": {}
+  }
+}

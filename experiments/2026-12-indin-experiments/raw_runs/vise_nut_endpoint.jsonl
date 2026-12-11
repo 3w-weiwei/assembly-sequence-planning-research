@@ -1,0 +1,14 @@
+{"step_sha256": "B34293B60F71B9A9109D7FD783D3DC783DC6D238570A29592BBB96F81FE28879", "pose_offset_mm": 0.0, "moving": "node-3", "method": "single Build with OCCT parallel execution and unchanged default fuzzy value"}
+{"static": "node-2", "status": "started", "fuzzy_mm": 1e-07}
+{"static": "node-2", "status": "done", "volume_mm3": 0.0, "wall_s": 0.17558979999739677}
+{"static": "node-4", "status": "started", "fuzzy_mm": 1e-07}
+{"static": "node-4", "status": "done", "volume_mm3": 0.0, "wall_s": 0.11191960000724066}
+{"static": "node-5", "status": "started", "fuzzy_mm": 1e-07}
+{"static": "node-5", "status": "done", "volume_mm3": 0.0, "wall_s": 0.41467980000015814}
+{"static": "node-6", "status": "started", "fuzzy_mm": 1e-07}
+{"static": "node-6", "status": "done", "volume_mm3": 0.0, "wall_s": 0.0975860000035027}
+{"static": "node-7", "status": "started", "fuzzy_mm": 1e-07}
+{"static": "node-7", "status": "done", "volume_mm3": 0.0, "wall_s": 0.0928282999957446}
+{"static": "node-8", "status": "bbox_disjoint", "volume_mm3": 0.0}
+{"static": "node-9", "status": "bbox_disjoint", "volume_mm3": 0.0}
+{"static": "node-10", "status": "bbox_disjoint", "volume_mm3": 0.0}

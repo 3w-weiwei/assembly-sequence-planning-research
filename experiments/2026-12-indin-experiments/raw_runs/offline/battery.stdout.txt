@@ -1,0 +1,3 @@
+{"plan_valid": true, "gate_issue_count": 0, "steps": 6, "part_analyses": 19, "dag_nodes": 6, "dag_edges": 5, "knowledge_gaps": 7, "output_dir": "<repo>\\.local-rebuild\\battery"}
+
+battery: all 15 archived metric groups match

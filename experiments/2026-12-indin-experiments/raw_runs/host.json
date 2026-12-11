@@ -1,0 +1,104 @@
+{
+    "checked_at":  "2026-12-11T16:20:34.7067030+00:00",
+    "windows":  {
+                    "Caption":  "Microsoft Windows 11 家庭版 中文版",
+                    "Version":  "10.0.26300",
+                    "BuildNumber":  "26300",
+                    "OSArchitecture":  "64 位"
+                },
+    "cpu":  [
+                {
+                    "Name":  "AMD Ryzen 9 8945HX with Radeon Graphics        ",
+                    "NumberOfCores":  16,
+                    "NumberOfLogicalProcessors":  32
+                }
+            ],
+    "ram_bytes":  16425455616,
+    "powershell":  "5.1.26100.9818",
+    "git":  "git version 2.51.1.windows.1",
+    "node":  "v24.10.0",
+    "npm":  "11.6.1",
+    "docker":  "29.1.3/29.1.3",
+    "electron_installed":  "30.5.1",
+    "occt_import_js_installed":  "0.0.23",
+    "python_offline":  {
+                           "python":  "3.12.14",
+                           "packages":  {
+                                            "pydantic":  "2.13.5"
+                                        }
+                       },
+    "python_occ":  {
+                       "python":  "3.12.9",
+                       "packages":  {
+                                        "matplotlib":  "3.10.7",
+                                        "numpy":  "2.3.4"
+                                    },
+                       "pythonocc":  "7.9.0",
+                       "occt_tkernel_file_version":  "7.9.0",
+                       "occt_conda_record":  "occt-7.9.0-all_h5eb6187_204.json"
+                   },
+    "python_harness":  {
+                           "vise":  {
+                                        "python":  "3.12.12",
+                                        "packages":  {
+                                                         "deepagents":  "0.5.8",
+                                                         "langchain-openai":  "1.1.16",
+                                                         "langgraph":  "1.1.10",
+                                                         "neo4j":  "6.1.0",
+                                                         "pydantic":  "2.12.5",
+                                                         "python-dotenv":  "1.2.1"
+                                                     }
+                                    },
+                           "battery":  {
+                                           "python":  "3.12.12",
+                                           "packages":  {
+                                                            "deepagents":  "0.5.8",
+                                                            "langchain-openai":  "1.1.16",
+                                                            "langgraph":  "1.1.10",
+                                                            "neo4j":  "6.1.0",
+                                                            "pydantic":  "2.12.5",
+                                                            "python-dotenv":  "1.2.1"
+                                                        }
+                                       }
+                       },
+    "archive_checkout":  {
+                             "origin":  "https://github.com/3w-weiwei/assembly-sequence-planning-research.git",
+                             "head":  "7f8cfff0c5f6fcb9d5f94efde20f64e631920e1e",
+                             "porcelain":  [
+
+                                           ],
+                             "archive_branch":  "main"
+                         },
+    "worktree_origin":  "https://github.com/3w-weiwei/assembly-sequence-planning-research.git",
+    "worktree_branch":  "exp/2026-12-indin-experiments",
+    "fetched_origin_main":  "7f8cfff0c5f6fcb9d5f94efde20f64e631920e1e",
+    "git_base":  "7f8cfff0c5f6fcb9d5f94efde20f64e631920e1e",
+    "case_copies":  {
+                        "vise":  {
+                                     "tracked_count":  85,
+                                     "missing":  [
+
+                                                 ],
+                                     "changed":  [
+
+                                                 ],
+                                     "extra_code_paths":  [
+
+                                                          ],
+                                     "node_modules_link_type":  "Junction"
+                                 },
+                        "battery":  {
+                                        "tracked_count":  88,
+                                        "missing":  [
+
+                                                    ],
+                                        "changed":  [
+
+                                                    ],
+                                        "extra_code_paths":  [
+
+                                                             ],
+                                        "node_modules_link_type":  "Junction"
+                                    }
+                    }
+}

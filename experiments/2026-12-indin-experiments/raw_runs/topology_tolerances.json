@@ -1,0 +1,560 @@
+{
+  "vise": {
+    "step_sha256": "B34293B60F71B9A9109D7FD783D3DC783DC6D238570A29592BBB96F81FE28879",
+    "by_occurrence": {
+      "occurrence-1": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      },
+      "occurrence-2": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 0.00033068200472255877
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 0.00033068200472255877
+        }
+      },
+      "occurrence-3": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      },
+      "occurrence-4": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 3.717896712684109e-05
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 3.717896712684109e-05
+        }
+      },
+      "occurrence-5": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 0.0001559450069124764
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 0.0001559450069124764
+        }
+      },
+      "occurrence-6": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 0.0001559450069124764
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 0.0001559450069124764
+        }
+      },
+      "occurrence-7": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 3.717896712849447e-05
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 3.717896712849447e-05
+        }
+      },
+      "occurrence-8": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 0.0001559450069124764
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 0.0001559450069124764
+        }
+      },
+      "occurrence-9": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 0.0001559450069124764
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 0.0001559450069124764
+        }
+      },
+      "occurrence-10": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 0.00022941634540275596
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 0.00022941634540275596
+        }
+      },
+      "occurrence-11": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 0.00024143448735938332
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 0.00024143448735938332
+        }
+      },
+      "occurrence-12": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      },
+      "occurrence-13": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 0.0002499242681391478
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 0.0002499242681391478
+        }
+      },
+      "occurrence-14": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      },
+      "occurrence-15": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      }
+    }
+  },
+  "battery": {
+    "step_sha256": "131EC2B6B905E78949F0533CC6F819CFED259F00D5FEADC583AC1684A7F5CC8E",
+    "by_occurrence": {
+      "occurrence-1": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      },
+      "occurrence-2": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      },
+      "occurrence-3": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      },
+      "occurrence-4": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      },
+      "occurrence-5": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      },
+      "occurrence-6": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      },
+      "occurrence-7": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      },
+      "occurrence-8": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      },
+      "occurrence-9": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      },
+      "occurrence-10": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      },
+      "occurrence-11": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      },
+      "occurrence-12": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      },
+      "occurrence-13": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      },
+      "occurrence-14": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      },
+      "occurrence-15": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      },
+      "occurrence-16": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      },
+      "occurrence-17": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      },
+      "occurrence-18": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      },
+      "occurrence-19": {
+        "face": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "edge": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        },
+        "vertex": {
+          "min_mm": 1e-07,
+          "max_mm": 1e-07
+        }
+      }
+    },
+    "nominal_battery_contacts": {
+      "S3": [
+        {
+          "pair": [
+            "node-15",
+            "node-16"
+          ],
+          "gap_mm": 0.0,
+          "common_volume_mm3": 0.0
+        }
+      ],
+      "S4": [
+        {
+          "pair": [
+            "node-14",
+            "node-18"
+          ],
+          "gap_mm": 0.0,
+          "common_volume_mm3": 0.0
+        },
+        {
+          "pair": [
+            "node-16",
+            "node-18"
+          ],
+          "gap_mm": 2.842170943040401e-14,
+          "common_volume_mm3": 0.0
+        },
+        {
+          "pair": [
+            "node-17",
+            "node-18"
+          ],
+          "gap_mm": 2.842170943040401e-14,
+          "common_volume_mm3": 0.0
+        }
+      ],
+      "S5": [
+        {
+          "pair": [
+            "node-14",
+            "node-20"
+          ],
+          "gap_mm": 5.684341886080802e-14,
+          "common_volume_mm3": 0.0
+        },
+        {
+          "pair": [
+            "node-15",
+            "node-20"
+          ],
+          "gap_mm": 5.684341886080802e-14,
+          "common_volume_mm3": 0.0
+        },
+        {
+          "pair": [
+            "node-18",
+            "node-20"
+          ],
+          "gap_mm": 1.4210854715202004e-14,
+          "common_volume_mm3": 0.0
+        },
+        {
+          "pair": [
+            "node-19",
+            "node-20"
+          ],
+          "gap_mm": 2.842170943040401e-14,
+          "common_volume_mm3": 0.0
+        }
+      ]
+    }
+  }
+}

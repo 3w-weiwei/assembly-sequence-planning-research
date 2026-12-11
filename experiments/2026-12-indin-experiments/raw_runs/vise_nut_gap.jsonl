@@ -1,0 +1,3 @@
+{"step_sha256": "B34293B60F71B9A9109D7FD783D3DC783DC6D238570A29592BBB96F81FE28879", "pose_offset_mm": 0.0, "moving": "node-3", "method": "OCC extrema at the nut and jaw interface"}
+{"static": "node-4", "status": "started"}
+{"static": "node-4", "status": "done", "gap_mm": 3.552713678800501e-15, "wall_s": 0.5469195000041509}

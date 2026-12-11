@@ -1,0 +1,26 @@
+{
+  "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+  "plan_valid": true,
+  "gate_issue_count": 0,
+  "component_instance_coverage": {
+    "covered": 19,
+    "total": 19,
+    "rate": 1.0
+  },
+  "source_process_steps": 12,
+  "source_assembly_stages": 5,
+  "output_sequence_steps": 6,
+  "dag_nodes": 6,
+  "dag_edges": 5,
+  "unresolved_cycles": 0,
+  "semantic_field_slots": 30,
+  "semantic_field_evidence_bound": 30,
+  "semantic_field_evidence_rate": 1.0,
+  "knowledge_gaps": 7,
+  "open_risks": 2,
+  "confidence_counts": {
+    "Medium": 6
+  },
+  "cad_faces": 658,
+  "contact_candidates": 46
+}

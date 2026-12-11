@@ -1,0 +1,13 @@
+Verified 526 archive checksums
+
+vise Neo4j: 2136 nodes, 2249 relationships
+
+battery Neo4j: 1761 nodes, 4701 relationships
+
+vise archived plan: 15 instances, 13 steps, 13 hard edges
+
+battery archived plan: 19 instances, 6 steps, 5 hard edges
+
+Vise geometry: 322 archived CSV samples agree with the report
+
+All 11 manuscript images match their Word captions and embedded PNGs

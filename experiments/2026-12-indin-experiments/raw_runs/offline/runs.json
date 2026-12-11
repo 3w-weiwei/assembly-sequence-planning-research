@@ -1,0 +1,38 @@
+{
+  "verify_archive": {
+    "argv": [
+      "python",
+      "-X",
+      "utf8",
+      "scripts/verify_archive.py"
+    ],
+    "wall_s": 19.611420599991106,
+    "exit_code": 0
+  },
+  "vise": {
+    "argv": [
+      "python",
+      "-X",
+      "utf8",
+      "scripts/rebuild_offline.py",
+      "vise",
+      "--output-dir",
+      ".local-rebuild/vise"
+    ],
+    "wall_s": 4.358543100010138,
+    "exit_code": 0
+  },
+  "battery": {
+    "argv": [
+      "python",
+      "-X",
+      "utf8",
+      "scripts/rebuild_offline.py",
+      "battery",
+      "--output-dir",
+      ".local-rebuild/battery"
+    ],
+    "wall_s": 5.258784599995124,
+    "exit_code": 0
+  }
+}

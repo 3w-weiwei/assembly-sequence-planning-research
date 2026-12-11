@@ -1,0 +1,64 @@
+{
+  "vise": {
+    "occurrence_indices": {
+      "node-2": 1, "node-3": 2, "node-4": 3, "node-5": 4, "node-6": 5,
+      "node-7": 6, "node-8": 7, "node-9": 8, "node-10": 9, "node-11": 10
+    },
+    "candidates": [
+      {
+        "candidate_id": "V-G3",
+        "label": "完整 S6，刚体移动活动侧预装组合",
+        "static_part_ids": ["node-2", "node-8", "node-9", "node-10"],
+        "moving_part_ids": ["node-4", "node-5", "node-6", "node-7"],
+        "sampling": {"start_offset_axis": [-1, 0, 0], "assembly_direction": [1, 0, 0], "travel_mm": 160, "step_mm": 1, "threshold_mm3": 0.000001}
+      },
+      {
+        "candidate_id": "V-G4a",
+        "label": "S7，螺母块由已就位活动钳身的 +Z 侧进入",
+        "static_part_ids": ["node-2", "node-4", "node-5", "node-6", "node-7", "node-8", "node-9", "node-10"],
+        "moving_part_ids": ["node-3"],
+        "axis_point_mm": [-17.059, 0, 12],
+        "sampling": {"start_offset_axis": [0, 0, 1], "assembly_direction": [0, 0, -1], "travel_mm": 60, "step_mm": 1, "threshold_mm3": 0.000001}
+      },
+      {
+        "candidate_id": "V-G4b",
+        "label": "S8，螺母块在名义位姿时专用螺钉由 -Z 侧轴向进入",
+        "static_part_ids": ["node-2", "node-3", "node-4", "node-5", "node-6", "node-7", "node-8", "node-9", "node-10"],
+        "moving_part_ids": ["node-11"],
+        "axis_point_mm": [-17.059, 0, 0],
+        "sampling": {"start_offset_axis": [0, 0, -1], "assembly_direction": [0, 0, 1], "travel_mm": 30, "step_mm": 0.25, "threshold_mm3": 0.000001}
+      }
+    ]
+  },
+  "battery": {
+    "occurrence_indices": {
+      "node-3": 1, "node-4": 2, "node-5": 3, "node-6": 4, "node-7": 5,
+      "node-8": 6, "node-9": 7, "node-10": 8, "node-11": 9, "node-12": 10,
+      "node-13": 11, "node-14": 12, "node-15": 13, "node-16": 14, "node-17": 15,
+      "node-18": 16, "node-19": 17, "node-20": 18, "node-21": 19
+    },
+    "candidates": [
+      {
+        "candidate_id": "B-G1-S3",
+        "label": "正 Z 侧端板外法向进给至绝缘板名义接触面",
+        "static_part_ids": ["node-3", "node-4", "node-5", "node-6", "node-7", "node-8", "node-9", "node-10", "node-11", "node-12", "node-13", "node-14", "node-15"],
+        "moving_part_ids": ["node-16"],
+        "sampling": {"start_offset_axis": [0, 0, 1], "assembly_direction": [0, 0, -1], "travel_mm": 30, "step_mm": 1, "threshold_mm3": 0.000001}
+      },
+      {
+        "candidate_id": "B-G1-S4",
+        "label": "负 X 侧板外法向进给至端板名义搭接面",
+        "static_part_ids": ["node-3", "node-4", "node-5", "node-6", "node-7", "node-8", "node-9", "node-10", "node-11", "node-12", "node-13", "node-14", "node-15", "node-16", "node-17"],
+        "moving_part_ids": ["node-18"],
+        "sampling": {"start_offset_axis": [-1, 0, 0], "assembly_direction": [1, 0, 0], "travel_mm": 30, "step_mm": 1, "threshold_mm3": 0.000001}
+      },
+      {
+        "candidate_id": "B-G1-S5",
+        "label": "底板由 +Y 法向进给至绝缘板及两侧板边界",
+        "static_part_ids": ["node-3", "node-4", "node-5", "node-6", "node-7", "node-8", "node-9", "node-10", "node-11", "node-12", "node-13", "node-14", "node-15", "node-16", "node-17", "node-18", "node-19"],
+        "moving_part_ids": ["node-20"],
+        "sampling": {"start_offset_axis": [0, 1, 0], "assembly_direction": [0, -1, 0], "travel_mm": 30, "step_mm": 1, "threshold_mm3": 0.000001}
+      }
+    ]
+  }
+}

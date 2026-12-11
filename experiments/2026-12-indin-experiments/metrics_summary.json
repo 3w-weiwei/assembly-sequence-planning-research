@@ -1,0 +1,1887 @@
+{
+  "schema_version": 1,
+  "base": "7f8cfff0c5f6fcb9d5f94efde20f64e631920e1e",
+  "fetched_origin_main": "7f8cfff0c5f6fcb9d5f94efde20f64e631920e1e",
+  "implementation_revisions": {
+    "vise": "5fc4e26a33b54afa92099e8de8acb3157d59a5de",
+    "battery": "e423152320a0f6f27546ccdc0170b7dcb03baaa1"
+  },
+  "branch": "exp/2026-12-indin-experiments",
+  "p2": {
+    "status": "pending"
+  },
+  "host": {
+    "checked_at": "2026-12-11T16:20:34.7067030+00:00",
+    "windows": {
+      "Caption": "Microsoft Windows 11 家庭版 中文版",
+      "Version": "10.0.26300",
+      "BuildNumber": "26300",
+      "OSArchitecture": "64 位"
+    },
+    "cpu": [
+      {
+        "Name": "AMD Ryzen 9 8945HX with Radeon Graphics        ",
+        "NumberOfCores": 16,
+        "NumberOfLogicalProcessors": 32
+      }
+    ],
+    "ram_bytes": 16425455616,
+    "powershell": "5.1.26100.9818",
+    "git": "git version 2.51.1.windows.1",
+    "node": "v24.10.0",
+    "npm": "11.6.1",
+    "docker": "29.1.3/29.1.3",
+    "electron_installed": "30.5.1",
+    "occt_import_js_installed": "0.0.23",
+    "python_offline": {
+      "python": "3.12.14",
+      "packages": {
+        "pydantic": "2.13.5"
+      }
+    },
+    "python_occ": {
+      "python": "3.12.9",
+      "packages": {
+        "matplotlib": "3.10.7",
+        "numpy": "2.3.4"
+      },
+      "pythonocc": "7.9.0",
+      "occt_tkernel_file_version": "7.9.0",
+      "occt_conda_record": "occt-7.9.0-all_h5eb6187_204.json"
+    },
+    "python_harness": {
+      "vise": {
+        "python": "3.12.12",
+        "packages": {
+          "deepagents": "0.5.8",
+          "langchain-openai": "1.1.16",
+          "langgraph": "1.1.10",
+          "neo4j": "6.1.0",
+          "pydantic": "2.12.5",
+          "python-dotenv": "1.2.1"
+        }
+      },
+      "battery": {
+        "python": "3.12.12",
+        "packages": {
+          "deepagents": "0.5.8",
+          "langchain-openai": "1.1.16",
+          "langgraph": "1.1.10",
+          "neo4j": "6.1.0",
+          "pydantic": "2.12.5",
+          "python-dotenv": "1.2.1"
+        }
+      }
+    },
+    "archive_checkout": {
+      "origin": "https://github.com/3w-weiwei/assembly-sequence-planning-research.git",
+      "head": "7f8cfff0c5f6fcb9d5f94efde20f64e631920e1e",
+      "porcelain": [],
+      "archive_branch": "main"
+    },
+    "worktree_origin": "https://github.com/3w-weiwei/assembly-sequence-planning-research.git",
+    "worktree_branch": "exp/2026-12-indin-experiments",
+    "fetched_origin_main": "7f8cfff0c5f6fcb9d5f94efde20f64e631920e1e",
+    "git_base": "7f8cfff0c5f6fcb9d5f94efde20f64e631920e1e",
+    "case_copies": {
+      "vise": {
+        "tracked_count": 85,
+        "missing": [],
+        "changed": [],
+        "extra_code_paths": [],
+        "node_modules_link_type": "Junction"
+      },
+      "battery": {
+        "tracked_count": 88,
+        "missing": [],
+        "changed": [],
+        "extra_code_paths": [],
+        "node_modules_link_type": "Junction"
+      }
+    }
+  },
+  "service_probes": {
+    "tcp": {
+      "3100": {
+        "connected": false,
+        "error_type": "TimeoutError",
+        "errno": null
+      },
+      "7687": {
+        "connected": true
+      },
+      "17687": {
+        "connected": true
+      },
+      "11434": {
+        "connected": true
+      }
+    },
+    "neo4j": {
+      "battery": {
+        "uri": "bolt://127.0.0.1:7687",
+        "database": "neo4j",
+        "queries": {
+          "runtime": {
+            "cypher": "CALL dbms.components() YIELD name, versions, edition RETURN name, versions, edition",
+            "rows": [
+              {
+                "name": "Neo4j Kernel",
+                "versions": [
+                  "2026.05.0"
+                ],
+                "edition": "enterprise"
+              },
+              {
+                "name": "Cypher",
+                "versions": [
+                  "5",
+                  "25"
+                ],
+                "edition": ""
+              }
+            ],
+            "notifications": [],
+            "wall_s": 0.07613479999417905
+          },
+          "nodes": {
+            "cypher": "MATCH (n) RETURN count(n) AS total",
+            "rows": [
+              {
+                "total": 1761
+              }
+            ],
+            "notifications": [],
+            "wall_s": 0.026955299996188842
+          },
+          "edges": {
+            "cypher": "MATCH ()-[r]->() RETURN count(r) AS total",
+            "rows": [
+              {
+                "total": 4701
+              }
+            ],
+            "notifications": [],
+            "wall_s": 0.030477599997539073
+          },
+          "node_labels": {
+            "cypher": "MATCH (n) UNWIND labels(n) AS label RETURN label, count(*) AS total ORDER BY label",
+            "rows": [
+              {
+                "label": "Action",
+                "total": 13
+              },
+              {
+                "label": "Assembly",
+                "total": 2
+              },
+              {
+                "label": "Chunk",
+                "total": 23
+              },
+              {
+                "label": "Doc",
+                "total": 1
+              },
+              {
+                "label": "Document",
+                "total": 2
+              },
+              {
+                "label": "Equipment",
+                "total": 20
+              },
+              {
+                "label": "Face",
+                "total": 658
+              },
+              {
+                "label": "Image",
+                "total": 24
+              },
+              {
+                "label": "KGNode",
+                "total": 1761
+              },
+              {
+                "label": "Part",
+                "total": 19
+              },
+              {
+                "label": "Product",
+                "total": 1
+              },
+              {
+                "label": "Source",
+                "total": 60
+              },
+              {
+                "label": "Step",
+                "total": 12
+              },
+              {
+                "label": "StepComponent",
+                "total": 38
+              },
+              {
+                "label": "StepFile",
+                "total": 2
+              },
+              {
+                "label": "TraceableTriple",
+                "total": 943
+              }
+            ],
+            "notifications": [],
+            "wall_s": 0.06303600000683218
+          },
+          "edge_types": {
+            "cypher": "MATCH ()-[r]->() RETURN type(r) AS type, count(*) AS total ORDER BY type",
+            "rows": [
+              {
+                "type": "CONTAINS",
+                "total": 19
+              },
+              {
+                "type": "FROM_SOURCE",
+                "total": 1848
+              },
+              {
+                "type": "HAS_ACTION",
+                "total": 28
+              },
+              {
+                "type": "HAS_ASSEMBLY",
+                "total": 1
+              },
+              {
+                "type": "HAS_COMPONENT",
+                "total": 20
+              },
+              {
+                "type": "HAS_FACE",
+                "total": 658
+              },
+              {
+                "type": "HAS_MATING",
+                "total": 118
+              },
+              {
+                "type": "HAS_STEP",
+                "total": 12
+              },
+              {
+                "type": "HAS_VISUAL_EVIDENCE",
+                "total": 12
+              },
+              {
+                "type": "MAPS_TO",
+                "total": 19
+              },
+              {
+                "type": "OPERATES_ON",
+                "total": 21
+              },
+              {
+                "type": "PRECEDES",
+                "total": 11
+              },
+              {
+                "type": "TRIPLE_HEAD",
+                "total": 943
+              },
+              {
+                "type": "TRIPLE_TAIL",
+                "total": 943
+              },
+              {
+                "type": "USES_EQUIPMENT",
+                "total": 24
+              },
+              {
+                "type": "USES_TOOL",
+                "total": 24
+              }
+            ],
+            "notifications": [],
+            "wall_s": 0.08178900000348222
+          },
+          "node_source_fields": {
+            "cypher": "MATCH (n) RETURN count(n.source_id) AS source_id_present,\n        count(n.source_file) AS source_file_present, count(n.source_artifact) AS source_artifact_present,\n        count(n.locator) AS locator_present, count(n.sigma_json) AS sigma_json_present,\n        count(CASE WHEN 'TraceableTriple' IN labels(n) THEN 1 END) AS traceable_triples",
+            "rows": [
+              {
+                "source_id_present": 60,
+                "source_file_present": 943,
+                "source_artifact_present": 1003,
+                "locator_present": 60,
+                "sigma_json_present": 943,
+                "traceable_triples": 943
+              }
+            ],
+            "notifications": [],
+            "wall_s": 0.24707889999262989
+          },
+          "edge_source_fields": {
+            "cypher": "MATCH ()-[r]->() RETURN count(r.sigma_source_id) AS sigma_source_id_present,\n        count(r.sigma_locator) AS sigma_locator_present, count(r.source_file) AS source_file_present,\n        count(r.source_artifact) AS source_artifact_present,\n        count(r.source_line) AS source_line_present, count(r.triple_uid) AS triple_uid_present",
+            "rows": [
+              {
+                "sigma_source_id_present": 0,
+                "sigma_locator_present": 0,
+                "source_file_present": 967,
+                "source_artifact_present": 967,
+                "source_line_present": 967,
+                "triple_uid_present": 967
+              }
+            ],
+            "notifications": [],
+            "wall_s": 0.26414279999153223
+          },
+          "source_links": {
+            "cypher": "MATCH (n)-[r:FROM_SOURCE]->(s) RETURN count(r) AS edge_count,\n        count(DISTINCT n) AS distinct_subjects, count(DISTINCT s) AS distinct_targets,\n        count(CASE WHEN 'Source' IN labels(s) THEN 1 END) AS edges_to_source_label",
+            "rows": [
+              {
+                "edge_count": 1848,
+                "distinct_subjects": 1701,
+                "distinct_targets": 60,
+                "edges_to_source_label": 1848
+              }
+            ],
+            "notifications": [],
+            "wall_s": 0.06628080000518821
+          },
+          "process_step_links": {
+            "cypher": "MATCH (n:Step) OPTIONAL MATCH (n)-[:FROM_SOURCE]->(s)\n        RETURN count(DISTINCT n) AS step_nodes,\n        count(DISTINCT CASE WHEN s IS NOT NULL THEN n END) AS steps_with_direct_link,\n        count(DISTINCT CASE WHEN 'Source' IN labels(s) THEN n END) AS steps_with_direct_source_label",
+            "rows": [
+              {
+                "step_nodes": 12,
+                "steps_with_direct_link": 12,
+                "steps_with_direct_source_label": 12
+              }
+            ],
+            "notifications": [],
+            "wall_s": 0.6263785000046482
+          },
+          "source_target_labels": {
+            "cypher": "MATCH ()-[r:FROM_SOURCE]->(s) UNWIND labels(s) AS label\n        RETURN label, count(r) AS edge_count, count(DISTINCT s) AS distinct_targets ORDER BY label",
+            "rows": [
+              {
+                "label": "Chunk",
+                "edge_count": 173,
+                "distinct_targets": 23
+              },
+              {
+                "label": "Image",
+                "edge_count": 36,
+                "distinct_targets": 12
+              },
+              {
+                "label": "KGNode",
+                "edge_count": 1848,
+                "distinct_targets": 60
+              },
+              {
+                "label": "Source",
+                "edge_count": 1848,
+                "distinct_targets": 60
+              },
+              {
+                "label": "StepComponent",
+                "edge_count": 1411,
+                "distinct_targets": 19
+              },
+              {
+                "label": "StepFile",
+                "edge_count": 181,
+                "distinct_targets": 1
+              }
+            ],
+            "notifications": [],
+            "wall_s": 0.494454699990456
+          }
+        },
+        "archive_count_match": true
+      },
+      "vise": {
+        "uri": "bolt://127.0.0.1:17687",
+        "database": "neo4j",
+        "queries": {
+          "runtime": {
+            "cypher": "CALL dbms.components() YIELD name, versions, edition RETURN name, versions, edition",
+            "rows": [
+              {
+                "name": "Neo4j Kernel",
+                "versions": [
+                  "2026.06.0"
+                ],
+                "edition": "enterprise"
+              },
+              {
+                "name": "Cypher",
+                "versions": [
+                  "5",
+                  "25"
+                ],
+                "edition": ""
+              }
+            ],
+            "notifications": [],
+            "wall_s": 0.10217050000210293
+          },
+          "nodes": {
+            "cypher": "MATCH (n) RETURN count(n) AS total",
+            "rows": [
+              {
+                "total": 2136
+              }
+            ],
+            "notifications": [],
+            "wall_s": 0.030072699999436736
+          },
+          "edges": {
+            "cypher": "MATCH ()-[r]->() RETURN count(r) AS total",
+            "rows": [
+              {
+                "total": 2249
+              }
+            ],
+            "notifications": [],
+            "wall_s": 0.03319709999777842
+          },
+          "node_labels": {
+            "cypher": "MATCH (n) UNWIND labels(n) AS label RETURN label, count(*) AS total ORDER BY label",
+            "rows": [
+              {
+                "label": "Action",
+                "total": 7
+              },
+              {
+                "label": "Assembly",
+                "total": 2
+              },
+              {
+                "label": "Chunk",
+                "total": 3
+              },
+              {
+                "label": "Doc",
+                "total": 1
+              },
+              {
+                "label": "Equipment",
+                "total": 4
+              },
+              {
+                "label": "Face",
+                "total": 1949
+              },
+              {
+                "label": "Image",
+                "total": 7
+              },
+              {
+                "label": "JointType",
+                "total": 4
+              },
+              {
+                "label": "OntologyClass",
+                "total": 18
+              },
+              {
+                "label": "OntologyRelation",
+                "total": 27
+              },
+              {
+                "label": "OpenClaim",
+                "total": 17
+              },
+              {
+                "label": "OpenEntity",
+                "total": 31
+              },
+              {
+                "label": "Parameter",
+                "total": 7
+              },
+              {
+                "label": "Part",
+                "total": 41
+              },
+              {
+                "label": "Product",
+                "total": 1
+              },
+              {
+                "label": "Step",
+                "total": 1
+              },
+              {
+                "label": "StepComponent",
+                "total": 15
+              },
+              {
+                "label": "StepFile",
+                "total": 1
+              }
+            ],
+            "notifications": [],
+            "wall_s": 0.07597419999365229
+          },
+          "edge_types": {
+            "cypher": "MATCH ()-[r]->() RETURN type(r) AS type, count(*) AS total ORDER BY type",
+            "rows": [
+              {
+                "type": "CLAIM_TARGET",
+                "total": 17
+              },
+              {
+                "type": "CONTAINS",
+                "total": 18
+              },
+              {
+                "type": "FROM_SOURCE",
+                "total": 82
+              },
+              {
+                "type": "HAS_ACTION",
+                "total": 7
+              },
+              {
+                "type": "HAS_ASSEMBLY",
+                "total": 1
+              },
+              {
+                "type": "HAS_COMPONENT",
+                "total": 26
+              },
+              {
+                "type": "HAS_FACE",
+                "total": 1949
+              },
+              {
+                "type": "HAS_MATING",
+                "total": 54
+              },
+              {
+                "type": "HAS_OPEN_CLAIM",
+                "total": 17
+              },
+              {
+                "type": "HAS_PARAMETER",
+                "total": 7
+              },
+              {
+                "type": "HAS_STEP",
+                "total": 1
+              },
+              {
+                "type": "JOINED_BY",
+                "total": 4
+              },
+              {
+                "type": "MAPS_TO",
+                "total": 30
+              },
+              {
+                "type": "OPERATES_ON",
+                "total": 15
+              },
+              {
+                "type": "RELATED_TO",
+                "total": 17
+              },
+              {
+                "type": "USES_TOOL",
+                "total": 4
+              }
+            ],
+            "notifications": [],
+            "wall_s": 0.09140349998779129
+          },
+          "node_source_fields": {
+            "cypher": "MATCH (n) RETURN count(n.source_id) AS source_id_present,\n        count(n.source_file) AS source_file_present, count(n.source_artifact) AS source_artifact_present,\n        count(n.locator) AS locator_present, count(n.sigma_json) AS sigma_json_present,\n        count(CASE WHEN 'TraceableTriple' IN labels(n) THEN 1 END) AS traceable_triples",
+            "rows": [
+              {
+                "source_id_present": 17,
+                "source_file_present": 0,
+                "source_artifact_present": 0,
+                "locator_present": 17,
+                "sigma_json_present": 0,
+                "traceable_triples": 0
+              }
+            ],
+            "notifications": [
+              "01N52"
+            ],
+            "wall_s": 0.11935090000042692
+          },
+          "edge_source_fields": {
+            "cypher": "MATCH ()-[r]->() RETURN count(r.sigma_source_id) AS sigma_source_id_present,\n        count(r.sigma_locator) AS sigma_locator_present, count(r.source_file) AS source_file_present,\n        count(r.source_artifact) AS source_artifact_present,\n        count(r.source_line) AS source_line_present, count(r.triple_uid) AS triple_uid_present",
+            "rows": [
+              {
+                "sigma_source_id_present": 2133,
+                "sigma_locator_present": 2133,
+                "source_file_present": 0,
+                "source_artifact_present": 0,
+                "source_line_present": 0,
+                "triple_uid_present": 0
+              }
+            ],
+            "notifications": [
+              "01N52"
+            ],
+            "wall_s": 0.17816619999939576
+          },
+          "source_links": {
+            "cypher": "MATCH (n)-[r:FROM_SOURCE]->(s) RETURN count(r) AS edge_count,\n        count(DISTINCT n) AS distinct_subjects, count(DISTINCT s) AS distinct_targets,\n        count(CASE WHEN 'Source' IN labels(s) THEN 1 END) AS edges_to_source_label",
+            "rows": [
+              {
+                "edge_count": 82,
+                "distinct_subjects": 49,
+                "distinct_targets": 26,
+                "edges_to_source_label": 0
+              }
+            ],
+            "notifications": [],
+            "wall_s": 0.040890000003855675
+          },
+          "process_step_links": {
+            "cypher": "MATCH (n:Step) OPTIONAL MATCH (n)-[:FROM_SOURCE]->(s)\n        RETURN count(DISTINCT n) AS step_nodes,\n        count(DISTINCT CASE WHEN s IS NOT NULL THEN n END) AS steps_with_direct_link,\n        count(DISTINCT CASE WHEN 'Source' IN labels(s) THEN n END) AS steps_with_direct_source_label",
+            "rows": [
+              {
+                "step_nodes": 1,
+                "steps_with_direct_link": 1,
+                "steps_with_direct_source_label": 0
+              }
+            ],
+            "notifications": [],
+            "wall_s": 0.6790142999961972
+          },
+          "source_target_labels": {
+            "cypher": "MATCH ()-[r:FROM_SOURCE]->(s) UNWIND labels(s) AS label\n        RETURN label, count(r) AS edge_count, count(DISTINCT s) AS distinct_targets ORDER BY label",
+            "rows": [
+              {
+                "label": "Chunk",
+                "edge_count": 20,
+                "distinct_targets": 2
+              },
+              {
+                "label": "Doc",
+                "edge_count": 1,
+                "distinct_targets": 1
+              },
+              {
+                "label": "Image",
+                "edge_count": 19,
+                "distinct_targets": 7
+              },
+              {
+                "label": "StepComponent",
+                "edge_count": 30,
+                "distinct_targets": 15
+              },
+              {
+                "label": "StepFile",
+                "edge_count": 12,
+                "distinct_targets": 1
+              }
+            ],
+            "notifications": [],
+            "wall_s": 0.41352940000069793
+          }
+        },
+        "archive_count_match": true
+      }
+    },
+    "models": {
+      "configured": {
+        "process": {
+          "STEP_PROCESS_LLM": null,
+          "QWEN": null,
+          "OPENAI": null,
+          "KG_LLM": null
+        },
+        "original_local_config": {
+          "STEP_PROCESS_LLM": "qwen3.7-plus",
+          "QWEN": "qwen3.7-plus",
+          "OPENAI": null,
+          "KG_LLM": "qwen3.7-plus"
+        }
+      },
+      "acceptance_target": {
+        "url": "https://nxyxs.cn/v1",
+        "model": "deepseek-v4.1-flash"
+      },
+      "authenticated_request": {
+        "attempted": false,
+        "reason": "No credential bound to both the accepted endpoint and model in the process or local configuration"
+      },
+      "unauthenticated_route": {
+        "http_status": 401,
+        "wall_s": 1.0332453999872087
+      },
+      "local_ollama": {
+        "http_status": 200,
+        "wall_s": 0.42164020000200253,
+        "installed_model_names": [
+          "qwen3-vl:2b",
+          "qwen3-embedding:0.6b"
+        ]
+      },
+      "vlm_request": {
+        "attempted": true,
+        "parameters": {
+          "model": "qwen3-vl:2b",
+          "stream": false,
+          "think": false,
+          "options": {
+            "temperature": 0,
+            "num_predict": 24
+          }
+        },
+        "prompt": "What is the color of the square? Reply with one English word.",
+        "input": "generated 32x32 red PNG",
+        "answered_red": false,
+        "response_model": null,
+        "error_type": "TimeoutError",
+        "wall_s": 90.17866340000182
+      }
+    }
+  },
+  "local_vlm_retry": {
+    "configured": {
+      "process": {
+        "STEP_PROCESS_LLM": null,
+        "QWEN": null,
+        "OPENAI": null,
+        "KG_LLM": null
+      },
+      "original_local_config": {
+        "STEP_PROCESS_LLM": "qwen3.7-plus",
+        "QWEN": "qwen3.7-plus",
+        "OPENAI": null,
+        "KG_LLM": "qwen3.7-plus"
+      }
+    },
+    "acceptance_target": {
+      "url": "https://nxyxs.cn/v1",
+      "model": "deepseek-v4.1-flash"
+    },
+    "authenticated_request": {
+      "attempted": false,
+      "reason": "No credential bound to both the accepted endpoint and model in the process or local configuration"
+    },
+    "unauthenticated_route": {
+      "http_status": 401,
+      "wall_s": 0.9760811000014655
+    },
+    "local_ollama": {
+      "http_status": 200,
+      "wall_s": 0.470726299987291,
+      "installed_model_names": [
+        "qwen3-vl:2b",
+        "qwen3-embedding:0.6b"
+      ],
+      "version": {
+        "http_status": 200,
+        "wall_s": 0.20887109999603126,
+        "reported": "0.40.21"
+      }
+    },
+    "vlm_request": {
+      "attempted": true,
+      "parameters": {
+        "model": "qwen3-vl:2b",
+        "stream": false,
+        "think": false,
+        "options": {
+          "temperature": 0,
+          "num_predict": 24,
+          "num_ctx": 2048
+        }
+      },
+      "prompt": "What is the color of the square? Reply with one English word.",
+      "input": "generated 32x32 red PNG",
+      "answered_red": false,
+      "response_model": "qwen3-vl:2b",
+      "http_status": 200,
+      "wall_s": 24.495785600011004
+    }
+  },
+  "offline": {
+    "verify_archive": {
+      "argv": [
+        "python",
+        "-X",
+        "utf8",
+        "scripts/verify_archive.py"
+      ],
+      "wall_s": 19.611420599991106,
+      "exit_code": 0
+    },
+    "vise": {
+      "argv": [
+        "python",
+        "-X",
+        "utf8",
+        "scripts/rebuild_offline.py",
+        "vise",
+        "--output-dir",
+        ".local-rebuild/vise"
+      ],
+      "wall_s": 4.358543100010138,
+      "exit_code": 0
+    },
+    "battery": {
+      "argv": [
+        "python",
+        "-X",
+        "utf8",
+        "scripts/rebuild_offline.py",
+        "battery",
+        "--output-dir",
+        ".local-rebuild/battery"
+      ],
+      "wall_s": 5.258784599995124,
+      "exit_code": 0
+    }
+  },
+  "geometry": {
+    "V-G1": {
+      "status": "Rejected",
+      "wall_s": 857.9625175999972,
+      "interference_wall_s": 857.9624902000069,
+      "step_load_s": 15.21432260000438,
+      "sample_count": 161,
+      "clearance": {
+        "minimum_gap_mm": 0.0,
+        "reason": "positive solid intersection at a sampled pose",
+        "offset_mm": 74.0
+      },
+      "max_interference_volume_mm3": 4403.510286442836,
+      "static_part_ids": [
+        "node-2"
+      ],
+      "moving_part_ids": [
+        "node-3",
+        "node-4",
+        "node-11"
+      ],
+      "limitations": [
+        "Result is limited to the recorded discrete translation path and sampling interval."
+      ],
+      "error": null,
+      "step_path": "data/raw/vise/虎钳装配体_complete.STEP",
+      "step_sha256": "B34293B60F71B9A9109D7FD783D3DC783DC6D238570A29592BBB96F81FE28879",
+      "config_path": "src/vise/harness/config/vise_interference_candidates.json",
+      "config_sha256": "5552278392386FF0D6A10F4E260D037AA182D92BA04A9284A78F621B8C41BAF7",
+      "parallel_common": null,
+      "first_collision": {
+        "offset_mm": 74.0,
+        "translation_from_nominal_mm": [
+          -74.0,
+          0.0,
+          0.0
+        ],
+        "pair_ids_static_then_moving": [
+          [
+            "node-2",
+            "node-3"
+          ]
+        ],
+        "volume_mm3": 535.1826622136651
+      },
+      "sampling": {
+        "start_offset_axis": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "assembly_direction": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "travel_mm": 160.0,
+        "step_mm": 1.0,
+        "threshold_mm3": 1e-06
+      },
+      "report": {
+        "path": "experiments/2026-12-indin-experiments/raw_runs/geometry/V-G1.json",
+        "sha256": "14a020fc20b6760dd2d6fb3d640631863eb3bb4b1785fa505cb1ba11d9bc4405",
+        "bytes": 29159
+      },
+      "other_reports": []
+    },
+    "V-G2": {
+      "status": "Accepted",
+      "wall_s": 23.428772300001583,
+      "interference_wall_s": 22.20385659999738,
+      "step_load_s": 15.21432260000438,
+      "sample_count": 161,
+      "clearance": {
+        "minimum_gap_mm": 0.0,
+        "offset_mm": 0.0,
+        "pair": [
+          "node-2",
+          "node-4"
+        ],
+        "reason": "OCC extrema on sampled solids with bounding-box lower-bound pruning"
+      },
+      "max_interference_volume_mm3": 0.0,
+      "static_part_ids": [
+        "node-2"
+      ],
+      "moving_part_ids": [
+        "node-4"
+      ],
+      "limitations": [
+        "Result is limited to the recorded discrete translation path and sampling interval."
+      ],
+      "error": null,
+      "step_path": "data/raw/vise/虎钳装配体_complete.STEP",
+      "step_sha256": "B34293B60F71B9A9109D7FD783D3DC783DC6D238570A29592BBB96F81FE28879",
+      "config_path": "src/vise/harness/config/vise_interference_candidates.json",
+      "config_sha256": "5552278392386FF0D6A10F4E260D037AA182D92BA04A9284A78F621B8C41BAF7",
+      "parallel_common": null,
+      "first_collision": null,
+      "sampling": {
+        "start_offset_axis": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "assembly_direction": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "travel_mm": 160.0,
+        "step_mm": 1.0,
+        "threshold_mm3": 1e-06
+      },
+      "report": {
+        "path": "experiments/2026-12-indin-experiments/raw_runs/geometry/V-G2.json",
+        "sha256": "f73728b1f3c8e7c75eb7e82d6513527779df38c34166b397c83a337c14627326",
+        "bytes": 25208
+      },
+      "other_reports": [
+        {
+          "path": "experiments/2026-12-indin-experiments/raw_runs/geometry_independent/V-G2.json",
+          "sha256": "e6bb0031baa6e2a9fedd1edf3cc943f28d773f1b6ae4a4b4766185b91575d8fc",
+          "bytes": 25210
+        }
+      ]
+    },
+    "V-G3": {
+      "status": "Accepted",
+      "wall_s": 140.3962853999983,
+      "interference_wall_s": 139.01762549999694,
+      "step_load_s": 14.395948200006387,
+      "sample_count": 161,
+      "clearance": {
+        "minimum_gap_mm": 0.0,
+        "offset_mm": 0.0,
+        "pair": [
+          "node-2",
+          "node-4"
+        ],
+        "reason": "OCC extrema on sampled solids with bounding-box lower-bound pruning"
+      },
+      "max_interference_volume_mm3": 0.0,
+      "static_part_ids": [
+        "node-2",
+        "node-8",
+        "node-9",
+        "node-10"
+      ],
+      "moving_part_ids": [
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7"
+      ],
+      "limitations": [
+        "Result is limited to the recorded discrete translation path and sampling interval."
+      ],
+      "error": null,
+      "step_path": "data/raw/vise/虎钳装配体_complete.STEP",
+      "step_sha256": "B34293B60F71B9A9109D7FD783D3DC783DC6D238570A29592BBB96F81FE28879",
+      "config_path": "experiments/2026-12-indin-experiments/raw_runs/paths.json",
+      "config_sha256": "93891921254AD664F45D92CBFD4A301DD62CB6E99B47BD21869BDCF159D0A3AB",
+      "parallel_common": null,
+      "first_collision": null,
+      "sampling": {
+        "start_offset_axis": [
+          -1,
+          0,
+          0
+        ],
+        "assembly_direction": [
+          1,
+          0,
+          0
+        ],
+        "travel_mm": 160,
+        "step_mm": 1,
+        "threshold_mm3": 1e-06
+      },
+      "report": {
+        "path": "experiments/2026-12-indin-experiments/raw_runs/geometry/V-G3.json",
+        "sha256": "e74ec288ec3e1a14bdd84362592c050e00ed958d51b5366a8c6356eb6f22b63b",
+        "bytes": 25628
+      },
+      "other_reports": []
+    },
+    "V-G4a": {
+      "status": "Accepted",
+      "wall_s": 37.46174769999925,
+      "interference_wall_s": 37.46172930000466,
+      "step_load_s": 13.04484569998749,
+      "sample_count": 61,
+      "clearance": {
+        "minimum_gap_mm": 0.0,
+        "minimum_gap_upper_bound_mm": 3.552713678800501e-15,
+        "contact_resolution_mm": 1e-07,
+        "offset_mm": 0.0,
+        "pair": [
+          "node-4",
+          "node-3"
+        ],
+        "reason": "OCC extrema bounds the minimum between zero and the measured nominal-pose gap",
+        "probe_wall_s": 0.5469195000041509,
+        "evidence": {
+          "path": "experiments/2026-12-indin-experiments/raw_runs/vise_nut_gap.jsonl",
+          "sha256": "bb017934894dc99be317c673adde3dcdf7c0fb4af8e170e4eee11c0d184d741b",
+          "bytes": 328
+        }
+      },
+      "max_interference_volume_mm3": 0.0,
+      "static_part_ids": [
+        "node-2",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10"
+      ],
+      "moving_part_ids": [
+        "node-3"
+      ],
+      "limitations": [
+        "Result is limited to the recorded discrete translation path and sampling interval."
+      ],
+      "error": null,
+      "step_path": "data/raw/vise/虎钳装配体_complete.STEP",
+      "step_sha256": "B34293B60F71B9A9109D7FD783D3DC783DC6D238570A29592BBB96F81FE28879",
+      "config_path": "experiments/2026-12-indin-experiments/raw_runs/paths.json",
+      "config_sha256": "93891921254AD664F45D92CBFD4A301DD62CB6E99B47BD21869BDCF159D0A3AB",
+      "parallel_common": true,
+      "first_collision": null,
+      "sampling": {
+        "start_offset_axis": [
+          0,
+          0,
+          1
+        ],
+        "assembly_direction": [
+          0,
+          0,
+          -1
+        ],
+        "travel_mm": 60,
+        "step_mm": 1,
+        "threshold_mm3": 1e-06
+      },
+      "report": {
+        "path": "experiments/2026-12-indin-experiments/raw_runs/geometry_parallel_retry/V-G4a.json",
+        "sha256": "86a8adb48d2036cc431a5f74599b7d3e09470158c41a483f18ac64a65d3251f8",
+        "bytes": 10995
+      },
+      "other_reports": []
+    },
+    "V-G4b": {
+      "status": "Accepted",
+      "wall_s": 364.81828819999646,
+      "interference_wall_s": 339.89167309999175,
+      "step_load_s": 16.03290069999639,
+      "sample_count": 121,
+      "clearance": {
+        "minimum_gap_mm": 0.0,
+        "offset_mm": 0.0,
+        "pair": [
+          "node-3",
+          "node-11"
+        ],
+        "reason": "OCC extrema on sampled solids with bounding-box lower-bound pruning"
+      },
+      "max_interference_volume_mm3": 0.0,
+      "static_part_ids": [
+        "node-2",
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10"
+      ],
+      "moving_part_ids": [
+        "node-11"
+      ],
+      "limitations": [
+        "Result is limited to the recorded discrete translation path and sampling interval."
+      ],
+      "error": null,
+      "step_path": "data/raw/vise/虎钳装配体_complete.STEP",
+      "step_sha256": "B34293B60F71B9A9109D7FD783D3DC783DC6D238570A29592BBB96F81FE28879",
+      "config_path": "experiments/2026-12-indin-experiments/raw_runs/paths.json",
+      "config_sha256": "93891921254AD664F45D92CBFD4A301DD62CB6E99B47BD21869BDCF159D0A3AB",
+      "parallel_common": null,
+      "first_collision": null,
+      "sampling": {
+        "start_offset_axis": [
+          0,
+          0,
+          -1
+        ],
+        "assembly_direction": [
+          0,
+          0,
+          1
+        ],
+        "travel_mm": 30,
+        "step_mm": 0.25,
+        "threshold_mm3": 1e-06
+      },
+      "report": {
+        "path": "experiments/2026-12-indin-experiments/raw_runs/geometry_independent/V-G4b.json",
+        "sha256": "4ccabd3d79c04a07df7346327d9aba347f6f98fed1d600bfa329252dcffa1d94",
+        "bytes": 19940
+      },
+      "other_reports": []
+    },
+    "B-G1-S3": {
+      "status": "Accepted",
+      "wall_s": 0.48914560000412166,
+      "interference_wall_s": 0.3534944999992149,
+      "step_load_s": 1.17510370000673,
+      "sample_count": 31,
+      "clearance": {
+        "minimum_gap_mm": 0.0,
+        "offset_mm": 0.0,
+        "pair": [
+          "node-15",
+          "node-16"
+        ],
+        "reason": "OCC extrema on sampled solids with bounding-box lower-bound pruning"
+      },
+      "max_interference_volume_mm3": 0.0,
+      "static_part_ids": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15"
+      ],
+      "moving_part_ids": [
+        "node-16"
+      ],
+      "limitations": [
+        "Result is limited to the recorded discrete translation path and sampling interval."
+      ],
+      "error": null,
+      "step_path": "data/raw/battery/zongzhuang.STEP",
+      "step_sha256": "131EC2B6B905E78949F0533CC6F819CFED259F00D5FEADC583AC1684A7F5CC8E",
+      "config_path": "experiments/2026-12-indin-experiments/raw_runs/paths.json",
+      "config_sha256": "93891921254AD664F45D92CBFD4A301DD62CB6E99B47BD21869BDCF159D0A3AB",
+      "parallel_common": null,
+      "first_collision": null,
+      "sampling": {
+        "start_offset_axis": [
+          0,
+          0,
+          1
+        ],
+        "assembly_direction": [
+          0,
+          0,
+          -1
+        ],
+        "travel_mm": 30,
+        "step_mm": 1,
+        "threshold_mm3": 1e-06
+      },
+      "report": {
+        "path": "experiments/2026-12-indin-experiments/raw_runs/geometry/B-G1-S3.json",
+        "sha256": "5da3f0d09a71e6e07566efc8f70e0ddb1f969eced5fdabd743690061e9103bb8",
+        "bytes": 6812
+      },
+      "other_reports": []
+    },
+    "B-G1-S4": {
+      "status": "Accepted",
+      "wall_s": 1.4388938999909442,
+      "interference_wall_s": 1.0684900999913225,
+      "step_load_s": 1.17510370000673,
+      "sample_count": 31,
+      "clearance": {
+        "minimum_gap_mm": 0.0,
+        "offset_mm": 0.0,
+        "pair": [
+          "node-14",
+          "node-18"
+        ],
+        "reason": "OCC extrema on sampled solids with bounding-box lower-bound pruning"
+      },
+      "max_interference_volume_mm3": 0.0,
+      "static_part_ids": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17"
+      ],
+      "moving_part_ids": [
+        "node-18"
+      ],
+      "limitations": [
+        "Result is limited to the recorded discrete translation path and sampling interval."
+      ],
+      "error": null,
+      "step_path": "data/raw/battery/zongzhuang.STEP",
+      "step_sha256": "131EC2B6B905E78949F0533CC6F819CFED259F00D5FEADC583AC1684A7F5CC8E",
+      "config_path": "experiments/2026-12-indin-experiments/raw_runs/paths.json",
+      "config_sha256": "93891921254AD664F45D92CBFD4A301DD62CB6E99B47BD21869BDCF159D0A3AB",
+      "parallel_common": null,
+      "first_collision": null,
+      "sampling": {
+        "start_offset_axis": [
+          -1,
+          0,
+          0
+        ],
+        "assembly_direction": [
+          1,
+          0,
+          0
+        ],
+        "travel_mm": 30,
+        "step_mm": 1,
+        "threshold_mm3": 1e-06
+      },
+      "report": {
+        "path": "experiments/2026-12-indin-experiments/raw_runs/geometry/B-G1-S4.json",
+        "sha256": "f0695fb4dbffebddc965e4813e333b0745fba9ac5220c98074eba3dd39195a91",
+        "bytes": 6867
+      },
+      "other_reports": []
+    },
+    "B-G1-S5": {
+      "status": "Accepted",
+      "wall_s": 1.023331499993219,
+      "interference_wall_s": 0.33575030000065453,
+      "step_load_s": 1.17510370000673,
+      "sample_count": 31,
+      "clearance": {
+        "minimum_gap_mm": 1.4210854715202004e-14,
+        "offset_mm": 0.0,
+        "pair": [
+          "node-18",
+          "node-20"
+        ],
+        "reason": "OCC extrema on sampled solids with bounding-box lower-bound pruning"
+      },
+      "max_interference_volume_mm3": 0.0,
+      "static_part_ids": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17",
+        "node-18",
+        "node-19"
+      ],
+      "moving_part_ids": [
+        "node-20"
+      ],
+      "limitations": [
+        "Result is limited to the recorded discrete translation path and sampling interval."
+      ],
+      "error": null,
+      "step_path": "data/raw/battery/zongzhuang.STEP",
+      "step_sha256": "131EC2B6B905E78949F0533CC6F819CFED259F00D5FEADC583AC1684A7F5CC8E",
+      "config_path": "experiments/2026-12-indin-experiments/raw_runs/paths.json",
+      "config_sha256": "93891921254AD664F45D92CBFD4A301DD62CB6E99B47BD21869BDCF159D0A3AB",
+      "parallel_common": null,
+      "first_collision": null,
+      "sampling": {
+        "start_offset_axis": [
+          0,
+          1,
+          0
+        ],
+        "assembly_direction": [
+          0,
+          -1,
+          0
+        ],
+        "travel_mm": 30,
+        "step_mm": 1,
+        "threshold_mm3": 1e-06
+      },
+      "report": {
+        "path": "experiments/2026-12-indin-experiments/raw_runs/geometry/B-G1-S5.json",
+        "sha256": "fd2568ecf7c4ec8143579dab9a1ccce80c8bda0c02fee2530ec91e822a5fe253",
+        "bytes": 6962
+      },
+      "other_reports": []
+    }
+  },
+  "archived_geometry_comparison": {
+    "source": {
+      "path": "results/vise/案例一_原始资料/V05_interference_report.json",
+      "sha256": "85c1bf1ac97d99e9112ab809d3a380c06941ae8d527c2d0d48144e8bdfc56e1f",
+      "bytes": 62703
+    },
+    "sample_csv": {
+      "path": "results/vise/案例一_原始资料/V06_interference_samples.csv",
+      "sha256": "f9ae7053b956cc6e8d02753d00d61e98714b2f299fc8f595587498aebbca8685",
+      "bytes": 15840
+    },
+    "archived_total_samples": 322,
+    "V-G1": {
+      "candidate_id": "original-preassembly",
+      "status": "Rejected",
+      "sample_count": 161,
+      "first_interference_offset_mm": 74.0,
+      "max_interference_volume_mm3": 4403.510286442836,
+      "sample_positions_status_and_pairs_match": true,
+      "max_abs_sample_volume_difference_mm3": 0.0
+    },
+    "V-G2": {
+      "candidate_id": "corrected-moving-jaw",
+      "status": "Accepted",
+      "sample_count": 161,
+      "first_interference_offset_mm": null,
+      "max_interference_volume_mm3": 0.0,
+      "sample_positions_status_and_pairs_match": true,
+      "max_abs_sample_volume_difference_mm3": 0.0
+    }
+  },
+  "battery_occurrence_crosscheck": [
+    {
+      "part_id": "node-3",
+      "occurrence_index": 1,
+      "face_count": 30,
+      "max_bbox_delta_mm": 1.0000000116860974e-07
+    },
+    {
+      "part_id": "node-4",
+      "occurrence_index": 2,
+      "face_count": 30,
+      "max_bbox_delta_mm": 1.000000082740371e-07
+    },
+    {
+      "part_id": "node-5",
+      "occurrence_index": 3,
+      "face_count": 30,
+      "max_bbox_delta_mm": 1.000000082740371e-07
+    },
+    {
+      "part_id": "node-6",
+      "occurrence_index": 4,
+      "face_count": 30,
+      "max_bbox_delta_mm": 1.000000082740371e-07
+    },
+    {
+      "part_id": "node-7",
+      "occurrence_index": 5,
+      "face_count": 30,
+      "max_bbox_delta_mm": 1.000000082740371e-07
+    },
+    {
+      "part_id": "node-8",
+      "occurrence_index": 6,
+      "face_count": 30,
+      "max_bbox_delta_mm": 9.999999406318238e-08
+    },
+    {
+      "part_id": "node-9",
+      "occurrence_index": 7,
+      "face_count": 30,
+      "max_bbox_delta_mm": 9.999999406318238e-08
+    },
+    {
+      "part_id": "node-10",
+      "occurrence_index": 8,
+      "face_count": 30,
+      "max_bbox_delta_mm": 1.0000002248489182e-07
+    },
+    {
+      "part_id": "node-11",
+      "occurrence_index": 9,
+      "face_count": 30,
+      "max_bbox_delta_mm": 1.0000002248489182e-07
+    },
+    {
+      "part_id": "node-12",
+      "occurrence_index": 10,
+      "face_count": 30,
+      "max_bbox_delta_mm": 1.0000002248489182e-07
+    },
+    {
+      "part_id": "node-13",
+      "occurrence_index": 11,
+      "face_count": 30,
+      "max_bbox_delta_mm": 1.0000002248489182e-07
+    },
+    {
+      "part_id": "node-14",
+      "occurrence_index": 12,
+      "face_count": 6,
+      "max_bbox_delta_mm": 1.0000002248489182e-07
+    },
+    {
+      "part_id": "node-15",
+      "occurrence_index": 13,
+      "face_count": 6,
+      "max_bbox_delta_mm": 1e-07
+    },
+    {
+      "part_id": "node-16",
+      "occurrence_index": 14,
+      "face_count": 46,
+      "max_bbox_delta_mm": 1.0000000116860974e-07
+    },
+    {
+      "part_id": "node-17",
+      "occurrence_index": 15,
+      "face_count": 46,
+      "max_bbox_delta_mm": 1.0000002248489182e-07
+    },
+    {
+      "part_id": "node-18",
+      "occurrence_index": 16,
+      "face_count": 54,
+      "max_bbox_delta_mm": 1.0000002248489182e-07
+    },
+    {
+      "part_id": "node-19",
+      "occurrence_index": 17,
+      "face_count": 54,
+      "max_bbox_delta_mm": 1.0000002248489182e-07
+    },
+    {
+      "part_id": "node-20",
+      "occurrence_index": 18,
+      "face_count": 10,
+      "max_bbox_delta_mm": 1.0000002248489182e-07
+    },
+    {
+      "part_id": "node-21",
+      "occurrence_index": 19,
+      "face_count": 106,
+      "max_bbox_delta_mm": 1.0000002248489182e-07
+    }
+  ],
+  "inputs": [
+    {
+      "path": "scripts/verify_archive.py",
+      "sha256": "8b7255747d5b7f407323a9c29ffba7605779649a6b7604c728a3bb91027e89d0",
+      "bytes": 9146
+    },
+    {
+      "path": "scripts/rebuild_offline.py",
+      "sha256": "f6b1407428a7f99a3d6e8098b56bf552617d88360baefd3f14ddb1183778da6f",
+      "bytes": 3076
+    },
+    {
+      "path": "src/revisions.json",
+      "sha256": "9e4f57077a1455dbd309c4ad6ee6dc204c0aa8cc66d7d774af0b53f7a83c71e7",
+      "bytes": 276
+    },
+    {
+      "path": "docs/REPRODUCE.md",
+      "sha256": "5da503bc1033606854b20ebbde8d6b4b334db8716fad65b98d7b6e4838f4424f",
+      "bytes": 2302
+    },
+    {
+      "path": "manuscript/current/2026-11-03-annotated.docx",
+      "sha256": "5419bff3c96215d66d3190e9d61a6980b9fb4d8723f143a6257df106faafbd6f",
+      "bytes": 4361894
+    },
+    {
+      "path": "data/raw/vise/虎钳装配体_complete.STEP",
+      "sha256": "b34293b60f71b9a9109d7fd783d3dc783dc6d238570a29592bbb96f81fe28879",
+      "bytes": 6598811
+    },
+    {
+      "path": "data/raw/battery/zongzhuang.STEP",
+      "sha256": "131ec2b6b905e78949f0533cc6f819cfed259f00d5feadc583ac1684a7f5cc8e",
+      "bytes": 631674
+    },
+    {
+      "path": "data/raw/battery/作业指导书/作业指导书.html",
+      "sha256": "d8cb3d9bf66a959d65bb331a778f830b5a4d7b046219062461ac3e303e618c20",
+      "bytes": 8683
+    },
+    {
+      "path": "data/processed/vise/neo4j/graph.json",
+      "sha256": "16075f3b9ccc5ec4b0548d0675ca46fedb0e04e6636bf09e1b0db335f2d62fd5",
+      "bytes": 3469489
+    },
+    {
+      "path": "data/processed/battery/neo4j/graph.json",
+      "sha256": "472dbc64117a75091b82077a2130171359c6b8f8ceb66a39e494a93fb516ee0d",
+      "bytes": 3776183
+    },
+    {
+      "path": "src/vise/harness/scripts/run_vise_interference.py",
+      "sha256": "130ff847626357cb62bd1b132ac0d684a467454119d26d46323f07b0066ee701",
+      "bytes": 13372
+    },
+    {
+      "path": "src/vise/harness/src/cad/occ_interference.py",
+      "sha256": "9d3e870b3054143da27242dd2697192b797709b7f9b8534115f61922613a7232",
+      "bytes": 9023
+    },
+    {
+      "path": "src/vise/harness/config/vise_interference_candidates.json",
+      "sha256": "5552278392386ff0d6a10f4e260d037aa182d92ba04a9284a78f621b8c41baf7",
+      "bytes": 1342
+    },
+    {
+      "path": "results/vise/paper-review-plan.json",
+      "sha256": "c53ae1eb715f7b1548451beb43aa6609e70175b7c96189c48cdf0b39d8b99980",
+      "bytes": 161790
+    },
+    {
+      "path": "results/vise/案例一_原始资料/V01_虎钳富语义装配序列.json",
+      "sha256": "3466b3d08972951bd56af60959c1218cfba590309c78d07669a76949e337dd5a",
+      "bytes": 160211
+    },
+    {
+      "path": "results/vise/案例一_原始资料/V05_interference_report.json",
+      "sha256": "85c1bf1ac97d99e9112ab809d3a380c06941ae8d527c2d0d48144e8bdfc56e1f",
+      "bytes": 62703
+    },
+    {
+      "path": "results/vise/案例一_原始资料/V06_interference_samples.csv",
+      "sha256": "f9ae7053b956cc6e8d02753d00d61e98714b2f299fc8f595587498aebbca8685",
+      "bytes": 15840
+    },
+    {
+      "path": "results/vise/案例一_原始资料/V08_虎钳案例输入清单与实体映射.json",
+      "sha256": "4c2a032a5a439a83a43e312734000e297abcdbcc3058813823ce147256352528",
+      "bytes": 6232
+    },
+    {
+      "path": "results/vise/案例一_原始资料/V10_cad_get_parts.json",
+      "sha256": "88c48e17c168f124ff844f4f0114dce9e7d05a8c423ae271a1073bc04d76163a",
+      "bytes": 10171
+    },
+    {
+      "path": "results/battery/案例二_原始资料/B01_battery_complete_plan.json",
+      "sha256": "850cf23e47d3d92b2f1dc3c1bf676153385e155a76922656697e556cdaaa1371",
+      "bytes": 140650
+    },
+    {
+      "path": "results/battery/案例二_原始资料/B05_cad_evidence.json",
+      "sha256": "3ca06899711feef235634853b90745f0092420110ff18dc2c5eceade9696d077",
+      "bytes": 131701
+    },
+    {
+      "path": "results/battery/案例二_原始资料/B17_neo4j_post_rebuild_audit.json",
+      "sha256": "fcff808fce6f33acef67b4cb0f38d9826493c6cc51bedc88d5820357f4f8cf5b",
+      "bytes": 12329
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/check_staged.py",
+      "sha256": "b5d6c5a5dfa833bde7853fd63eafb97467f19c4264db7aa9077a11102a24f5c6",
+      "bytes": 4163
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/diagnose_vise_nut.py",
+      "sha256": "604369cc7751999e1be500430e88ed41c8f41c5d5143f709f9b96a27644cc3f1",
+      "bytes": 3435
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/geometry/B-G1-S3.json",
+      "sha256": "5da3f0d09a71e6e07566efc8f70e0ddb1f969eced5fdabd743690061e9103bb8",
+      "bytes": 6812
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/geometry/B-G1-S4.json",
+      "sha256": "f0695fb4dbffebddc965e4813e333b0745fba9ac5220c98074eba3dd39195a91",
+      "bytes": 6867
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/geometry/B-G1-S5.json",
+      "sha256": "fd2568ecf7c4ec8143579dab9a1ccce80c8bda0c02fee2530ec91e822a5fe253",
+      "bytes": 6962
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/geometry/battery_inventory.json",
+      "sha256": "d76dba08fe0144372ec680f7cb283970c595ec6fe7111a990f6dec4942014c1e",
+      "bytes": 312783
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/geometry/V-G1.json",
+      "sha256": "14a020fc20b6760dd2d6fb3d640631863eb3bb4b1785fa505cb1ba11d9bc4405",
+      "bytes": 29159
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/geometry/V-G2.json",
+      "sha256": "f73728b1f3c8e7c75eb7e82d6513527779df38c34166b397c83a337c14627326",
+      "bytes": 25208
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/geometry/V-G3.json",
+      "sha256": "e74ec288ec3e1a14bdd84362592c050e00ed958d51b5366a8c6356eb6f22b63b",
+      "bytes": 25628
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/geometry/vise_inventory.json",
+      "sha256": "cd17955bda9539fc8cfb9e17b6bd9bf6599c40e30c9352f55c46f0c5462fba18",
+      "bytes": 942306
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/geometry.py",
+      "sha256": "f4c39e5ff915854bbc309394447edf73b59243da46479b20ca5e76c56142a8f6",
+      "bytes": 10385
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/geometry_independent/V-G2.json",
+      "sha256": "e6bb0031baa6e2a9fedd1edf3cc943f28d773f1b6ae4a4b4766185b91575d8fc",
+      "bytes": 25210
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/geometry_independent/V-G4b.json",
+      "sha256": "4ccabd3d79c04a07df7346327d9aba347f6f98fed1d600bfa329252dcffa1d94",
+      "bytes": 19940
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/geometry_logged/V-G1.offsets.txt",
+      "sha256": "b3b4367a18d698e60fcaaed79da5d83290dd3ffc4523903fd7d607acfa714455",
+      "bytes": 473
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/geometry_logged/V-G4a.offsets.txt",
+      "sha256": "190ad92e10c212d40bd8330a60eb89b2b257eef6ff1ac4e6a7f66852000c73be",
+      "bytes": 234
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/geometry_parallel_retry/V-G4a.json",
+      "sha256": "86a8adb48d2036cc431a5f74599b7d3e09470158c41a483f18ac64a65d3251f8",
+      "bytes": 10995
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/geometry_parallel_retry/V-G4a.offsets.txt",
+      "sha256": "190ad92e10c212d40bd8330a60eb89b2b257eef6ff1ac4e6a7f66852000c73be",
+      "bytes": 234
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/host.json",
+      "sha256": "e03628ad23e717e4cf439e41e4ace774a1dc0f138008190d0631e5bdeb70553e",
+      "bytes": 5035
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/inspect_tolerances.py",
+      "sha256": "249433d3d36da1d60ab5734fff5f8709ef3c2d0c2bad14f4ad087debf3bd5403",
+      "bytes": 2649
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/offline/battery.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/offline/battery.stdout.txt",
+      "sha256": "c47a0a8b2d38436b8e9855f2d9cb40d24a88e8ed2f4e49bfee7c91f0fefe42da",
+      "bytes": 225
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/offline/rebuilt/battery/battery_complete_plan.json",
+      "sha256": "9291d6b2508725e869b976a4283e89c4bca7e1e7833fe98ed6564cc83e9420c4",
+      "bytes": 141010
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/offline/rebuilt/battery/evaluation_metrics.json",
+      "sha256": "11e872d7f5d57c25a2a9e25256186f02d02d44b196b43df2d2ef256e4bd91f10",
+      "bytes": 515
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/offline/rebuilt/battery/evidence_gate_report.json",
+      "sha256": "d912f3d4e7c53e6a8b678ec68e52e34446cc790cd921bd40716e58db8cf293a7",
+      "bytes": 266
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/offline/rebuilt/battery/run_summary.json",
+      "sha256": "264cd21be60454e9f59a01b86526256f13d3ed9c4c14128800eb427cf134ce64",
+      "bytes": 621
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/offline/rebuilt/battery/表_STEP实例与输出步骤映射.csv",
+      "sha256": "b39eacb762a811515a017a2429434ff8c4482812031ff383771ef749985eb5de",
+      "bytes": 956
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/offline/rebuilt/battery/表_工艺资料可用性审计.csv",
+      "sha256": "43d1bb13b9aebb24c0fc59f7812de621e4e0546625e392438be180cb45170a3e",
+      "bytes": 871
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/offline/rebuilt/battery/表_最终富语义装配序列.csv",
+      "sha256": "237358c64443a263d2dbdd6e7ec0cfed47203c37383a1a44cfb6e931562db59f",
+      "bytes": 3921
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/offline/rebuilt/battery/表_锂电池案例评价结果.csv",
+      "sha256": "c2c6367f01e28da70c497741007a4b4f9356d6064187d78b8ba1a8de79e77611",
+      "bytes": 745
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/offline/rebuilt/battery/表_锂电池输入资料及信息边界.csv",
+      "sha256": "75819a688759fa257cd1c601cb82b51c49b39740bc3c3c34bd5a6a8144ef9dd0",
+      "bytes": 939
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/offline/rebuilt/vise/evaluation_metrics.json",
+      "sha256": "daf69433ceb4a229cf87fb9b753ac3c81ed6fa623861fc02bd0aa4affb905f4f",
+      "bytes": 2922
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/offline/rebuilt/vise/evidence_gate_report.json",
+      "sha256": "ba9da3d580b42dd9aeafca5d5034ca23a372a62220ff7d3ebaef1cebc6016992",
+      "bytes": 266
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/offline/rebuilt/vise/vise_plan.json",
+      "sha256": "62f18052d291c751b0531f8be2c7f44a11179c4595184c553765139e39f77df3",
+      "bytes": 160117
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/offline/runs.json",
+      "sha256": "8d1a51331797a675957bdf376001eb65b24afbfc0259af23737c7285bbb5cb15",
+      "bytes": 691
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/offline/verify_archive.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/offline/verify_archive.stdout.txt",
+      "sha256": "fc8bdfa3c58e75adb1a67a4b420f6b1def064007680ddf5535c581e8540e3c1e",
+      "bytes": 374
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/offline/vise.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/offline/vise.stdout.txt",
+      "sha256": "ee8be2fe495b41be1631ac99b38e16d29e710061aad02073511e749875798d16",
+      "bytes": 42
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/paths.json",
+      "sha256": "93891921254ad664f45d92cbfd4a301dd62cb6e99b47bd21869bdcf159d0a3ab",
+      "bytes": 3443
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/probe_host.ps1",
+      "sha256": "0c24daa41d0c47239b8dd3a3ff6ffbccddee5300647c1fe51dd37c5da04b1a51",
+      "bytes": 5626
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/probe_services.py",
+      "sha256": "139b27b4765785481f5745ce0580aa5d666ae7eacc132b88c7c8d7a4626d0fd5",
+      "bytes": 10499
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/run_offline.py",
+      "sha256": "5a307a873b4db65d7a940797be7d667c851ec71e1440248fcf4b158ffefa5bf4",
+      "bytes": 1802
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/services.json",
+      "sha256": "1888c9948851872479a5480dc41c2821996b562cc71f8d7195d7cec830913b8b",
+      "bytes": 16086
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/services_verified.json",
+      "sha256": "83eb6b7033d525b1513bd16cc8bf3105cb6637ec42fb2b00f382b4598598ad0d",
+      "bytes": 19395
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/services_vlm_retry.json",
+      "sha256": "3208481138dce632e11c3b9919ac5fb3eed5381f938348b1c3dd99b53ad47204",
+      "bytes": 19553
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/stopped_attempts.json",
+      "sha256": "6d53660028a359e7f8c55a990f184dc6474cc8c666d72b70acddc30c0fe09b7a",
+      "bytes": 752
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/summarize.py",
+      "sha256": "5c50ad49b18e0b747902e50eb94b8c825e6e306d96b49be75d9d767605bf05da",
+      "bytes": 10440
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/topology_tolerances.json",
+      "sha256": "123348f0f8e93f9f0a6f0818e5b99046f82da511d285980f9e80cf4b01a24820",
+      "bytes": 12179
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/vise_nut_endpoint.jsonl",
+      "sha256": "b203e1d31104a1224036c4d7dc1f4b0f7cb978d63c86da37f3bae322a9fca788",
+      "bytes": 1180
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/vise_nut_gap.jsonl",
+      "sha256": "bb017934894dc99be317c673adde3dcdf7c0fb4af8e170e4eee11c0d184d741b",
+      "bytes": 328
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/geometry_table.csv",
+      "sha256": "f708c1b8998d4ae9684299c432595685539e46d1205ae2809395d24d3b9802fb",
+      "bytes": 559
+    }
+  ]
+}

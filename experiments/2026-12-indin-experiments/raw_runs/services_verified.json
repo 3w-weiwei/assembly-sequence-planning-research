@@ -1,0 +1,645 @@
+{
+  "tcp": {
+    "3100": {
+      "connected": false,
+      "error_type": "TimeoutError",
+      "errno": null
+    },
+    "7687": {
+      "connected": true
+    },
+    "17687": {
+      "connected": true
+    },
+    "11434": {
+      "connected": true
+    }
+  },
+  "neo4j": {
+    "battery": {
+      "uri": "bolt://127.0.0.1:7687",
+      "database": "neo4j",
+      "queries": {
+        "runtime": {
+          "cypher": "CALL dbms.components() YIELD name, versions, edition RETURN name, versions, edition",
+          "rows": [
+            {
+              "name": "Neo4j Kernel",
+              "versions": [
+                "2026.05.0"
+              ],
+              "edition": "enterprise"
+            },
+            {
+              "name": "Cypher",
+              "versions": [
+                "5",
+                "25"
+              ],
+              "edition": ""
+            }
+          ],
+          "notifications": [],
+          "wall_s": 0.07613479999417905
+        },
+        "nodes": {
+          "cypher": "MATCH (n) RETURN count(n) AS total",
+          "rows": [
+            {
+              "total": 1761
+            }
+          ],
+          "notifications": [],
+          "wall_s": 0.026955299996188842
+        },
+        "edges": {
+          "cypher": "MATCH ()-[r]->() RETURN count(r) AS total",
+          "rows": [
+            {
+              "total": 4701
+            }
+          ],
+          "notifications": [],
+          "wall_s": 0.030477599997539073
+        },
+        "node_labels": {
+          "cypher": "MATCH (n) UNWIND labels(n) AS label RETURN label, count(*) AS total ORDER BY label",
+          "rows": [
+            {
+              "label": "Action",
+              "total": 13
+            },
+            {
+              "label": "Assembly",
+              "total": 2
+            },
+            {
+              "label": "Chunk",
+              "total": 23
+            },
+            {
+              "label": "Doc",
+              "total": 1
+            },
+            {
+              "label": "Document",
+              "total": 2
+            },
+            {
+              "label": "Equipment",
+              "total": 20
+            },
+            {
+              "label": "Face",
+              "total": 658
+            },
+            {
+              "label": "Image",
+              "total": 24
+            },
+            {
+              "label": "KGNode",
+              "total": 1761
+            },
+            {
+              "label": "Part",
+              "total": 19
+            },
+            {
+              "label": "Product",
+              "total": 1
+            },
+            {
+              "label": "Source",
+              "total": 60
+            },
+            {
+              "label": "Step",
+              "total": 12
+            },
+            {
+              "label": "StepComponent",
+              "total": 38
+            },
+            {
+              "label": "StepFile",
+              "total": 2
+            },
+            {
+              "label": "TraceableTriple",
+              "total": 943
+            }
+          ],
+          "notifications": [],
+          "wall_s": 0.06303600000683218
+        },
+        "edge_types": {
+          "cypher": "MATCH ()-[r]->() RETURN type(r) AS type, count(*) AS total ORDER BY type",
+          "rows": [
+            {
+              "type": "CONTAINS",
+              "total": 19
+            },
+            {
+              "type": "FROM_SOURCE",
+              "total": 1848
+            },
+            {
+              "type": "HAS_ACTION",
+              "total": 28
+            },
+            {
+              "type": "HAS_ASSEMBLY",
+              "total": 1
+            },
+            {
+              "type": "HAS_COMPONENT",
+              "total": 20
+            },
+            {
+              "type": "HAS_FACE",
+              "total": 658
+            },
+            {
+              "type": "HAS_MATING",
+              "total": 118
+            },
+            {
+              "type": "HAS_STEP",
+              "total": 12
+            },
+            {
+              "type": "HAS_VISUAL_EVIDENCE",
+              "total": 12
+            },
+            {
+              "type": "MAPS_TO",
+              "total": 19
+            },
+            {
+              "type": "OPERATES_ON",
+              "total": 21
+            },
+            {
+              "type": "PRECEDES",
+              "total": 11
+            },
+            {
+              "type": "TRIPLE_HEAD",
+              "total": 943
+            },
+            {
+              "type": "TRIPLE_TAIL",
+              "total": 943
+            },
+            {
+              "type": "USES_EQUIPMENT",
+              "total": 24
+            },
+            {
+              "type": "USES_TOOL",
+              "total": 24
+            }
+          ],
+          "notifications": [],
+          "wall_s": 0.08178900000348222
+        },
+        "node_source_fields": {
+          "cypher": "MATCH (n) RETURN count(n.source_id) AS source_id_present,\n        count(n.source_file) AS source_file_present, count(n.source_artifact) AS source_artifact_present,\n        count(n.locator) AS locator_present, count(n.sigma_json) AS sigma_json_present,\n        count(CASE WHEN 'TraceableTriple' IN labels(n) THEN 1 END) AS traceable_triples",
+          "rows": [
+            {
+              "source_id_present": 60,
+              "source_file_present": 943,
+              "source_artifact_present": 1003,
+              "locator_present": 60,
+              "sigma_json_present": 943,
+              "traceable_triples": 943
+            }
+          ],
+          "notifications": [],
+          "wall_s": 0.24707889999262989
+        },
+        "edge_source_fields": {
+          "cypher": "MATCH ()-[r]->() RETURN count(r.sigma_source_id) AS sigma_source_id_present,\n        count(r.sigma_locator) AS sigma_locator_present, count(r.source_file) AS source_file_present,\n        count(r.source_artifact) AS source_artifact_present,\n        count(r.source_line) AS source_line_present, count(r.triple_uid) AS triple_uid_present",
+          "rows": [
+            {
+              "sigma_source_id_present": 0,
+              "sigma_locator_present": 0,
+              "source_file_present": 967,
+              "source_artifact_present": 967,
+              "source_line_present": 967,
+              "triple_uid_present": 967
+            }
+          ],
+          "notifications": [],
+          "wall_s": 0.26414279999153223
+        },
+        "source_links": {
+          "cypher": "MATCH (n)-[r:FROM_SOURCE]->(s) RETURN count(r) AS edge_count,\n        count(DISTINCT n) AS distinct_subjects, count(DISTINCT s) AS distinct_targets,\n        count(CASE WHEN 'Source' IN labels(s) THEN 1 END) AS edges_to_source_label",
+          "rows": [
+            {
+              "edge_count": 1848,
+              "distinct_subjects": 1701,
+              "distinct_targets": 60,
+              "edges_to_source_label": 1848
+            }
+          ],
+          "notifications": [],
+          "wall_s": 0.06628080000518821
+        },
+        "process_step_links": {
+          "cypher": "MATCH (n:Step) OPTIONAL MATCH (n)-[:FROM_SOURCE]->(s)\n        RETURN count(DISTINCT n) AS step_nodes,\n        count(DISTINCT CASE WHEN s IS NOT NULL THEN n END) AS steps_with_direct_link,\n        count(DISTINCT CASE WHEN 'Source' IN labels(s) THEN n END) AS steps_with_direct_source_label",
+          "rows": [
+            {
+              "step_nodes": 12,
+              "steps_with_direct_link": 12,
+              "steps_with_direct_source_label": 12
+            }
+          ],
+          "notifications": [],
+          "wall_s": 0.6263785000046482
+        },
+        "source_target_labels": {
+          "cypher": "MATCH ()-[r:FROM_SOURCE]->(s) UNWIND labels(s) AS label\n        RETURN label, count(r) AS edge_count, count(DISTINCT s) AS distinct_targets ORDER BY label",
+          "rows": [
+            {
+              "label": "Chunk",
+              "edge_count": 173,
+              "distinct_targets": 23
+            },
+            {
+              "label": "Image",
+              "edge_count": 36,
+              "distinct_targets": 12
+            },
+            {
+              "label": "KGNode",
+              "edge_count": 1848,
+              "distinct_targets": 60
+            },
+            {
+              "label": "Source",
+              "edge_count": 1848,
+              "distinct_targets": 60
+            },
+            {
+              "label": "StepComponent",
+              "edge_count": 1411,
+              "distinct_targets": 19
+            },
+            {
+              "label": "StepFile",
+              "edge_count": 181,
+              "distinct_targets": 1
+            }
+          ],
+          "notifications": [],
+          "wall_s": 0.494454699990456
+        }
+      }
+    },
+    "vise": {
+      "uri": "bolt://127.0.0.1:17687",
+      "database": "neo4j",
+      "queries": {
+        "runtime": {
+          "cypher": "CALL dbms.components() YIELD name, versions, edition RETURN name, versions, edition",
+          "rows": [
+            {
+              "name": "Neo4j Kernel",
+              "versions": [
+                "2026.06.0"
+              ],
+              "edition": "enterprise"
+            },
+            {
+              "name": "Cypher",
+              "versions": [
+                "5",
+                "25"
+              ],
+              "edition": ""
+            }
+          ],
+          "notifications": [],
+          "wall_s": 0.10217050000210293
+        },
+        "nodes": {
+          "cypher": "MATCH (n) RETURN count(n) AS total",
+          "rows": [
+            {
+              "total": 2136
+            }
+          ],
+          "notifications": [],
+          "wall_s": 0.030072699999436736
+        },
+        "edges": {
+          "cypher": "MATCH ()-[r]->() RETURN count(r) AS total",
+          "rows": [
+            {
+              "total": 2249
+            }
+          ],
+          "notifications": [],
+          "wall_s": 0.03319709999777842
+        },
+        "node_labels": {
+          "cypher": "MATCH (n) UNWIND labels(n) AS label RETURN label, count(*) AS total ORDER BY label",
+          "rows": [
+            {
+              "label": "Action",
+              "total": 7
+            },
+            {
+              "label": "Assembly",
+              "total": 2
+            },
+            {
+              "label": "Chunk",
+              "total": 3
+            },
+            {
+              "label": "Doc",
+              "total": 1
+            },
+            {
+              "label": "Equipment",
+              "total": 4
+            },
+            {
+              "label": "Face",
+              "total": 1949
+            },
+            {
+              "label": "Image",
+              "total": 7
+            },
+            {
+              "label": "JointType",
+              "total": 4
+            },
+            {
+              "label": "OntologyClass",
+              "total": 18
+            },
+            {
+              "label": "OntologyRelation",
+              "total": 27
+            },
+            {
+              "label": "OpenClaim",
+              "total": 17
+            },
+            {
+              "label": "OpenEntity",
+              "total": 31
+            },
+            {
+              "label": "Parameter",
+              "total": 7
+            },
+            {
+              "label": "Part",
+              "total": 41
+            },
+            {
+              "label": "Product",
+              "total": 1
+            },
+            {
+              "label": "Step",
+              "total": 1
+            },
+            {
+              "label": "StepComponent",
+              "total": 15
+            },
+            {
+              "label": "StepFile",
+              "total": 1
+            }
+          ],
+          "notifications": [],
+          "wall_s": 0.07597419999365229
+        },
+        "edge_types": {
+          "cypher": "MATCH ()-[r]->() RETURN type(r) AS type, count(*) AS total ORDER BY type",
+          "rows": [
+            {
+              "type": "CLAIM_TARGET",
+              "total": 17
+            },
+            {
+              "type": "CONTAINS",
+              "total": 18
+            },
+            {
+              "type": "FROM_SOURCE",
+              "total": 82
+            },
+            {
+              "type": "HAS_ACTION",
+              "total": 7
+            },
+            {
+              "type": "HAS_ASSEMBLY",
+              "total": 1
+            },
+            {
+              "type": "HAS_COMPONENT",
+              "total": 26
+            },
+            {
+              "type": "HAS_FACE",
+              "total": 1949
+            },
+            {
+              "type": "HAS_MATING",
+              "total": 54
+            },
+            {
+              "type": "HAS_OPEN_CLAIM",
+              "total": 17
+            },
+            {
+              "type": "HAS_PARAMETER",
+              "total": 7
+            },
+            {
+              "type": "HAS_STEP",
+              "total": 1
+            },
+            {
+              "type": "JOINED_BY",
+              "total": 4
+            },
+            {
+              "type": "MAPS_TO",
+              "total": 30
+            },
+            {
+              "type": "OPERATES_ON",
+              "total": 15
+            },
+            {
+              "type": "RELATED_TO",
+              "total": 17
+            },
+            {
+              "type": "USES_TOOL",
+              "total": 4
+            }
+          ],
+          "notifications": [],
+          "wall_s": 0.09140349998779129
+        },
+        "node_source_fields": {
+          "cypher": "MATCH (n) RETURN count(n.source_id) AS source_id_present,\n        count(n.source_file) AS source_file_present, count(n.source_artifact) AS source_artifact_present,\n        count(n.locator) AS locator_present, count(n.sigma_json) AS sigma_json_present,\n        count(CASE WHEN 'TraceableTriple' IN labels(n) THEN 1 END) AS traceable_triples",
+          "rows": [
+            {
+              "source_id_present": 17,
+              "source_file_present": 0,
+              "source_artifact_present": 0,
+              "locator_present": 17,
+              "sigma_json_present": 0,
+              "traceable_triples": 0
+            }
+          ],
+          "notifications": [
+            "01N52"
+          ],
+          "wall_s": 0.11935090000042692
+        },
+        "edge_source_fields": {
+          "cypher": "MATCH ()-[r]->() RETURN count(r.sigma_source_id) AS sigma_source_id_present,\n        count(r.sigma_locator) AS sigma_locator_present, count(r.source_file) AS source_file_present,\n        count(r.source_artifact) AS source_artifact_present,\n        count(r.source_line) AS source_line_present, count(r.triple_uid) AS triple_uid_present",
+          "rows": [
+            {
+              "sigma_source_id_present": 2133,
+              "sigma_locator_present": 2133,
+              "source_file_present": 0,
+              "source_artifact_present": 0,
+              "source_line_present": 0,
+              "triple_uid_present": 0
+            }
+          ],
+          "notifications": [
+            "01N52"
+          ],
+          "wall_s": 0.17816619999939576
+        },
+        "source_links": {
+          "cypher": "MATCH (n)-[r:FROM_SOURCE]->(s) RETURN count(r) AS edge_count,\n        count(DISTINCT n) AS distinct_subjects, count(DISTINCT s) AS distinct_targets,\n        count(CASE WHEN 'Source' IN labels(s) THEN 1 END) AS edges_to_source_label",
+          "rows": [
+            {
+              "edge_count": 82,
+              "distinct_subjects": 49,
+              "distinct_targets": 26,
+              "edges_to_source_label": 0
+            }
+          ],
+          "notifications": [],
+          "wall_s": 0.040890000003855675
+        },
+        "process_step_links": {
+          "cypher": "MATCH (n:Step) OPTIONAL MATCH (n)-[:FROM_SOURCE]->(s)\n        RETURN count(DISTINCT n) AS step_nodes,\n        count(DISTINCT CASE WHEN s IS NOT NULL THEN n END) AS steps_with_direct_link,\n        count(DISTINCT CASE WHEN 'Source' IN labels(s) THEN n END) AS steps_with_direct_source_label",
+          "rows": [
+            {
+              "step_nodes": 1,
+              "steps_with_direct_link": 1,
+              "steps_with_direct_source_label": 0
+            }
+          ],
+          "notifications": [],
+          "wall_s": 0.6790142999961972
+        },
+        "source_target_labels": {
+          "cypher": "MATCH ()-[r:FROM_SOURCE]->(s) UNWIND labels(s) AS label\n        RETURN label, count(r) AS edge_count, count(DISTINCT s) AS distinct_targets ORDER BY label",
+          "rows": [
+            {
+              "label": "Chunk",
+              "edge_count": 20,
+              "distinct_targets": 2
+            },
+            {
+              "label": "Doc",
+              "edge_count": 1,
+              "distinct_targets": 1
+            },
+            {
+              "label": "Image",
+              "edge_count": 19,
+              "distinct_targets": 7
+            },
+            {
+              "label": "StepComponent",
+              "edge_count": 30,
+              "distinct_targets": 15
+            },
+            {
+              "label": "StepFile",
+              "edge_count": 12,
+              "distinct_targets": 1
+            }
+          ],
+          "notifications": [],
+          "wall_s": 0.41352940000069793
+        }
+      }
+    }
+  },
+  "models": {
+    "configured": {
+      "process": {
+        "STEP_PROCESS_LLM": null,
+        "QWEN": null,
+        "OPENAI": null,
+        "KG_LLM": null
+      },
+      "original_local_config": {
+        "STEP_PROCESS_LLM": "qwen3.7-plus",
+        "QWEN": "qwen3.7-plus",
+        "OPENAI": null,
+        "KG_LLM": "qwen3.7-plus"
+      }
+    },
+    "acceptance_target": {
+      "url": "https://nxyxs.cn/v1",
+      "model": "deepseek-v4.1-flash"
+    },
+    "authenticated_request": {
+      "attempted": false,
+      "reason": "No credential bound to both the accepted endpoint and model in the process or local configuration"
+    },
+    "unauthenticated_route": {
+      "http_status": 401,
+      "wall_s": 1.0332453999872087
+    },
+    "local_ollama": {
+      "http_status": 200,
+      "wall_s": 0.42164020000200253,
+      "installed_model_names": [
+        "qwen3-vl:2b",
+        "qwen3-embedding:0.6b"
+      ]
+    },
+    "vlm_request": {
+      "attempted": true,
+      "parameters": {
+        "model": "qwen3-vl:2b",
+        "stream": false,
+        "think": false,
+        "options": {
+          "temperature": 0,
+          "num_predict": 24
+        }
+      },
+      "prompt": "What is the color of the square? Reply with one English word.",
+      "input": "generated 32x32 red PNG",
+      "answered_red": false,
+      "response_model": null,
+      "error_type": "TimeoutError",
+      "wall_s": 90.17866340000182
+    }
+  }
+}
