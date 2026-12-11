@@ -1,0 +1,55 @@
+{
+  "path": "/api/chat",
+  "parameters": {
+    "model": "qwen3-vl:2b",
+    "stream": false,
+    "think": false,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 32768,
+      "num_predict": 768
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "result"
+      ]
+    }
+  },
+  "message_roles": [
+    "user"
+  ],
+  "tools": [],
+  "attempts": [
+    {
+      "status": 200,
+      "wall_s": 8.500470900005894
+    }
+  ],
+  "reply": {
+    "model": "qwen3-vl:2b",
+    "created_at": "2026-12-11T16:51:24.163364Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"result\": 7}",
+      "thinking": "<think>\nOkay, let's see. The user wants me to compute 3 plus 4 and write the integer in the JSON result field. Hmm, first I need to do the addition. 3 plus 4 is straightforward, right? 3 + 4 equals 7. So the result should be 7. Now, the instruction says to write the integer in the JSON result field. Wait, JSON typically uses keys and values, but the user might be expecting a JSON object with a specific structure. Let me check the problem again.\n\nIt says \"Compute 3 + 4 and write the integer in the JSON result field.\" So maybe they want a JSON object that contains the result of the computation. Like, something like {\"result\": 7}. But the problem says \"write the integer in the JSON result field.\" Maybe they just want the integer value in a JSON format. But the user might be expecting a specific structure. Let me think. Sometimes in such problems, they might want the answer as a JSON object with the key \"answer\" or something. But the problem says \"write the integer in the JSON result field.\" So perhaps the JSON should have a field named \"result\" with the value 7. Alternatively, maybe it's just a simple JSON with the number. Let me check if there's any ambiguity. The user says \"Compute 3 + 4 and write the integer in the JSON result field.\" So the result of the computation is 7, so the JSON should have that integer. So the correct JSON would be {\"result\": 7}. But maybe they want it without any keys? Wait, no, JSON requires a structure. The problem says \"write the integer in the JSON result field,\" so the JSON should have a field called \"result\" with the integer. So the answer is 7, but in JSON format. So the correct output would be a JSON object with \"result\" as 7. Let me confirm. Yes, 3+4=7. So the JSON should be {\"result\": 7}. I think that's it. Let me make sure there's no trick here. The problem is straightforward, so no complications. Just compute 3+4=7 and put it in JSON."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 4872510900,
+    "load_duration": 95530500,
+    "prompt_eval_count": 24,
+    "prompt_eval_cached_count": 3,
+    "prompt_eval_duration": 54835000,
+    "eval_count": 468,
+    "eval_duration": 4617960000
+  },
+  "wall_s": 8.500849799995194,
+  "prompt": "Compute 3 + 4 and write the integer in the JSON result field."
+}

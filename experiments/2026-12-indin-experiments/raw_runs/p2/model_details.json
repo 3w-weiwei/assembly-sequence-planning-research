@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "model": "qwen3-vl:2b",
+  "capabilities": [
+    "completion",
+    "vision",
+    "tools",
+    "thinking"
+  ],
+  "details": {
+    "format": "gguf",
+    "family": "qwen3vl",
+    "parameter_size": "2.1B",
+    "quantization_level": "Q4_K_M",
+    "runner": null
+  }
+}

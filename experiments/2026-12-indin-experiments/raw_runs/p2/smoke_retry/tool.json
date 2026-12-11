@@ -1,0 +1,58 @@
+{
+  "path": "/api/chat",
+  "parameters": {
+    "model": "qwen3-vl:2b",
+    "stream": false,
+    "think": false,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 32768,
+      "num_predict": 768
+    }
+  },
+  "message_roles": [
+    "user"
+  ],
+  "tools": [
+    "lookup_marker"
+  ],
+  "attempts": [
+    {
+      "status": 200,
+      "wall_s": 5.606348200002685
+    }
+  ],
+  "reply": {
+    "model": "qwen3-vl:2b",
+    "created_at": "2026-12-11T16:51:29.7835639Z",
+    "message": {
+      "role": "assistant",
+      "content": "",
+      "thinking": "<think>\nOkay, the user wants me to call the lookup_marker function with the code ZX-17. Let me check the tools provided. There's a function called lookup_marker that takes a code parameter. The required parameter is code, which is a string. The user specified \"ZX-17\" as the code, so I need to make sure that's correctly formatted. The function expects a string, so ZX-17 should be fine. I should structure the tool call with the name as lookup_marker and the arguments as {\"code\": \"ZX-17\"}. No other parameters are needed. Let me confirm the parameters again to avoid mistakes. Yep, just code. Alright, I'll generate the tool_call XML with that.",
+      "tool_calls": [
+        {
+          "id": "call_eyo58vza",
+          "function": {
+            "index": 0,
+            "name": "lookup_marker",
+            "arguments": {
+              "code": "ZX-17"
+            }
+          }
+        }
+      ]
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1910389800,
+    "load_duration": 82935700,
+    "prompt_eval_count": 164,
+    "prompt_eval_cached_count": 163,
+    "prompt_eval_duration": 39865000,
+    "eval_count": 176,
+    "eval_duration": 1596319000
+  },
+  "wall_s": 5.606651699999929,
+  "prompt": "Call lookup_marker with code ZX-17 now. Use the tool rather than answering in prose."
+}

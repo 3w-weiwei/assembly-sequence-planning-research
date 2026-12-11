@@ -1,0 +1,9 @@
+[
+  {
+    "model": "qwen3.7-plus",
+    "source": "original Windows harness configuration",
+    "method": "anonymous HTTPS /models via Windows curl",
+    "exit_code": 28,
+    "http_wall": "000 6.016292"
+  }
+]

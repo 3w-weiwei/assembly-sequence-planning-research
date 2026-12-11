@@ -1,0 +1,4035 @@
+{
+  "schema_version": "indin/source-contribution-report/v1",
+  "input_files": [
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p2/reference.json",
+      "sha256": "1c4bf2a8db3b41884815b79d6c2484c64efaaf058983a304efddc53c28aca28a"
+    },
+    {
+      "path": "data/raw/vise/机用虎钳整套图纸/机用虎钳装配图.png",
+      "sha256": "ba7b96545089ac4a7f162cfff5479a6cd697003c9735d641aaf2a46a8b1ddb95"
+    },
+    {
+      "path": "data/raw/vise/机用虎钳整套图纸/小零件图.png",
+      "sha256": "dda580930d6b4abe43463c238e6291d6f2726cf35ca36342a41eed6ee5a94df2"
+    },
+    {
+      "path": "data/raw/vise/设计说明书正文.pdf",
+      "sha256": "3e03c9b03a2dd70f91c90b053454be5e03906f35d586140312bd72e56d03dfd6"
+    },
+    {
+      "path": "data/raw/battery/作业指导书/作业指导书.html",
+      "sha256": "d8cb3d9bf66a959d65bb331a778f830b5a4d7b046219062461ac3e303e618c20"
+    },
+    {
+      "path": "results/vise/案例一_原始资料/V11_cad_get_contact_pairs.json",
+      "sha256": "f50665e75e16acf53a6d9d8f22c46ccf21ffb74173d8ce2e8f0e63e1449e4f91"
+    },
+    {
+      "path": "results/vise/案例一_原始资料/V12_triples.jsonl",
+      "sha256": "80322c0e4e757f0456072f1d67cd4937c1668cb6f255e479d1bb4d5293958097"
+    },
+    {
+      "path": "results/vise/案例一_原始资料/V13_triples.jsonl",
+      "sha256": "85ebc218f538787d9ec22ce8b32c1f368493b246733c8327c613dd429da9d1e9"
+    },
+    {
+      "path": "results/vise/案例一_原始资料/V14_open_knowledge.jsonl",
+      "sha256": "f9a40084a10d09806e8e747029c9d0bf85c9374c788f1c63e520f1b650cf0dcf"
+    },
+    {
+      "path": "results/battery/案例二_原始资料/B05_cad_evidence.json",
+      "sha256": "3ca06899711feef235634853b90745f0092420110ff18dc2c5eceade9696d077"
+    },
+    {
+      "path": "results/battery/案例二_原始资料/B13_triples.jsonl",
+      "sha256": "37fc73592930e6e556db0ce46db6ac2a1b18d433a6bc9ef410ec992991658e1c"
+    },
+    {
+      "path": "results/battery/案例二_原始资料/B16_triples.jsonl",
+      "sha256": "87e9a2b43bd5ea0f65d5fabddd6596d32e3a5e8c1aae2357712c1d277fb5dc48"
+    },
+    {
+      "path": "results/battery/案例二_原始资料/B26_triples.jsonl",
+      "sha256": "6344abb7ccfbc3f945801c8d944d6aa6ea901bf5d1586b2d5544afeee088cb9f"
+    },
+    {
+      "path": "results/vise/案例一_原始资料/V08_虎钳案例输入清单与实体映射.json",
+      "sha256": "4c2a032a5a439a83a43e312734000e297abcdbcc3058813823ce147256352528"
+    },
+    {
+      "path": "results/vise/案例一_原始资料/V10_cad_get_parts.json",
+      "sha256": "88c48e17c168f124ff844f4f0114dce9e7d05a8c423ae271a1073bc04d76163a"
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/geometry/vise_inventory.json",
+      "sha256": "cd17955bda9539fc8cfb9e17b6bd9bf6599c40e30c9352f55c46f0c5462fba18"
+    }
+  ],
+  "raw_contact_audit": {
+    "vise": {
+      "method": "bbox_normal_area_heuristic",
+      "unique_instance_pairs": 33,
+      "face_candidates_in_export": 64,
+      "pairs_recording_any_zero_distance": 26
+    },
+    "battery": {
+      "method": "bbox_normal_area_heuristic",
+      "unique_instance_pairs": 46,
+      "face_candidates_in_export": 130,
+      "pairs_recording_any_zero_distance": 21
+    }
+  },
+  "raw_kg_audit": {
+    "V12": {
+      "lines": 38,
+      "predicate_counts": {
+        "HAS_COMPONENT": 11,
+        "HAS_MATING": 16,
+        "HAS_PARAMETER": 7,
+        "JOINED_BY": 4
+      }
+    },
+    "V13": {
+      "lines": 31,
+      "predicate_counts": {
+        "CONTAINS": 3,
+        "HAS_ACTION": 8,
+        "HAS_STEP": 1,
+        "OPERATES_ON": 15,
+        "USES_TOOL": 4
+      }
+    },
+    "V14": {
+      "lines": 17,
+      "predicate_counts": {
+        "不得进行": 1,
+        "严禁打击或使用不合适的旋具与板手": 1,
+        "其拧紧力矩可参考": 1,
+        "原则上不允许": 1,
+        "各螺钉（螺栓）需": 1,
+        "应用防护罩盖住": 1,
+        "应符合": 1,
+        "应采用力矩扳手按规定拧紧力矩紧固": 1,
+        "必须具有……方能进行装配": 1,
+        "必须按照……进行": 1,
+        "必须采取": 1,
+        "温度、湿度、防尘量、照明防震等必须符合有关规定": 1,
+        "装配前必须清理和清洗干净": 1,
+        "装配后相对位置应准确": 1,
+        "装配时接触面间应加": 1,
+        "装配过程中不得": 1,
+        "须穿以防止破坏漆膜": 1
+      }
+    },
+    "B13": {
+      "lines": 108,
+      "predicate_counts": {
+        "HAS_ACTION": 28,
+        "HAS_STEP": 12,
+        "HAS_VISUAL_EVIDENCE": 12,
+        "OPERATES_ON": 21,
+        "PRECEDES": 11,
+        "USES_EQUIPMENT": 24
+      }
+    },
+    "B16": {
+      "lines": 835,
+      "predicate_counts": {
+        "CONTAINS": 19,
+        "HAS_ASSEMBLY": 1,
+        "HAS_COMPONENT": 20,
+        "HAS_FACE": 658,
+        "HAS_MATING": 118,
+        "MAPS_TO": 19
+      }
+    },
+    "B26": {
+      "lines": 3,
+      "predicate_counts": {
+        "CONTAINS": 3
+      }
+    }
+  },
+  "counts": {
+    "vise": {
+      "prim": {
+        "denominator": 5,
+        "step_n": 0,
+        "step_fraction": 0.0,
+        "kg_n": 5,
+        "kg_fraction": 1.0,
+        "kg_derived_n": 0,
+        "kg_derived_fraction": 0.0,
+        "step_only": 0,
+        "kg_only": 5,
+        "both": 0,
+        "neither": 0
+      },
+      "B_M": {
+        "denominator": 1,
+        "step_n": 0,
+        "step_fraction": 0.0,
+        "kg_n": 1,
+        "kg_fraction": 1.0,
+        "kg_derived_n": 0,
+        "kg_derived_fraction": 0.0,
+        "step_only": 0,
+        "kg_only": 1,
+        "both": 0,
+        "neither": 0
+      },
+      "F_adjacency": {
+        "denominator": 16,
+        "step_n": 16,
+        "step_fraction": 1.0,
+        "kg_n": 16,
+        "kg_fraction": 1.0,
+        "kg_derived_n": 0,
+        "kg_derived_fraction": 0.0,
+        "step_only": 0,
+        "kg_only": 0,
+        "both": 16,
+        "neither": 0
+      },
+      "Theta": {
+        "denominator": null,
+        "reason": "Section views fix nominal relationships but give no list of signed assembly approaches or poses. The general clockwise tightening requirement is reported with tooling conditions."
+      },
+      "Gamma": {
+        "denominator": 3,
+        "step_n": 0,
+        "step_fraction": 0.0,
+        "kg_n": 3,
+        "kg_fraction": 1.0,
+        "kg_derived_n": 0,
+        "kg_derived_fraction": 0.0,
+        "step_only": 0,
+        "kg_only": 3,
+        "both": 0,
+        "neither": 0
+      },
+      "workstation_precedence": {
+        "denominator": null,
+        "reason": "No ordered workstation instructions for the vise."
+      },
+      "assembly_precedence": {
+        "denominator": null,
+        "reason": "No explicit product-specific directed assembly-edge set in the drawing or instructions. Generic tightening rules and fit views cannot define a product DAG."
+      },
+      "signed_approach": {
+        "denominator": null,
+        "reason": "Section views fix nominal relationships but give no list of signed assembly approaches or poses. The general clockwise tightening requirement is reported with tooling conditions."
+      }
+    },
+    "battery": {
+      "prim": {
+        "denominator": 6,
+        "step_n": 0,
+        "step_fraction": 0.0,
+        "kg_n": 6,
+        "kg_fraction": 1.0,
+        "kg_derived_n": 0,
+        "kg_derived_fraction": 0.0,
+        "step_only": 0,
+        "kg_only": 6,
+        "both": 0,
+        "neither": 0
+      },
+      "B_M": {
+        "denominator": 6,
+        "step_n": 0,
+        "step_fraction": 0.0,
+        "kg_n": 6,
+        "kg_fraction": 1.0,
+        "kg_derived_n": 0,
+        "kg_derived_fraction": 0.0,
+        "step_only": 0,
+        "kg_only": 6,
+        "both": 0,
+        "neither": 0
+      },
+      "F_adjacency": {
+        "denominator": 5,
+        "step_n": 5,
+        "step_fraction": 1.0,
+        "kg_n": 3,
+        "kg_fraction": 0.6,
+        "kg_derived_n": 0,
+        "kg_derived_fraction": 0.0,
+        "step_only": 2,
+        "kg_only": 0,
+        "both": 3,
+        "neither": 0
+      },
+      "Theta": {
+        "denominator": 2,
+        "step_n": 0,
+        "step_fraction": 0.0,
+        "kg_n": 2,
+        "kg_fraction": 1.0,
+        "kg_derived_n": 0,
+        "kg_derived_fraction": 0.0,
+        "step_only": 0,
+        "kg_only": 2,
+        "both": 0,
+        "neither": 0
+      },
+      "Gamma": {
+        "denominator": 10,
+        "step_n": 0,
+        "step_fraction": 0.0,
+        "kg_n": 10,
+        "kg_fraction": 1.0,
+        "kg_derived_n": 0,
+        "kg_derived_fraction": 0.0,
+        "step_only": 0,
+        "kg_only": 10,
+        "both": 0,
+        "neither": 0
+      },
+      "workstation_precedence": {
+        "denominator": 11,
+        "step_n": 0,
+        "step_fraction": 0.0,
+        "kg_n": 11,
+        "kg_fraction": 1.0,
+        "kg_derived_n": 0,
+        "kg_derived_fraction": 0.0,
+        "step_only": 0,
+        "kg_only": 11,
+        "both": 0,
+        "neither": 0
+      },
+      "assembly_precedence": {
+        "denominator": 5,
+        "step_n": 0,
+        "step_fraction": 0.0,
+        "kg_n": 0,
+        "kg_fraction": 0.0,
+        "kg_derived_n": 5,
+        "kg_derived_fraction": 1.0,
+        "step_only": 0,
+        "kg_only": 0,
+        "both": 0,
+        "neither": 5
+      },
+      "signed_approach": {
+        "denominator": null,
+        "reason": "The source names sides, ends and placing or pressing but gives no signed CAD-world axes."
+      }
+    }
+  },
+  "observations": [
+    {
+      "case": "vise",
+      "category": "prim",
+      "id": "guide",
+      "claim": "滑动导向连接",
+      "reference": {
+        "document": "vise_assembly",
+        "anchor": "主剖视与 A-A，件1/4"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "V12",
+          "line": 35,
+          "predicate": "JOINED_BY",
+          "head": "1",
+          "tail": "sliding_guide_pair",
+          "raw_locator": "main and top views",
+          "source_type": "image",
+          "source_excerpt": "固定钳座—活动钳身导向结构"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "prim",
+      "id": "lead_thread",
+      "claim": "螺杆—螺母传动连接",
+      "reference": {
+        "document": "vise_assembly",
+        "anchor": "主剖视，件8/9"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "V12",
+          "line": 36,
+          "predicate": "JOINED_BY",
+          "head": "8",
+          "tail": "threaded_transmission_pair",
+          "raw_locator": "main section, items 8 and 9",
+          "source_type": "image",
+          "source_excerpt": "螺杆—螺母块传动配合"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "prim",
+      "id": "jaw_screws",
+      "claim": "钳口板螺钉连接",
+      "reference": {
+        "document": "vise_assembly",
+        "anchor": "下方局部剖视，件2/10"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "V12",
+          "line": 37,
+          "predicate": "JOINED_BY",
+          "head": "2",
+          "tail": "screw_fastened_joint",
+          "raw_locator": "items 2 and 10",
+          "source_type": "image",
+          "source_excerpt": "钳口板—内六角螺钉连接"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "prim",
+      "id": "retaining_screw",
+      "claim": "专用螺钉的螺纹连接",
+      "reference": {
+        "document": "vise_small_parts",
+        "anchor": "下半图件3，M10×1-5g6g；装配主剖视件3/9"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "V12",
+          "line": 17,
+          "predicate": "HAS_MATING",
+          "head": "9",
+          "tail": "3",
+          "raw_locator": "item 3 M10×1-5g6g; 螺母块零件图 matching threaded feature",
+          "source_type": "image",
+          "source_excerpt": "M10×1-5g6g"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "prim",
+      "id": "pin_joint",
+      "claim": "圆环上配作销孔的销连接",
+      "reference": {
+        "document": "vise_small_parts",
+        "anchor": "左上件6，销孔φ4配作；装配主剖视件6/7"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "V12",
+          "line": 38,
+          "predicate": "JOINED_BY",
+          "head": "6",
+          "tail": "cross_pin_joint",
+          "raw_locator": "item 6 φ4 pin hole",
+          "source_type": "image",
+          "source_excerpt": "销孔φ4 配作"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "B_M",
+      "id": "guide_role",
+      "claim": "固定钳座和活动钳身的固定/运动角色",
+      "reference": {
+        "document": "vise_assembly",
+        "anchor": "BOM件1/4命名与主剖视导向关系"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "V12",
+          "line": 12,
+          "predicate": "HAS_MATING",
+          "head": "1",
+          "tail": "4",
+          "raw_locator": "main and A-A views, items 1 and 4",
+          "source_type": "image",
+          "source_excerpt": "活动钳身位于固定钳座导向结构内"
+        },
+        {
+          "source": "V12",
+          "line": 35,
+          "predicate": "JOINED_BY",
+          "head": "1",
+          "tail": "sliding_guide_pair",
+          "raw_locator": "main and top views",
+          "source_type": "image",
+          "source_excerpt": "固定钳座—活动钳身导向结构"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "Gamma",
+      "id": "proper_driver",
+      "claim": "使用适配旋具/扳手这一通用紧固条件",
+      "reference": {
+        "document": "vise_instructions",
+        "anchor": "第28页 §2.1.1，禁止使用不合适旋具和板手"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "V13",
+          "line": 26,
+          "predicate": "USES_TOOL",
+          "head": "7fc29eebb2f76b394ea42d07e05b1ed8:step_0",
+          "tail": "旋具",
+          "raw_locator": "设计说明书_装配相关页27-29.pdf:103-105",
+          "source_type": "document_chunk",
+          "source_excerpt": "旋具"
+        },
+        {
+          "source": "V13",
+          "line": 27,
+          "predicate": "USES_TOOL",
+          "head": "7fc29eebb2f76b394ea42d07e05b1ed8:step_0",
+          "tail": "板手",
+          "raw_locator": "设计说明书_装配相关页27-29.pdf:106-108",
+          "source_type": "document_chunk",
+          "source_excerpt": "板手"
+        },
+        {
+          "source": "V14",
+          "line": 14,
+          "predicate": "严禁打击或使用不合适的旋具与板手",
+          "head": "螺钉、螺栓和螺母紧固",
+          "tail": "打击或不合适的旋具与板手",
+          "raw_locator": "设计说明书_装配相关页27-29.pdf:81-108",
+          "source_type": "document_chunk",
+          "source_excerpt": "螺钉、螺栓和螺母紧固时严禁打击或使用不合适的旋具与板手"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "Gamma",
+      "id": "specified_torque_tool",
+      "claim": "仅在规定扭矩时按规定使用扭矩扳手",
+      "reference": {
+        "document": "vise_instructions",
+        "anchor": "第28页 §2.1.2"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "V13",
+          "line": 8,
+          "predicate": "HAS_ACTION",
+          "head": "7fc29eebb2f76b394ea42d07e05b1ed8:step_0",
+          "tail": "螺纹紧固",
+          "raw_locator": "设计说明书_装配相关页27-29.pdf:160-169",
+          "source_type": "document_chunk",
+          "source_excerpt": "按规定拧紧力矩紧固"
+        },
+        {
+          "source": "V13",
+          "line": 28,
+          "predicate": "USES_TOOL",
+          "head": "7fc29eebb2f76b394ea42d07e05b1ed8:step_0",
+          "tail": "力矩扳手",
+          "raw_locator": "设计说明书_装配相关页27-29.pdf:156-160",
+          "source_type": "document_chunk",
+          "source_excerpt": "力矩扳手"
+        },
+        {
+          "source": "V14",
+          "line": 15,
+          "predicate": "应采用力矩扳手按规定拧紧力矩紧固",
+          "head": "有规定拧紧力矩要求的紧固件",
+          "tail": "力矩扳手",
+          "raw_locator": "设计说明书_装配相关页27-29.pdf:139-169",
+          "source_type": "document_chunk",
+          "source_excerpt": "有规定拧紧力矩要求的紧固件，应采用力矩扳手按规定拧紧力矩紧固"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "Gamma",
+      "id": "symmetric_screw_rule",
+      "claim": "同一零件多枚螺钉应顺时针、交错、对称逐步拧紧",
+      "reference": {
+        "document": "vise_instructions",
+        "anchor": "第28页 §2.1.3"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "V13",
+          "line": 9,
+          "predicate": "HAS_ACTION",
+          "head": "7fc29eebb2f76b394ea42d07e05b1ed8:step_0",
+          "tail": "螺纹紧固",
+          "raw_locator": "设计说明书_装配相关页27-29.pdf:229-242",
+          "source_type": "document_chunk",
+          "source_excerpt": "顺时针、交错、对称逐步拧紧"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "F_adjacency",
+      "id": "guide_parts",
+      "claim": "座与活动钳身",
+      "reference": {
+        "document": "vise_assembly",
+        "anchor": "主剖与A-A，件1/4"
+      },
+      "step_direct": [
+        {
+          "source": "V11",
+          "pointer": "/contact_pairs/18",
+          "pair_id": "node-2::node-4",
+          "endpoint_ids": [
+            "node-2",
+            "node-4"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-0:face-20",
+                "mesh-2:face-14"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-0:face-13",
+                "mesh-2:face-25"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        }
+      ],
+      "kg_direct": [
+        {
+          "source": "V12",
+          "line": 12,
+          "predicate": "HAS_MATING",
+          "head": "1",
+          "tail": "4",
+          "raw_locator": "main and A-A views, items 1 and 4",
+          "source_type": "image",
+          "source_excerpt": "活动钳身位于固定钳座导向结构内"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "both",
+      "geometry_evidence_scope": "archived candidate for at least one independently registered pair",
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "F_adjacency",
+      "id": "seat_spindle",
+      "claim": "固定座与螺杆",
+      "reference": {
+        "document": "vise_assembly",
+        "anchor": "主剖轴孔配合，件1/8"
+      },
+      "step_direct": [
+        {
+          "source": "V11",
+          "pointer": "/contact_pairs/3",
+          "pair_id": "node-12::node-2",
+          "endpoint_ids": [
+            "node-12",
+            "node-2"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-0:face-6",
+                "mesh-10:face-2"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-0:face-76",
+                "mesh-10:face-65"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        }
+      ],
+      "kg_direct": [
+        {
+          "source": "V12",
+          "line": 13,
+          "predicate": "HAS_MATING",
+          "head": "1",
+          "tail": "8",
+          "raw_locator": "main section, φ18H8/f7",
+          "source_type": "image",
+          "source_excerpt": "φ18H8/f7"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "both",
+      "geometry_evidence_scope": "archived candidate for at least one independently registered pair",
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "F_adjacency",
+      "id": "nut_spindle",
+      "claim": "螺母块与螺杆",
+      "reference": {
+        "document": "vise_assembly",
+        "anchor": "主剖，件9/8"
+      },
+      "step_direct": [
+        {
+          "source": "V11",
+          "pointer": "/contact_pairs/0",
+          "pair_id": "node-12::node-3",
+          "endpoint_ids": [
+            "node-12",
+            "node-3"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-1:face-57",
+                "mesh-10:face-80"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-1:face-57",
+                "mesh-10:face-79"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        }
+      ],
+      "kg_direct": [
+        {
+          "source": "V12",
+          "line": 14,
+          "predicate": "HAS_MATING",
+          "head": "9",
+          "tail": "8",
+          "raw_locator": "main section, items 8 and 9",
+          "source_type": "image",
+          "source_excerpt": "螺杆穿过螺母块形成传动配合"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "both",
+      "geometry_evidence_scope": "archived candidate for at least one independently registered pair",
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "F_adjacency",
+      "id": "jaw_nut",
+      "claim": "活动钳身与螺母块",
+      "reference": {
+        "document": "vise_assembly",
+        "anchor": "主剖与A-A，件4/9"
+      },
+      "step_direct": [
+        {
+          "source": "V11",
+          "pointer": "/contact_pairs/2",
+          "pair_id": "node-3::node-4",
+          "endpoint_ids": [
+            "node-3",
+            "node-4"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-1:face-0",
+                "mesh-2:face-15"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-1:face-63",
+                "mesh-2:face-7"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        }
+      ],
+      "kg_direct": [
+        {
+          "source": "V12",
+          "line": 15,
+          "predicate": "HAS_MATING",
+          "head": "4",
+          "tail": "9",
+          "raw_locator": "A-A and main section, items 4 and 9",
+          "source_type": "image",
+          "source_excerpt": "螺母块位于活动钳身内部安装位"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "both",
+      "geometry_evidence_scope": "archived candidate for at least one independently registered pair",
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "F_adjacency",
+      "id": "jaw_retaining_screw",
+      "claim": "活动钳身与专用螺钉",
+      "reference": {
+        "document": "vise_assembly",
+        "anchor": "主剖和A-A，件4/3"
+      },
+      "step_direct": [
+        {
+          "source": "V11",
+          "pointer": "/contact_pairs/8",
+          "pair_id": "node-11::node-4",
+          "endpoint_ids": [
+            "node-11",
+            "node-4"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-2:face-6",
+                "mesh-9:face-20"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-2:face-23",
+                "mesh-9:face-18"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        }
+      ],
+      "kg_direct": [
+        {
+          "source": "V12",
+          "line": 16,
+          "predicate": "HAS_MATING",
+          "head": "4",
+          "tail": "3",
+          "raw_locator": "A-A view, items 3 and 4",
+          "source_type": "image",
+          "source_excerpt": "专用螺钉从活动钳身上方装入"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "both",
+      "geometry_evidence_scope": "archived candidate for at least one independently registered pair",
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "F_adjacency",
+      "id": "nut_retaining_screw",
+      "claim": "螺母块与专用螺钉",
+      "reference": {
+        "document": "vise_assembly",
+        "anchor": "主剖件3/9；小零件图件3"
+      },
+      "step_direct": [
+        {
+          "source": "V11",
+          "pointer": "/contact_pairs/17",
+          "pair_id": "node-11::node-3",
+          "endpoint_ids": [
+            "node-11",
+            "node-3"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-1:face-43",
+                "mesh-9:face-30"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-1:face-43",
+                "mesh-9:face-31"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        }
+      ],
+      "kg_direct": [
+        {
+          "source": "V12",
+          "line": 17,
+          "predicate": "HAS_MATING",
+          "head": "9",
+          "tail": "3",
+          "raw_locator": "item 3 M10×1-5g6g; 螺母块零件图 matching threaded feature",
+          "source_type": "image",
+          "source_excerpt": "M10×1-5g6g"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "both",
+      "geometry_evidence_scope": "archived candidate for at least one independently registered pair",
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "F_adjacency",
+      "id": "moving_plate",
+      "claim": "活动钳身与活动侧钳口板",
+      "reference": {
+        "document": "vise_assembly",
+        "anchor": "主剖活动侧，件4/2"
+      },
+      "step_direct": [
+        {
+          "source": "V11",
+          "pointer": "/contact_pairs/9",
+          "pair_id": "node-4::node-5",
+          "endpoint_ids": [
+            "node-4",
+            "node-5"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-2:face-21",
+                "mesh-3:face-4"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-2:face-22",
+                "mesh-3:face-250"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0.0373
+            }
+          ]
+        }
+      ],
+      "kg_direct": [
+        {
+          "source": "V12",
+          "line": 18,
+          "predicate": "HAS_MATING",
+          "head": "4",
+          "tail": "2",
+          "raw_locator": "items 2 and 4",
+          "source_type": "image",
+          "source_excerpt": "钳口板安装于活动钳身"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "both",
+      "geometry_evidence_scope": "archived candidate for at least one independently registered pair",
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "F_adjacency",
+      "id": "fixed_plate",
+      "claim": "固定座与固定侧钳口板",
+      "reference": {
+        "document": "vise_assembly",
+        "anchor": "主剖固定侧，件1/2"
+      },
+      "step_direct": [
+        {
+          "source": "V11",
+          "pointer": "/contact_pairs/13",
+          "pair_id": "node-2::node-8",
+          "endpoint_ids": [
+            "node-2",
+            "node-8"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-0:face-47",
+                "mesh-6:face-4"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-0:face-48",
+                "mesh-6:face-250"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0.0373
+            }
+          ]
+        }
+      ],
+      "kg_direct": [
+        {
+          "source": "V12",
+          "line": 19,
+          "predicate": "HAS_MATING",
+          "head": "1",
+          "tail": "2",
+          "raw_locator": "items 1 and 2",
+          "source_type": "image",
+          "source_excerpt": "钳口板安装于固定钳座"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "both",
+      "geometry_evidence_scope": "archived candidate for at least one independently registered pair",
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "F_adjacency",
+      "id": "plate_fastener_type",
+      "claim": "钳口板与螺钉件型接口",
+      "reference": {
+        "document": "vise_assembly",
+        "anchor": "下方局部剖视件2/10，BOM数量2/4"
+      },
+      "step_direct": [
+        {
+          "source": "V11",
+          "pointer": "/contact_pairs/6",
+          "pair_id": "node-5::node-6",
+          "endpoint_ids": [
+            "node-5",
+            "node-6"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-3:face-735",
+                "mesh-4:face-21"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-3:face-1",
+                "mesh-4:face-0"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        },
+        {
+          "source": "V11",
+          "pointer": "/contact_pairs/1",
+          "pair_id": "node-5::node-7",
+          "endpoint_ids": [
+            "node-5",
+            "node-7"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-3:face-733",
+                "mesh-5:face-0"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-3:face-3",
+                "mesh-5:face-21"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        },
+        {
+          "source": "V11",
+          "pointer": "/contact_pairs/16",
+          "pair_id": "node-8::node-9",
+          "endpoint_ids": [
+            "node-8",
+            "node-9"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-6:face-735",
+                "mesh-7:face-21"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-6:face-735",
+                "mesh-7:face-0"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        },
+        {
+          "source": "V11",
+          "pointer": "/contact_pairs/15",
+          "pair_id": "node-10::node-8",
+          "endpoint_ids": [
+            "node-10",
+            "node-8"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-6:face-733",
+                "mesh-8:face-0"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-6:face-733",
+                "mesh-8:face-21"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        }
+      ],
+      "kg_direct": [
+        {
+          "source": "V12",
+          "line": 20,
+          "predicate": "HAS_MATING",
+          "head": "2",
+          "tail": "10",
+          "raw_locator": "two countersunk holes per jaw plate; BOM item 10 quantity 4",
+          "source_type": "image",
+          "source_excerpt": "2 个钳口板，每个具有 2 个沉孔"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "both",
+      "geometry_evidence_scope": "archived candidate for at least one independently registered pair",
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "F_adjacency",
+      "id": "large_washer_spindle",
+      "claim": "大垫圈与螺杆",
+      "reference": {
+        "document": "vise_assembly",
+        "anchor": "主剖右端，件11/8"
+      },
+      "step_direct": [
+        {
+          "source": "V11",
+          "pointer": "/contact_pairs/21",
+          "pair_id": "node-12::node-13",
+          "endpoint_ids": [
+            "node-12",
+            "node-13"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-10:face-66",
+                "mesh-11:face-3"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-10:face-2",
+                "mesh-11:face-6"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        }
+      ],
+      "kg_direct": [
+        {
+          "source": "V12",
+          "line": 21,
+          "predicate": "HAS_MATING",
+          "head": "8",
+          "tail": "11",
+          "raw_locator": "right end items 8 and 11",
+          "source_type": "image",
+          "source_excerpt": "大垫圈位于螺杆右端轴肩与固定钳座之间"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "both",
+      "geometry_evidence_scope": "archived candidate for at least one independently registered pair",
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "F_adjacency",
+      "id": "large_washer_base",
+      "claim": "大垫圈与固定座",
+      "reference": {
+        "document": "vise_assembly",
+        "anchor": "主剖右端，件11/1"
+      },
+      "step_direct": [
+        {
+          "source": "V11",
+          "pointer": "/contact_pairs/25",
+          "pair_id": "node-13::node-2",
+          "endpoint_ids": [
+            "node-13",
+            "node-2"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-0:face-44",
+                "mesh-11:face-4"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-0:face-7",
+                "mesh-11:face-1"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        }
+      ],
+      "kg_direct": [
+        {
+          "source": "V12",
+          "line": 22,
+          "predicate": "HAS_MATING",
+          "head": "1",
+          "tail": "11",
+          "raw_locator": "right end item 11",
+          "source_type": "image",
+          "source_excerpt": "大垫圈与固定钳座右端面贴合"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "both",
+      "geometry_evidence_scope": "archived candidate for at least one independently registered pair",
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "F_adjacency",
+      "id": "small_washer_spindle",
+      "claim": "小垫圈与螺杆",
+      "reference": {
+        "document": "vise_assembly",
+        "anchor": "主剖左端，件5/8"
+      },
+      "step_direct": [
+        {
+          "source": "V11",
+          "pointer": "/contact_pairs/19",
+          "pair_id": "node-12::node-16",
+          "endpoint_ids": [
+            "node-12",
+            "node-16"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-10:face-4",
+                "mesh-14:face-1"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-10:face-61",
+                "mesh-14:face-6"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        }
+      ],
+      "kg_direct": [
+        {
+          "source": "V12",
+          "line": 23,
+          "predicate": "HAS_MATING",
+          "head": "8",
+          "tail": "5",
+          "raw_locator": "left end items 5 and 8",
+          "source_type": "image",
+          "source_excerpt": "小垫圈套装于螺杆左端"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "both",
+      "geometry_evidence_scope": "archived candidate for at least one independently registered pair",
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "F_adjacency",
+      "id": "small_washer_base",
+      "claim": "小垫圈与固定座",
+      "reference": {
+        "document": "vise_assembly",
+        "anchor": "主剖左端，件5/1"
+      },
+      "step_direct": [
+        {
+          "source": "V11",
+          "pointer": "/contact_pairs/14",
+          "pair_id": "node-16::node-2",
+          "endpoint_ids": [
+            "node-16",
+            "node-2"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-0:face-12",
+                "mesh-14:face-2"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-0:face-12",
+                "mesh-14:face-5"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        }
+      ],
+      "kg_direct": [
+        {
+          "source": "V12",
+          "line": 24,
+          "predicate": "HAS_MATING",
+          "head": "1",
+          "tail": "5",
+          "raw_locator": "left end item 5",
+          "source_type": "image",
+          "source_excerpt": "小垫圈与固定钳座左端面贴合"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "both",
+      "geometry_evidence_scope": "archived candidate for at least one independently registered pair",
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "F_adjacency",
+      "id": "ring_spindle",
+      "claim": "圆环与螺杆",
+      "reference": {
+        "document": "vise_assembly",
+        "anchor": "主剖左端，件6/8"
+      },
+      "step_direct": [
+        {
+          "source": "V11",
+          "pointer": "/contact_pairs/4",
+          "pair_id": "node-12::node-14",
+          "endpoint_ids": [
+            "node-12",
+            "node-14"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-10:face-4",
+                "mesh-12:face-3"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-10:face-61",
+                "mesh-12:face-8"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        }
+      ],
+      "kg_direct": [
+        {
+          "source": "V12",
+          "line": 25,
+          "predicate": "HAS_MATING",
+          "head": "8",
+          "tail": "6",
+          "raw_locator": "left end items 6 and 8",
+          "source_type": "image",
+          "source_excerpt": "圆环套装于螺杆左端"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "both",
+      "geometry_evidence_scope": "archived candidate for at least one independently registered pair",
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "F_adjacency",
+      "id": "ring_pin",
+      "claim": "圆环与销",
+      "reference": {
+        "document": "vise_assembly",
+        "anchor": "主剖左端，件6/7；小零件图件6"
+      },
+      "step_direct": [
+        {
+          "source": "V11",
+          "pointer": "/contact_pairs/7",
+          "pair_id": "node-14::node-15",
+          "endpoint_ids": [
+            "node-14",
+            "node-15"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-12:face-7",
+                "mesh-13:face-5"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-12:face-4",
+                "mesh-13:face-2"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        }
+      ],
+      "kg_direct": [
+        {
+          "source": "V12",
+          "line": 26,
+          "predicate": "HAS_MATING",
+          "head": "6",
+          "tail": "7",
+          "raw_locator": "item 6 pin hole φ4 matched with item 7 pin 4×20",
+          "source_type": "image",
+          "source_excerpt": "销孔φ4 配作"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "both",
+      "geometry_evidence_scope": "archived candidate for at least one independently registered pair",
+      "qualification": null
+    },
+    {
+      "case": "vise",
+      "category": "F_adjacency",
+      "id": "spindle_pin",
+      "claim": "螺杆与销",
+      "reference": {
+        "document": "vise_assembly",
+        "anchor": "主剖左端，件8/7"
+      },
+      "step_direct": [
+        {
+          "source": "V11",
+          "pointer": "/contact_pairs/5",
+          "pair_id": "node-12::node-15",
+          "endpoint_ids": [
+            "node-12",
+            "node-15"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-10:face-0",
+                "mesh-13:face-4"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-10:face-81",
+                "mesh-13:face-2"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        }
+      ],
+      "kg_direct": [
+        {
+          "source": "V12",
+          "line": 27,
+          "predicate": "HAS_MATING",
+          "head": "8",
+          "tail": "7",
+          "raw_locator": "left-end φ4 cross hole matched with pin 4×20",
+          "source_type": "image",
+          "source_excerpt": "φ4 配作"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "both",
+      "geometry_evidence_scope": "archived candidate for at least one independently registered pair",
+      "qualification": null
+    },
+    {
+      "case": "battery",
+      "category": "prim",
+      "id": "cell",
+      "claim": "电芯堆叠",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[4]",
+        "row_text": "协作机器人抓取涂胶后的电芯，堆叠至旋转工作台上的半成品模组中。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 20,
+          "predicate": "HAS_ACTION",
+          "head": "battery_process_step_04",
+          "tail": "battery_action_04faec38d6",
+          "raw_locator": "table/tbody/tr[4]",
+          "source_type": "document_chunk",
+          "source_excerpt": "协作机器人抓取涂胶后的电芯，堆叠至旋转工作台上的半成品模组中。"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": "The text locator establishes the qualifier. B13 shares the P5 stacking action across both types."
+    },
+    {
+      "case": "battery",
+      "category": "B_M",
+      "id": "cell",
+      "claim": "电芯堆叠",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[4]",
+        "row_text": "协作机器人抓取涂胶后的电芯，堆叠至旋转工作台上的半成品模组中。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 88,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_04",
+          "tail": "part_bd92dd0e6e38",
+          "raw_locator": "table/tbody/tr[4]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/dianxin"
+        },
+        {
+          "source": "B13",
+          "line": 89,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_04",
+          "tail": "part_22de0e5a1dff",
+          "raw_locator": "table/tbody/tr[4]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/dianxin#2"
+        },
+        {
+          "source": "B13",
+          "line": 90,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_04",
+          "tail": "part_bb99b668f056",
+          "raw_locator": "table/tbody/tr[4]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/dianxin#3"
+        },
+        {
+          "source": "B13",
+          "line": 91,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_04",
+          "tail": "part_632e79625d60",
+          "raw_locator": "table/tbody/tr[4]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxin"
+        },
+        {
+          "source": "B13",
+          "line": 92,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_04",
+          "tail": "part_87c4a70292b9",
+          "raw_locator": "table/tbody/tr[4]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxin#2"
+        },
+        {
+          "source": "B13",
+          "line": 93,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_04",
+          "tail": "part_fa4f3c9a047f",
+          "raw_locator": "table/tbody/tr[4]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxin#3"
+        },
+        {
+          "source": "B13",
+          "line": 94,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_04",
+          "tail": "part_9d0d43d6b972",
+          "raw_locator": "table/tbody/tr[4]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxin#4"
+        },
+        {
+          "source": "B13",
+          "line": 95,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_04",
+          "tail": "part_9d906852c96f",
+          "raw_locator": "table/tbody/tr[4]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxin#5"
+        },
+        {
+          "source": "B13",
+          "line": 96,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_04",
+          "tail": "part_bd5722ef873d",
+          "raw_locator": "table/tbody/tr[4]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxin#6"
+        },
+        {
+          "source": "B13",
+          "line": 97,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_04",
+          "tail": "part_502623c0bc46",
+          "raw_locator": "table/tbody/tr[4]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxin#7"
+        },
+        {
+          "source": "B13",
+          "line": 98,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_04",
+          "tail": "part_beab14dad8bf",
+          "raw_locator": "table/tbody/tr[4]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxin#8"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": "Scored at named moving-part type level. CAD ID alignment and exact object roles are not independently scored."
+    },
+    {
+      "case": "battery",
+      "category": "prim",
+      "id": "insulator",
+      "claim": "绝缘板堆叠",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[5]",
+        "row_text": "机器人依次夹取绝缘板和端板，清洗涂胶后堆叠组装至模组两端。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 27,
+          "predicate": "HAS_ACTION",
+          "head": "battery_process_step_05",
+          "tail": "battery_action_04faec38d6",
+          "raw_locator": "table/tbody/tr[5]",
+          "source_type": "document_chunk",
+          "source_excerpt": "机器人依次夹取绝缘板和端板，清洗涂胶后堆叠组装至模组两端。"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": "The text locator establishes the qualifier. B13 shares the P5 stacking action across both types."
+    },
+    {
+      "case": "battery",
+      "category": "B_M",
+      "id": "insulator",
+      "claim": "绝缘板堆叠",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[5]",
+        "row_text": "机器人依次夹取绝缘板和端板，清洗涂胶后堆叠组装至模组两端。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 99,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_05",
+          "tail": "part_5ddbbb64ec03",
+          "raw_locator": "table/tbody/tr[5]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/jueyuanban"
+        },
+        {
+          "source": "B13",
+          "line": 100,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_05",
+          "tail": "part_b0fe7e504c40",
+          "raw_locator": "table/tbody/tr[5]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/jueyuanban#2"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": "Scored at named moving-part type level. CAD ID alignment and exact object roles are not independently scored."
+    },
+    {
+      "case": "battery",
+      "category": "prim",
+      "id": "end_plate",
+      "claim": "端板堆叠",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[5]",
+        "row_text": "机器人依次夹取绝缘板和端板，清洗涂胶后堆叠组装至模组两端。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 27,
+          "predicate": "HAS_ACTION",
+          "head": "battery_process_step_05",
+          "tail": "battery_action_04faec38d6",
+          "raw_locator": "table/tbody/tr[5]",
+          "source_type": "document_chunk",
+          "source_excerpt": "机器人依次夹取绝缘板和端板，清洗涂胶后堆叠组装至模组两端。"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": "The text locator establishes the qualifier. B13 shares the P5 stacking action across both types."
+    },
+    {
+      "case": "battery",
+      "category": "B_M",
+      "id": "end_plate",
+      "claim": "端板堆叠",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[5]",
+        "row_text": "机器人依次夹取绝缘板和端板，清洗涂胶后堆叠组装至模组两端。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 101,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_05",
+          "tail": "part_9b967588a9a0",
+          "raw_locator": "table/tbody/tr[5]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/duanban"
+        },
+        {
+          "source": "B13",
+          "line": 102,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_05",
+          "tail": "part_c73dbd4ce85b",
+          "raw_locator": "table/tbody/tr[5]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/duanban#2"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": "Scored at named moving-part type level. CAD ID alignment and exact object roles are not independently scored."
+    },
+    {
+      "case": "battery",
+      "category": "prim",
+      "id": "side_plate",
+      "claim": "侧板贴合焊接",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[6]",
+        "row_text": "气动推杆夹紧，上料机器人吸取侧板贴合，焊接机器人完成焊接。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 36,
+          "predicate": "HAS_ACTION",
+          "head": "battery_process_step_06",
+          "tail": "battery_action_cd05488ac3",
+          "raw_locator": "table/tbody/tr[6]",
+          "source_type": "document_chunk",
+          "source_excerpt": "气动推杆夹紧，上料机器人吸取侧板贴合，焊接机器人完成焊接。"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": "The text locator establishes the qualifier. B13 shares the P5 stacking action across both types."
+    },
+    {
+      "case": "battery",
+      "category": "B_M",
+      "id": "side_plate",
+      "claim": "侧板贴合焊接",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[6]",
+        "row_text": "气动推杆夹紧，上料机器人吸取侧板贴合，焊接机器人完成焊接。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 105,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_06",
+          "tail": "part_0412d34f6d3f",
+          "raw_locator": "table/tbody/tr[6]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/ceban"
+        },
+        {
+          "source": "B13",
+          "line": 106,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_06",
+          "tail": "part_fdbe2fefa28a",
+          "raw_locator": "table/tbody/tr[6]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/ceban#2"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": "Scored at named moving-part type level. CAD ID alignment and exact object roles are not independently scored."
+    },
+    {
+      "case": "battery",
+      "category": "prim",
+      "id": "bottom",
+      "claim": "底板压合",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[9]",
+        "row_text": "底板清洗涂胶后放入压合装置，与模组压合组装。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 54,
+          "predicate": "HAS_ACTION",
+          "head": "battery_process_step_09",
+          "tail": "battery_action_0370b83b11",
+          "raw_locator": "table/tbody/tr[9]",
+          "source_type": "document_chunk",
+          "source_excerpt": "底板清洗涂胶后放入压合装置，与模组压合组装。"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": "The text locator establishes the qualifier. B13 shares the P5 stacking action across both types."
+    },
+    {
+      "case": "battery",
+      "category": "B_M",
+      "id": "bottom",
+      "claim": "底板压合",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[9]",
+        "row_text": "底板清洗涂胶后放入压合装置，与模组压合组装。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 107,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_09",
+          "tail": "part_ed935a49b4af",
+          "raw_locator": "table/tbody/tr[9]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/diban"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": "Scored at named moving-part type level. CAD ID alignment and exact object roles are not independently scored."
+    },
+    {
+      "case": "battery",
+      "category": "prim",
+      "id": "isolation",
+      "claim": "隔离板定位放置并激光焊接",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[10]",
+        "row_text": "视觉定位，上料机器人放置隔离板，激光焊接机器人完成焊接。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 59,
+          "predicate": "HAS_ACTION",
+          "head": "battery_process_step_10",
+          "tail": "battery_action_1045ade00b",
+          "raw_locator": "table/tbody/tr[10]",
+          "source_type": "document_chunk",
+          "source_excerpt": "视觉定位，上料机器人放置隔离板，激光焊接机器人完成焊接。"
+        },
+        {
+          "source": "B13",
+          "line": 60,
+          "predicate": "HAS_ACTION",
+          "head": "battery_process_step_10",
+          "tail": "battery_action_bf4c514b7c",
+          "raw_locator": "table/tbody/tr[10]",
+          "source_type": "document_chunk",
+          "source_excerpt": "视觉定位，上料机器人放置隔离板，激光焊接机器人完成焊接。"
+        },
+        {
+          "source": "B13",
+          "line": 61,
+          "predicate": "HAS_ACTION",
+          "head": "battery_process_step_10",
+          "tail": "battery_action_cd05488ac3",
+          "raw_locator": "table/tbody/tr[10]",
+          "source_type": "document_chunk",
+          "source_excerpt": "视觉定位，上料机器人放置隔离板，激光焊接机器人完成焊接。"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": "The text locator establishes the qualifier. B13 shares the P5 stacking action across both types."
+    },
+    {
+      "case": "battery",
+      "category": "B_M",
+      "id": "isolation",
+      "claim": "隔离板定位放置并激光焊接",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[10]",
+        "row_text": "视觉定位，上料机器人放置隔离板，激光焊接机器人完成焊接。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 108,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_10",
+          "tail": "part_defa90e1e06b",
+          "raw_locator": "table/tbody/tr[10]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/geliban"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": "Scored at named moving-part type level. CAD ID alignment and exact object roles are not independently scored."
+    },
+    {
+      "case": "battery",
+      "category": "F_adjacency",
+      "id": "cell_stack",
+      "claim": "同类电芯叠置的相邻件型",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[4]",
+        "row_text": "协作机器人抓取涂胶后的电芯，堆叠至旋转工作台上的半成品模组中。"
+      },
+      "step_direct": [
+        {
+          "source": "B05",
+          "pointer": "/contact_pairs/contact_pairs/1",
+          "pair_id": "node-3::node-4",
+          "endpoint_ids": [
+            "node-3",
+            "node-4"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-0:face-1",
+                "mesh-1:face-1"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            },
+            {
+              "faces": [
+                "mesh-0:face-2",
+                "mesh-1:face-3"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            },
+            {
+              "faces": [
+                "mesh-0:face-5",
+                "mesh-1:face-5"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            }
+          ]
+        },
+        {
+          "source": "B05",
+          "pointer": "/contact_pairs/contact_pairs/2",
+          "pair_id": "node-4::node-5",
+          "endpoint_ids": [
+            "node-4",
+            "node-5"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-1:face-1",
+                "mesh-2:face-1"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            },
+            {
+              "faces": [
+                "mesh-1:face-2",
+                "mesh-2:face-3"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            },
+            {
+              "faces": [
+                "mesh-1:face-5",
+                "mesh-2:face-5"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            }
+          ]
+        },
+        {
+          "source": "B05",
+          "pointer": "/contact_pairs/contact_pairs/3",
+          "pair_id": "node-5::node-6",
+          "endpoint_ids": [
+            "node-5",
+            "node-6"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-2:face-1",
+                "mesh-3:face-1"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            },
+            {
+              "faces": [
+                "mesh-2:face-2",
+                "mesh-3:face-3"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            },
+            {
+              "faces": [
+                "mesh-2:face-5",
+                "mesh-3:face-5"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            }
+          ]
+        },
+        {
+          "source": "B05",
+          "pointer": "/contact_pairs/contact_pairs/4",
+          "pair_id": "node-6::node-7",
+          "endpoint_ids": [
+            "node-6",
+            "node-7"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-3:face-1",
+                "mesh-4:face-1"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            },
+            {
+              "faces": [
+                "mesh-3:face-2",
+                "mesh-4:face-3"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            },
+            {
+              "faces": [
+                "mesh-3:face-5",
+                "mesh-4:face-5"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            }
+          ]
+        },
+        {
+          "source": "B05",
+          "pointer": "/contact_pairs/contact_pairs/5",
+          "pair_id": "node-7::node-8",
+          "endpoint_ids": [
+            "node-7",
+            "node-8"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-4:face-1",
+                "mesh-5:face-1"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            },
+            {
+              "faces": [
+                "mesh-4:face-2",
+                "mesh-5:face-3"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            },
+            {
+              "faces": [
+                "mesh-4:face-5",
+                "mesh-5:face-5"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            }
+          ]
+        },
+        {
+          "source": "B05",
+          "pointer": "/contact_pairs/contact_pairs/6",
+          "pair_id": "node-8::node-9",
+          "endpoint_ids": [
+            "node-8",
+            "node-9"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-5:face-1",
+                "mesh-6:face-1"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            },
+            {
+              "faces": [
+                "mesh-5:face-2",
+                "mesh-6:face-3"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            },
+            {
+              "faces": [
+                "mesh-5:face-5",
+                "mesh-6:face-5"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            }
+          ]
+        },
+        {
+          "source": "B05",
+          "pointer": "/contact_pairs/contact_pairs/7",
+          "pair_id": "node-10::node-9",
+          "endpoint_ids": [
+            "node-10",
+            "node-9"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-6:face-1",
+                "mesh-7:face-1"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            },
+            {
+              "faces": [
+                "mesh-6:face-2",
+                "mesh-7:face-3"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            },
+            {
+              "faces": [
+                "mesh-6:face-5",
+                "mesh-7:face-5"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            }
+          ]
+        },
+        {
+          "source": "B05",
+          "pointer": "/contact_pairs/contact_pairs/8",
+          "pair_id": "node-10::node-11",
+          "endpoint_ids": [
+            "node-10",
+            "node-11"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-7:face-1",
+                "mesh-8:face-1"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            },
+            {
+              "faces": [
+                "mesh-7:face-2",
+                "mesh-8:face-3"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            },
+            {
+              "faces": [
+                "mesh-7:face-5",
+                "mesh-8:face-5"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            }
+          ]
+        },
+        {
+          "source": "B05",
+          "pointer": "/contact_pairs/contact_pairs/9",
+          "pair_id": "node-11::node-12",
+          "endpoint_ids": [
+            "node-11",
+            "node-12"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-8:face-1",
+                "mesh-9:face-1"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            },
+            {
+              "faces": [
+                "mesh-8:face-2",
+                "mesh-9:face-3"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            },
+            {
+              "faces": [
+                "mesh-8:face-5",
+                "mesh-9:face-5"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0.1
+            }
+          ]
+        },
+        {
+          "source": "B05",
+          "pointer": "/contact_pairs/contact_pairs/0",
+          "pair_id": "node-12::node-13",
+          "endpoint_ids": [
+            "node-12",
+            "node-13"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-9:face-1",
+                "mesh-10:face-1"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-9:face-2",
+                "mesh-10:face-6"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-9:face-5",
+                "mesh-10:face-7"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        }
+      ],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 20,
+          "predicate": "HAS_ACTION",
+          "head": "battery_process_step_04",
+          "tail": "battery_action_04faec38d6",
+          "raw_locator": "table/tbody/tr[4]",
+          "source_type": "document_chunk",
+          "source_excerpt": "协作机器人抓取涂胶后的电芯，堆叠至旋转工作台上的半成品模组中。"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "both",
+      "geometry_evidence_scope": "archived nearby-interface candidate for a registered pair",
+      "qualification": "堆叠描述给出电芯相邻件型"
+    },
+    {
+      "case": "battery",
+      "category": "F_adjacency",
+      "id": "insulator_to_stack",
+      "claim": "端部绝缘板与电芯堆叠体的界面候选",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[5]",
+        "row_text": "机器人依次夹取绝缘板和端板，清洗涂胶后堆叠组装至模组两端。"
+      },
+      "step_direct": [
+        {
+          "source": "B05",
+          "pointer": "/contact_pairs/contact_pairs/10",
+          "pair_id": "node-15::node-3",
+          "endpoint_ids": [
+            "node-15",
+            "node-3"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-0:face-10",
+                "mesh-12:face-5"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-0:face-0",
+                "mesh-12:face-5"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-0:face-10",
+                "mesh-12:face-4"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 15
+            }
+          ]
+        },
+        {
+          "source": "B05",
+          "pointer": "/contact_pairs/contact_pairs/11",
+          "pair_id": "node-13::node-14",
+          "endpoint_ids": [
+            "node-13",
+            "node-14"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-10:face-10",
+                "mesh-11:face-4"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-10:face-0",
+                "mesh-11:face-4"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-10:face-10",
+                "mesh-11:face-5"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 15
+            }
+          ]
+        }
+      ],
+      "kg_direct": [],
+      "kg_traceable_derivation": [],
+      "partition": "step_only",
+      "geometry_evidence_scope": "archived nearby-interface candidate for a registered pair",
+      "qualification": "两端装配间接支持，三元组没有显式指明具体配对"
+    },
+    {
+      "case": "battery",
+      "category": "F_adjacency",
+      "id": "end_plate_to_insulator",
+      "claim": "端板与绝缘板的界面候选",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[5]",
+        "row_text": "机器人依次夹取绝缘板和端板，清洗涂胶后堆叠组装至模组两端。"
+      },
+      "step_direct": [
+        {
+          "source": "B05",
+          "pointer": "/contact_pairs/contact_pairs/14",
+          "pair_id": "node-14::node-17",
+          "endpoint_ids": [
+            "node-14",
+            "node-17"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-11:face-5",
+                "mesh-14:face-8"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-11:face-5",
+                "mesh-14:face-42"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-11:face-5",
+                "mesh-14:face-44"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        },
+        {
+          "source": "B05",
+          "pointer": "/contact_pairs/contact_pairs/15",
+          "pair_id": "node-15::node-16",
+          "endpoint_ids": [
+            "node-15",
+            "node-16"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-12:face-4",
+                "mesh-13:face-8"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-12:face-4",
+                "mesh-13:face-42"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-12:face-4",
+                "mesh-13:face-44"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        }
+      ],
+      "kg_direct": [],
+      "kg_traceable_derivation": [],
+      "partition": "step_only",
+      "geometry_evidence_scope": "archived nearby-interface candidate for a registered pair",
+      "qualification": "并列且依次堆叠，伙伴接触需要推断"
+    },
+    {
+      "case": "battery",
+      "category": "F_adjacency",
+      "id": "side_to_end",
+      "claim": "侧板和端板的界面候选",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[6]",
+        "row_text": "气动推杆夹紧，上料机器人吸取侧板贴合，焊接机器人完成焊接。"
+      },
+      "step_direct": [
+        {
+          "source": "B05",
+          "pointer": "/contact_pairs/contact_pairs/26",
+          "pair_id": "node-16::node-18",
+          "endpoint_ids": [
+            "node-16",
+            "node-18"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-13:face-3",
+                "mesh-15:face-33"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-13:face-4",
+                "mesh-15:face-24"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-13:face-6",
+                "mesh-15:face-26"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        },
+        {
+          "source": "B05",
+          "pointer": "/contact_pairs/contact_pairs/27",
+          "pair_id": "node-16::node-19",
+          "endpoint_ids": [
+            "node-16",
+            "node-19"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-13:face-5",
+                "mesh-16:face-32"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-13:face-4",
+                "mesh-16:face-24"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-13:face-6",
+                "mesh-16:face-26"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        },
+        {
+          "source": "B05",
+          "pointer": "/contact_pairs/contact_pairs/28",
+          "pair_id": "node-17::node-18",
+          "endpoint_ids": [
+            "node-17",
+            "node-18"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-14:face-5",
+                "mesh-15:face-33"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-14:face-4",
+                "mesh-15:face-20"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-14:face-6",
+                "mesh-15:face-30"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        },
+        {
+          "source": "B05",
+          "pointer": "/contact_pairs/contact_pairs/29",
+          "pair_id": "node-17::node-19",
+          "endpoint_ids": [
+            "node-17",
+            "node-19"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-14:face-3",
+                "mesh-16:face-32"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-14:face-4",
+                "mesh-16:face-20"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-14:face-6",
+                "mesh-16:face-30"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        }
+      ],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 103,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_06",
+          "tail": "part_9b967588a9a0",
+          "raw_locator": "table/tbody/tr[6]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/duanban"
+        },
+        {
+          "source": "B13",
+          "line": 104,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_06",
+          "tail": "part_c73dbd4ce85b",
+          "raw_locator": "table/tbody/tr[6]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/duanban#2"
+        },
+        {
+          "source": "B13",
+          "line": 105,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_06",
+          "tail": "part_0412d34f6d3f",
+          "raw_locator": "table/tbody/tr[6]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/ceban"
+        },
+        {
+          "source": "B13",
+          "line": 106,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_06",
+          "tail": "part_fdbe2fefa28a",
+          "raw_locator": "table/tbody/tr[6]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/ceban#2"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "both",
+      "geometry_evidence_scope": "archived nearby-interface candidate for a registered pair",
+      "qualification": "行标题与动作明示侧板贴合端板的件型关系"
+    },
+    {
+      "case": "battery",
+      "category": "F_adjacency",
+      "id": "bottom_to_module",
+      "claim": "底板与既有模组的界面候选",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[9]",
+        "row_text": "底板清洗涂胶后放入压合装置，与模组压合组装。"
+      },
+      "step_direct": [
+        {
+          "source": "B05",
+          "pointer": "/contact_pairs/contact_pairs/16",
+          "pair_id": "node-14::node-20",
+          "endpoint_ids": [
+            "node-14",
+            "node-20"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-11:face-0",
+                "mesh-17:face-1"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-11:face-2",
+                "mesh-17:face-3"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-11:face-3",
+                "mesh-17:face-0"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        },
+        {
+          "source": "B05",
+          "pointer": "/contact_pairs/contact_pairs/17",
+          "pair_id": "node-15::node-20",
+          "endpoint_ids": [
+            "node-15",
+            "node-20"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-12:face-0",
+                "mesh-17:face-1"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-12:face-2",
+                "mesh-17:face-3"
+              ],
+              "relation": "parallel_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-12:face-3",
+                "mesh-17:face-0"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        },
+        {
+          "source": "B05",
+          "pointer": "/contact_pairs/contact_pairs/18",
+          "pair_id": "node-18::node-20",
+          "endpoint_ids": [
+            "node-18",
+            "node-20"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-15:face-28",
+                "mesh-17:face-0"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-15:face-33",
+                "mesh-17:face-1"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-15:face-28",
+                "mesh-17:face-1"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        },
+        {
+          "source": "B05",
+          "pointer": "/contact_pairs/contact_pairs/19",
+          "pair_id": "node-19::node-20",
+          "endpoint_ids": [
+            "node-19",
+            "node-20"
+          ],
+          "face_candidates": [
+            {
+              "faces": [
+                "mesh-16:face-28",
+                "mesh-17:face-5"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-16:face-32",
+                "mesh-17:face-3"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            },
+            {
+              "faces": [
+                "mesh-16:face-28",
+                "mesh-17:face-3"
+              ],
+              "relation": "opposing_face_candidate",
+              "reported_distance_mm": 0
+            }
+          ]
+        }
+      ],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 54,
+          "predicate": "HAS_ACTION",
+          "head": "battery_process_step_09",
+          "tail": "battery_action_0370b83b11",
+          "raw_locator": "table/tbody/tr[9]",
+          "source_type": "document_chunk",
+          "source_excerpt": "底板清洗涂胶后放入压合装置，与模组压合组装。"
+        },
+        {
+          "source": "B13",
+          "line": 107,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_09",
+          "tail": "part_ed935a49b4af",
+          "raw_locator": "table/tbody/tr[9]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/diban"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "both",
+      "geometry_evidence_scope": "archived nearby-interface candidate for a registered pair",
+      "qualification": "工序明示与模组压合，模组内局部接触对象由已注册几何观察组表达"
+    },
+    {
+      "case": "battery",
+      "category": "Theta",
+      "id": "insulator_end",
+      "claim": "绝缘板在模组两端定位",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[5]",
+        "row_text": "机器人依次夹取绝缘板和端板，清洗涂胶后堆叠组装至模组两端。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 27,
+          "predicate": "HAS_ACTION",
+          "head": "battery_process_step_05",
+          "tail": "battery_action_04faec38d6",
+          "raw_locator": "table/tbody/tr[5]",
+          "source_type": "document_chunk",
+          "source_excerpt": "机器人依次夹取绝缘板和端板，清洗涂胶后堆叠组装至模组两端。"
+        },
+        {
+          "source": "B13",
+          "line": 99,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_05",
+          "tail": "part_5ddbbb64ec03",
+          "raw_locator": "table/tbody/tr[5]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/jueyuanban"
+        },
+        {
+          "source": "B13",
+          "line": 100,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_05",
+          "tail": "part_b0fe7e504c40",
+          "raw_locator": "table/tbody/tr[5]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/jueyuanban#2"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": "Explicit relative position. Signed approach and motion are unspecified."
+    },
+    {
+      "case": "battery",
+      "category": "Theta",
+      "id": "end_plate_end",
+      "claim": "端板在模组两端定位",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[5]",
+        "row_text": "机器人依次夹取绝缘板和端板，清洗涂胶后堆叠组装至模组两端。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 27,
+          "predicate": "HAS_ACTION",
+          "head": "battery_process_step_05",
+          "tail": "battery_action_04faec38d6",
+          "raw_locator": "table/tbody/tr[5]",
+          "source_type": "document_chunk",
+          "source_excerpt": "机器人依次夹取绝缘板和端板，清洗涂胶后堆叠组装至模组两端。"
+        },
+        {
+          "source": "B13",
+          "line": 101,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_05",
+          "tail": "part_9b967588a9a0",
+          "raw_locator": "table/tbody/tr[5]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/duanban"
+        },
+        {
+          "source": "B13",
+          "line": 102,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_05",
+          "tail": "part_c73dbd4ce85b",
+          "raw_locator": "table/tbody/tr[5]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/duanban#2"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": "Explicit relative position. Signed approach and motion are unspecified."
+    },
+    {
+      "case": "battery",
+      "category": "Gamma",
+      "id": "P4:六轴协作机器人",
+      "claim": "六轴协作机器人",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[4]",
+        "row_text": "协作机器人抓取涂胶后的电芯，堆叠至旋转工作台上的半成品模组中。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 22,
+          "predicate": "USES_EQUIPMENT",
+          "head": "battery_process_step_04",
+          "tail": "battery_equipment_aaad9df936",
+          "raw_locator": "table/tbody/tr[4]",
+          "source_type": "document_chunk",
+          "source_excerpt": "六轴协作机器人"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "battery",
+      "category": "Gamma",
+      "id": "P4:旋转工作台",
+      "claim": "旋转工作台",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[4]",
+        "row_text": "协作机器人抓取涂胶后的电芯，堆叠至旋转工作台上的半成品模组中。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 23,
+          "predicate": "USES_EQUIPMENT",
+          "head": "battery_process_step_04",
+          "tail": "battery_equipment_eab0c31ed2",
+          "raw_locator": "table/tbody/tr[4]",
+          "source_type": "document_chunk",
+          "source_excerpt": "旋转工作台"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "battery",
+      "category": "Gamma",
+      "id": "P5:六轴堆叠机器人",
+      "claim": "六轴堆叠机器人",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[5]",
+        "row_text": "机器人依次夹取绝缘板和端板，清洗涂胶后堆叠组装至模组两端。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 30,
+          "predicate": "USES_EQUIPMENT",
+          "head": "battery_process_step_05",
+          "tail": "battery_equipment_8610b1a9a0",
+          "raw_locator": "table/tbody/tr[5]",
+          "source_type": "document_chunk",
+          "source_excerpt": "六轴堆叠机器人"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "battery",
+      "category": "Gamma",
+      "id": "P5:清洗涂胶工位",
+      "claim": "清洗涂胶工位",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[5]",
+        "row_text": "机器人依次夹取绝缘板和端板，清洗涂胶后堆叠组装至模组两端。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 31,
+          "predicate": "USES_EQUIPMENT",
+          "head": "battery_process_step_05",
+          "tail": "battery_equipment_d8d6a60058",
+          "raw_locator": "table/tbody/tr[5]",
+          "source_type": "document_chunk",
+          "source_excerpt": "清洗涂胶工位"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": "前置工位"
+    },
+    {
+      "case": "battery",
+      "category": "Gamma",
+      "id": "P6:六轴焊接机器人",
+      "claim": "六轴焊接机器人",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[6]",
+        "row_text": "气动推杆夹紧，上料机器人吸取侧板贴合，焊接机器人完成焊接。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 37,
+          "predicate": "USES_EQUIPMENT",
+          "head": "battery_process_step_06",
+          "tail": "battery_equipment_f2876da410",
+          "raw_locator": "table/tbody/tr[6]",
+          "source_type": "document_chunk",
+          "source_excerpt": "六轴焊接机器人"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "battery",
+      "category": "Gamma",
+      "id": "P6:侧板上料机器人",
+      "claim": "侧板上料机器人",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[6]",
+        "row_text": "气动推杆夹紧，上料机器人吸取侧板贴合，焊接机器人完成焊接。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 38,
+          "predicate": "USES_EQUIPMENT",
+          "head": "battery_process_step_06",
+          "tail": "battery_equipment_a419e71d89",
+          "raw_locator": "table/tbody/tr[6]",
+          "source_type": "document_chunk",
+          "source_excerpt": "侧板上料机器人"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "battery",
+      "category": "Gamma",
+      "id": "P9:六轴上料机器人",
+      "claim": "六轴上料机器人",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[9]",
+        "row_text": "底板清洗涂胶后放入压合装置，与模组压合组装。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 55,
+          "predicate": "USES_EQUIPMENT",
+          "head": "battery_process_step_09",
+          "tail": "battery_equipment_16da0b9b85",
+          "raw_locator": "table/tbody/tr[9]",
+          "source_type": "document_chunk",
+          "source_excerpt": "六轴上料机器人"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "battery",
+      "category": "Gamma",
+      "id": "P9:底板组装压合装置",
+      "claim": "底板组装压合装置",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[9]",
+        "row_text": "底板清洗涂胶后放入压合装置，与模组压合组装。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 56,
+          "predicate": "USES_EQUIPMENT",
+          "head": "battery_process_step_09",
+          "tail": "battery_equipment_af823c76f7",
+          "raw_locator": "table/tbody/tr[9]",
+          "source_type": "document_chunk",
+          "source_excerpt": "底板组装压合装置"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "battery",
+      "category": "Gamma",
+      "id": "P10:激光焊接机器人",
+      "claim": "激光焊接机器人",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[10]",
+        "row_text": "视觉定位，上料机器人放置隔离板，激光焊接机器人完成焊接。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 62,
+          "predicate": "USES_EQUIPMENT",
+          "head": "battery_process_step_10",
+          "tail": "battery_equipment_3af91c9114",
+          "raw_locator": "table/tbody/tr[10]",
+          "source_type": "document_chunk",
+          "source_excerpt": "激光焊接机器人"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "battery",
+      "category": "Gamma",
+      "id": "P10:视觉相机",
+      "claim": "视觉相机",
+      "reference": {
+        "document": "battery_instructions",
+        "anchor": "table/tbody/tr[10]",
+        "row_text": "视觉定位，上料机器人放置隔离板，激光焊接机器人完成焊接。"
+      },
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 63,
+          "predicate": "USES_EQUIPMENT",
+          "head": "battery_process_step_10",
+          "tail": "battery_equipment_561a135405",
+          "raw_locator": "table/tbody/tr[10]",
+          "source_type": "document_chunk",
+          "source_excerpt": "视觉相机"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "battery",
+      "category": "workstation_precedence",
+      "id": "P1->P2",
+      "claim": "Adjacent source workstation precedence",
+      "reference": [
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[1]",
+          "row_text": "滚筒输送机将盛具输送至上料位，机器人按次序夹取电芯，放置到回转工作台。"
+        },
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[2]",
+          "row_text": "利用等离子体去除电芯表面污染物。机器人对正反两面依次进行清洗。"
+        }
+      ],
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 77,
+          "predicate": "PRECEDES",
+          "head": "battery_process_step_01",
+          "tail": "battery_process_step_02",
+          "raw_locator": "table/tbody/tr[1:2]",
+          "source_type": "document_chunk",
+          "source_excerpt": "1. 电芯上料 → 2. 电芯等离子清洗"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "battery",
+      "category": "workstation_precedence",
+      "id": "P2->P3",
+      "claim": "Adjacent source workstation precedence",
+      "reference": [
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[2]",
+          "row_text": "利用等离子体去除电芯表面污染物。机器人对正反两面依次进行清洗。"
+        },
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[3]",
+          "row_text": "机器人涂胶头沿方形轨迹运动执行涂胶动作。"
+        }
+      ],
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 78,
+          "predicate": "PRECEDES",
+          "head": "battery_process_step_02",
+          "tail": "battery_process_step_03",
+          "raw_locator": "table/tbody/tr[2:3]",
+          "source_type": "document_chunk",
+          "source_excerpt": "2. 电芯等离子清洗 → 3. 电芯涂胶"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "battery",
+      "category": "workstation_precedence",
+      "id": "P3->P4",
+      "claim": "Adjacent source workstation precedence",
+      "reference": [
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[3]",
+          "row_text": "机器人涂胶头沿方形轨迹运动执行涂胶动作。"
+        },
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[4]",
+          "row_text": "协作机器人抓取涂胶后的电芯，堆叠至旋转工作台上的半成品模组中。"
+        }
+      ],
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 79,
+          "predicate": "PRECEDES",
+          "head": "battery_process_step_03",
+          "tail": "battery_process_step_04",
+          "raw_locator": "table/tbody/tr[3:4]",
+          "source_type": "document_chunk",
+          "source_excerpt": "3. 电芯涂胶 → 4. 电芯堆叠组装"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "battery",
+      "category": "workstation_precedence",
+      "id": "P4->P5",
+      "claim": "Adjacent source workstation precedence",
+      "reference": [
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[4]",
+          "row_text": "协作机器人抓取涂胶后的电芯，堆叠至旋转工作台上的半成品模组中。"
+        },
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[5]",
+          "row_text": "机器人依次夹取绝缘板和端板，清洗涂胶后堆叠组装至模组两端。"
+        }
+      ],
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 80,
+          "predicate": "PRECEDES",
+          "head": "battery_process_step_04",
+          "tail": "battery_process_step_05",
+          "raw_locator": "table/tbody/tr[4:5]",
+          "source_type": "document_chunk",
+          "source_excerpt": "4. 电芯堆叠组装 → 5. 端板/绝缘板堆叠"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "battery",
+      "category": "workstation_precedence",
+      "id": "P5->P6",
+      "claim": "Adjacent source workstation precedence",
+      "reference": [
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[5]",
+          "row_text": "机器人依次夹取绝缘板和端板，清洗涂胶后堆叠组装至模组两端。"
+        },
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[6]",
+          "row_text": "气动推杆夹紧，上料机器人吸取侧板贴合，焊接机器人完成焊接。"
+        }
+      ],
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 81,
+          "predicate": "PRECEDES",
+          "head": "battery_process_step_05",
+          "tail": "battery_process_step_06",
+          "raw_locator": "table/tbody/tr[5:6]",
+          "source_type": "document_chunk",
+          "source_excerpt": "5. 端板/绝缘板堆叠 → 6. 端板与侧板焊接"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "battery",
+      "category": "workstation_precedence",
+      "id": "P6->P7",
+      "claim": "Adjacent source workstation precedence",
+      "reference": [
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[6]",
+          "row_text": "气动推杆夹紧，上料机器人吸取侧板贴合，焊接机器人完成焊接。"
+        },
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[7]",
+          "row_text": "机器人夹持模组，使焊缝通过高速旋转的砂轮表面进行清理。"
+        }
+      ],
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 82,
+          "predicate": "PRECEDES",
+          "head": "battery_process_step_06",
+          "tail": "battery_process_step_07",
+          "raw_locator": "table/tbody/tr[6:7]",
+          "source_type": "document_chunk",
+          "source_excerpt": "6. 端板与侧板焊接 → 7. 焊缝清理"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "battery",
+      "category": "workstation_precedence",
+      "id": "P7->P8",
+      "claim": "Adjacent source workstation precedence",
+      "reference": [
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[7]",
+          "row_text": "机器人夹持模组，使焊缝通过高速旋转的砂轮表面进行清理。"
+        },
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[8]",
+          "row_text": "检测模组绝缘电阻和强度。机器人将模组侧板朝下放置检测。"
+        }
+      ],
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 83,
+          "predicate": "PRECEDES",
+          "head": "battery_process_step_07",
+          "tail": "battery_process_step_08",
+          "raw_locator": "table/tbody/tr[7:8]",
+          "source_type": "document_chunk",
+          "source_excerpt": "7. 焊缝清理 → 8. 模组低压绝缘检测"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "battery",
+      "category": "workstation_precedence",
+      "id": "P8->P9",
+      "claim": "Adjacent source workstation precedence",
+      "reference": [
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[8]",
+          "row_text": "检测模组绝缘电阻和强度。机器人将模组侧板朝下放置检测。"
+        },
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[9]",
+          "row_text": "底板清洗涂胶后放入压合装置，与模组压合组装。"
+        }
+      ],
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 84,
+          "predicate": "PRECEDES",
+          "head": "battery_process_step_08",
+          "tail": "battery_process_step_09",
+          "raw_locator": "table/tbody/tr[8:9]",
+          "source_type": "document_chunk",
+          "source_excerpt": "8. 模组低压绝缘检测 → 9. 底板组装"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "battery",
+      "category": "workstation_precedence",
+      "id": "P9->P10",
+      "claim": "Adjacent source workstation precedence",
+      "reference": [
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[9]",
+          "row_text": "底板清洗涂胶后放入压合装置，与模组压合组装。"
+        },
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[10]",
+          "row_text": "视觉定位，上料机器人放置隔离板，激光焊接机器人完成焊接。"
+        }
+      ],
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 85,
+          "predicate": "PRECEDES",
+          "head": "battery_process_step_09",
+          "tail": "battery_process_step_10",
+          "raw_locator": "table/tbody/tr[9:10]",
+          "source_type": "document_chunk",
+          "source_excerpt": "9. 底板组装 → 10. 线束隔离板组装"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "battery",
+      "category": "workstation_precedence",
+      "id": "P10->P11",
+      "claim": "Adjacent source workstation precedence",
+      "reference": [
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[10]",
+          "row_text": "视觉定位，上料机器人放置隔离板，激光焊接机器人完成焊接。"
+        },
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[11]",
+          "row_text": "对成品模组进行电气、安全和机械性能的终检。"
+        }
+      ],
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 86,
+          "predicate": "PRECEDES",
+          "head": "battery_process_step_10",
+          "tail": "battery_process_step_11",
+          "raw_locator": "table/tbody/tr[10:11]",
+          "source_type": "document_chunk",
+          "source_excerpt": "10. 线束隔离板组装 → 11. 模组EOL测试"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "battery",
+      "category": "workstation_precedence",
+      "id": "P11->P12",
+      "claim": "Adjacent source workstation precedence",
+      "reference": [
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[11]",
+          "row_text": "对成品模组进行电气、安全和机械性能的终检。"
+        },
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[12]",
+          "row_text": "成品模组放置到滚筒输送机上完成下料。"
+        }
+      ],
+      "step_direct": [],
+      "kg_direct": [
+        {
+          "source": "B13",
+          "line": 87,
+          "predicate": "PRECEDES",
+          "head": "battery_process_step_11",
+          "tail": "battery_process_step_12",
+          "raw_locator": "table/tbody/tr[11:12]",
+          "source_type": "document_chunk",
+          "source_excerpt": "11. 模组EOL测试 → 12. 模组下线"
+        }
+      ],
+      "kg_traceable_derivation": [],
+      "partition": "kg_only",
+      "geometry_evidence_scope": null,
+      "qualification": null
+    },
+    {
+      "case": "battery",
+      "category": "assembly_precedence",
+      "id": "P4.cell->P5.insulator",
+      "claim": "Adjacent operation precedence in the documented assembly projection",
+      "reference": [
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[4]",
+          "row_text": "协作机器人抓取涂胶后的电芯，堆叠至旋转工作台上的半成品模组中。"
+        },
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[5]",
+          "row_text": "机器人依次夹取绝缘板和端板，清洗涂胶后堆叠组装至模组两端。"
+        }
+      ],
+      "step_direct": [],
+      "kg_direct": [],
+      "kg_traceable_derivation": [
+        {
+          "source": "B13",
+          "line": 80,
+          "predicate": "PRECEDES",
+          "head": "battery_process_step_04",
+          "tail": "battery_process_step_05",
+          "raw_locator": "table/tbody/tr[4:5]",
+          "source_type": "document_chunk",
+          "source_excerpt": "4. 电芯堆叠组装 → 5. 端板/绝缘板堆叠"
+        }
+      ],
+      "partition": "neither",
+      "geometry_evidence_scope": null,
+      "qualification": "Project ordered workstations onto selected assembly operations. Intermediate preparation, inspection and logistics stay in the source chain."
+    },
+    {
+      "case": "battery",
+      "category": "assembly_precedence",
+      "id": "P5.insulator->P5.end_plate",
+      "claim": "Adjacent operation precedence in the documented assembly projection",
+      "reference": [
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[5]",
+          "row_text": "机器人依次夹取绝缘板和端板，清洗涂胶后堆叠组装至模组两端。"
+        },
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[5]",
+          "row_text": "机器人依次夹取绝缘板和端板，清洗涂胶后堆叠组装至模组两端。"
+        }
+      ],
+      "step_direct": [],
+      "kg_direct": [],
+      "kg_traceable_derivation": [
+        {
+          "source": "B13",
+          "line": 27,
+          "predicate": "HAS_ACTION",
+          "head": "battery_process_step_05",
+          "tail": "battery_action_04faec38d6",
+          "raw_locator": "table/tbody/tr[5]",
+          "source_type": "document_chunk",
+          "source_excerpt": "机器人依次夹取绝缘板和端板，清洗涂胶后堆叠组装至模组两端。"
+        },
+        {
+          "source": "B13",
+          "line": 99,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_05",
+          "tail": "part_5ddbbb64ec03",
+          "raw_locator": "table/tbody/tr[5]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/jueyuanban"
+        },
+        {
+          "source": "B13",
+          "line": 100,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_05",
+          "tail": "part_b0fe7e504c40",
+          "raw_locator": "table/tbody/tr[5]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/jueyuanban#2"
+        },
+        {
+          "source": "B13",
+          "line": 101,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_05",
+          "tail": "part_9b967588a9a0",
+          "raw_locator": "table/tbody/tr[5]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/duanban"
+        },
+        {
+          "source": "B13",
+          "line": 102,
+          "predicate": "OPERATES_ON",
+          "head": "battery_process_step_05",
+          "tail": "part_c73dbd4ce85b",
+          "raw_locator": "table/tbody/tr[5]",
+          "source_type": "cross_source_alignment",
+          "source_excerpt": "zongzhuang/dianxinzongzhuang/duanban#2"
+        }
+      ],
+      "partition": "neither",
+      "geometry_evidence_scope": null,
+      "qualification": "Intra-workstation precedence derives from the source phrase. B13 records one P5 Step, not a directed edge between its two operations."
+    },
+    {
+      "case": "battery",
+      "category": "assembly_precedence",
+      "id": "P5.end_plate->P6.side_plate",
+      "claim": "Adjacent operation precedence in the documented assembly projection",
+      "reference": [
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[5]",
+          "row_text": "机器人依次夹取绝缘板和端板，清洗涂胶后堆叠组装至模组两端。"
+        },
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[6]",
+          "row_text": "气动推杆夹紧，上料机器人吸取侧板贴合，焊接机器人完成焊接。"
+        }
+      ],
+      "step_direct": [],
+      "kg_direct": [],
+      "kg_traceable_derivation": [
+        {
+          "source": "B13",
+          "line": 81,
+          "predicate": "PRECEDES",
+          "head": "battery_process_step_05",
+          "tail": "battery_process_step_06",
+          "raw_locator": "table/tbody/tr[5:6]",
+          "source_type": "document_chunk",
+          "source_excerpt": "5. 端板/绝缘板堆叠 → 6. 端板与侧板焊接"
+        }
+      ],
+      "partition": "neither",
+      "geometry_evidence_scope": null,
+      "qualification": "Project ordered workstations onto selected assembly operations. Intermediate preparation, inspection and logistics stay in the source chain."
+    },
+    {
+      "case": "battery",
+      "category": "assembly_precedence",
+      "id": "P6.side_plate->P9.bottom",
+      "claim": "Adjacent operation precedence in the documented assembly projection",
+      "reference": [
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[6]",
+          "row_text": "气动推杆夹紧，上料机器人吸取侧板贴合，焊接机器人完成焊接。"
+        },
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[9]",
+          "row_text": "底板清洗涂胶后放入压合装置，与模组压合组装。"
+        }
+      ],
+      "step_direct": [],
+      "kg_direct": [],
+      "kg_traceable_derivation": [
+        {
+          "source": "B13",
+          "line": 82,
+          "predicate": "PRECEDES",
+          "head": "battery_process_step_06",
+          "tail": "battery_process_step_07",
+          "raw_locator": "table/tbody/tr[6:7]",
+          "source_type": "document_chunk",
+          "source_excerpt": "6. 端板与侧板焊接 → 7. 焊缝清理"
+        },
+        {
+          "source": "B13",
+          "line": 83,
+          "predicate": "PRECEDES",
+          "head": "battery_process_step_07",
+          "tail": "battery_process_step_08",
+          "raw_locator": "table/tbody/tr[7:8]",
+          "source_type": "document_chunk",
+          "source_excerpt": "7. 焊缝清理 → 8. 模组低压绝缘检测"
+        },
+        {
+          "source": "B13",
+          "line": 84,
+          "predicate": "PRECEDES",
+          "head": "battery_process_step_08",
+          "tail": "battery_process_step_09",
+          "raw_locator": "table/tbody/tr[8:9]",
+          "source_type": "document_chunk",
+          "source_excerpt": "8. 模组低压绝缘检测 → 9. 底板组装"
+        }
+      ],
+      "partition": "neither",
+      "geometry_evidence_scope": null,
+      "qualification": "Project ordered workstations onto selected assembly operations. Intermediate preparation, inspection and logistics stay in the source chain."
+    },
+    {
+      "case": "battery",
+      "category": "assembly_precedence",
+      "id": "P9.bottom->P10.isolation",
+      "claim": "Adjacent operation precedence in the documented assembly projection",
+      "reference": [
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[9]",
+          "row_text": "底板清洗涂胶后放入压合装置，与模组压合组装。"
+        },
+        {
+          "document": "battery_instructions",
+          "anchor": "table/tbody/tr[10]",
+          "row_text": "视觉定位，上料机器人放置隔离板，激光焊接机器人完成焊接。"
+        }
+      ],
+      "step_direct": [],
+      "kg_direct": [],
+      "kg_traceable_derivation": [
+        {
+          "source": "B13",
+          "line": 85,
+          "predicate": "PRECEDES",
+          "head": "battery_process_step_09",
+          "tail": "battery_process_step_10",
+          "raw_locator": "table/tbody/tr[9:10]",
+          "source_type": "document_chunk",
+          "source_excerpt": "9. 底板组装 → 10. 线束隔离板组装"
+        }
+      ],
+      "partition": "neither",
+      "geometry_evidence_scope": null,
+      "qualification": "Project ordered workstations onto selected assembly operations. Intermediate preparation, inspection and logistics stay in the source chain."
+    }
+  ],
+  "unresolved_or_conflict": [
+    {
+      "status": "conflict",
+      "reference": {
+        "document": "vise_small_parts",
+        "anchor": "件11剖视标注外径φ30 mm"
+      },
+      "kg": {
+        "diameter_mm": 30,
+        "assertion": {
+          "source": "V12",
+          "line": 34,
+          "predicate": "HAS_PARAMETER",
+          "head": "11",
+          "tail": "param_large_washer_drawing_dimensions",
+          "raw_locator": "item 11",
+          "source_type": "image",
+          "source_excerpt": "φ30；φ19；4"
+        }
+      },
+      "step": {
+        "diameter_mm": 28.0,
+        "occurrence": "occurrence-12",
+        "face_indices": [
+          3,
+          6
+        ],
+        "geometry": {
+          "path": "experiments/2026-12-indin-experiments/raw_runs/geometry/vise_inventory.json",
+          "sha256": "cd17955bda9539fc8cfb9e17b6bd9bf6599c40e30c9352f55c46f0c5462fba18"
+        }
+      },
+      "counted_in_F_adjacency": false
+    }
+  ],
+  "source_policy": {
+    "step": "Preserve native candidate matching and reported face distances, including nominal gaps. Candidate presence counts only as a candidate adjacency. Static relations do not certify motions or precedence.",
+    "kg": "V12/V13, verified V14 auxiliary text and B13 were eligible for direct non-STEP document and drawing evidence. B16 geometry shares the STEP channel and contributes no independent document support. B26 is document containment, with no counted process or geometry assertion.",
+    "partition": "Both, STEP-only, KG-only and neither partition direct records. Traceable KG projection is separate, even when the direct class is neither.",
+    "reference": "Document-defined item identifiers, pair types or occurrence pairs, workstation-local equipment, and directed adjacency. This is a fixed subset audit, without recall claims for unenumerated operations or true contact pairs."
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": "indin/source-contribution-reference/v1",
+  "design": "Fixed document-based reference subset, independent of generated assembly plans. Identifiers select engineering claims at declared granularity. List order is not a sequence.",
+  "manual_sources": {
+    "vise_assembly": "data/raw/vise/机用虎钳整套图纸/机用虎钳装配图.png",
+    "vise_small_parts": "data/raw/vise/机用虎钳整套图纸/小零件图.png",
+    "vise_instructions": "data/raw/vise/设计说明书正文.pdf",
+    "battery_instructions": "data/raw/battery/作业指导书/作业指导书.html"
+  },
+  "unavailable_denominators": {
+    "vise": {
+      "Theta": "Section views fix nominal relationships but give no list of signed assembly approaches or poses. The general clockwise tightening requirement is reported with tooling conditions.",
+      "assembly_precedence": "No explicit product-specific directed assembly-edge set in the drawing or instructions. Generic tightening rules and fit views cannot define a product DAG.",
+      "workstation_precedence": "No ordered workstation instructions for the vise."
+    },
+    "battery": {
+      "signed_approach": "The source names sides, ends and placing or pressing but gives no signed CAD-world axes."
+    }
+  },
+  "vise": {
+    "prim": [
+      ["guide", "滑动导向连接", "vise_assembly", "主剖视与 A-A，件1/4", ["V12:35"]],
+      ["lead_thread", "螺杆—螺母传动连接", "vise_assembly", "主剖视，件8/9", ["V12:36"]],
+      ["jaw_screws", "钳口板螺钉连接", "vise_assembly", "下方局部剖视，件2/10", ["V12:37"]],
+      ["retaining_screw", "专用螺钉的螺纹连接", "vise_small_parts", "下半图件3，M10×1-5g6g；装配主剖视件3/9", ["V12:17"]],
+      ["pin_joint", "圆环上配作销孔的销连接", "vise_small_parts", "左上件6，销孔φ4配作；装配主剖视件6/7", ["V12:38"]]
+    ],
+    "B_M": [
+      ["guide_role", "固定钳座和活动钳身的固定/运动角色", "vise_assembly", "BOM件1/4命名与主剖视导向关系", ["V12:12", "V12:35"]]
+    ],
+    "F_adjacency": [
+      ["guide_parts", "座与活动钳身", "主剖与A-A，件1/4", [[2,4]], ["V12:12"]],
+      ["seat_spindle", "固定座与螺杆", "主剖轴孔配合，件1/8", [[2,12]], ["V12:13"]],
+      ["nut_spindle", "螺母块与螺杆", "主剖，件9/8", [[3,12]], ["V12:14"]],
+      ["jaw_nut", "活动钳身与螺母块", "主剖与A-A，件4/9", [[3,4]], ["V12:15"]],
+      ["jaw_retaining_screw", "活动钳身与专用螺钉", "主剖和A-A，件4/3", [[4,11]], ["V12:16"]],
+      ["nut_retaining_screw", "螺母块与专用螺钉", "主剖件3/9；小零件图件3", [[3,11]], ["V12:17"]],
+      ["moving_plate", "活动钳身与活动侧钳口板", "主剖活动侧，件4/2", [[4,5]], ["V12:18"]],
+      ["fixed_plate", "固定座与固定侧钳口板", "主剖固定侧，件1/2", [[2,8]], ["V12:19"]],
+      ["plate_fastener_type", "钳口板与螺钉件型接口", "下方局部剖视件2/10，BOM数量2/4", [[5,6],[5,7],[8,9],[8,10]], ["V12:20"]],
+      ["large_washer_spindle", "大垫圈与螺杆", "主剖右端，件11/8", [[12,13]], ["V12:21"]],
+      ["large_washer_base", "大垫圈与固定座", "主剖右端，件11/1", [[2,13]], ["V12:22"]],
+      ["small_washer_spindle", "小垫圈与螺杆", "主剖左端，件5/8", [[12,16]], ["V12:23"]],
+      ["small_washer_base", "小垫圈与固定座", "主剖左端，件5/1", [[2,16]], ["V12:24"]],
+      ["ring_spindle", "圆环与螺杆", "主剖左端，件6/8", [[12,14]], ["V12:25"]],
+      ["ring_pin", "圆环与销", "主剖左端，件6/7；小零件图件6", [[14,15]], ["V12:26"]],
+      ["spindle_pin", "螺杆与销", "主剖左端，件8/7", [[12,15]], ["V12:27"]]
+    ],
+    "Gamma": [
+      ["proper_driver", "使用适配旋具/扳手这一通用紧固条件", "vise_instructions", "第28页 §2.1.1，禁止使用不合适旋具和板手", ["V13:26", "V13:27", "V14:14"]],
+      ["specified_torque_tool", "仅在规定扭矩时按规定使用扭矩扳手", "vise_instructions", "第28页 §2.1.2", ["V13:8", "V13:28", "V14:15"]],
+      ["symmetric_screw_rule", "同一零件多枚螺钉应顺时针、交错、对称逐步拧紧", "vise_instructions", "第28页 §2.1.3", ["V13:9"]]
+    ],
+    "dimension_conflict": ["vise_small_parts", "件11剖视标注外径φ30 mm", "V12:34", "occurrence-12", 30]
+  },
+  "battery": {
+    "stations": [
+      [4, "cell", "电芯堆叠", "堆叠至", [20], [88,89,90,91,92,93,94,95,96,97,98]],
+      [5, "insulator", "绝缘板堆叠", "绝缘板", [27], [99,100]],
+      [5, "end_plate", "端板堆叠", "端板", [27], [101,102]],
+      [6, "side_plate", "侧板贴合焊接", "吸取侧板贴合", [36], [105,106]],
+      [9, "bottom", "底板压合", "与模组压合组装", [54], [107]],
+      [10, "isolation", "隔离板定位放置并激光焊接", "放置隔离板", [59,60,61], [108]]
+    ],
+    "F_adjacency": [
+      ["cell_stack", "同类电芯叠置的相邻件型", 4, [[3,4],[4,5],[5,6],[6,7],[7,8],[8,9],[9,10],[10,11],[11,12],[12,13]], [20], "堆叠描述给出电芯相邻件型"],
+      ["insulator_to_stack", "端部绝缘板与电芯堆叠体的界面候选", 5, [[3,15],[13,14]], [], "两端装配间接支持，三元组没有显式指明具体配对"],
+      ["end_plate_to_insulator", "端板与绝缘板的界面候选", 5, [[14,17],[15,16]], [], "并列且依次堆叠，伙伴接触需要推断"],
+      ["side_to_end", "侧板和端板的界面候选", 6, [[16,18],[16,19],[17,18],[17,19]], [103,104,105,106], "行标题与动作明示侧板贴合端板的件型关系"],
+      ["bottom_to_module", "底板与既有模组的界面候选", 9, [[14,20],[15,20],[18,20],[19,20]], [54,107], "工序明示与模组压合，模组内局部接触对象由已注册几何观察组表达"]
+    ],
+    "Theta": [
+      ["insulator_end", "绝缘板在模组两端定位", 5, [27,99,100]],
+      ["end_plate_end", "端板在模组两端定位", 5, [27,101,102]]
+    ],
+    "Gamma_stations": [4,5,6,9,10],
+    "Gamma_roles": {"5:清洗涂胶工位": "前置工位"},
+    "source_workstation_order": [1,2,3,4,5,6,7,8,9,10,11,12],
+    "non_assembly_workstations": [1,2,3,7,8,11,12],
+    "source_partition": ["P4.cell", "P5.insulator", "P5.end_plate", "P6.side_plate", "P9.bottom", "P10.isolation"]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "bindings": [
+    {
+      "source": "original Windows harness configuration",
+      "profile": "STEP_PROCESS_LLM",
+      "model": "qwen3.7-plus",
+      "temperature": 0,
+      "max_tokens": 768,
+      "plain_text": {
+        "attempts": [
+          {
+            "error_type": "ConnectTimeout",
+            "wall_s": 27.74668240000028
+          }
+        ],
+        "matched_ok": false,
+        "returned_model_matches": false,
+        "usage": {
+          "prompt_tokens": null,
+          "completion_tokens": null
+        }
+      }
+    }
+  ],
+  "deduplication": "Same endpoint, model and credential tested once",
+  "deepseek_binding_found": false
+}

@@ -1,0 +1,46 @@
+{
+  "path": "/api/chat",
+  "parameters": {
+    "model": "qwen3-vl:2b",
+    "stream": false,
+    "think": false,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 32768,
+      "num_predict": 128
+    }
+  },
+  "message_roles": [
+    "user"
+  ],
+  "tools": [
+    "lookup_marker"
+  ],
+  "attempts": [
+    {
+      "status": 200,
+      "wall_s": 7.318184000003384
+    }
+  ],
+  "reply": {
+    "model": "qwen3-vl:2b",
+    "created_at": "2026-12-11T16:46:46.955565Z",
+    "message": {
+      "role": "assistant",
+      "content": "",
+      "thinking": "<think>\nOkay, the user wants me to call the lookup_marker function with the code ZX-17. Let me check the tools provided. There's a function called lookup_marker that takes a code parameter. The required parameter is code, which is a string. The user specified \"ZX-17\" as the code, so I need to make sure that's correctly formatted. Since the code is given as ZX-17, which is a string, I should pass it as is. I don't see any other parameters needed. So the correct tool call would be to use lookup_marker with code \"ZX-17\"."
+    },
+    "done": true,
+    "done_reason": "length",
+    "total_duration": 2611653900,
+    "load_duration": 126917800,
+    "prompt_eval_count": 164,
+    "prompt_eval_cached_count": 1,
+    "prompt_eval_duration": 1026609999,
+    "eval_count": 128,
+    "eval_duration": 1364781000
+  },
+  "wall_s": 7.318453699990641,
+  "prompt": "Call lookup_marker with code ZX-17 now. Use the tool rather than answering in prose."
+}

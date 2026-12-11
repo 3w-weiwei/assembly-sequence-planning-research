@@ -1,0 +1,55 @@
+{
+  "path": "/api/chat",
+  "parameters": {
+    "model": "qwen3-vl:2b",
+    "stream": false,
+    "think": false,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 32768,
+      "num_predict": 128
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "result"
+      ]
+    }
+  },
+  "message_roles": [
+    "user"
+  ],
+  "tools": [],
+  "attempts": [
+    {
+      "status": 200,
+      "wall_s": 6.651506499998504
+    }
+  ],
+  "reply": {
+    "model": "qwen3-vl:2b",
+    "created_at": "2026-12-11T16:46:39.6243109Z",
+    "message": {
+      "role": "assistant",
+      "content": "",
+      "thinking": "<think>\nOkay, let's see. The user wants me to compute 3 plus 4 and write the integer in the JSON result field. Hmm, first I need to do the addition. 3 plus 4 is straightforward, right? 3 + 4 equals 7. So the result should be 7. Now, the instruction says to write the integer in the JSON result field. Wait, JSON typically uses keys and values, but the user might be expecting a JSON object with a specific structure. Let me check the problem again.\n\nIt says \"Compute 3 + 4 and write the integer in the JSON result"
+    },
+    "done": true,
+    "done_reason": "length",
+    "total_duration": 1820919800,
+    "load_duration": 128636800,
+    "prompt_eval_count": 24,
+    "prompt_eval_cached_count": 3,
+    "prompt_eval_duration": 264159000,
+    "eval_count": 128,
+    "eval_duration": 1321709000
+  },
+  "wall_s": 6.651749199998449,
+  "prompt": "Compute 3 + 4 and write the integer in the JSON result field."
+}

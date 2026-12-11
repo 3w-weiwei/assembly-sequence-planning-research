@@ -1,0 +1,8 @@
+{
+  "mapping_source": "P1 paths.json battery occurrence indices, checked against B05 and 19 XCAF leaves",
+  "candidate_id": "B-G1-S6",
+  "label": "线束隔离板从 −Y 外侧沿 +Y 法向平移至名义位姿",
+  "static_part_ids": ["node-3", "node-4", "node-5", "node-6", "node-7", "node-8", "node-9", "node-10", "node-11", "node-12", "node-13", "node-14", "node-15", "node-16", "node-17", "node-18", "node-19", "node-20"],
+  "moving_part_ids": ["node-21"],
+  "sampling": {"start_offset_axis": [0, -1, 0], "assembly_direction": [0, 1, 0], "travel_mm": 30, "step_mm": 1, "threshold_mm3": 0.000001}
+}

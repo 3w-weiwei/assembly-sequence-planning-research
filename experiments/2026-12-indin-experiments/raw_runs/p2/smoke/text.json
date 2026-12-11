@@ -1,0 +1,44 @@
+{
+  "path": "/api/chat",
+  "parameters": {
+    "model": "qwen3-vl:2b",
+    "stream": false,
+    "think": false,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 32768,
+      "num_predict": 128
+    }
+  },
+  "message_roles": [
+    "user"
+  ],
+  "tools": [],
+  "attempts": [
+    {
+      "status": 200,
+      "wall_s": 28.596058700000867
+    }
+  ],
+  "reply": {
+    "model": "qwen3-vl:2b",
+    "created_at": "2026-12-11T16:46:32.9558161Z",
+    "message": {
+      "role": "assistant",
+      "content": "",
+      "thinking": "<think>\nHmm, the user wants me to reply with the single word \"OK\". That's straightforward. \n\nI notice they're asking for a very specific response format - just one word. No extra explanations or context needed. \n\nThe user seems to be testing my ability to follow simple instructions precisely. Maybe they're checking if I can handle strict formatting requests. \n\nI should just output \"OK\" exactly as requested. No need for anything else - this is a clean, minimal response. \n\nI wonder if they're using this for some automated system testing? Or perhaps they're just being playful with a simple command. Either way, I"
+    },
+    "done": true,
+    "done_reason": "length",
+    "total_duration": 26094046400,
+    "load_duration": 24179905200,
+    "prompt_eval_count": 15,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 403596000,
+    "eval_count": 128,
+    "eval_duration": 1460658000
+  },
+  "wall_s": 28.596284600003855,
+  "prompt": "Reply with the single word OK."
+}

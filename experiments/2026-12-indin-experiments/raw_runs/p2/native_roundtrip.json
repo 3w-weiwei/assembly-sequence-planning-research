@@ -1,0 +1,55 @@
+{
+  "path": "/api/chat",
+  "parameters": {
+    "model": "qwen3-vl:2b",
+    "stream": false,
+    "think": false,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 32768,
+      "num_predict": 768
+    }
+  },
+  "message_roles": [
+    "user",
+    "assistant",
+    "tool",
+    "user"
+  ],
+  "tools": [],
+  "attempts": [
+    {
+      "status": 200,
+      "wall_s": 21.766789000001154
+    }
+  ],
+  "reply": {
+    "model": "qwen3-vl:2b",
+    "created_at": "2026-12-11T16:57:15.4064683Z",
+    "message": {
+      "role": "assistant",
+      "content": "ALPHA",
+      "thinking": "<think>\nOkay, the user wants me to state only the marker text returned by the tool. Let me check the previous interaction.\n\nEarlier, I called the lookup_marker tool with code ZX-17. The response was \"ALPHA\". Now, the user says to state only the marker text returned by the tool. So I need to make sure I don't add any extra information. Just the text from the tool's response.\n\nWait, the tool response was \"ALPHA\". So the marker text is ALPHA. The user specified to state only that. So I should output just \"ALPHA\" without any additional text. Let me confirm the instructions again. Yes, \"State only the marker text returned by the tool.\" So no other details. Just the text from the tool. Alright, that's straightforward."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 20820168200,
+    "load_duration": 18252816700,
+    "prompt_eval_count": 81,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 916037000,
+    "eval_count": 169,
+    "eval_duration": 1610281000
+  },
+  "wall_s": 21.76705999999831,
+  "tool_execution": {
+    "name": "lookup_marker",
+    "arguments": {
+      "code": "ZX-17"
+    },
+    "returned": "ALPHA"
+  },
+  "follow_up": "State only the marker text returned by the tool.",
+  "answer_match": true
+}

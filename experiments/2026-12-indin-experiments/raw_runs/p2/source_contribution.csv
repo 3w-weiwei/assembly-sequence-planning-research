@@ -1,0 +1,17 @@
+case,category,denominator,step_n,step_fraction,kg_n,kg_fraction,step_only,kg_only,both,neither,kg_derived_n,kg_derived_fraction,reason
+vise,prim,5,0,0.0,5,1.0,0,5,0,0,0,0.0,
+vise,B_M,1,0,0.0,1,1.0,0,1,0,0,0,0.0,
+vise,F_adjacency,16,16,1.0,16,1.0,0,0,16,0,0,0.0,
+vise,Theta,,,,,,,,,,,,Section views fix nominal relationships but give no list of signed assembly approaches or poses. The general clockwise tightening requirement is reported with tooling conditions.
+vise,Gamma,3,0,0.0,3,1.0,0,3,0,0,0,0.0,
+vise,workstation_precedence,,,,,,,,,,,,No ordered workstation instructions for the vise.
+vise,assembly_precedence,,,,,,,,,,,,No explicit product-specific directed assembly-edge set in the drawing or instructions. Generic tightening rules and fit views cannot define a product DAG.
+vise,signed_approach,,,,,,,,,,,,Section views fix nominal relationships but give no list of signed assembly approaches or poses. The general clockwise tightening requirement is reported with tooling conditions.
+battery,prim,6,0,0.0,6,1.0,0,6,0,0,0,0.0,
+battery,B_M,6,0,0.0,6,1.0,0,6,0,0,0,0.0,
+battery,F_adjacency,5,5,1.0,3,0.6,2,0,3,0,0,0.0,
+battery,Theta,2,0,0.0,2,1.0,0,2,0,0,0,0.0,
+battery,Gamma,10,0,0.0,10,1.0,0,10,0,0,0,0.0,
+battery,workstation_precedence,11,0,0.0,11,1.0,0,11,0,0,0,0.0,
+battery,assembly_precedence,5,0,0.0,0,0.0,0,0,0,5,5,1.0,
+battery,signed_approach,,,,,,,,,,,,"The source names sides, ends and placing or pressing but gives no signed CAD-world axes."

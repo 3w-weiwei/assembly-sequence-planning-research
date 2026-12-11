@@ -1,6 +1,6 @@
 # 装配序列规划本机复验与几何补验
 
-2026-12-12，Windows 本机。P0 与 P1 为本批交付。**P2 待运行**。
+2026-12-12，Windows 本机。P0/P1 首批证据保留。P2 已完成电池 S6 几何补测和固定资料的信息源比较，双案例在线对照组未运行。
 
 ## P0 本机、离线复算和在线探测
 
@@ -87,7 +87,70 @@ V-G4a 的两次串行尝试在并行复试完成前均未写出最终报告。�
 <occ-python> -X utf8 raw_runs/diagnose_vise_nut.py <new-output>/vise_nut_gap.jsonl --gap
 <occ-python> -X utf8 raw_runs/geometry.py battery new <new-output>/geometry
 <occ-python> -X utf8 raw_runs/inspect_tolerances.py <new-output>/topology_tolerances.json
-<offline-python> -X utf8 raw_runs/summarize.py --check
+<offline-python> -X utf8 raw_runs/p2/verify_delivery.py --check
 ```
 
 上例 `raw_runs/` 为本交付目录中的路径前缀。`probe_host.ps1` 接收 `-Archive`、`-CaseRoot`、`-Output`。逐采样报告在 [raw_runs/geometry](raw_runs/geometry/) 和 [raw_runs/geometry_independent](raw_runs/geometry_independent/)，独立计时、判定、首碰位姿和对象对可由 [geometry_table.csv](raw_runs/geometry_table.csv) 及汇总 JSON 重算。
+
+## P2 模型能力诊断
+
+首批提交 `58f42991fc6aec21de47a611054629bb767c9046` 的本地与远端分支一致，然后在同一实验分支追加。检查了已授权的原始 Windows Harness 配置以及进程、用户与机器环境。原配置存在成对的 `qwen3.7-plus` 模型、端点和认证配置，去重后得到一组。同一绑定地址的 HTTPS 认证请求 `ConnectTimeout`（27.747 s），匿名 `/models` 复核也未联通（Windows curl 退出 28，6.016 s，未收到 HTTP 响应）。因此未取得云端输入/输出 Token，认证是否有效也未获得服务响应来判定。`deepseek-v4.1-flash` 仍无可确认的成对绑定。云端结构化、工具和视觉能力未进入验证阶段。[绑定探测](raw_runs/p2/cloud_probe.json) · [匿名路由复核](raw_runs/p2/cloud_routes.json)
+
+回环 Ollama 0.40.21 现场清单中的生成模型为 `qwen3-vl:2b`（2.1B、GGUF Q4_K_M，模型摘要 `0635d9d857d497aeadba3d7d27485746c50554446f9f6ec01ef39788221adbe8`），另有 `qwen3-embedding:0.6b`。清单中未发现更大的生成模型。短测均使用本机现有服务的 `/api/chat`，锁定 `temperature=0`、`seed=42`、`num_ctx=32768`，设置 `stream=false`、`think=false`。服务仍返回思考字段，输出预算因此也消耗在可见回答前。初测给每请求 128 Token，短测复试给 768 Token。保留原始响应及提供方用量字段。[模型详情](raw_runs/p2/model_details.json) · [初测](raw_runs/p2/smoke/) · [复试](raw_runs/p2/smoke_retry/)
+
+| 诊断 | 128 Token 请求 | 768 Token 复试 |
+| --- | --- | --- |
+| 单词文本 | HTTP 200，达到长度上限，未输出答案 | `OK`，15/145 输入/输出 Token，5.612 s |
+| 结构化 | HTTP 200，达到长度上限，未输出 JSON | `{"result": 7}`，24/468 Token，8.500 s |
+| 原生工具 | HTTP 200，达到长度上限，未输出结构化调用 | 调用 `lookup_marker(code="ZX-17")`，164/176 Token，5.606 s。执行诊断工具后回传 `ALPHA`，模型正确返回该值，81/169 Token，21.767 s |
+| 图像 | 输入所生成的红色方块，回答 `red` | 初测已返回预期值 |
+
+诊断工具为固定标记查询，验证原生协议往返，Harness 取证和门控未进入在线运行。JSON 与工具各只验证了小任务，长输入、连续多轮、案例计划合规和推理稳定性均未测。在强模型联通失败后，按负责人优先级只做 2B 短测。[原生工具往返](raw_runs/p2/native_roundtrip.json)
+
+| 案例 | Single-LLM Raw | w/o GeoGate | Full |
+| --- | --- | --- | --- |
+| 虎钳 | 未运行，0 尝试、0 有效结果 | 未运行，0 尝试、0 有效结果 | 未运行，0 尝试、0 有效结果 |
+| 电池 | 未运行，0 尝试、0 有效结果 | 未运行，0 尝试、0 有效结果 | 未运行，0 尝试、0 有效结果 |
+
+六组均无有效分母。实例覆盖、五类语义、DAG、幻觉参数、壁钟、迭代、工具调用和 Token 的组间统计均不适用。下列两项使用确定性证据，分别为新执行的几何检测和固定归档资料对照。
+
+## P2 电池线束隔离板 B-G1-S6
+
+输入为仓库 `zongzhuang.STEP`，沿用 P1 的 XCAF 映射、Boolean Common、默认布尔容差及 `1e-6 mm³` 体积阈值。固定对象为前序装配全部 18 个实例 `node-3` 至 `node-20`，刚体移动 `node-21`。名义隔离板范围为 `Y=-90…-80 mm`，背离模组的外侧为 `−Y`。由此选择从 `Δ=(0,-30,0) mm` 沿 `+Y` 入位。初始姿态等于名义姿态，全程无旋转。装配夹具、线束、焊具和现场公差未建模。
+
+| 路径 | 样本数 | 壁钟 s | 最小间隙 mm | 最大交集 mm³ | 首碰 |
+| --- | ---: | ---: | ---: | ---: | --- |
+| B-G1-S6，1 mm 采样间距 | 31 | 5.752 | 0 | 531.660419 | `Rejected`，剩余 0 mm 的名义位姿，`Δ=(0,0,0)`。实际相交对象为 `node-3` 至 `node-13` 各自与 `node-21`，共 11 对 |
+
+前 30 个采样位姿无超阈值交集。剩余 1 mm 与名义位姿之间未细分，连续首碰位置待测。STEP 载入另用 2.111 s。该结果说明在指定环境和路径下，名义 STEP 位姿存在正体积重叠。现场零件变形、装配间隙处理和实际焊接可行性仍需相应证据。[输入与逐采样报告](raw_runs/p2/B-G1-S6.json) · [运行配置](raw_runs/p2/battery_s6_config.json)
+
+## P2 固定资料的信息源贡献
+
+单位在 [独立参考集合](raw_runs/p2/reference.json) 中固定。它由虎钳装配图、零件图与说明书条款、电池作业指导书原始行构成，使用论文 `prim`、`B_M`、`F`、`Theta`、`Gamma` 五类语义。参考含 70 个分类观察项，同一类别按声明的动作类型、对象类型、实例对、工位内设备或有向边去重。`F` 此处只比较名义界面的邻接候选证据。实例对为无向键，成组件型至少找到一个登记配对即命中，每组得一分。向工作站内外推导优先关系时保留原方向和断言定位。动作、角色、设备和有向先后要求对应的来源文本支持，几何邻接仅能命中 `F` 的候选项。此参考集合用于固定资料条件下的比较，覆盖比例仅适用于所列条目。
+
+虎钳 V11 和电池 B05 的提取方法均为 `bbox_normal_area_heuristic`。逐文件解析得到 33 和 46 个无重复实例对，导出记录分别带 64 和 130 个面候选。分别有 26 和 21 个实例对含报告距离为 0 的候选面。同一个实例对内的多个面候选不增加分母。距离非零的条目仍可作为名义相邻候选，表中邻接覆盖无法证明实体接触。KG 使用虎钳 V12/V13 的标准断言与核过来源的 V14 文字、电池 B13 工艺断言。B16 的几何断言与 STEP 同源，B26 的文档包含关系不增加工艺证据。逐条表保留原文件定位、关系、候选面和报告间隙。[逐项证据](raw_runs/p2/source_contribution.json) · [可复算计数](raw_runs/p2/source_contribution.csv)
+
+| 案例 | 类别 | 分母 | STEP 直接 | KG 直接 | STEP 专属 / KG 专属 / 重合 / 两者无直接记录 |
+| --- | --- | ---: | ---: | ---: | --- |
+| 虎钳 | `prim` 工艺或连接类型 | 5 | 0/5 | 5/5 | 0 / 5 / 0 / 0 |
+| 虎钳 | `B_M` 明示固定与活动对象角色 | 1 | 0/1 | 1/1 | 0 / 1 / 0 / 0 |
+| 虎钳 | `F` 界面邻接候选 | 16 | 16/16 | 16/16 | 0 / 0 / 16 / 0 |
+| 虎钳 | `Gamma` 通用紧固工具与条件 | 3 | 0/3 | 3/3 | 0 / 3 / 0 / 0 |
+| 电池 | `prim` 工艺动作 | 6 | 0/6 | 6/6 | 0 / 6 / 0 / 0 |
+| 电池 | `B_M` 源工序点名的移动件型 | 6 | 0/6 | 6/6 | 0 / 6 / 0 / 0 |
+| 电池 | `F` 界面邻接候选 | 5 | 5/5 | 3/5 | 2 / 0 / 3 / 0 |
+| 电池 | `Theta` 有源文措辞的相对位置 | 2 | 0/2 | 2/2 | 0 / 2 / 0 / 0 |
+| 电池 | `Gamma` 指定工位内设备条目 | 10 | 0/10 | 10/10 | 0 / 10 / 0 / 0 |
+| 电池 | 相邻工位有向边 | 11 | 0/11 | 11/11 | 0 / 11 / 0 / 0 |
+| 电池 | 投影后的装配动作有向边 | 5 | 0/5 | 0/5 | 0 / 0 / 0 / 5 |
+
+电池 5 条装配动作边都有可追溯的推导。按作业指导书将 P1–P3、P7–P8、P11–P12 保留为非装配工位，使用 4 条跨工位先后链和 P5 内部“依次夹取绝缘板和端板”的文本顺序。特别是 P6→P9 经 P7、P8，P5 的绝缘板→端板边和其余四条均应标作来源推导。B13 的 `PRECEDES` 直接记录是 11 条相邻工位边。虎钳原始断言集未发现产品专属装配 `PRECEDES`，原图与说明书也缺少独立、可穷尽的有向参考集，故虎钳装配和工位先后无比例。虎钳 `Theta` 及两案带符号的 CAD 接近方向也缺可核验分母。
+
+电池绝缘板与电芯堆叠体、端板与绝缘板这两个候选归入 STEP 专属，工艺文只支持位置分组或先后，具体伙伴关系需要推断。P10 原文给出定位、放置和激光焊接，未点名实际接触对象，故 P10 无独立的界面配对参考条目。虎钳大垫圈另记 1 项冲突。小零件图件 11 及 V12 第 34 行为外径 ⌀30 mm，STEP `occurrence-12` 的解析圆柱面为 ⌀28 mm，两侧原值保留，单列于量化邻接口径之外。[冲突和证据定位](raw_runs/p2/source_contribution.json)
+
+复算使用原离线解释器从仓库根目录执行。两条命令会分别验证固定集合整表和两批全量产物散列。S6 可用原 OCC 解释器运行 `raw_runs/p2/battery_s6.py <new-output>/B-G1-S6.json` 复现，耗时随重跑而变。
+
+```text
+<offline-python> -X utf8 raw_runs/p2/source_contribution.py --check
+<offline-python> -X utf8 raw_runs/p2/verify_delivery.py --check
+```
