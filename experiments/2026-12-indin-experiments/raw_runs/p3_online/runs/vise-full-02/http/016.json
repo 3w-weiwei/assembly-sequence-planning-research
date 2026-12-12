@@ -1,0 +1,242 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 17123,
+          "sha256": "a7a9c575696d0dceea9b38eb2d99c1c80b7851aad54334bf3682f526adfe701c"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 3427,
+          "sha256": "da16c50a5d9389ed9089d4425ebb885ed39a0af061ebb1d5a821b11e04d62450"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 14919,
+        "sha256": "acd23476de65a7196ca91596a46d814051479cb79c377de25bc48ac88b1fd9d3"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 63,
+        "sha256": "2ee10cc91bf20133b8dec63f41d1084169123bfaf359c91190b1ebbe64c19b91"
+      },
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2913,
+        "sha256": "6ba5fb109fe37e54c1737ed52416212a7d5a9710b5d0bdf3aae46cd73c8aac29"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 983,
+          "sha256": "016e8a442635ac755d4c00f42dd4443213722281f81b7b7f24edbd3dec0ae0aa"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 10129,
+          "sha256": "1e3c1d65dd09d99e3f648743cb281392c4e920bc5e83bba4e442de69ddb3cd5b"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 33774,
+          "sha256": "fd829330335e8a0a1ea978b5e541e3968968e89d73f0b8b1e1c09baa3c19dc0d"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 88,
+        "sha256": "46f7610fd542856216b538f7fc4a2c0482b485dcbba080bda12d20053cdc2484"
+      },
+      "tool_call_count": 3
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 11078,
+        "sha256": "c34d8daeae476704d5c94958d3424b2b7f80d8c4dfbcc576fe3591c23d739fd7"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 5248,
+        "sha256": "97dbf06d0eb585c2f9fce3eb62c01e8137e40c6f061d997f9e38ed80d85f9eed"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 22290,
+        "sha256": "87eb490feba8f425cc11a554ee5edfe35c561d0d653c423e82009fe3a07ca95b"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "task",
+    "cad_get_model_summary",
+    "cad_get_assembly_tree",
+    "cad_get_parts",
+    "cad_get_contact_pairs",
+    "cad_render_part_multiview",
+    "cad_render_contact_pair_multiview",
+    "cad_render_view",
+    "cad_render_section_view",
+    "cad_render_move_preview",
+    "evidence_gate_register_evidence",
+    "evidence_gate_open_candidate",
+    "evidence_gate_should_request_visual",
+    "evidence_gate_record_visual_attempt",
+    "evidence_gate_get_candidate_states",
+    "evidence_gate_validate_plan_json"
+  ],
+  "request_body_sha256": "d7b7275a9e00f443f3cbccfb02a292f9e9f4e5797f2d0b693debdc00e23a9fd3",
+  "http_status": 200,
+  "latency_to_headers_s": 5.604171299986774,
+  "reply": {
+    "id": "e6773481-c5d9-4d4b-9f92-391ea62e5fd4",
+    "object": "chat.completion",
+    "created": 1797053147,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_c0ucm0RFX4vI2Q7ccVl79607",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_register_evidence",
+                "arguments": "{\"evidence_id\": \"ev-L0-model-summary\", \"source_tool\": \"cad_get_model_summary\", \"evidence_level\": \"L0_metadata_fact\", \"summary\": \"Project 084e4a89-a29d-4bff-a3ab-1e34c640e3f7 = 虎钳装配体_complete.STEP, unit mm, 15 parts, 1 assembly, 1949 faces, 44954 triangles; capabilities has_exact_contact_solver=false, has_exact_motion_planner=false.\", \"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\", \"confidence\": \"High\", \"raw_ref\": \"cad_get_model_summary\"}"
+              }
+            },
+            {
+              "index": 1,
+              "id": "call_01_w3JuyxVbJwUs8xjMFFFS5590",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_register_evidence",
+                "arguments": "{\"evidence_id\": \"ev-L1-assembly-tree\", \"source_tool\": \"cad_get_assembly_tree\", \"evidence_level\": \"L1_geometry_fact\", \"summary\": \"Flat assembly node-1 with 15 direct part children node-2..node-16 (no sub-assembly nodes). Bboxes: node-2 fixed body 150x146x58 at z0-58; node-3 nut 38x40x46 z12-58; node-4 moving jaw 64x90x36 z0-36; node-5/node-8 jaw plates 9x80x22; node-6/7/9/10 screws 20x17x17; node-11 screw 26x26x22 z-6..16; node-12 spindle 210x22x22 z32-54; node-13 washer x77-81; node-14 ring x-87..-77; node-15 backup rod x-86..-78; node-16 washer x-77..-73.\", \"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\", \"confidence\": \"High\", \"raw_ref\": \"cad_get_assembly_tree\"}"
+              }
+            },
+            {
+              "index": 2,
+              "id": "call_02_HJeTIkp91lS9jGjbIe6S6997",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_register_evidence",
+                "arguments": "{\"evidence_id\": \"ev-L3-contact-pairs\", \"source_tool\": \"cad_get_contact_pairs\", \"evidence_level\": \"L3_heuristic_candidate\", \"summary\": \"bbox_normal_area_heuristic contact candidates (not facts). Highest confidence: node-12::node-3 0.9347 (parallel face, area_ratio 0.737), node-5::node-7 0.9337, node-3::node-4 0.9139, node-12::node-2 0.8994, node-12::node-14 0.85, node-12::node-15 0.8446, node-5::node-6 0.8283, node-14::node-15 0.8133, node-11::node-4 0.803, node-4::node-5 0.7926, node-14::node-16 0.7853, node-2::node-9 0.7851, node-10::node-2 0.7851, node-2::node-8 0.7837, node-16::node-2 0.7714, node-10::node-8 0.7596, node-8::node-9 0.7595, node-11::node-3 0.7477, node-2::node-4 0.7371, node-12::node-16 0.737, node-12::node-4 0.7244, node-12::node-13 0.7016, node-4::node-6 0.6738, node-2::node-3 0.6655, node-4::node-7 0.6651, node-13::node-2 0.6158, node-15::node-16 0.5807, node-14::node-2 0.348, node-15::node-2 0.2848, node-11::node-2 0.2524, node-11::node-5 0.2297, node-11::node-6 0.1666, node-11::node-7 0.1392.\", \"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\", \"confidence\": \"Low\", \"method\": \"bbox_normal_area_heuristic\", \"limitations_json\": \"[\\\"heuristic bbox/normal/area overlap, not an exact contact solver\\\",\\\"confidence is a heuristic score, not a probability of physical contact\\\"]\", \"raw_ref\": \"cad_get_contact_pairs(compact=true,max_pairs=40)\"}"
+              }
+            },
+            {
+              "index": 3,
+              "id": "call_03_Fe4y9IORCgua3Thwr7ny2259",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_register_evidence",
+                "arguments": "{\"evidence_id\": \"ev-L2-ves-scout-iso\", \"source_tool\": \"visual-evidence-selector\", \"evidence_level\": \"L2_visual_artifact\", \"summary\": \"VES evidence_scout selected cand-iso-01 (cad_render_view iso az45/el30/d200, quality_score 0.72, target_area_ratio 0.55, occlusion_ratio 0.30) and cand-iso-02 (az135/el22, quality 0.68, area 0.50, occlusion 0.35). Visually supports: fixed body as main casting, spindle passing through the body, moving jaw riding on the body with serrated jaw plates, and a spindle end stack of ring plus rod/washer. Does NOT resolve nut block node-3 as a distinct part, the four jaw-plate screws, or washer node-13 vs node-16 ordering. hard_thresholds_met=false for the full claim.\", \"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\", \"artifact_path\": \"[local-path]\", \"confidence\": \"Medium\", \"part_ids_json\": \"[\\\"node-2\\\",\\\"node-3\\\",\\\"node-4\\\",\\\"node-5\\\",\\\"node-8\\\",\\\"node-12\\\",\\\"node-14\\\",\\\"node-15\\\",\\\"node-16\\\"]\", \"limitations_json\": \"[\\\"partial claim support only\\\",\\\"no face ids asserted\\\",\\\"nut block, four screws and end-stack ordering unresolved\\\"]\", \"raw_ref\": \"visual-evidence-selector:evidence_scout\"}"
+              }
+            },
+            {
+              "index": 4,
+              "id": "call_04_O30TUGQdL7yDkr4hjKb21674",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_register_evidence",
+                "arguments": "{\"evidence_id\": \"ev-L2-pfa-node4\", \"source_tool\": \"part-feature-analyzer\", \"evidence_level\": \"L2_visual_artifact\", \"summary\": \"PFA node-4 活动钳身: 8-view render (256px) shows slab-like body, dominant broad planar top face (max_plane_area 4085.42 mm^2 mesh heuristic), constant-thickness silhouette, small protrusions on one long side wall, end step/notch as orientation cue. 47 faces (21 planar, 10 cylindrical r=5.02/6.15/8.56/13.42, 16 freeform). Candidate grasp = top planar face; candidate support = bottom planar face; side wall with protrusions flagged avoid. No face ids emitted.\", \"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\", \"artifact_path\": \"[local-path]\", \"confidence\": \"Medium\", \"part_ids_json\": \"[\\\"node-4\\\"]\", \"limitations_json\": \"[\\\"clamping strategy is L4 inference\\\",\\\"no face ids emitted\\\",\\\"material/mass/tolerance unknown\\\"]\", \"raw_ref\": \"part-feature-analyzer:node-4\"}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 49192,
+      "completion_tokens": 2177,
+      "total_tokens": 51369,
+      "prompt_tokens_details": {
+        "cached_tokens": 36992
+      },
+      "prompt_cache_hit_tokens": 36992,
+      "prompt_cache_miss_tokens": 12200
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 5.604519899992738
+}

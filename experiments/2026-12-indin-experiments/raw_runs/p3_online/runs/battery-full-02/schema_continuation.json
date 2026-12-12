@@ -1,0 +1,7 @@
+{
+  "status": "ExecutionFailure",
+  "preceding_model_requests": 20,
+  "parent_status": "InvalidCandidate",
+  "error_type": "JSONDecodeError",
+  "wall_s": 20.267352299997583
+}

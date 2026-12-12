@@ -1,0 +1,74 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_completion_tokens": 8000,
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": {
+        "characters": 53,
+        "sha256": "6feb387fd5b868880d21f7b7c9bd9188206d261925d13fa986dfda41e2dad61a"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "characters": 69,
+          "sha256": "46ddb640d8b3e494e0ba0911b4387a76fb91ec671b3289fd9294ec75d5bec353"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 87270,
+          "sha256": "3009931b047f4d97c8d0b7a0463d3ec5ebc0b2e4206c0ee736e21ddd4c947245"
+        }
+      ],
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [],
+  "request_body_sha256": "6da092d44170f59e0e09c14f6fd5e490d10f91391b895bbe60997941e092e067",
+  "http_status": 200,
+  "latency_to_headers_s": 0.8737198000017088,
+  "reply": {
+    "id": "8ca88be4-6648-4aab-8f50-81f4a1cbd50e",
+    "object": "chat.completion",
+    "created": 1797051131,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"status\": \"OK\"}"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 276,
+      "completion_tokens": 6,
+      "total_tokens": 282,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 276
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 0.8743198000011034
+}

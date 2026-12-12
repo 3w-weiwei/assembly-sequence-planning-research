@@ -1,0 +1,219 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "tool_choice": "none",
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 23244,
+          "sha256": "2af74b9aca2358998a0ed7b78c5a0a111a5c65864eb591f9d9fab68cd4373900"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 1041,
+        "sha256": "ff61c8c4a1c53d48046d42dbf36ca7e8923e27e65d938ac56015a8ca1d871abe"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 82,
+        "sha256": "bf8c68370a9e7c2d1c4c14eb61a1306bfeccffec316577b1e5aadaa96b9e30b5"
+      },
+      "tool_call_count": 3
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2481,
+        "sha256": "0e31ebd86d5fc2763624fdf44c3e9d84f9f81563cdf80d60e74a230b87db4804"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 139,
+        "sha256": "7bd5be96bd477300cd03cd52c06edfe0ded8391f463450e33d20213d2d62cf26"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 4747,
+        "sha256": "bcf517da29c4473c88c7ef07aced68f035de32150ff3d9e03771ac55683e7cb4"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 4
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 4248,
+        "sha256": "ef92d1357462397e75be652878f2f0b3535478059eff1f78738fe95f4d4f7f69"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 715,
+        "sha256": "370df9fa1a5c11aeda8367ba87b8cad58858330e98a2a3ee0add4cb3452225c7"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 3
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 1663,
+        "sha256": "ec9e4383e8d0992a7c6baf4edf4ae457c56ac76fec5d6a953f5c48efaaad7271"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 8509,
+        "sha256": "079b7795c3dd44c103c2257b71e0162522be63bb90989e484de2596f2b6cacfe"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 80000,
+        "sha256": "0f4f8a35f2d17f0672fade34f49084ae46e29a2a83d9c70af1a9c8c849dcd811"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 141,
+        "sha256": "89e0bf62982d9b176d367381d8e899e085972cafb6eb496eb3942b86e443ca0c"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "kg_schema_peek",
+    "kg_health_check",
+    "kg_get_graph_statistics",
+    "kg_search_entities",
+    "kg_entity_resolve",
+    "kg_get_product_process_steps",
+    "kg_get_step_context",
+    "kg_get_drawing_context",
+    "kg_search_open_knowledge",
+    "kg_trace_part_to_process",
+    "kg_path_query"
+  ],
+  "request_body_sha256": "918eb052e57d5e4422c861d95c5a04f1f2a31bf131c6b5b9dbc926ba1c46d57d",
+  "http_status": 200,
+  "latency_to_headers_s": 17.095313400001032,
+  "reply": {
+    "id": "50404863-25db-48b0-b018-af82aa9752db",
+    "object": "chat.completion",
+    "created": 1797053129,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"schema_version\":\"step-to-process/kra/v1\",\"query_id\":\"kra-q-vise-084e4a89\",\"query\":\"What is the documented assembly process sequence and part-to-process mapping for a machine flat-jaw vise (fixed body, nut block, spindle, moving jaw, jaw plates, jaw-plate screws, spindle end ring/pin/washers), including PRECEDES order, mating features, joining methods, required tools/fixtures, and quality gates?\",\"status\":\"partial\",\"query_plan\":{\"query_id\":\"kra-qp-vise-01\",\"need\":\"Documented vise assembly sequence, part-to-process mapping, mating features, joining methods, tools/fixtures, quality gates\",\"query_type\":\"product_process_sequence\",\"target_entities\":[{\"name\":\"机用虎钳\",\"labels\":[\"Assembly\"]},{\"name\":\"固定钳座\",\"labels\":[\"Part\"]},{\"name\":\"活动钳身\",\"labels\":[\"Part\"]},{\"name\":\"螺母块\",\"labels\":[\"Part\"]},{\"name\":\"螺杆\",\"labels\":[\"Part\"]},{\"name\":\"钳口板\",\"labels\":[\"Part\"]},{\"name\":\"内六角螺钉\",\"labels\":[\"Part\"]},{\"name\":\"专用螺钉\",\"labels\":[\"Part\"]},{\"name\":\"大垫圈\",\"labels\":[\"Part\"]},{\"name\":\"小垫圈\",\"labels\":[\"Part\"]}],\"target_relations\":[\"HAS_COMPONENT\",\"HAS_MATING\",\"JOINED_BY\",\"MAPS_TO\",\"HAS_PARAMETER\",\"HAS_STEP\",\"PRECEDES\",\"OPERATES_ON\",\"HAS_ACTION\",\"USES_TOOL\",\"REQUIRES_FIXTURE\",\"HAS_ORIENTATION\",\"HAS_ASSEMBLY_DIRECTION\"],\"allowed_entity_types\":[\"Product\",\"Assembly\",\"Part\",\"Step\",\"Action\",\"Equipment\",\"Parameter\",\"MatingFeature\",\"JointType\",\"StepComponent\"],\"max_hops\":2,\"require_source_sigma\":true,\"fallback\":\"return_empty_with_gap\"},\"product_name\":\"机用虎钳 (machine flat-jaw vise)\",\"part_names\":[\"固定钳座\",\"活动钳身\",\"螺母块\",\"螺杆\",\"钳口板\",\"内六角螺钉\",\"专用螺钉\",\"大垫圈\",\"小垫圈\"],\"process_names\":[\"装配\",\"清理和清洗\",\"紧固\",\"螺纹紧固\"],\"query_intent\":\"product_process_sequence\",\"matched_entities\":[{\"entity_id\":\"4:4a411383-53de-4c43-b940-f73efbb437f3:1949\",\"name\":\"机用虎钳\",\"labels\":[\"Assembly\"],\"match_reason\":\"Exact assembly anchor (assembly_id=vise_assembly)\",\"source_ids\":[\"机用虎钳装配图.png\"],\"confidence\":\"High\"},{\"entity_id\":\"4:4a411383-53de-4c43-b940-f73efbb437f3:2294\",\"name\":\"固定钳座\",\"labels\":[\"Part\"],\"match_reason\":\"BOM item 1, HT200\",\"source_ids\":[\"机用虎钳装配图.png\"],\"confidence\":\"High\"},{\"entity_id\":\"4:4a411383-53de-4c43-b940-f73efbb437f3:2300\",\"name\":\"活动钳身\",\"labels\":[\"Part\"],\"match_reason\":\"BOM item 4, HT200\",\"source_ids\":[\"机用虎钳装配图.png\"],\"confidence\":\"High\"},{\"entity_id\":\"4:4a411383-53de-4c43-b940-f73efbb437f3:2297\",\"name\":\"螺母块\",\"labels\":[\"Part\"],\"match_reason\":\"BOM item 9, Q235A\",\"source_ids\":[\"机用虎钳装配图.png\",\"螺母块零件图.png\"],\"confidence\":\"High\"},{\"entity_id\":\"4:4a411383-53de-4c43-b940-f73efbb437f3:2313\",\"name\":\"螺杆\",\"labels\":[\"Part\"],\"match_reason\":\"BOM item 8, 45\",\"source_ids\":[\"机用虎钳装配图.png\"],\"confidence\":\"High\"},{\"entity_id\":\"4:4a411383-53de-4c43-b940-f73efbb437f3:2302\",\"name\":\"钳口板\",\"labels\":[\"Part\"],\"match_reason\":\"BOM item 2, qty 2, 45\",\"source_ids\":[\"机用虎钳装配图.png\",\"钳口板零件工作图.png\"],\"confidence\":\"High\"},{\"entity_id\":\"4:4a411383-53de-4c43-b940-f73efbb437f3:2304\",\"name\":\"内六角螺钉\",\"labels\":[\"Part\"],\"match_reason\":\"BOM item 10, qty 4, GB/T68\",\"source_ids\":[\"机用虎钳装配图.png\"],\"confidence\":\"High\"},{\"entity_id\":\"4:4a411383-53de-4c43-b940-f73efbb437f3:2310\",\"name\":\"专用螺钉\",\"labels\":[\"Part\"],\"match_reason\":\"BOM item 3, M10×1-5g6g\",\"source_ids\":[\"机用虎钳装配图.png\",\"小零件图.png\"],\"confidence\":\"High\"},{\"entity_id\":\"4:4a411383-53de-4c43-b940-f73efbb437f3:2316\",\"name\":\"大垫圈\",\"labels\":[\"Part\"],\"match_reason\":\"BOM item 11, φ30/φ19×4\",\"source_ids\":[\"机用虎钳装配图.png\"],\"confidence\":\"High\"},{\"entity_id\":\"4:4a411383-53de-4c43-b940-f73efbb437f3:2322\",\"name\":\"小垫圈\",\"labels\":[\"Part\"],\"match_reason\":\"BOM item 5, φ24/φ13×4\",\"source_ids\":[\"机用虎钳装配图.png\"],\"confidence\":\"High\"},{\"entity_id\":\"4:4a411383-53de-4c43-b940-f73efbb437f3:1965\",\"name\":\"零件装配图技术要求 (Step 0)\",\"labels\":[\"Step\"],\"match_reason\":\"Only Step node in graph; general technical requirements\",\"source_ids\":[\"622db4164d4511316c413abbe5d9e9e4\",\"4a32ebd671b6c508a083c234c8120436\"],\"confidence\":\"High\"}],\"triples\":[{\"triple_id\":\"t01\",\"head\":\"机用虎钳\",\"relation\":\"HAS_COMPONENT\",\"tail\":\"固定钳座\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"BOM item 1\",\"text_excerpt\":\"1 固定钳座 1 HT200\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"quantity\":\"1\",\"material\":\"HT200\",\"bom_item\":\"1\"},\"confidence\":\"High\"},{\"triple_id\":\"t02\",\"head\":\"机用虎钳\",\"relation\":\"HAS_COMPONENT\",\"tail\":\"活动钳身\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"BOM item 4\",\"text_excerpt\":\"4 活动钳身 1 HT200\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"quantity\":\"1\",\"material\":\"HT200\",\"bom_item\":\"4\"},\"confidence\":\"High\"},{\"triple_id\":\"t03\",\"head\":\"机用虎钳\",\"relation\":\"HAS_COMPONENT\",\"tail\":\"钳口板\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"BOM item 2\",\"text_excerpt\":\"2 钳口板 2 45\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"quantity\":\"2\",\"material\":\"45\",\"bom_item\":\"2\"},\"confidence\":\"High\"},{\"triple_id\":\"t04\",\"head\":\"机用虎钳\",\"relation\":\"HAS_COMPONENT\",\"tail\":\"专用螺钉\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"BOM item 3\",\"text_excerpt\":\"3 螺钉 1 Q235\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"quantity\":\"1\",\"material\":\"Q235\",\"thread\":\"M10×1—5g6g\",\"bom_item\":\"3\"},\"confidence\":\"High\"},{\"triple_id\":\"t05\",\"head\":\"机用虎钳\",\"relation\":\"HAS_COMPONENT\",\"tail\":\"螺杆\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"BOM item 8\",\"text_excerpt\":\"8 螺杆 1 45\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"quantity\":\"1\",\"material\":\"45\",\"bom_item\":\"8\"},\"confidence\":\"High\"},{\"triple_id\":\"t06\",\"head\":\"机用虎钳\",\"relation\":\"HAS_COMPONENT\",\"tail\":\"螺母块\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"BOM item 9\",\"text_excerpt\":\"9 螺母 1 Q235\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"quantity\":\"1\",\"material\":\"Q235A\",\"bom_item\":\"9\"},\"confidence\":\"High\"},{\"triple_id\":\"t07\",\"head\":\"机用虎钳\",\"relation\":\"HAS_COMPONENT\",\"tail\":\"内六角螺钉\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"BOM item 10\",\"text_excerpt\":\"10 GB/T68 内六角螺钉 4\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"quantity\":\"4\",\"standard\":\"GB/T68\",\"bom_item\":\"10\"},\"confidence\":\"High\"},{\"triple_id\":\"t08\",\"head\":\"机用虎钳\",\"relation\":\"HAS_COMPONENT\",\"tail\":\"大垫圈\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"right end item 11\",\"text_excerpt\":\"大垫圈与固定钳座右端面贴合\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"quantity\":\"1\",\"material\":\"Q235A\",\"drawing_specification\":\"φ30/φ19×4 mm\",\"bom_item\":\"11\"},\"confidence\":\"High\"},{\"triple_id\":\"t09\",\"head\":\"机用虎钳\",\"relation\":\"HAS_COMPONENT\",\"tail\":\"小垫圈\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"left end item 5\",\"text_excerpt\":\"小垫圈与固定钳座左端面贴合\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"quantity\":\"1\",\"material\":\"Q235A\",\"drawing_specification\":\"φ24/φ13×4 mm\",\"bom_item\":\"5\"},\"confidence\":\"High\"},{\"triple_id\":\"t10\",\"head\":\"固定钳座\",\"relation\":\"HAS_MATING\",\"tail\":\"活动钳身\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"main and A-A views, items 1 and 4\",\"text_excerpt\":\"活动钳身位于固定钳座导向结构内\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"mating_semantics\":\"sliding_guide_pair\"},\"confidence\":\"High\"},{\"triple_id\":\"t11\",\"head\":\"固定钳座\",\"relation\":\"JOINED_BY\",\"tail\":\"sliding_guide_pair\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"main and top views\",\"text_excerpt\":\"固定钳座—活动钳身导向结构\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"joint_description\":\"固定钳座与活动钳身的导向移动副\"},\"confidence\":\"High\"},{\"triple_id\":\"t12\",\"head\":\"固定钳座\",\"relation\":\"HAS_MATING\",\"tail\":\"钳口板\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"items 1 and 2\",\"text_excerpt\":\"钳口板安装于固定钳座\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"instance_group\":\"钳口板B\",\"mating_semantics\":\"jaw_plate_positioning\"},\"confidence\":\"High\"},{\"triple_id\":\"t13\",\"head\":\"活动钳身\",\"relation\":\"HAS_MATING\",\"tail\":\"钳口板\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"items 2 and 4\",\"text_excerpt\":\"钳口板安装于活动钳身\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"instance_group\":\"钳口板A\",\"mating_semantics\":\"jaw_plate_positioning\"},\"confidence\":\"High\"},{\"triple_id\":\"t14\",\"head\":\"钳口板\",\"relation\":\"JOINED_BY\",\"tail\":\"screw_fastened_joint\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"items 2 and 10\",\"text_excerpt\":\"钳口板—内六角螺钉连接\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"joint_description\":\"钳口板通过两枚内六角螺钉固定\"},\"confidence\":\"High\"},{\"triple_id\":\"t15\",\"head\":\"钳口板\",\"relation\":\"HAS_MATING\",\"tail\":\"内六角螺钉\",\"sigma\":{\"source_id\":\"钳口板零件工作图.png\",\"source_type\":\"image\",\"locator\":\"two countersunk holes per jaw plate; BOM item 10 quantity 4\",\"text_excerpt\":\"2 个钳口板，每个具有 2 个沉孔\"},\"source_ids\":[\"钳口板零件工作图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"mating_semantics\":\"four_instance_screw_fastening\"},\"confidence\":\"High\"},{\"triple_id\":\"t16\",\"head\":\"活动钳身\",\"relation\":\"HAS_MATING\",\"tail\":\"螺母块\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"A-A and main section, items 4 and 9\",\"text_excerpt\":\"螺母块位于活动钳身内部安装位\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"mating_semantics\":\"nested_positioning_pair\"},\"confidence\":\"High\"},{\"triple_id\":\"t17\",\"head\":\"螺母块\",\"relation\":\"HAS_MATING\",\"tail\":\"螺杆\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"main section, items 8 and 9\",\"text_excerpt\":\"螺杆穿过螺母块形成传动配合\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"mating_semantics\":\"threaded_transmission_pair\"},\"confidence\":\"High\"},{\"triple_id\":\"t18\",\"head\":\"螺母块\",\"relation\":\"HAS_MATING\",\"tail\":\"专用螺钉\",\"sigma\":{\"source_id\":\"小零件图.png\",\"source_type\":\"image\",\"locator\":\"item 3 M10×1-5g6g; 螺母块零件图 matching threaded feature\",\"text_excerpt\":\"M10×1-5g6g\"},\"source_ids\":[\"小零件图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"mating_semantics\":\"M10x1_thread_pair\"},\"confidence\":\"High\"},{\"triple_id\":\"t19\",\"head\":\"活动钳身\",\"relation\":\"HAS_MATING\",\"tail\":\"专用螺钉\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"A-A view, items 3 and 4\",\"text_excerpt\":\"专用螺钉从活动钳身上方装入\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"mating_semantics\":\"retaining_screw_connection\"},\"confidence\":\"High\"},{\"triple_id\":\"t20\",\"head\":\"固定钳座\",\"relation\":\"HAS_MATING\",\"tail\":\"螺杆\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"main section, φ18H8/f7\",\"text_excerpt\":\"φ18H8/f7\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"fit_code\":\"φ18H8/f7\",\"mating_semantics\":\"shaft_hole_support_pair\"},\"confidence\":\"High\"},{\"triple_id\":\"t21\",\"head\":\"固定钳座\",\"relation\":\"HAS_MATING\",\"tail\":\"大垫圈\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"right end item 11\",\"text_excerpt\":\"大垫圈与固定钳座右端面贴合\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"mating_semantics\":\"right_axial_washer_support\"},\"confidence\":\"High\"},{\"triple_id\":\"t22\",\"head\":\"固定钳座\",\"relation\":\"HAS_MATING\",\"tail\":\"小垫圈\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"left end item 5\",\"text_excerpt\":\"小垫圈与固定钳座左端面贴合\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"mating_semantics\":\"left_axial_washer_support\"},\"confidence\":\"High\"},{\"triple_id\":\"t23\",\"head\":\"固定钳座\",\"relation\":\"HAS_PARAMETER\",\"tail\":\"钳口板紧固螺纹孔\",\"sigma\":{\"source_id\":\"固定钳座零件工作图.png\",\"source_type\":\"image\",\"locator\":\"A-A view upper holes\",\"text_excerpt\":\"2×M8-6H 深14\"},\"source_ids\":[\"固定钳座零件工作图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"value\":\"2×M8-6H，深14\",\"unit\":\"mm\",\"param_type\":\"dimensional\"},\"confidence\":\"High\"},{\"triple_id\":\"t24\",\"head\":\"活动钳身\",\"relation\":\"HAS_PARAMETER\",\"tail\":\"钳口板紧固螺纹孔\",\"sigma\":{\"source_id\":\"活动钳身零件图.PNG\",\"source_type\":\"image\",\"locator\":\"front view note\",\"text_excerpt\":\"2×M8-6H 深14\"},\"source_ids\":[\"活动钳身零件图.PNG\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"value\":\"2×M8-6H，深14\",\"unit\":\"mm\",\"param_type\":\"dimensional\"},\"confidence\":\"High\"},{\"triple_id\":\"t25\",\"head\":\"钳口板\",\"relation\":\"HAS_PARAMETER\",\"tail\":\"沉孔组\",\"sigma\":{\"source_id\":\"钳口板零件工作图.png\",\"source_type\":\"image\",\"locator\":\"A-A and main views\",\"text_excerpt\":\"φ9；φ17；90°；40\"},\"source_ids\":[\"钳口板零件工作图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"value\":\"2×(φ9/φ17, 90°)，孔距40\",\"unit\":\"mm\",\"param_type\":\"dimensional\"},\"confidence\":\"High\"},{\"triple_id\":\"t26\",\"head\":\"固定钳座\",\"relation\":\"MAPS_TO\",\"tail\":\"step_component_46aa0e8681ad\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"BOM item 1 and STEP occurrence 0:1:1:1:1\",\"text_excerpt\":\"1 固定钳座\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"step_component_name\":\"虎钳装配体_complete/固定钳身\",\"mapping_status\":\"confirmed\"},\"confidence\":\"High\"},{\"triple_id\":\"t27\",\"head\":\"螺母块\",\"relation\":\"MAPS_TO\",\"tail\":\"step_component_b2bc976c98a7\",\"sigma\":{\"source_id\":\"螺母块零件图.png\",\"source_type\":\"image\",\"locator\":\"BOM item 9 and STEP occurrence 0:1:1:1:2\",\"text_excerpt\":\"9 螺母块\"},\"source_ids\":[\"螺母块零件图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"step_component_name\":\"虎钳装配体_complete/螺母\",\"mapping_status\":\"confirmed\"},\"confidence\":\"High\"},{\"triple_id\":\"t28\",\"head\":\"活动钳身\",\"relation\":\"MAPS_TO\",\"tail\":\"step_component_cd9ce1741e16\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"BOM item 4 and STEP occurrence 0:1:1:1:3\",\"text_excerpt\":\"4 活动钳身\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"step_component_name\":\"虎钳装配体_complete/活动钳身\",\"mapping_status\":\"confirmed\"},\"confidence\":\"High\"},{\"triple_id\":\"t29\",\"head\":\"钳口板\",\"relation\":\"MAPS_TO\",\"tail\":\"step_component_2f0fb9b409bc\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"BOM item 2, occurrence A and STEP occurrence 0:1:1:1:4\",\"text_excerpt\":\"2 钳口板 数量2\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"step_component_name\":\"虎钳装配体_complete/护口板１\",\"occurrence_role\":\"活动钳身侧\",\"mapping_status\":\"confirmed\"},\"confidence\":\"High\"},{\"triple_id\":\"t30\",\"head\":\"钳口板\",\"relation\":\"MAPS_TO\",\"tail\":\"step_component_c2bdf65da5ad\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"BOM item 2, occurrence B and STEP occurrence 0:1:1:1:7\",\"text_excerpt\":\"2 钳口板 数量2\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"step_component_name\":\"虎钳装配体_complete/护口板2\",\"occurrence_role\":\"固定钳座侧\",\"mapping_status\":\"confirmed\"},\"confidence\":\"High\"},{\"triple_id\":\"t31\",\"head\":\"内六角螺钉\",\"relation\":\"MAPS_TO\",\"tail\":\"step_component_0330bc2e2928\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"BOM item 10, occurrence A and STEP occurrence 0:1:1:1:5\",\"text_excerpt\":\"10 螺钉M8×18 数量4\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"step_component_name\":\"虎钳装配体_complete/螺丝钉1\",\"mapping_status\":\"confirmed\"},\"confidence\":\"High\"},{\"triple_id\":\"t32\",\"head\":\"内六角螺钉\",\"relation\":\"MAPS_TO\",\"tail\":\"step_component_6de73bb07bf8\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"BOM item 10, occurrence B and STEP occurrence 0:1:1:1:6\",\"text_excerpt\":\"10 螺钉M8×18 数量4\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"step_component_name\":\"虎钳装配体_complete/螺丝钉2\",\"mapping_status\":\"confirmed\"},\"confidence\":\"High\"},{\"triple_id\":\"t33\",\"head\":\"内六角螺钉\",\"relation\":\"MAPS_TO\",\"tail\":\"step_component_dfe85067068b\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"BOM item 10, occurrence C and STEP occurrence 0:1:1:1:8\",\"text_excerpt\":\"10 螺钉M8×18 数量4\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"step_component_name\":\"虎钳装配体_complete/螺丝钉3\",\"mapping_status\":\"confirmed\"},\"confidence\":\"High\"},{\"triple_id\":\"t34\",\"head\":\"内六角螺钉\",\"relation\":\"MAPS_TO\",\"tail\":\"step_component_26da89c8bacc\",\"sigma\":{\"source_id\":\"机用虎钳装配图.png\",\"source_type\":\"image\",\"locator\":\"BOM item 10, occurrence D and STEP occurrence 0:1:1:1:9\",\"text_excerpt\":\"10 螺钉M8×18 数量4\"},\"source_ids\":[\"机用虎钳装配图.png\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"step_component_name\":\"虎钳装配体_complete/螺丝钉4\",\"mapping_status\":\"confirmed\"},\"confidence\":\"High\"},{\"triple_id\":\"t35\",\"head\":\"零件装配图技术要求 (Step 0)\",\"relation\":\"HAS_ACTION\",\"tail\":\"清理和清洗\",\"sigma\":{\"source_id\":\"622db4164d4511316c413abbe5d9e9e4\",\"source_type\":\"document_chunk\",\"locator\":\"page 1, clause 1.4\",\"text_excerpt\":\"零件在装配前必须清理和清洗干净，不得有毛刺、飞边、氧化皮、锈蚀、切屑、砂粒、灰尘和油污等\"},\"source_ids\":[\"622db4164d4511316c413abbe5d9e9e4\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"action_type\":\"清理和清洗\"},\"confidence\":\"High\"},{\"triple_id\":\"t36\",\"head\":\"零件装配图技术要求 (Step 0)\",\"relation\":\"HAS_ACTION\",\"tail\":\"紧固\",\"sigma\":{\"source_id\":\"4a32ebd671b6c508a083c234c8120436\",\"source_type\":\"document_chunk\",\"locator\":\"page 2, clause 2.1\",\"text_excerpt\":\"螺钉、螺栓和螺母紧固时严禁打击或使用不合适的旋具与板手\"},\"source_ids\":[\"4a32ebd671b6c508a083c234c8120436\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"action_type\":\"紧固\"},\"confidence\":\"High\"},{\"triple_id\":\"t37\",\"head\":\"零件装配图技术要求 (Step 0)\",\"relation\":\"HAS_ACTION\",\"tail\":\"螺纹紧固\",\"sigma\":{\"source_id\":\"4a32ebd671b6c508a083c234c8120436\",\"source_type\":\"document_chunk\",\"locator\":\"page 2, clause 2.1\",\"text_excerpt\":\"2.1 螺钉、螺栓联接\"},\"source_ids\":[\"4a32ebd671b6c508a083c234c8120436\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"action_type\":\"螺纹紧固\"},\"confidence\":\"High\"},{\"triple_id\":\"t38\",\"head\":\"零件装配图技术要求 (Step 0)\",\"relation\":\"USES_TOOL\",\"tail\":\"力矩扳手\",\"sigma\":{\"source_id\":\"4a32ebd671b6c508a083c234c8120436\",\"source_type\":\"document_chunk\",\"locator\":\"page 2, clause 2.1.2\",\"text_excerpt\":\"有规定拧紧力矩要求的紧固件，应采用力矩扳手按规定拧紧力矩紧固\"},\"source_ids\":[\"4a32ebd671b6c508a083c234c8120436\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"equipment_type\":\"equipment\"},\"confidence\":\"High\"},{\"triple_id\":\"t39\",\"head\":\"零件装配图技术要求 (Step 0)\",\"relation\":\"USES_TOOL\",\"tail\":\"旋具\",\"sigma\":{\"source_id\":\"4a32ebd671b6c508a083c234c8120436\",\"source_type\":\"document_chunk\",\"locator\":\"page 2, clause 2.1.1\",\"text_excerpt\":\"严禁打击或使用不合适的旋具与板手\"},\"source_ids\":[\"4a32ebd671b6c508a083c234c8120436\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"equipment_type\":\"equipment\"},\"confidence\":\"High\"},{\"triple_id\":\"t40\",\"head\":\"零件装配图技术要求 (Step 0)\",\"relation\":\"USES_TOOL\",\"tail\":\"板手\",\"sigma\":{\"source_id\":\"4a32ebd671b6c508a083c234c8120436\",\"source_type\":\"document_chunk\",\"locator\":\"page 2, clause 2.1.1\",\"text_excerpt\":\"严禁打击或使用不合适的旋具与板手\"},\"source_ids\":[\"4a32ebd671b6c508a083c234c8120436\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"equipment_type\":\"equipment\"},\"confidence\":\"High\"},{\"triple_id\":\"t41\",\"head\":\"零件装配图技术要求 (Step 0)\",\"relation\":\"USES_TOOL\",\"tail\":\"防护罩\",\"sigma\":{\"source_id\":\"4a32ebd671b6c508a083c234c8120436\",\"source_type\":\"document_chunk\",\"locator\":\"page 2, clause 1.9\",\"text_excerpt\":\"应用防护罩盖住被踩部位\"},\"source_ids\":[\"4a32ebd671b6c508a083c234c8120436\"],\"cypher_query_id\":\"kra-qp-vise-01\",\"properties\":{\"equipment_type\":\"equipment\"},\"confidence\":\"Medium\"}],\"paths\":[{\"path_id\":\"p01\",\"nodes\":[\"机用虎钳\",\"固定钳座\",\"活动钳身\"],\"relations\":[\"HAS_COMPONENT\",\"HAS_MATING\"],\"summary\":\"Fixed body carries the moving jaw in a sliding guide pair (导向移动副).\",\"source_ids\":[\"机用虎钳装配图.png\"],\"confidence\":\"High\"},{\"path_id\":\"p02\",\"nodes\":[\"机用虎钳\",\"螺母块\",\"螺杆\"],\"relations\":[\"HAS_COMPONENT\",\"HAS_MATING\"],\"summary\":\"Spindle passes through nut block forming threaded transmission pair.\",\"source_ids\":[\"机用虎钳装配图.png\"],\"confidence\":\"High\"},{\"path_id\":\"p03\",\"nodes\":[\"机用虎钳\",\"活动钳身\",\"螺母块\"],\"relations\":[\"HAS_COMPONENT\",\"HAS_MATING\"],\"summary\":\"Nut block nests inside moving jaw internal mounting seat.\",\"source_ids\":[\"机用虎钳装配图.png\"],\"confidence\":\"High\"},{\"path_id\":\"p04\",\"nodes\":[\"机用虎钳\",\"钳口板\",\"内六角螺钉\"],\"relations\":[\"HAS_COMPONENT\",\"HAS_MATING\"],\"summary\":\"Two jaw plates, each fixed by two countersunk hex socket screws (4 total).\",\"source_ids\":[\"机用虎钳装配图.png\",\"钳口板零件工作图.png\"],\"confidence\":\"High\"},{\"path_id\":\"p05\",\"nodes\":[\"机用虎钳\",\"固定钳座\",\"螺杆\"],\"relations\":[\"HAS_COMPONENT\",\"HAS_MATING\"],\"summary\":\"Spindle supported in fixed body bore φ18H8/f7.\",\"source_ids\":[\"机用虎钳装配图.png\"],\"confidence\":\"High\"},{\"path_id\":\"p06\",\"nodes\":[\"机用虎钳\",\"固定钳座\",\"大垫圈\"],\"relations\":[\"HAS_COMPONENT\",\"HAS_MATING\"],\"summary\":\"Large washer bears on right end face of fixed body.\",\"source_ids\":[\"机用虎钳装配图.png\"],\"confidence\":\"High\"},{\"path_id\":\"p07\",\"nodes\":[\"机用虎钳\",\"固定钳座\",\"小垫圈\"],\"relations\":[\"HAS_COMPONENT\",\"HAS_MATING\"],\"summary\":\"Small washer bears on left end face of fixed body.\",\"source_ids\":[\"机用虎钳装配图.png\"],\"confidence\":\"High\"},{\"path_id\":\"p08\",\"nodes\":[\"机用虎钳\",\"活动钳身\",\"专用螺钉\"],\"relations\":[\"HAS_COMPONENT\",\"HAS_MATING\"],\"summary\":\"Special screw M10×1 inserted from above the moving jaw as retaining screw.\",\"source_ids\":[\"机用虎钳装配图.png\",\"小零件图.png\"],\"confidence\":\"High\"}],\"auxiliary_claims\":[{\"claim_id\":\"a01\",\"head\":\"零件装配图技术要求\",\"predicate_text\":\"requires clean assembly environment and qualified parts\",\"tail\":\"装配环境必须清洁；所有零部件必须具有检验合格证\",\"relation_type\":\"RELATED_TO\",\"evidence_text\":\"1.2 装配环境必须清洁。1.3 所有零部件（包括外购、外协件）必须具有检验合格证方能进行装配。\",\"sigma\":{\"source_id\":\"622db4164d4511316c413abbe5d9e9e4\",\"source_type\":\"document_chunk\",\"locator\":\"page 1, clauses 1.2-1.3\"},\"source_ids\":[\"622db4164d4511316c413abbe5d9e9e4\"],\"properties\":{\"page\":1},\"confidence\":\"High\"},{\"claim_id\":\"a02\",\"head\":\"相对运动的零件\",\"predicate_text\":\"shall be lubricated on contact faces during assembly\",\"tail\":\"接触面间应加润滑油（脂）\",\"relation_type\":\"RELATED_TO\",\"evidence_text\":\"1.7 相对运动的零件，装配时接触面间应加润滑油（脂）。\",\"sigma\":{\"source_id\":\"622db4164d4511316c413abbe5d9e9e4\",\"source_type\":\"document_chunk\",\"locator\":\"page 1, clause 1.7\"},\"source_ids\":[\"622db4164d4511316c413abbe5d9e9e4\"],\"properties\":{\"page\":1},\"confidence\":\"High\"},{\"claim_id\":\"a03\",\"head\":\"多螺钉紧固\",\"predicate_text\":\"shall be tightened clockwise, staggered and symmetrically, starting near locating pins\",\"tail\":\"顺时针、交错、对称逐步拧紧\",\"relation_type\":\"RELATED_TO\",\"evidence_text\":\"2.1.3 同一零件用多个螺钉或螺栓紧固时，各螺钉（螺栓）需顺时针、交错、对称逐步拧紧，如有定位销，应从靠近定位销的螺钉或螺栓开始。\",\"sigma\":{\"source_id\":\"4a32ebd671b6c508a083c234c8120436\",\"source_type\":\"document_chunk\",\"locator\":\"page 2, clause 2.1.3\"},\"source_ids\":[\"4a32ebd671b6c508a083c234c8120436\"],\"properties\":{\"page\":2},\"confidence\":\"High\"},{\"claim_id\":\"a04\",\"head\":\"双螺母\",\"predicate_text\":\"thin nut installed before thick nut\",\"tail\":\"先装薄螺母后装厚螺母\",\"relation_type\":\"RELATED_TO"
+        },
+        "logprobs": null,
+        "finish_reason": "length"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 51357,
+      "completion_tokens": 8000,
+      "total_tokens": 59357,
+      "prompt_tokens_details": {
+        "cached_tokens": 6400
+      },
+      "prompt_cache_hit_tokens": 6400,
+      "prompt_cache_miss_tokens": 44957
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 17.09607140001026
+}

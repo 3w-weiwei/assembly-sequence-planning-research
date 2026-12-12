@@ -1,0 +1,119 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_completion_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 23244,
+          "sha256": "2af74b9aca2358998a0ed7b78c5a0a111a5c65864eb591f9d9fab68cd4373900"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 847,
+        "sha256": "f71de58b68087927c31d30513dc6387fd1c54186ba97c8cee63ad8853cda1460"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "kg_schema_peek",
+    "kg_health_check",
+    "kg_get_graph_statistics",
+    "kg_search_entities",
+    "kg_entity_resolve",
+    "kg_get_product_process_steps",
+    "kg_get_step_context",
+    "kg_get_drawing_context",
+    "kg_search_open_knowledge",
+    "kg_trace_part_to_process",
+    "kg_path_query"
+  ],
+  "request_body_sha256": "ec37a1ee2b2be29ba5550da713b0f1baf7f412e93d263f2bae66f2964fbbcd5f",
+  "http_status": 200,
+  "latency_to_headers_s": 0.7096839000005275,
+  "reply": {
+    "id": "9cb64160-60c7-4606-a132-6991cb8a2402",
+    "object": "chat.completion",
+    "created": 1797052144,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "I'll start by reading the skill file and checking graph health.",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_ytkKbFJwHr7NTyVnDrdy7341",
+              "type": "function",
+              "function": {
+                "name": "read_file",
+                "arguments": "{\"file_path\": \"/skills/kra-schema-guided-retrieval/SKILL.md\", \"limit\": 1000}"
+              }
+            },
+            {
+              "index": 1,
+              "id": "call_01_BGUv7E2dCAo6JXFHENdi4140",
+              "type": "function",
+              "function": {
+                "name": "kg_health_check",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 10452,
+      "completion_tokens": 94,
+      "total_tokens": 10546,
+      "prompt_tokens_details": {
+        "cached_tokens": 9984
+      },
+      "prompt_cache_hit_tokens": 9984,
+      "prompt_cache_miss_tokens": 468
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 0.710530899988953
+}

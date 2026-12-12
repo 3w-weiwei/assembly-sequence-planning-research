@@ -1,0 +1,48 @@
+{
+  "status": "CandidateSchemaValid",
+  "preceding_model_requests": 21,
+  "parent_status": "InvalidCandidate",
+  "normalization": null,
+  "schema_error_count": 0,
+  "schema_errors": [],
+  "geogate": {
+    "status": "Rejected",
+    "triggered": true,
+    "path": {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/geo_report.json",
+      "sha256": "6335e2b9d6e831ff89086ff6e021a49e4cea312f1fd40e23b849193779f99b9a",
+      "bytes": 32767
+    },
+    "wall_s": 45.35556729999371,
+    "candidate_id": "p3-vise-s3",
+    "source_step_id": "s3",
+    "sample_count": 161,
+    "first_interference_offset_mm": 57.0,
+    "max_interference_volume_mm3": 65599.92923891619,
+    "interfering_pairs": [
+      [
+        "node-2",
+        "node-4"
+      ],
+      [
+        "node-3",
+        "node-4"
+      ]
+    ],
+    "tested_moving_part_ids": [
+      "node-4"
+    ],
+    "tested_static_part_ids": [
+      "node-2",
+      "node-3"
+    ]
+  },
+  "evidencegate_postcheck": {
+    "called": true,
+    "schema_parsed": true,
+    "valid": false,
+    "issue_count": 4
+  },
+  "disposition": "GeoGateHold",
+  "wall_s": 62.620527500024764
+}

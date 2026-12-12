@@ -1,0 +1,16 @@
+{
+  "case": "vise",
+  "arm": "full",
+  "round": 1,
+  "started_utc": "2026-12-12T04:57:04.195673+00:00",
+  "status": "NoCandidate",
+  "schema": {
+    "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/assembly_plan.schema.json",
+    "sha256": "578650bf3eaf11b4bc755c5e9ae187f049aa9e5c4b76befc7535c8d5e27ed2ca",
+    "bytes": 43394
+  },
+  "candidate_source": null,
+  "normalization": null,
+  "runtime_error": "APIConnectionError",
+  "wall_s": 432.20755270001246
+}

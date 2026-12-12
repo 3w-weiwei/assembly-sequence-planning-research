@@ -1,0 +1,120 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 17066,
+          "sha256": "b49690a25bf004e264b624961423cfe0a8fc1f3428aec868dd2522b2c726dbec"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 1334,
+        "sha256": "48d2054f65b4ca4e6a27a6bbdb21edfc7ef47f0a5b21f62840868be1e5cc9e76"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 37,
+        "sha256": "b4efe3df0a53da98dbb40611d2e8a3d4d30f33523bf7f5cd789c0dfc2ac71136"
+      },
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 1724,
+        "sha256": "d65cae2b6bee381c11b5f991ea127d990f40e704dfd2af1b7345aeedd051556d"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "cad_render_part_multiview",
+    "cad_render_contact_pair_multiview",
+    "cad_render_view",
+    "cad_render_section_view",
+    "cad_render_move_preview"
+  ],
+  "request_body_sha256": "b250299716d70a0458ff56cac73a6f91bdb1e38f718bc0c2d20f4c796bed0e02",
+  "http_status": 200,
+  "latency_to_headers_s": 0.7709559999930207,
+  "reply": {
+    "id": "6c9ac1f4-da64-47f9-aaca-4c25878479a9",
+    "object": "chat.completion",
+    "created": 1797053259,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_qPJ2Fb3DyWTQJQKyVVbV8949",
+              "type": "function",
+              "function": {
+                "name": "cad_render_view",
+                "arguments": "{\"project_id\": \"3f85f5b4-84d2-4670-b598-0e143402fcb2\", \"view\": {\"preset\": \"iso\", \"image_max_size\": 1024}, \"color_mode\": \"part\"}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 10351,
+      "completion_tokens": 110,
+      "total_tokens": 10461,
+      "prompt_tokens_details": {
+        "cached_tokens": 9856
+      },
+      "prompt_cache_hit_tokens": 9856,
+      "prompt_cache_miss_tokens": 495
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 0.7710574999800883
+}

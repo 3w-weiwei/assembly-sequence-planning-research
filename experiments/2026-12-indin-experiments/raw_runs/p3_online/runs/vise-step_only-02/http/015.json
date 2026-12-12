@@ -1,0 +1,512 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "tool_choice": "none",
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 18418,
+          "sha256": "d5968df1b7b75c8be0c10788ecfc360e6399db1ba90d31b115ebd2957a2ee11d"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 3083,
+          "sha256": "d37c8add813da00d592c5ae37c6628aceb7e577f6cd01563515ce96a1f4f2903"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 11415,
+        "sha256": "5deee7ea08812c72652baea056c5b58f14ee6b9f0cf84e72928f108710891a73"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 71,
+        "sha256": "ebdb26563fd59ca4a9792df3d8da1877dfd9ebb53bddfea143c9275c8585ece1"
+      },
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2913,
+        "sha256": "6ba5fb109fe37e54c1737ed52416212a7d5a9710b5d0bdf3aae46cd73c8aac29"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 983,
+          "sha256": "016e8a442635ac755d4c00f42dd4443213722281f81b7b7f24edbd3dec0ae0aa"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 10129,
+          "sha256": "1e3c1d65dd09d99e3f648743cb281392c4e920bc5e83bba4e442de69ddb3cd5b"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 29244,
+          "sha256": "69f52f3f3e1a9a4c124801cdb0635c1b342d631ea902fd2ae3eb06899da131b6"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 103,
+        "sha256": "d69aa8cee79d68517305a7e642781ef79d11eedd460231f6e21d89ab223835ca"
+      },
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 10021,
+        "sha256": "59c084c6990788abc5e5f57eedd89ee34dac5c00e0fd665c3b6b34107c5b9cd8"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 5782,
+        "sha256": "1899cf14d993b7181316d7d4f698bc1c7ea165b2c3338e37999190d7c341586f"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 6
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 130,
+        "sha256": "c298774944e1a4207e87ddac8ed1ce2865153a2fd0dc3a1a5647af673a766a85"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 130,
+        "sha256": "727ec57a853896038c56f5b3ba760538889ab42a7393c13cd4dcb4dce694ced1"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 130,
+        "sha256": "1a8ab59fe4072e12af3e172d9ff5da3b8acbcf5c14d2de33c96801adf2da83ce"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 129,
+        "sha256": "e76a3ea7996bdf03bfbcc3231a55c1b1adc8574f45fe6c39e75fc7b9e3982757"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 1106,
+        "sha256": "43149eaa00c189d071d0bf75cc01c3b656e38f2c95808596462950b6d6ffa343"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 123,
+        "sha256": "5a3f5f927744f2496e294bd3174d916f925ef944aec32208dd37b676c43f2e51"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 133,
+        "sha256": "55cbee6fa3a47af86a94f81ecda1bdd1182d9ac6cccc306cbf6d721d49520c28"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 15
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 527,
+        "sha256": "3ef0aba5c891a392295815b22d4097f58c48cb8b6ad91143cf56ba4da70b5a76"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 479,
+        "sha256": "db9b1e087fe2682cf00e7689b2148bdd8d80cd04e331ec110f5965af753bab8e"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 516,
+        "sha256": "178aac96d29b699294486ad4cd535ee2c923bbe997428d3a66add4c09f009115"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 499,
+        "sha256": "74d8238a9c0b6c4f8bd33f9afaf4495382142d69d7ff4d4856dcc07cd4e3fa82"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 426,
+        "sha256": "cfde1cb623db2faad165beebf8cf739b8c14d2fa4b49a94e3194091fb30fd3ed"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 451,
+        "sha256": "0e720d5c08c0c97e022ef9eaac98de87d08eb7f452cdceb598e988e1f007fa83"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 402,
+        "sha256": "9966d53b5e4c009ed2104edf728d6b0bee716f30f12fe850e2d129a11b499466"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 375,
+        "sha256": "8fa2e6f6f37b8772b49a2cb9f771af39b05ca41678df094d56d243d8a4d06ef0"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 379,
+        "sha256": "c5b20b2bdda7b5aa7a02d52e6270296bf4f46a516b0d4ea4f1fd6f60e56cb1fe"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 430,
+        "sha256": "43e9ead9fc59c7ccedf00252b210f094aadbf218eb7517ee9a14cb00df12cbd5"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 422,
+        "sha256": "c0aee458a6fe7c72f64c4108c036591bb60b4751cc79ba38a2f0e040c74ab1a0"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 421,
+        "sha256": "239eedc67ee4b05bfc47f149fe8dde1558c730025bbc0b1f8f28c8165ebfd121"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 423,
+        "sha256": "a704b393cc1ac213426e0ee7b8658e68cbc0ee0a73c252f37bc7688ae0ba2bfa"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 488,
+        "sha256": "528ccff03e12e5d4086302159e12e09037e9a4a0371ed30260b1d43439fefa2e"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 384,
+        "sha256": "b035b3e4655bada712c96fad019eb28e8c20f52a9fb3f31365925a486ccdc227"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 15
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 472,
+        "sha256": "9c29f161174b8e2f535e71e0c4217cc3ad675912486c64dd8c1c992f458d268e"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 474,
+        "sha256": "bf598d588910be13b20f3a19e73e0d22beb0bba628877ee7716962ec669cb670"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 482,
+        "sha256": "59f208220d11ad515606c43a7730a1f8e492c4b56f902a3cc2c679ec7e899261"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 459,
+        "sha256": "2ac2d86108b729ba33596880bfad16caa9685ec81d0214e3a82a408a581a68be"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 463,
+        "sha256": "4876cc9dfda54fc23da949675a0197e38c38290f0f0562fec12eed0783d17e5f"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 449,
+        "sha256": "6441b4371e5f70c9ab68769f93c9161fcad531fc23a1acdf21993a3303366ae3"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 449,
+        "sha256": "8f499fe03d73509aeedf20bbd852121404087641adcc15d5cb0ce7b8e0423ef6"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 451,
+        "sha256": "ddf6f704aa0171bf976487df363c4503dd8516b8f46a0250c51144df4a3a5996"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 472,
+        "sha256": "abf5c56b2007be054e531773783f0796c63e6746e973b1b555b81ada6ce56fa3"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 472,
+        "sha256": "1259992aa2f03ea1f32a22a229d8fcd5f8a76a9e23c430f1fdc52b52dc369fdf"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 476,
+        "sha256": "ddbc3299e46238b1ad9c2131d8dad873dc91fdc0ac788ef3b348f2fe7e1eb73f"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 476,
+        "sha256": "34145733a73ffdd87e3b170a0e6b3a70acc324ab355ba8051e75300050c51d60"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 476,
+        "sha256": "5ea166d0d5cc8d9cb5aa699ed6ca5dcce64948498fbf313bf56a8e81fcff2212"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 476,
+        "sha256": "cacc881d3fe1738e1a0abbfc9187518e2d81398464bb73eb1f49b70ef19f3721"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 466,
+        "sha256": "012fdd9673d382e6dd2117c3983239c43e1b641083d1cf4f205950a499804cad"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 141,
+        "sha256": "89e0bf62982d9b176d367381d8e899e085972cafb6eb496eb3942b86e443ca0c"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "task",
+    "cad_get_model_summary",
+    "cad_get_assembly_tree",
+    "cad_get_parts",
+    "cad_get_contact_pairs",
+    "cad_render_part_multiview",
+    "cad_render_contact_pair_multiview",
+    "cad_render_view",
+    "cad_render_section_view",
+    "cad_render_move_preview",
+    "evidence_gate_register_evidence",
+    "evidence_gate_open_candidate",
+    "evidence_gate_should_request_visual",
+    "evidence_gate_record_visual_attempt",
+    "evidence_gate_get_candidate_states",
+    "evidence_gate_validate_plan_json"
+  ],
+  "request_body_sha256": "285345d451622f2ee4375e445baa2d824dcbda0658ebfb53bf8915375d60e379",
+  "http_status": 200,
+  "latency_to_headers_s": 20.761051999987103,
+  "reply": {
+    "id": "a5dad70f-e8e8-4750-9dcf-0b2400751bd9",
+    "object": "chat.completion",
+    "created": 1797053384,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"schema_version\":\"step-to-process/assembly-plan/v1\",\"project_id\":\"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\",\"part_analyses\":[{\"part_id\":\"node-2\",\"part_name\":\"固定钳身\",\"role_in_plan\":\"base_occurrence\",\"geometric_summary\":\"Largest part: bbox 150x146x58 mm, z 0-58, 94 faces; contact hub of the assembly (L3 candidate pairs with node-3, node-4, node-8, node-9, node-10, node-11, node-12, node-13, node-14, node-15, node-16).\",\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\",\"ev-l2-iso-overview\"],\"confidence\":\"Medium\",\"unknowns\":[\"material\",\"fit/tolerance of bore\",\"thread spec\",\"whether it is a fixture or a product part\"]},{\"part_id\":\"node-4\",\"part_name\":\"活动钳身\",\"role_in_plan\":\"moving_jaw_body\",\"geometric_summary\":\"47 faces = 21 plane / 10 cylinder / 16 freeform; max_plane_area 4085.42 mm^2; cylinder radii 5.02/6.15/8.56/13.42 mm, max cylinder length 20 mm; bbox 64x90x36 mm. Slab-like body with broad flat top, flat long side walls, small side-wall lugs and a step line. No through-hole or thread unambiguously visible in 8 views.\",\"candidate_surfaces\":[{\"surface\":\"large top planar face\",\"role\":\"candidate_support_surface\",\"confidence\":\"Medium\"},{\"surface\":\"long side wall (flat, with step line)\",\"role\":\"candidate_grasp_surface\",\"confidence\":\"Medium\"},{\"surface\":\"cylindrical bore region (r~13.4 mm)\",\"role\":\"candidate_assembly_surface\",\"confidence\":\"Low\"}],\"evidence_ids\":[\"ev-pfa-node4\",\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\"],\"confidence\":\"Low\",\"unknowns\":[\"material, hardness, mass\",\"fit/tolerance of any mating face\",\"thread spec\",\"required clamping force and torque\",\"whether the top face is a functional jaw face\",\"bore diameter and through/blind status\",\"no per-face ids were exposed by the render output\"]},{\"part_id\":\"node-3\",\"part_name\":\"螺母\",\"role_in_plan\":\"nut_engaged_by_screw\",\"geometric_summary\":\"bbox 38x40x46 mm, x -36.06..1.94, z 12-58, 64 faces; enclosed inside the node-4 x/y envelope and overlapping it in z; highest L3 pair in the model is node-12::node-3 (0.935).\",\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\"],\"confidence\":\"Low\",\"unknowns\":[\"thread spec\",\"material\",\"whether it is captive or free\"]},{\"part_id\":\"node-12\",\"part_name\":\"螺杆\",\"role_in_plan\":\"lead_screw\",\"geometric_summary\":\"210x22x22 mm, x -91..119, z 32-54, 82 faces; spans the whole assembly along X; L3 pairs node-12::node-3 0.935, node-12::node-2 0.899, node-12::node-14 0.850, node-12::node-15 0.845, node-12::node-16 0.737, node-12::node-4 0.724, node-12::node-13 0.702. Iso overview shows a threaded screw passing through a bore in the large body.\",\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\",\"ev-l2-iso-overview\"],\"confidence\":\"Medium\",\"unknowns\":[\"thread spec/pitch\",\"material\",\"required torque\",\"whether the visible handle-like extension is part of this occurrence\"]},{\"part_id\":\"node-5\",\"part_name\":\"护口板１\",\"role_in_plan\":\"jaw_plate_on_moving_jaw\",\"geometric_summary\":\"9x80x22 mm, x 0.94..9.94, 737 faces; L3 pairs node-5::node-7 0.934, node-5::node-6 0.828, node-4::node-5 0.793 (area_ratio 0.963). Pair render shows a serrated face with two through-holes and one seated screw.\",\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\",\"ev-l2-pair-node5-node6\"],\"confidence\":\"Medium\",\"unknowns\":[\"material\",\"whether both holes are threaded\",\"surface-finish requirement\"]},{\"part_id\":\"node-8\",\"part_name\":\"护口板2\",\"role_in_plan\":\"jaw_plate_on_fixed_jaw\",\"geometric_summary\":\"9x80x22 mm, x 47..56, 737 faces; L3 pairs node-2::node-8 0.784 (area_ratio 0.918), node-10::node-8 0.760, node-8::node-9 0.760.\",\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\"],\"confidence\":\"Low\",\"unknowns\":[\"material\",\"whether both holes are threaded\",\"surface-finish requirement\"]},{\"part_id\":\"node-6\",\"part_name\":\"螺丝钉1\",\"role_in_plan\":\"retaining_screw\",\"geometric_summary\":\"20x17x17 mm, 30 faces; L3 pair node-5::node-6 0.828; visibly seated in a plate through-hole in the pair render.\",\"evidence_ids\":[\"ev-l3-contact-pairs\",\"ev-l2-pair-node5-node6\"],\"confidence\":\"Medium\",\"unknowns\":[\"thread spec\",\"head type\",\"torque\"]},{\"part_id\":\"node-7\",\"part_name\":\"螺丝钉2\",\"role_in_plan\":\"retaining_screw\",\"geometric_summary\":\"20x17x17 mm, 30 faces; L3 pair node-5::node-7 0.934 (area_ratio 0.923). No isolated visual artifact.\",\"evidence_ids\":[\"ev-l3-contact-pairs\"],\"confidence\":\"Low\",\"unknowns\":[\"thread spec\",\"head type\",\"torque\",\"not visually isolated\"]},{\"part_id\":\"node-9\",\"part_name\":\"螺丝钉3\",\"role_in_plan\":\"retaining_screw\",\"geometric_summary\":\"20x17x17 mm, 30 faces; L3 pairs node-2::node-9 0.785, node-8::node-9 0.760. No isolated visual artifact.\",\"evidence_ids\":[\"ev-l3-contact-pairs\"],\"confidence\":\"Low\",\"unknowns\":[\"thread spec\",\"head type\",\"torque\",\"not visually isolated\"]},{\"part_id\":\"node-10\",\"part_name\":\"螺丝钉4\",\"role_in_plan\":\"retaining_screw\",\"geometric_summary\":\"20x17x17 mm, 30 faces; L3 pairs node-10::node-2 0.785, node-10::node-8 0.760. No isolated visual artifact.\",\"evidence_ids\":[\"ev-l3-contact-pairs\"],\"confidence\":\"Low\",\"unknowns\":[\"thread spec\",\"head type\",\"torque\",\"not visually isolated\"]},{\"part_id\":\"node-11\",\"part_name\":\"螺钉\",\"role_in_plan\":\"fastener_joining_nut_to_moving_jaw\",\"geometric_summary\":\"26x26x22 mm, z -6..16, 32 faces; L3 pairs node-11::node-4 0.803, node-11::node-3 0.748, node-11::node-2 0.612, node-11::node-5 0.44, node-11::node-6 0.43, node-11::node-7 0.41.\",\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\"],\"confidence\":\"Low\",\"unknowns\":[\"thread spec\",\"head type\",\"torque\",\"exact secured part set\"]},{\"part_id\":\"node-13\",\"part_name\":\"垫圈\",\"role_in_plan\":\"washer_at_plus_X_screw_end\",\"geometric_summary\":\"4x28x28 mm, x 77..81, 8 faces; L3 pairs node-12::node-13 0.702, node-13::node-2 0.616.\",\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\"],\"confidence\":\"Low\",\"unknowns\":[\"material\",\"thickness tolerance\",\"whether it is a thrust washer\"]},{\"part_id\":\"node-14\",\"part_name\":\"圆环\",\"role_in_plan\":\"ring_at_minus_X_screw_end\",\"geometric_summary\":\"10x22x22 mm, x -87..-77, 12 faces; L3 pairs node-12::node-14 0.850, node-14::node-15 0.813, node-14::node-16 0.785, node-14::node-2 0.348.\",\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\"],\"confidence\":\"Low\",\"unknowns\":[\"material\",\"function (collar/bushing)\",\"fit on the screw\"]},{\"part_id\":\"node-15\",\"part_name\":\"Backup of 圆杆\",\"role_in_plan\":\"rod_nested_in_ring\",\"geometric_summary\":\"7.9x28.3x15.4 mm, x -85.97..-78.03, 8 faces; nested inside the node-14 envelope; L3 pairs node-12::node-15 0.845, node-14::node-15 0.813, node-15::node-16 0.581, node-15::node-2 0.44.\",\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\"],\"confidence\":\"Low\",\"unknowns\":[\"material\",\"function\",\"whether it is a duplicate/backup occurrence rather than a distinct design part\"]},{\"part_id\":\"node-16\",\"part_name\":\"垫圈1\",\"role_in_plan\":\"washer_outboard_of_ring\",\"geometric_summary\":\"4x24x24 mm, x -77..-73, 8 faces; L3 pairs node-14::node-16 0.785 (area_ratio 0.927), node-16::node-2 0.771, node-12::node-16 0.737, node-15::node-16 0.581.\",\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\"],\"confidence\":\"Low\",\"unknowns\":[\"material\",\"thickness tolerance\",\"whether it is a thrust washer\"]}],\"evidence_trace\":[{\"evidence_id\":\"ev-l0-model-summary\",\"evidence_level\":\"L0_metadata_fact\",\"source_tool\":\"cad_get_model_summary\",\"summary\":\"STEP model 虎钳装配体_complete.STEP, unit mm, 15 parts / 1 assembly / 1949 faces, bbox 210x146x64 mm; triangulated mesh and brep faces available; exact contact solver and exact motion planner unavailable.\",\"confidence\":\"High\"},{\"evidence_id\":\"ev-l1-assembly-tree\",\"evidence_level\":\"L1_geometry_fact\",\"source_tool\":\"cad_get_assembly_tree\",\"summary\":\"Flat single-level assembly node-1 with 15 leaf parts node-2..node-16; no nested subassembly nodes exist in the STEP tree. Per-part bbox and face_count recorded.\",\"confidence\":\"High\"},{\"evidence_id\":\"ev-l3-contact-pairs\",\"evidence_level\":\"L3_heuristic_candidate\",\"source_tool\":\"cad_get_contact_pairs\",\"summary\":\"bbox_normal_area_heuristic contact candidates (not a contact solver). 32 pairs; top scores node-12::node-3 0.935, node-5::node-7 0.934, node-3::node-4 0.914, node-12::node-2 0.899, node-12::node-14 0.850, node-12::node-15 0.845, node-5::node-6 0.828, node-14::node-15 0.813, node-11::node-4 0.803, node-4::node-5 0.793, node-14::node-16 0.785, node-2::node-9 0.785, node-10::node-2 0.785, node-2::node-8 0.784, node-16::node-2 0.771, node-10::node-8 0.760, node-8::node-9 0.760, node-11::node-3 0.748, node-2::node-4 0.737, node-12::node-16 0.737, node-12::node-13 0.702, node-4::node-6 0.674, node-2::node-3 0.666, node-4::node-7 0.665, node-13::node-2 0.616, node-15::node-16 0.581, node-14::node-2 0.348.\",\"confidence\":\"Low\",\"method\":\"bbox_normal_area_heuristic\",\"limitations\":[\"heuristic only, not exact contact\",\"confidence is a geometric score, not assembly truth\",\"face ids are heuristic candidates, not verified mating faces\"]},{\"evidence_id\":\"ev-l2-iso-overview\",\"evidence_level\":\"L2_visual_artifact\",\"source_tool\":\"visual-evidence-selector/cad_render_view\",\"artifact_path\":\"[local-path]\",\"summary\":\"Iso overview of the whole vise (quality 0.70, target_area_ratio 0.55, occlusion 0.35, clean state). Shows a large body with a visible screw/guide bore, a threaded screw passing through it, a collar/ring at one screw end, a serrated jaw plate with a seated screw, and a second serrated plate. Supports global layout and screw-through-bore; does not resolve the small retaining screws or the individual end-stack parts; no part labels rendered.\",\"confidence\":\"Medium\",\"limitations\":[\"no part labels; node-to-geometry mapping inferred\",\"small screws and end-stack parts not individually resolvable\",\"supports_claim=partial\"]},{\"evidence_id\":\"ev-l2-pair-node5-node6\",\"evidence_level\":\"L2_visual_artifact\",\"source_tool\":\"visual-evidence-selector/cad_render_contact_pair_multiview\",\"artifact_path\":\"[local-path]\",\"summary\":\"Isolated contact-pair render node-5 (jaw plate) + node-6 (screw), front-2 view (quality 0.72, target_area_ratio 0.45, occlusion 0.10, clean). Jaw plate shows a serrated face and two through-holes; one screw is visibly seated in one hole, the second hole appears empty in this view.\",\"confidence\":\"Medium\",\"limitations\":[\"only one screw rendered; second hole appears empty\",\"isolated pair removes assembly context\",\"face ids in heuristic output are not verified mating faces\"]},{\"evidence_id\":\"ev-pfa-node4\",\"evidence_level\":\"L1_geometry_fact\",\"source_tool\":\"part-feature-analyzer\",\"summary\":\"node-4 (活动钳身) PFA: 47 faces = 21 plane / 10 cylinder / 16 freeform, max_plane_area 4085.42 mm^2, cylinder radii 5.02/6.15/8.56/13.42 mm, max cylinder length 20 mm, bbox 64x90x36. Slab-like body with broad flat top, flat long side walls, small side-wall lugs and a step line; no through-hole or thread unambiguously visible in 8 views.\",\"confidence\":\"Medium\",\"limitations\":[\"mesh-derived statistics, not metrology\",\"no face ids exposed by render/compactPart output\",\"clamping strategy is L4 inference\"]},{\"evidence_id\":\"ev-l4-phi-rules\",\"evidence_level\":\"L4_agent_inference\",\"source_tool\":\"apo_orchestrator\",\"summary\":\"Precedence edges derived by applying Phi rules (phi_2 spatial precedence, phi_3 fastener-after, phi_6 base/fixture-before) to L1 bbox containment/adjacency and L3 contact candidates. These are planning inferences, not measured assembly facts.\",\"confidence\":\"Low\"}],\"constraint_dag\":{\"nodes\":[{\"node_id\":\"node-2\",\"kind\":\"part\",\"label\":\"固定钳身\",\"role\":\"base_occurrence\"},{\"node_id\":\"node-3\",\"kind\":\"part\",\"label\":\"螺母\",\"role\":\"nut\"},{\"node_id\":\"node-4\",\"kind\":\"part\",\"label\":\"活动钳身\",\"role\":\"moving_jaw_body\"},{\"node_id\":\"node-5\",\"kind\":\"part\",\"label\":\"护口板１\",\"role\":\"jaw_plate\"},{\"node_id\":\"node-6\",\"kind\":\"part\",\"label\":\"螺丝钉1\",\"role\":\"fastener\"},{\"node_id\":\"node-7\",\"kind\":\"part\",\"label\":\"螺丝钉2\",\"role\":\"fastener\"},{\"node_id\":\"node-8\",\"kind\":\"part\",\"label\":\"护口板2\",\"role\":\"jaw_plate\"},{\"node_id\":\"node-9\",\"kind\":\"part\",\"label\":\"螺丝钉3\",\"role\":\"fastener\"},{\"node_id\":\"node-10\",\"kind\":\"part\",\"label\":\"螺丝钉4\",\"role\":\"fastener\"},{\"node_id\":\"node-11\",\"kind\":\"part\",\"label\":\"螺钉\",\"role\":\"fastener\"},{\"node_id\":\"node-12\",\"kind\":\"part\",\"label\":\"螺杆\",\"role\":\"lead_screw\"},{\"node_id\":\"node-13\",\"kind\":\"part\",\"label\":\"垫圈\",\"role\":\"washer\"},{\"node_id\":\"node-14\",\"kind\":\"part\",\"label\":\"圆环\",\"role\":\"ring\"},{\"node_id\":\"node-15\",\"kind\":\"part\",\"label\":\"Backup of 圆杆\",\"role\":\"rod\"},{\"node_id\":\"node-16\",\"kind\":\"part\",\"label\":\"垫圈1\",\"role\":\"washer\"}],\"edges\":[{\"edge_id\":\"e01\",\"from\":\"node-2\",\"to\":\"node-3\",\"source_rule\":\"phi_2_spatial_precedence\",\"constraint_strength\":\"soft\",\"evidence_levels\":[\"L1_geometry_fact\",\"L3_heuristic_candidate\"],\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\"],\"candidate_id\":\"cand-node3-before-node4\",\"confidence\":\"Low\",\"rationale\":\"node-3 is enclosed inside the node-4 envelope and overlaps node-2 in z; the nut must be in place before the jaw body closes over it, and node-2 is the base. Edge kept soft because the nut could alternatively be pre-assembled into node-4.\"},{\"edge_id\":\"e02\",\"from\":\"node-3\",\"to\":\"node-4\",\"source_rule\":\"phi_2_spatial_precedence\",\"constraint_strength\":\"soft\",\"evidence_levels\":[\"L1_geometry_fact\",\"L3_heuristic_candidate\"],\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\"],\"candidate_id\":\"cand-node3-before-node4\",\"confidence\":\"Low\",\"rationale\":\"node-3 bbox (x -36.06..1.94, z 12-58) is inside the node-4 x/y envelope (x -56.06..7.94, y -45..45) and overlaps it in z; L3 pair node-3::node-4 0.914. Soft because the alternative pre-assembly of nut into jaw body was NOT tested.\"},{\"edge_id\":\"e03\",\"from\":\"node-3\",\"to\":\"node-11\",\"source_rule\":\"phi_3_fastener_after\",\"constraint_strength\":\"soft\",\"evidence_levels\":[\"L1_geometry_fact\",\"L3_heuristic_candidate\"],\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\"],\"candidate_id\":\"cand-node11-before-node3\",\"confidence\":\"Low\",\"rationale\":\"node-11 is fastener-like (32 faces, z -6..16) with L3 pairs to node-4 0.803 and node-3 0.748; it is treated as securing node-3 to node-4, so node-3 precedes it. Soft: the exact secured part set is not proven.\"},{\"edge_id\":\"e04\",\"from\":\"node-2\",\"to\":\"node-12\",\"source_rule\":\"phi_2_spatial_precedence\",\"constraint_strength\":\"hard\",\"evidence_levels\":[\"L1_geometry_fact\",\"L2_visual_artifact\",\"L3_heuristic_candidate\"],\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l2-iso-overview\",\"ev-l3-contact-pairs\"],\"candidate_id\":\"cand-node12-after-node2\",\"confidence\":\"Medium\",\"rationale\":\"L3 pair node-12::node-2 0.899 (area_ratio 0.897) and the iso overview shows the screw passing through a bore in the large body; the screw cannot be inserted before the body carrying its bore.\"},{\"edge_id\":\"e05\",\"from\":\"node-3\",\"to\":\"node-12\",\"source_rule\":\"phi_2_spatial_precedence\",\"constraint_strength\":\"hard\",\"evidence_levels\":[\"L1_geometry_fact\",\"L2_visual_artifact\",\"L3_heuristic_candidate\"],\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l2-iso-overview\",\"ev-l3-contact-pairs\"],\"candidate_id\":\"cand-node12-after-node3\",\"confidence\":\"Medium\",\"rationale\":\"Highest L3 pair in the model node-12::node-3 0.935 (parallel-face, area_ratio 0.737) plus the iso overview showing a threaded screw through a bore; the screw engages the nut, so the nut must be present first.\"},{\"edge_id\":\"e06\",\"from\":\"node-4\",\"to\":\"node-5\",\"source_rule\":\"phi_2_spatial_precedence\",\"constraint_strength\":\"soft\",\"evidence_levels\":[\"L1_geometry_fact\",\"L3_heuristic_candidate\"],\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\"],\"candidate_id\":\"cand-node4-before-node5\",\"confidence\":\"Low\",\"rationale\":\"node-5 (x 0.94..9.94) sits on the +X face of node-4 (x max 7.94); L3 pair node-4::node-5 0.793 with area_ratio 0.963. Soft: plate could be pre-mounted on the jaw body as a subassembly.\"},{\"edge_id\":\"e07\",\"from\":\"node-5\",\"to\":\"node-6\",\"source_rule\":\"phi_3_fastener_after\",\"constraint_strength\":\"hard\",\"evidence_levels\":[\"L2_visual_artifact\",\"L3_heuristic_candidate\"],\"evidence_ids\":[\"ev-l2-pair-node5-node6\",\"ev-l3-contact-pairs\"],\"candidate_id\":\"cand-node5-before-node6\",\"confidence\":\"Medium\",\"rationale\":\"L3 pair node-5::node-6 0.828 and the isolated pair render shows the screw seated in a through-hole of the jaw plate; the plate must be in place before its retaining screw.\"},{\"edge_id\":\"e08\",\"from\":\"node-5\",\"to\":\"node-7\",\"source_rule\":\"phi_3_fastener_after\",\"constraint_strength\":\"soft\",\"evidence_levels\":[\"L3_heuristic_candidate\"],\"evidence_ids\":[\"ev-l3-contact-pairs\"],\"candidate_id\":\"cand-node5-before-node7\",\"confidence\":\"Low\",\"rationale\":\"L3 pair node-5::node-7 0.934 (area_ratio 0.923) is the strongest plate-screw score, but no visual artifact isolates this pair; kept soft.\"},{\"edge_id\":\"e09\",\"from\":\"node-2\",\"to\":\"node-8\",\"source_rule\":\"phi_2_spatial_precedence\",\"constraint_strength\":\"soft\",\"evidence_levels\":[\"L1_geometry_fact\",\"L3_heuristic_candidate\"],\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\"],\"candidate_id\":\"cand-node2-before-node8\",\"confidence\":\"Low\",\"rationale\":\"node-8 (x 47..56) sits on the +X face of node-2 (x max 77); L3 pair node-2::node-8 0.784 with area_ratio 0.918. Soft: plate could be pre-mounted on the fixed jaw body.\"},{\"edge_id\":\"e10\",\"from\":\"node-8\",\"to\":\"node-9\",\"source_rule\":\"phi_3_fastener_after\",\"constraint_strength\":\"soft\",\"evidence_levels\":[\"L3_heuristic_candidate\"],\"evidence_ids\":[\"ev-l3-contact-pairs\"],\"candidate_id\":\"cand-node8-before-node9\",\"confidence\":\"Low\",\"rationale\":\"L3 pair node-8::node-9 0.760 (area_ratio 0.923); no visual artifact isolates this pair.\"},{\"edge_id\":\"e11\",\"from\":\"node-8\",\"to\":\"node-10\",\"source_rule\":\"phi_3_fastener_after\",\"constraint_strength\":\"soft\",\"evidence_levels\":[\"L3_heuristic_candidate\"],\"evidence_ids\":[\"ev-l3-contact-pairs\"],\"candidate_id\":\"cand-node8-before-node10\",\"confidence\":\"Low\",\"rationale\":\"L3 pair node-10::node-8 0.760 (area_ratio 0.923); no visual artifact isolates this pair.\"},{\"edge_id\":\"e12\",\"from\":\"node-12\",\"to\":\"node-14\",\"source_rule\":\"phi_2_spatial_precedence\",\"constraint_strength\":\"soft\",\"evidence_levels\":[\"L1_geometry_fact\",\"L3_heuristic_candidate\"],\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\"],\"candidate_id\":\"cand-node12-before-node14\",\"confidence\":\"Low\",\"rationale\":\"node-14 (x -87..-77) lies on the screw axis at the -X end of node-12; L3 pair node-12::node-14 0.850. Soft: the end stack could be pre-assembled onto the screw before insertion.\"},{\"edge_id\":\"e13\",\"from\":\"node-12\",\"to\":\"node-15\",\"source_rule\":\"phi_2_spatial_precedence\",\"constraint_strength\":\"soft\",\"evidence_levels\":[\"L1_geometry_fact\",\"L3_heuristic_candidate\"],\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\"],\"candidate_id\":\"cand-node12-before-node14\",\"confidence\":\"Low\",\"rationale\":\"node-15 (x -85.97..-78.03) lies on the screw axis at the -X end; L3 pair node-12::node-15 0.845. Soft, same pre-assembly alternative.\"},{\"edge_id\":\"e14\",\"from\":\"node-14\",\"to\":\"node-15\",\"source_rule\":\"phi_2_spatial_precedence\",\"constraint_strength\":\"soft\",\"evidence_levels\":[\"L1_geometry_fact\",\"L3_heuristic_candidate\"],\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\"],\"candidate_id\":\"cand-node14-before-node15\",\"confidence\":\"Low\",\"rationale\":\"node-15 is nested inside the node-14 ring envelope (x -87..-77, 22 mm dia); L3 pair node-14::node-15 0.813. Soft: nesting direction is inferred from bbox containment only.\"},{\"edge_id\":\"e15\",\"from\":\"node-14\",\"to\":\"node-16\",\"source_rule\":\"phi_2_spatial_precedence\",\"constraint_strength\":\"soft\",\"evidence_levels\":[\"L1_geometry_fact\",\"L3_heuristic_candidate\"],\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\"],\"candidate_id\":\"cand-node14-before-node16\",\"confidence\":\"Low\",\"rationale\":\"node-16 (x -77..-73) is outboard of node-14 on the -X screw end; L3 pair node-14::node-16 0.785 (area_ratio 0.927). Soft.\"},{\"edge_id\":\"e16\",\"from\":\"node-12\",\"to\":\"node-13\",\"source_rule\":\"phi_2_spatial_precedence\",\"constraint_strength\":\"soft\",\"evidence_levels\":[\"L1_geometry_fact\",\"L3_heuristic_candidate\"],\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\"],\"candidate_id\":\"cand-node12-before-node13\",\"confidence\":\"Low\",\"rationale\":\"node-13 (x 77..81) is on the screw axis at the +X end of node-12; L3 pair node-12::node-13 0.702. Soft.\"}],\"unresolved_cycles\":[],\"cycle_resolution_notes\":\"No cycle was detected in the edge set. Soft edges e01/e02 (node-2->node-3->node-4) and e06/e09 were deliberately kept soft so that a pre-assembly alternative (nut and jaw plates pre-mounted into the jaw bodies) remains representable; that alternative was NOT tested in this run.\"},\"sequence_steps\":[{\"step_id\":\"S1\",\"label\":\"Place fixed jaw body as base occurrence\",\"operation\":\"load_and_locate\",\"moving_part_ids\":[\"node-2\"],\"base_part_ids\":[],\"precedence_basis\":\"phi_6_fixture_before (soft) + L1 largest-part/contact-hub fact\",\"confidence\":\"Medium\",\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\",\"ev-l2-iso-overview\"],\"interface_spec\":{\"process_primitive\":\"loading\",\"base_part_ids\":[],\"moving_part_ids\":[\"node-2\"],\"role_assignments\":{\"node-2\":\"base_occurrence\"},\"assembly_surfaces\":\"unknown (no face ids exposed)\",\"pose_requirement\":\"bbox z 0-58 mm; resting orientation inferred from the model's z-up bbox, not from a datum callout\",\"tooling_requirement\":\"unknown\",\"expected_contact_or_mate\":\"workstation/fixture surface (not modelled in the STEP)\",\"verification_need\":\"confirm seating and orientation before downstream steps\"},\"uncertainty\":\"Whether node-2 is a product part or a workstation fixture is not determinable from STEP geometry alone.\"},{\"step_id\":\"S2\",\"label\":\"Install nut into the fixed jaw body region\",\"operation\":\"insert\",\"moving_part_ids\":[\"node-3\"],\"base_part_ids\":[\"node-2\"],\"precedence_basis\":\"phi_2_spatial_precedence (soft, e01)\",\"confidence\":\"Low\",\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\"],\"interface_spec\":{\"process_primitive\":\"insertion\",\"base_part_ids\":[\"node-2\"],\"moving_part_ids\":[\"node-3\"],\"role_assignments\":{\"node-2\":\"support\",\"node-3\":\"inserted_part\"},\"assembly_surfaces\":\"unknown (L3 candidate faces only: mesh-0:face-87/88 vs mesh-1:face-46/50, confidence 0.666)\",\"pose_requirement\":\"nut axis along the screw axis (z 32-54 band), orientation unknown\",\"tooling_requirement\":\"unknown\",\"expected_contact_or_mate\":\"L3 opposing-face candidate with node-2 (0.666)\",\"verification_need\":\"verify nut is seated and its thread axis is aligned with the screw bore\"},\"uncertainty\":\"Thread spec, fit and whether the nut is captive are unknown. The alternative of pre-assembling the nut into node-4 was not tested.\"},{\"step_id\":\"S3\",\"label\":\"Place movable jaw body over the nut\",\"operation\":\"insert\",\"moving_part_ids\":[\"node-4\"],\"base_part_ids\":[\"node-2\",\"node-3\"],\"precedence_basis\":\"phi_2_spatial_precedence (soft, e02)\",\"confidence\":\"Low\",\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\",\"ev-pfa-node4\"],\"interface_spec\":{\"process_primitive\":\"insertion\",\"base_part_ids\":[\"node-2\",\"node-3\"],\"moving_part_ids\":[\"node-4\"],\"role_assignments\":{\"node-2\":\"guide/support\",\"node-3\":\"enclosed_part\",\"node-4\":\"inserted_part\"},\"assembly_surfaces\":\"candidate: short end face and cylindrical bore region of node-4 (PFA, no face ids)\",\"pose_requirement\":\"slab 64x90x36 mm; must clear the nut envelope (x -36.06..1.94, z 12-58) during insertion\",\"tooling_requirement\":\"candidate: soft parallel gripper on the two long side walls, support on the bottom face (PFA L4 inference, not validated)\",\"expected_contact_or_mate\":\"L3 node-3::node-4 0.914; L3 node-2::node-4 0.737\",\"verification_need\":\"verify the nut is captured and the jaw body slides freely\"},\"uncertainty\":\"Insertion direction is not proven; no motion planner available. Whether the nut obstructs insertion is unresolved.\"},{\"step_id\":\"S4\",\"label\":\"Fasten nut to movable jaw body with screw\",\"operation\":\"fasten\",\"moving_part_ids\":[\"node-11\"],\"base_part_ids\":[\"node-2\",\"node-3\",\"node-4\"],\"precedence_basis\":\"phi_3_fastener_after (soft, e03)\",\"confidence\":\"Low\",\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l3-contact-pairs\"],\"interface_spec\":{\"process_primitive\":\"fastening\",\"base_part_ids\":[\"node-3\",\"node-4\"],\"moving_part_ids\":[\"node-11\"],\"role_assignments\":{\"node-11\":\"fastener\",\"node-3\":\"secured_part\",\"node-4\":\"secured_part\"},\"assembly_surfaces\":\"unknown (L3 candidates mesh-2:face-6/23 vs mesh-9:face-20/18, 0.803)\",\"pose_requirement\":\"insertion along -z from below (bbox z -6..16), inferred from bbox only\",\"tooling_requirement\":\"unknown\",\"expected_contact_or_mate\":\"L3 node-11::node-4 0.803, node-11::node-3 0.748\",\"verification_need\":\"verify joint is closed; torque unknown\"},\"uncertainty\":\"Thread spec, head type, torque and the exact secured part set are unknown.\"},{\"step_id\":\"S5\",\"label\":\"Insert lead screw through the fixed jaw bore into the nut\",\"operation\":\"insert\",\"moving_part_ids\":[\"node-12\"],\"base_part_ids\":[\"node-2\",\"node-3\",\"node-4\"],\"precedence_basis\":\"phi_2_spatial_precedence (hard, e04/e05)\",\"confidence\":\"Medium\",\"evidence_ids\":[\"ev-l1-assembly-tree\",\"ev-l2-iso-overview\",\"ev-l3-contact-pairs\"],\"interface_spec\":{\"process_primitive\":\"insertion\",\"base_part_ids\":[\"node-2\",\"node-3\"],\"moving_part_ids\":[\"node-12\"],\"role_assignments\":{\"node-2\":\"bore/support\",\"node-3\":\"threaded_mate\",\"node-12\":\"inserted_shaft\"},\"assembly_surfaces\":\"candidate: screw shaft cylinder vs body bore (L3 mesh-0:face-6/76 vs mesh-10:face-2/65, 0.899) and vs nut (mesh-1:face-57 vs mesh-10:face-79/80, 0.935)\",\"pose_requirement\":\"210 mm shaft along X at z 32-54; axial insertion along +X or -X, direction not proven\",\"tooling_requirement\":\"unknown; long overhang (x -91..119) implies support during insertion\",\"expected_contact_or_mate\":\"L3 node-12::node-2 0.899 and node-12::node-3 0.935\",\"ver"
+        },
+        "logprobs": null,
+        "finish_reason": "length"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42400,
+      "completion_tokens": 8000,
+      "total_tokens": 50400,
+      "prompt_tokens_details": {
+        "cached_tokens": 6656
+      },
+      "prompt_cache_hit_tokens": 6656,
+      "prompt_cache_miss_tokens": 35744
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 20.76199450000422
+}

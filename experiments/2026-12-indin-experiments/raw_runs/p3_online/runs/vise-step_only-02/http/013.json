@@ -1,0 +1,390 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 18418,
+          "sha256": "d5968df1b7b75c8be0c10788ecfc360e6399db1ba90d31b115ebd2957a2ee11d"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 3083,
+          "sha256": "d37c8add813da00d592c5ae37c6628aceb7e577f6cd01563515ce96a1f4f2903"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 11415,
+        "sha256": "5deee7ea08812c72652baea056c5b58f14ee6b9f0cf84e72928f108710891a73"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 71,
+        "sha256": "ebdb26563fd59ca4a9792df3d8da1877dfd9ebb53bddfea143c9275c8585ece1"
+      },
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2913,
+        "sha256": "6ba5fb109fe37e54c1737ed52416212a7d5a9710b5d0bdf3aae46cd73c8aac29"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 983,
+          "sha256": "016e8a442635ac755d4c00f42dd4443213722281f81b7b7f24edbd3dec0ae0aa"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 10129,
+          "sha256": "1e3c1d65dd09d99e3f648743cb281392c4e920bc5e83bba4e442de69ddb3cd5b"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 29244,
+          "sha256": "69f52f3f3e1a9a4c124801cdb0635c1b342d631ea902fd2ae3eb06899da131b6"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 103,
+        "sha256": "d69aa8cee79d68517305a7e642781ef79d11eedd460231f6e21d89ab223835ca"
+      },
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 10021,
+        "sha256": "59c084c6990788abc5e5f57eedd89ee34dac5c00e0fd665c3b6b34107c5b9cd8"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 5782,
+        "sha256": "1899cf14d993b7181316d7d4f698bc1c7ea165b2c3338e37999190d7c341586f"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 6
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 130,
+        "sha256": "c298774944e1a4207e87ddac8ed1ce2865153a2fd0dc3a1a5647af673a766a85"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 130,
+        "sha256": "727ec57a853896038c56f5b3ba760538889ab42a7393c13cd4dcb4dce694ced1"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 130,
+        "sha256": "1a8ab59fe4072e12af3e172d9ff5da3b8acbcf5c14d2de33c96801adf2da83ce"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 129,
+        "sha256": "e76a3ea7996bdf03bfbcc3231a55c1b1adc8574f45fe6c39e75fc7b9e3982757"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 1106,
+        "sha256": "43149eaa00c189d071d0bf75cc01c3b656e38f2c95808596462950b6d6ffa343"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 123,
+        "sha256": "5a3f5f927744f2496e294bd3174d916f925ef944aec32208dd37b676c43f2e51"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 133,
+        "sha256": "55cbee6fa3a47af86a94f81ecda1bdd1182d9ac6cccc306cbf6d721d49520c28"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "task",
+    "cad_get_model_summary",
+    "cad_get_assembly_tree",
+    "cad_get_parts",
+    "cad_get_contact_pairs",
+    "cad_render_part_multiview",
+    "cad_render_contact_pair_multiview",
+    "cad_render_view",
+    "cad_render_section_view",
+    "cad_render_move_preview",
+    "evidence_gate_register_evidence",
+    "evidence_gate_open_candidate",
+    "evidence_gate_should_request_visual",
+    "evidence_gate_record_visual_attempt",
+    "evidence_gate_get_candidate_states",
+    "evidence_gate_validate_plan_json"
+  ],
+  "request_body_sha256": "71cc04251e2fb70d03ffd5f22af9d055ac08f45d6e1227d1f25dd1bf63beb09e",
+  "http_status": 200,
+  "latency_to_headers_s": 6.875145400001202,
+  "reply": {
+    "id": "774131eb-702f-4c42-86e6-d83695b2cb37",
+    "object": "chat.completion",
+    "created": 1797053374,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_zPt6nokHEIaJkNmSilgW9936",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_open_candidate",
+                "arguments": "{\"candidate_id\": \"cand-base-node2\", \"evidence_ids_json\": \"[\\\"ev-l1-assembly-tree\\\",\\\"ev-l3-contact-pairs\\\",\\\"ev-l2-iso-overview\\\"]\", \"rationale\": \"node-2 is the largest part (150x146x58, z 0-58, 94 faces) and is the contact hub of the assembly (candidate pairs with node-3, node-4, node-8, node-9, node-10, node-11, node-12, node-13, node-14, node-15, node-16). Candidate: node-2 is the base occurrence placed first (phi_6 fixture/base prerequisite).\"}"
+              }
+            },
+            {
+              "index": 1,
+              "id": "call_01_etD4djFhsZRYnEhLvKpY1997",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_open_candidate",
+                "arguments": "{\"candidate_id\": \"cand-node3-before-node4\", \"evidence_ids_json\": \"[\\\"ev-l3-contact-pairs\\\",\\\"ev-l1-assembly-tree\\\"]\", \"rationale\": \"phi_2 spatial precedence: node-3 (nut, bbox x -36.06..1.94, z 12-58) is enclosed inside the node-4 (movable jaw, x -56.06..7.94, z 0-36) envelope in x/y and overlaps it in z; L3 pair node-3::node-4 confidence 0.914. Candidate: nut installed before the movable jaw body.\"}"
+              }
+            },
+            {
+              "index": 2,
+              "id": "call_02_W1beNu0g37mdWQVez1jX3434",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_open_candidate",
+                "arguments": "{\"candidate_id\": \"cand-node11-before-node3\", \"evidence_ids_json\": \"[\\\"ev-l3-contact-pairs\\\",\\\"ev-l1-assembly-tree\\\"]\", \"rationale\": \"phi_3 fastener-after: node-11 (螺钉, 32 faces, z -6..16) is a fastener-like part whose L3 pairs are node-11::node-4 0.803, node-11::node-3 0.748, node-11::node-2 0.612, node-11::node-5 0.44, node-11::node-6 0.43, node-11::node-7 0.41. Candidate: node-11 secures node-3 to node-4, so node-3 precedes node-11.\"}"
+              }
+            },
+            {
+              "index": 3,
+              "id": "call_03_UslOvY78EaMK1pErn1Us7318",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_open_candidate",
+                "arguments": "{\"candidate_id\": \"cand-node12-after-node3\", \"evidence_ids_json\": \"[\\\"ev-l3-contact-pairs\\\",\\\"ev-l2-iso-overview\\\",\\\"ev-l1-assembly-tree\\\"]\", \"rationale\": \"node-12 (screw, 210 mm long, z 32-54) has its highest L3 pair with node-3 (0.935, parallel-face, area_ratio 0.737) and the iso overview shows a threaded screw passing through a bore in the body. Candidate: the screw is inserted after the nut it engages (phi_2/phi_3).\"}"
+              }
+            },
+            {
+              "index": 4,
+              "id": "call_04_AyuTOK3VLCzboCwI8Nro7832",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_open_candidate",
+                "arguments": "{\"candidate_id\": \"cand-node12-after-node2\", \"evidence_ids_json\": \"[\\\"ev-l3-contact-pairs\\\",\\\"ev-l2-iso-overview\\\"]\", \"rationale\": \"L3 pair node-12::node-2 confidence 0.899 (area_ratio 0.897) plus iso overview showing the screw passing through a bore in the large body. Candidate: the screw cannot be installed before the body that carries its bore.\"}"
+              }
+            },
+            {
+              "index": 5,
+              "id": "call_05_tP71Nowixm0QuEeyKwRt0719",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_open_candidate",
+                "arguments": "{\"candidate_id\": \"cand-node5-before-node6\", \"evidence_ids_json\": \"[\\\"ev-l3-contact-pairs\\\",\\\"ev-l2-pair-node5-node6\\\"]\", \"rationale\": \"phi_3 fastener-after: node-6 (螺丝钉1) is a fastener-like part; L3 pair node-5::node-6 0.828 and the isolated pair render shows the screw seated in a through-hole of the jaw plate. Candidate: plate node-5 precedes its retaining screw node-6.\"}"
+              }
+            },
+            {
+              "index": 6,
+              "id": "call_06_xTJ5C0ksdmBH7mo7IGg99316",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_open_candidate",
+                "arguments": "{\"candidate_id\": \"cand-node5-before-node7\", \"evidence_ids_json\": \"[\\\"ev-l3-contact-pairs\\\"]\", \"rationale\": \"phi_3 fastener-after: node-7 (螺丝钉2) is fastener-like; L3 pair node-5::node-7 0.934 (highest plate-screw score, area_ratio 0.923). Candidate: plate node-5 precedes screw node-7. No visual artifact isolates this pair.\"}"
+              }
+            },
+            {
+              "index": 7,
+              "id": "call_07_fpZigodJlgaYcmKF8F4n3167",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_open_candidate",
+                "arguments": "{\"candidate_id\": \"cand-node8-before-node9\", \"evidence_ids_json\": \"[\\\"ev-l3-contact-pairs\\\"]\", \"rationale\": \"phi_3 fastener-after: node-9 (螺丝钉3) is fastener-like; L3 pair node-8::node-9 0.760 (area_ratio 0.923). Candidate: plate node-8 precedes screw node-9. No visual artifact isolates this pair.\"}"
+              }
+            },
+            {
+              "index": 8,
+              "id": "call_08_rskk00uixQNpKX7MihSm2616",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_open_candidate",
+                "arguments": "{\"candidate_id\": \"cand-node8-before-node10\", \"evidence_ids_json\": \"[\\\"ev-l3-contact-pairs\\\"]\", \"rationale\": \"phi_3 fastener-after: node-10 (螺丝钉4) is fastener-like; L3 pair node-10::node-8 0.760 (area_ratio 0.923). Candidate: plate node-8 precedes screw node-10. No visual artifact isolates this pair.\"}"
+              }
+            },
+            {
+              "index": 9,
+              "id": "call_09_Gyf9rlz2mKI2jNQmS8ZW3922",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_open_candidate",
+                "arguments": "{\"candidate_id\": \"cand-node4-before-node5\", \"evidence_ids_json\": \"[\\\"ev-l3-contact-pairs\\\",\\\"ev-l1-assembly-tree\\\"]\", \"rationale\": \"phi_2 spatial precedence: node-5 (jaw plate, x 0.94..9.94) sits on the +X face of node-4 (x max 7.94); L3 pair node-4::node-5 0.793 with area_ratio 0.963. Candidate: the movable jaw body precedes the plate mounted on it.\"}"
+              }
+            },
+            {
+              "index": 10,
+              "id": "call_10_00xjMZbmPVXQ3VDvNhEu4329",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_open_candidate",
+                "arguments": "{\"candidate_id\": \"cand-node2-before-node8\", \"evidence_ids_json\": \"[\\\"ev-l3-contact-pairs\\\",\\\"ev-l1-assembly-tree\\\"]\", \"rationale\": \"phi_2 spatial precedence: node-8 (jaw plate, x 47..56) sits on the +X face of node-2 (x max 77); L3 pair node-2::node-8 0.784 with area_ratio 0.918. Candidate: the fixed jaw body precedes the plate mounted on it.\"}"
+              }
+            },
+            {
+              "index": 11,
+              "id": "call_11_a6LyUPI4kTb5hDJH47RQ1524",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_open_candidate",
+                "arguments": "{\"candidate_id\": \"cand-node14-before-node16\", \"evidence_ids_json\": \"[\\\"ev-l3-contact-pairs\\\",\\\"ev-l1-assembly-tree\\\"]\", \"rationale\": \"phi_2 spatial precedence: node-16 (垫圈1, x -77..-73) is outboard of node-14 (圆环, x -87..-77) on the -X screw end; L3 pair node-14::node-16 0.785 (area_ratio 0.927). Candidate: ring precedes the outboard washer.\"}"
+              }
+            },
+            {
+              "index": 12,
+              "id": "call_12_h4gcYZnDxZUwkAVE8Z2w6556",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_open_candidate",
+                "arguments": "{\"candidate_id\": \"cand-node14-before-node15\", \"evidence_ids_json\": \"[\\\"ev-l3-contact-pairs\\\",\\\"ev-l1-assembly-tree\\\"]\", \"rationale\": \"phi_2 spatial precedence: node-15 (Backup of 圆杆, x -85.97..-78.03) is nested inside the node-14 ring envelope (x -87..-77, y/z 22 mm dia); L3 pair node-14::node-15 0.813. Candidate: ring precedes the nested rod.\"}"
+              }
+            },
+            {
+              "index": 13,
+              "id": "call_13_orMLTopu3o0SaCpFqCrt8981",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_open_candidate",
+                "arguments": "{\"candidate_id\": \"cand-node12-before-node14\", \"evidence_ids_json\": \"[\\\"ev-l3-contact-pairs\\\",\\\"ev-l1-assembly-tree\\\"]\", \"rationale\": \"phi_2 spatial precedence: node-14 (x -87..-77) and node-15 (x -85.97..-78.03) lie on the screw axis (z 32-54) at the -X end of node-12 (x -91..119); L3 pairs node-12::node-14 0.850 and node-12::node-15 0.845. Candidate: the screw precedes the end-stack parts threaded onto it.\"}"
+              }
+            },
+            {
+              "index": 14,
+              "id": "call_14_d8jnMbfryaEb1OWsaQwg2405",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_open_candidate",
+                "arguments": "{\"candidate_id\": \"cand-node12-before-node13\", \"evidence_ids_json\": \"[\\\"ev-l3-contact-pairs\\\",\\\"ev-l1-assembly-tree\\\"]\", \"rationale\": \"phi_2 spatial precedence: node-13 (垫圈, x 77..81) is on the screw axis at the +X end of node-12; L3 pair node-12::node-13 0.702. Candidate: the screw precedes the +X washer.\"}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41275,
+      "completion_tokens": 2496,
+      "total_tokens": 43771,
+      "prompt_tokens_details": {
+        "cached_tokens": 41088
+      },
+      "prompt_cache_hit_tokens": 41088,
+      "prompt_cache_miss_tokens": 187
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 6.875789700017776
+}

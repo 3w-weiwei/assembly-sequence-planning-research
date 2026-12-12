@@ -1,0 +1,67 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_completion_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "user",
+      "content": {
+        "characters": 96,
+        "sha256": "370f2c568ced056ffe1b9f0a7a55af40826ae1f80d33de1eea68f5d001e56b11"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "lookup_marker"
+  ],
+  "request_body_sha256": "fc215ede074cf2d3fe9b2b9e08742eeec9a2c04968e94635a4f71aea5dd52a3d",
+  "http_status": 200,
+  "latency_to_headers_s": 0.5129614000034053,
+  "reply": {
+    "id": "b565bb6b-0e45-47f7-a019-fa2b60a4a2a9",
+    "object": "chat.completion",
+    "created": 1797051363,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_FZiiV6WpgABOzv6wSc6u1394",
+              "type": "function",
+              "function": {
+                "name": "lookup_marker",
+                "arguments": "{\"code\": \"ZX17\"}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 292,
+      "completion_tokens": 40,
+      "total_tokens": 332,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 164
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 0.5136109000013676
+}

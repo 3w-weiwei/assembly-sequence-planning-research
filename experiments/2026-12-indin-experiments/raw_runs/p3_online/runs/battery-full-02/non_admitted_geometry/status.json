@@ -1,0 +1,84 @@
+{
+  "status": "Rejected",
+  "triggered": true,
+  "path": {
+    "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/non_admitted_geometry/geo_report.json",
+    "sha256": "483366f332a363d4366092dc0cb6cc92b7652946ccd403239b2baca7f45f1dc8",
+    "bytes": 7088
+  },
+  "wall_s": 2.1618521999916993,
+  "candidate_id": "p3-battery-S7",
+  "source_step_id": "S7",
+  "sample_count": 31,
+  "first_interference_offset_mm": 0.0,
+  "max_interference_volume_mm3": 531.6604189101747,
+  "interfering_pairs": [
+    [
+      "node-10",
+      "node-21"
+    ],
+    [
+      "node-11",
+      "node-21"
+    ],
+    [
+      "node-12",
+      "node-21"
+    ],
+    [
+      "node-13",
+      "node-21"
+    ],
+    [
+      "node-3",
+      "node-21"
+    ],
+    [
+      "node-4",
+      "node-21"
+    ],
+    [
+      "node-5",
+      "node-21"
+    ],
+    [
+      "node-6",
+      "node-21"
+    ],
+    [
+      "node-7",
+      "node-21"
+    ],
+    [
+      "node-8",
+      "node-21"
+    ],
+    [
+      "node-9",
+      "node-21"
+    ]
+  ],
+  "tested_moving_part_ids": [
+    "node-21"
+  ],
+  "tested_static_part_ids": [
+    "node-10",
+    "node-11",
+    "node-12",
+    "node-13",
+    "node-14",
+    "node-15",
+    "node-16",
+    "node-17",
+    "node-18",
+    "node-19",
+    "node-20",
+    "node-3",
+    "node-4",
+    "node-5",
+    "node-6",
+    "node-7",
+    "node-8",
+    "node-9"
+  ]
+}

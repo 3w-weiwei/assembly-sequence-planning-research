@@ -1,0 +1,226 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "tool_choice": "none",
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 17066,
+          "sha256": "b49690a25bf004e264b624961423cfe0a8fc1f3428aec868dd2522b2c726dbec"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 1732,
+        "sha256": "d4132fb6bccf97eda2e8d14a04319675f10c1f936547d0724b8348a77f08b1b5"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 37,
+        "sha256": "b4efe3df0a53da98dbb40611d2e8a3d4d30f33523bf7f5cd789c0dfc2ac71136"
+      },
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 1724,
+        "sha256": "d65cae2b6bee381c11b5f991ea127d990f40e704dfd2af1b7345aeedd051556d"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 575,
+          "sha256": "5918c8a2526514afc2caf11c5935b59a839054e0fda9c97f4b84f9fa6219ab5c"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "characters": 77,
+          "sha256": "a99155f92ce8c23f1922a21bdb958d0927317b3c80bcfe79eef72ad877d57a51"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 183119,
+          "sha256": "db175679d40cb409561f76ba16c7668372356e4448b4fe08c1f2db7c071e707a"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 4943,
+          "sha256": "37a17a24ae0a173a64ff623610f334109771115f0baed4c83126049be303a84a"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "characters": 77,
+          "sha256": "a99155f92ce8c23f1922a21bdb958d0927317b3c80bcfe79eef72ad877d57a51"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 48331,
+          "sha256": "27080033f35860ce418c5aa49dec9d043a22ced7db84f7461cfc5b0696066bc7"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 45554,
+          "sha256": "ecf94236d8a33b3b7c2d35c058559a3220c5ae43223cf7a1875286e528302553"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 51570,
+          "sha256": "aa2ca5202341adec17a8cbf235fded79d86e88ff5eebcfe72225700a5b7e0486"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 44402,
+          "sha256": "80a79665b92dd5f318faf346543d8fef91078b84df1bf7f0af4be4be708bd605"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 12564,
+          "sha256": "c97ec67cf0c100f7c2b2717934fb43a0df95cd0856bb4605fd12aeda90aff5c9"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 17955,
+          "sha256": "14e8a64643e50a05d22ed63c1fda44fb930970df266ea4d4a63180344b1aab97"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 17450,
+          "sha256": "5304a76e6d0083645ca04e94f3ccd5fa234468e68e47c45bd27510bf77fb3593"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 15897,
+          "sha256": "4e60de03b7e129bde20d1d8cfd93bdd5c775301d0d6e43bc6a7b097164915b8b"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 141,
+        "sha256": "89e0bf62982d9b176d367381d8e899e085972cafb6eb496eb3942b86e443ca0c"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "cad_render_part_multiview",
+    "cad_render_contact_pair_multiview",
+    "cad_render_view",
+    "cad_render_section_view",
+    "cad_render_move_preview"
+  ],
+  "request_body_sha256": "9e4d54ee2e4be9dee13a35d7ae03d192891e8e33f03807d50c6ad447d287e11a",
+  "http_status": 200,
+  "latency_to_headers_s": 6.457956199999899,
+  "reply": {
+    "id": "d3346671-4986-4625-bae0-c6fa0f0c42a2",
+    "object": "chat.completion",
+    "created": 1797053360,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"schema_version\":\"step-to-process/visual-evidence/v1\",\"project_id\":\"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\",\"target_type\":\"evidence_scout\",\"intended_claim\":\"The vise assembly consists of a fixed jaw body (node-2) carrying a guide/screw bore, a movable jaw body (node-4) sliding on it, a nut (node-3) and screw (node-12) pair, two jaw plates (node-5, node-8) each retained by two screws (node-6, node-7 on node-5; node-9, node-10 on node-8), and a screw end stack at the -X end (node-14 ring, node-15 backup rod, node-16 washer) plus a washer (node-13) at the +X end; the overall assembly is visible and the jaw-plate/screw and screw-end-stack regions are visually distinguishable.\",\"part_ids\":[\"node-2\",\"node-3\",\"node-4\",\"node-5\",\"node-6\",\"node-7\",\"node-8\",\"node-9\",\"node-10\",\"node-12\",\"node-13\",\"node-14\",\"node-15\",\"node-16\"],\"face_ids\":[],\"pair_id\":\"node-5::node-6\",\"selected_evidence_id\":\"cand-iso-overview\",\"selected_image_path\":\"[local-path]\",\"selected_source_tool\":\"cad_render_view\",\"candidates\":[{\"candidate_id\":\"cand-iso-overview\",\"source_tool\":\"cad_render_view\",\"image_path\":\"[local-path]\",\"view_name\":\"iso\",\"target_parts_visible\":\"partial\",\"target_faces_visible\":\"partial\",\"direction_visible\":\"unknown\",\"occlusion_level\":\"medium\",\"framing_quality\":\"usable\",\"state_hygiene\":\"clean\",\"supports_claim\":\"partial\",\"rationale\":\"Single iso render of the whole vise. Shows the large green fixed-jaw body with a visible screw/guide bore and the threaded screw passing through it, a green ring/collar at the +X end of the screw, a blue screw shaft with a handle-like extension, a purple/maroon jaw plate with serrated face and a blue block beneath it, plus a small blue serrated plate at the lower right. Confirms overall assembly layout and the presence of a screw-through-bore and jaw-plate regions, but individual small parts (node-6/7/9/10 retaining screws, node-13/14/15/16 end-stack elements) are not individually resolvable, and node numbering cannot be verified from the image alone.\",\"target_area_ratio\":0.55,\"occlusion_ratio\":0.35,\"quality_score\":0.7,\"limitations\":[\"Small retaining screws (node-6, node-7, node-9, node-10) not individually distinguishable\",\"Screw end stack (node-14 ring, node-15 backup rod, node-16 washer) and +X washer (node-13) not clearly separable\",\"No part labels/IDs rendered, so node-to-geometry mapping is inferred, not proven\",\"Movable jaw (node-4) vs fixed jaw (node-2) assignment not visually confirmed\"]},{\"candidate_id\":\"cand-pair-node5-node6-front2\",\"source_tool\":\"cad_render_contact_pair_multiview\",\"image_path\":\"[local-path]\",\"view_name\":\"front-2\",\"target_parts_visible\":\"yes\",\"target_faces_visible\":\"partial\",\"direction_visible\":\"unknown\",\"occlusion_level\":\"low\",\"framing_quality\":\"good\",\"state_hygiene\":\"clean\",\"supports_claim\":\"partial\",\"rationale\":\"Isolated pair render of node-5 (护口板1, jaw plate) and node-6 (螺丝钉1, screw). The jaw plate is clearly visible with its serrated gripping face and two through-holes; the screw is visible as a blue cylindrical body seated in one hole. Confirms a jaw plate with a retaining screw seated in a hole, and the pair heuristic reports 11 highlighted opposing-face candidates (top confidence 0.83). However only one screw is shown, so the claim of two screws per plate is not evidenced here, and the second hole appears empty in this view.\",\"target_area_ratio\":0.45,\"occlusion_ratio\":0.1,\"quality_score\":0.72,\"limitations\":[\"Only one retaining screw (node-6) rendered; node-7 not shown, so 'two screws per plate' unverified\",\"Second through-hole appears empty in front-2 view\",\"Isolated pair view removes assembly context; cannot confirm which jaw body the plate mounts to\",\"Face ids from heuristic (mesh-3:face-735 etc.) are heuristic candidates, not verified mating faces\"]}],\"evidence_quality\":\"Medium\",\"q_min\":0.65,\"selected_quality_score\":0.7,\"hard_thresholds_met\":false,\"selection_reason\":\"The iso overview is the only artifact that shows the whole vise assembly and therefore best supports the global structural part of the claim (fixed jaw body with screw/guide bore, screw passing through, jaw plate regions, end collar). It passes q_min and area/occlusion gates, but it does not resolve the small retaining screws or the individual end-stack parts, so the claim is only partially supported. The node-5::node-6 contact-pair view is a useful secondary artifact confirming a jaw plate with a seated retaining screw, but shows only one screw and no assembly context.\",\"recapture_recommendation\":\"1) Re-render the iso overview with part labels or per-part highlight colors for node-2, node-3, node-4, node-12 to prove the fixed/movable jaw and nut/screw assignment. 2) Render contact pairs node-5::node-7 and node-8::node-9 / node-8::node-10 to evidence 'two screws per jaw plate'. 3) Render a focused view or contact pair for node-12::node-14 (and node-13, node-15, node-16) at the -X/+X screw ends to make the end stack distinguishable; a section view would help but cad_render_target_section and cad_collect_visual_evidence are unavailable in this harness, so use cad_render_view with a tight zoom on the screw ends instead. 4) Note that node-14/15/16 are described as at the -X end while the visible green collar appears at the +X end of the screw in the iso render — this orientation discrepancy should be resolved before citing the claim.\",\"final_note\":\"Two artifacts captured within budget. Global assembly layout is visually supported; the fine-grained sub-claims (two screws per plate, three-part screw end stack, washer at +X) remain unverified and should be recorded as a knowledge gap rather than asserted. No face ids were fabricated; the face ids listed in the tool output are heuristic opposing-face candidates from the bbox/normal-area heuristic, not confirmed mating faces.\"}"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 10383,
+      "completion_tokens": 1495,
+      "total_tokens": 11878,
+      "prompt_tokens_details": {
+        "cached_tokens": 4992
+      },
+      "prompt_cache_hit_tokens": 4992,
+      "prompt_cache_miss_tokens": 5391
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 6.458262200001627
+}

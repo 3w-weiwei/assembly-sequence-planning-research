@@ -1,0 +1,400 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 18418,
+          "sha256": "d5968df1b7b75c8be0c10788ecfc360e6399db1ba90d31b115ebd2957a2ee11d"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 3083,
+          "sha256": "d37c8add813da00d592c5ae37c6628aceb7e577f6cd01563515ce96a1f4f2903"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 11035,
+        "sha256": "8df80758b557d6aeb3eb4f174478a33fac791bae8cb7ec189e89f162790ee7dd"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 84,
+        "sha256": "bd16112b1eee1acf0f20509e2993c995c5dd62c0f3edb84d4e4406e1e5d4421f"
+      },
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2913,
+        "sha256": "6ba5fb109fe37e54c1737ed52416212a7d5a9710b5d0bdf3aae46cd73c8aac29"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 983,
+          "sha256": "016e8a442635ac755d4c00f42dd4443213722281f81b7b7f24edbd3dec0ae0aa"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 10129,
+          "sha256": "1e3c1d65dd09d99e3f648743cb281392c4e920bc5e83bba4e442de69ddb3cd5b"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 29244,
+          "sha256": "69f52f3f3e1a9a4c124801cdb0635c1b342d631ea902fd2ae3eb06899da131b6"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 149,
+        "sha256": "211c3beedfaac395575a66faaf552c1dbb57f017138117e6678433bffe9e1c81"
+      },
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 15076,
+        "sha256": "9c39221c8c8e69f5354880c786589278935225bd631d071f721d24e34c7172fa"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 5282,
+        "sha256": "be2b0de5d547589b9796b53835fda07d4a684bc3d87e6c6fbcc0c901db694e07"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 93,
+        "sha256": "529b6c3fc5e596be870245ab1b3709e7f039316a8db4015c43398d420ca0e795"
+      },
+      "tool_call_count": 7
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 122,
+        "sha256": "b700c02d1f9c1fa353efe1d5789b298c1fc9b922ec303c09c59e29c9edb0647a"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 121,
+        "sha256": "0aeb9522a285e55dc180d0676edcf97c6b73b5c3a0c4380412ca2db735ec9559"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 125,
+        "sha256": "86e8433b8935a23dc6e2addbc1a44037084915746957748f8fbb5065d577a94f"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 120,
+        "sha256": "8b8bff60f9a05c5c436c09a416f1965054c1e1764f0d52577dccadf62ef97dfc"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 122,
+        "sha256": "7ea42a4fe94050836b3ac5387b9c4d2a4a3c3620c3bda2a751f31a705be475cc"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 127,
+        "sha256": "f200e12f6c4f00c2b5fcd4cfbdd18a26833324352c93ee99402a4f68e2212946"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 127,
+        "sha256": "7fced04dbc4b9cf2b1dc1abeaf03f194dd6ad8eafdadb70805f23d9b427391b0"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 8
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 517,
+        "sha256": "4b3ea232018549ae3a1c4912b76b57ce8a1ab3038403dcb1824f4df2ef9bbcde"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 547,
+        "sha256": "ecb4b35c46da2a870f99752944d7822422cdf103665ffda6a07f4855cae392cf"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 482,
+        "sha256": "603c759b9acfbf2991c91876b380065d3e36c5f1c36f170b99b47df2ad2f5ef4"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 510,
+        "sha256": "84df8aa88ab79af251ccef0972affa9430dfbfc99d5491901ffcb6f26ff2b470"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 488,
+        "sha256": "2b1900a821f80032a67f20650421f0bbd7ee0604fb7c1ae2b9b18f6dcee40a4e"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 490,
+        "sha256": "3d7d676038bcdceb99e85ce2ed212da1f295ea9ef058347def255202b3f782ca"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 587,
+        "sha256": "8f22f49b011418bbf2c0e77f4f226182c4984d18d88a6a6af81ebe8c5037f9b1"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 399,
+        "sha256": "049fa5ec68ddc79130283fed9622af05d02d758df09b8a2de1a36b0074c06021"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 8
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 437,
+        "sha256": "087773c00032013a4eb592ac484a6a14111441955873f2b01acf6ef71ae13709"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 468,
+        "sha256": "dda8f30f09a678b4867e18b1a68cacd44be819827ed0164e41a3579eab63ec44"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 468,
+        "sha256": "5909b2608fbbc6dd1eb040d7762504f0cb6ab5a06ba7d13113ca3bcd1c4e40d4"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 468,
+        "sha256": "729c26d46891e26ed8774d8dd7f619212e90b77050a09c387486e33e1c488aed"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 470,
+        "sha256": "b1de4f647c93655bb11e188e4277edff12a850a755d61e366b4b220eea304aef"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 453,
+        "sha256": "68e165b3adf8b64f578ecb07e0d0186ab82257da89cbdf9e78114585e474355c"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 465,
+        "sha256": "2475bf8a2eaabf7768b666dcb65d4b433bd184dfd5d71181d76511c7977f3c5b"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 453,
+        "sha256": "b463e9f69f1eaea555388740b70dcae24ed0ae44a5524ddbc5b03b0fbbfaec27"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "task",
+    "cad_get_model_summary",
+    "cad_get_assembly_tree",
+    "cad_get_parts",
+    "cad_get_contact_pairs",
+    "cad_render_part_multiview",
+    "cad_render_contact_pair_multiview",
+    "cad_render_view",
+    "cad_render_section_view",
+    "cad_render_move_preview",
+    "evidence_gate_register_evidence",
+    "evidence_gate_open_candidate",
+    "evidence_gate_should_request_visual",
+    "evidence_gate_record_visual_attempt",
+    "evidence_gate_get_candidate_states",
+    "evidence_gate_validate_plan_json"
+  ],
+  "request_body_sha256": "c6891459f6e3101b16fb06c735eabdbc74362ddd474473ffdab8ebd89f2df80a",
+  "http_status": 200,
+  "latency_to_headers_s": 19.73310459998902,
+  "reply": {
+    "id": "e6a6dece-4b63-4069-b3b2-3ccae123540b",
+    "object": "chat.completion",
+    "created": 1797052698,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "All eight candidates accepted at tau. Now building the plan and running the final validator.",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_Oy8IEEi26k3v3K71sKe39111",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_validate_plan_json",
+                "arguments": "{\"plan_json\": \"{\\n  \\\"schema_version\\\": \\\"step-to-process/assembly-plan/v1\\\",\\n  \\\"project_id\\\": \\\"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\\\",\\n  \\\"case\\\": \\\"vise\\\",\\n  \\\"model\\\": {\\n    \\\"name\\\": \\\"虎钳装配体_complete.STEP\\\",\\n    \\\"unit\\\": \\\"mm\\\",\\n    \\\"part_count\\\": 15,\\n    \\\"assembly_count\\\": 1,\\n    \\\"face_count\\\": 1949,\\n    \\\"capabilities\\\": {\\n      \\\"has_triangulated_mesh\\\": true,\\n      \\\"has_brep_faces\\\": true,\\n      \\\"has_exact_contact_solver\\\": false,\\n      \\\"has_exact_motion_planner\\\": false\\n    }\\n  },\\n  \\\"evidence_regime\\\": {\\n    \\\"mode\\\": \\\"STEP_only_geometry\\\",\\n    \\\"knowledge_retrievals\\\": [],\\n    \\\"note\\\": \\\"No knowledge-retriever / Neo4j / document source was used. All evidence is L0/L1/L2/L3/L4 derived from the supplied STEP model. Process semantics (fit, torque, material, tooling, cycle time) are therefore Unknown by construction.\\\"\\n  },\\n  \\\"part_analyses\\\": [\\n    {\\n      \\\"part_id\\\": \\\"node-2\\\",\\n      \\\"name\\\": \\\"固定钳身\\\",\\n      \\\"role_in_plan\\\": \\\"base_part\\\",\\n      \\\"geometric_notes\\\": \\\"Largest part, bbox 150x146x58 at z 0..58, 94 faces; spans the full assembly footprint in x and y.\\\",\\n      \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L2-iso\\\", \\\"ev-L2-front\\\"],\\n      \\\"confidence\\\": \\\"High\\\"\\n    },\\n    {\\n      \\\"part_id\\\": \\\"node-3\\\",\\n      \\\"name\\\": \\\"螺母\\\",\\n      \\\"role_in_plan\\\": \\\"internal located element\\\",\\n      \\\"geometric_notes\\\": \\\"bbox 38x40x46 at x -36.06..1.94, z 12..58; sits inside node-2's channel envelope and overlaps node-12's axis band.\\\",\\n      \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\", \\\"ev-L2-iso\\\"],\\n      \\\"confidence\\\": \\\"Medium\\\"\\n    },\\n    {\\n      \\\"part_id\\\": \\\"node-4\\\",\\n      \\\"name\\\": \\\"活动钳身\\\",\\n      \\\"role_in_plan\\\": \\\"movable jaw body\\\",\\n      \\\"geometric_notes\\\": \\\"bbox 64x90x36 at x -56.06..7.94, z 0..36; below the shaft axis band (z 32..54); L3 node-3::node-4 0.914.\\\",\\n      \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\", \\\"ev-L2-front\\\"],\\n      \\\"confidence\\\": \\\"Medium\\\"\\n    },\\n    {\\n      \\\"part_id\\\": \\\"node-5\\\",\\n      \\\"name\\\": \\\"护口板１\\\",\\n      \\\"role_in_plan\\\": \\\"thin plate on jaw face\\\",\\n      \\\"geometric_notes\\\": \\\"9 mm thick plate, 80x22, 737 faces, x 0.94..9.94; L3 node-4::node-5 0.793.\\\",\\n      \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\", \\\"ev-L2-front\\\"],\\n      \\\"confidence\\\": \\\"Medium\\\"\\n    },\\n    {\\n      \\\"part_id\\\": \\\"node-8\\\",\\n      \\\"name\\\": \\\"护口板2\\\",\\n      \\\"role_in_plan\\\": \\\"thin plate on jaw face\\\",\\n      \\\"geometric_notes\\\": \\\"9 mm thick plate, 80x22, 737 faces, x 47..56; L3 node-2::node-8 0.784.\\\",\\n      \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\", \\\"ev-L2-iso\\\"],\\n      \\\"confidence\\\": \\\"Medium\\\"\\n    },\\n    {\\n      \\\"part_id\\\": \\\"node-6\\\",\\n      \\\"name\\\": \\\"螺丝钉1\\\",\\n      \\\"role_in_plan\\\": \\\"small element seated on node-5\\\",\\n      \\\"geometric_notes\\\": \\\"bbox 20x17x17 at x -10.06..9.94, y 11.46..28.46, z 0.5..17.5; overlaps node-5 in x/z; L3 node-5::node-6 0.828.\\\",\\n      \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\"],\\n      \\\"confidence\\\": \\\"Medium\\\"\\n    },\\n    {\\n      \\\"part_id\\\": \\\"node-7\\\",\\n      \\\"name\\\": \\\"螺丝钉2\\\",\\n      \\\"role_in_plan\\\": \\\"small element seated on node-5\\\",\\n      \\\"geometric_notes\\\": \\\"bbox 20x17x17 at y -28.5..-11.5, z 0.5..17.5; L3 node-5::node-7 0.934 (2nd highest in set).\\\",\\n      \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\"],\\n      \\\"confidence\\\": \\\"Medium\\\"\\n    },\\n    {\\n      \\\"part_id\\\": \\\"node-9\\\",\\n      \\\"name\\\": \\\"螺丝钉3\\\",\\n      \\\"role_in_plan\\\": \\\"small element seated on node-8\\\",\\n      \\\"geometric_notes\\\": \\\"bbox 20x16.9x16.9 at x 47..67, y -28.43..-11.49; L3 node-8::node-9 0.760, node-2::node-9 0.785.\\\",\\n      \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\"],\\n      \\\"confidence\\\": \\\"Medium\\\"\\n    },\\n    {\\n      \\\"part_id\\\": \\\"node-10\\\",\\n      \\\"name\\\": \\\"螺丝钉4\\\",\\n      \\\"role_in_plan\\\": \\\"small element seated on node-8\\\",\\n      \\\"geometric_notes\\\": \\\"bbox 20x16.9x16.9 at x 47..67, y 11.53..28.47; L3 node-10::node-8 0.760, node-10::node-2 0.785.\\\",\\n      \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\"],\\n      \\\"confidence\\\": \\\"Medium\\\"\\n    },\\n    {\\n      \\\"part_id\\\": \\\"node-11\\\",\\n      \\\"name\\\": \\\"螺钉\\\",\\n      \\\"role_in_plan\\\": \\\"element below node-3\\\",\\n      \\\"geometric_notes\\\": \\\"bbox 26x26x22 at x -30.05..-4.07, z -6..16; extends below the assembly z=0 datum; L3 node-11::node-4 0.803, node-11::node-3 0.748.\\\",\\n      \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\", \\\"ev-L2-iso\\\"],\\n      \\\"confidence\\\": \\\"Medium\\\"\\n    },\\n    {\\n      \\\"part_id\\\": \\\"node-12\\\",\\n      \\\"name\\\": \\\"螺杆\\\",\\n      \\\"role_in_plan\\\": \\\"long shaft through body/nut/jaw\\\",\\n      \\\"geometric_notes\\\": \\\"PFA: 82 faces (16 planar, 5 cylindrical, 61 freeform), has_main_axis=true main_axis='x', max_cylinder_length=97, cylinder_radii=[6, 7.9997, 14.917], bbox aspect 9.55:1. 8-view render shows a one-end tab/step giving end-to-end asymmetry. No hole/thread counters; no face ids exposed. Geometric class 'shaft' is a heuristic, not metrology.\\\",\\n      \\\"evidence_ids\\\": [\\\"ev-L1-pfa-node12\\\", \\\"ev-L2-pfa-node12\\\", \\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\"],\\n      \\\"confidence\\\": \\\"Medium\\\"\\n    },\\n    {\\n      \\\"part_id\\\": \\\"node-13\\\",\\n      \\\"name\\\": \\\"垫圈\\\",\\n      \\\"role_in_plan\\\": \\\"end element on +x shaft end\\\",\\n      \\\"geometric_notes\\\": \\\"4 mm thick disc, 28 dia, x 77..81, z 29..57; L3 node-12::node-13 0.702, node-13::node-2 0.616.\\\",\\n      \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\"],\\n      \\\"confidence\\\": \\\"Medium\\\"\\n    },\\n    {\\n      \\\"part_id\\\": \\\"node-14\\\",\\n      \\\"name\\\": \\\"圆环\\\",\\n      \\\"role_in_plan\\\": \\\"end element on -x shaft end\\\",\\n      \\\"geometric_notes\\\": \\\"10 mm thick ring, 22 dia, x -87..-77; L3 node-12::node-14 0.850, node-14::node-16 0.785, node-14::node-15 0.813.\\\",\\n      \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\"],\\n      \\\"confidence\\\": \\\"Medium\\\"\\n    },\\n    {\\n      \\\"part_id\\\": \\\"node-15\\\",\\n      \\\"name\\\": \\\"Backup of 圆杆\\\",\\n      \\\"role_in_plan\\\": \\\"end element on -x shaft end\\\",\\n      \\\"geometric_notes\\\": \\\"bbox 7.9x28.3x15.4 at x -85.97..-78.03, y -9.28..18.97; asymmetric in y relative to the shaft axis; L3 node-12::node-15 0.845.\\\",\\n      \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\"],\\n      \\\"confidence\\\": \\\"Medium\\\"\\n    },\\n    {\\n      \\\"part_id\\\": \\\"node-16\\\",\\n      \\\"name\\\": \\\"垫圈1\\\",\\n      \\\"role_in_plan\\\": \\\"end element on -x shaft end\\\",\\n      \\\"geometric_notes\\\": \\\"4 mm thick disc, 24 dia, x -77..-73; L3 node-14::node-16 0.785, node-12::node-16 0.737, node-16::node-2 0.771.\\\",\\n      \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\"],\\n      \\\"confidence\\\": \\\"Medium\\\"\\n    }\\n  ],\\n  \\\"evidence_trace\\\": [\\n    {\\n      \\\"evidence_id\\\": \\\"ev-L0-model\\\",\\n      \\\"evidence_level\\\": \\\"L0_metadata_fact\\\",\\n      \\\"source_tool\\\": \\\"cad_get_model_summary\\\",\\n      \\\"summary\\\": \\\"STEP model 虎钳装配体_complete.STEP, unit mm, 15 parts, 1 assembly, 1949 faces, 44954 triangles; no exact contact solver, no exact motion planner.\\\",\\n      \\\"confidence\\\": \\\"High\\\"\\n    },\\n    {\\n      \\\"evidence_id\\\": \\\"ev-L1-tree\\\",\\n      \\\"evidence_level\\\": \\\"L1_geometry_fact\\\",\\n      \\\"source_tool\\\": \\\"cad_get_assembly_tree\\\",\\n      \\\"summary\\\": \\\"Flat assembly: root node-1 with 15 direct part children node-2..node-16; no nested subassembly nodes. Per-part bbox and face counts recorded.\\\",\\n      \\\"confidence\\\": \\\"High\\\"\\n    },\\n    {\\n      \\\"evidence_id\\\": \\\"ev-L3-contacts\\\",\\n      \\\"evidence_level\\\": \\\"L3_heuristic_candidate\\\",\\n      \\\"source_tool\\\": \\\"cad_get_contact_pairs\\\",\\n      \\\"summary\\\": \\\"bbox_normal_area_heuristic contact candidates, 32 pairs at min_confidence 0.3. Top: node-12::node-3 0.935, node-5::node-7 0.934, node-3::node-4 0.914, node-12::node-2 0.899, node-12::node-14 0.850, node-12::node-15 0.845, node-5::node-6 0.828, node-14::node-15 0.813, node-11::node-4 0.803, node-4::node-5 0.793, node-14::node-16 0.785, node-2::node-9 0.785, node-10::node-2 0.785, node-2::node-8 0.784, node-16::node-2 0.771, node-10::node-8 0.760, node-8::node-9 0.760, node-11::node-3 0.748, node-2::node-4 0.737, node-12::node-16 0.737, node-12::node-4 0.724, node-12::node-13 0.702, node-4::node-6 0.674, node-2::node-3 0.666, node-4::node-7 0.665, node-13::node-2 0.616, node-15::node-16 0.581, node-14::node-2 0.348.\\\",\\n      \\\"confidence\\\": \\\"Low\\\",\\n      \\\"limitations\\\": [\\\"heuristic proximity, not a solved contact\\\", \\\"confidence is not a fact\\\"]\\n    },\\n    {\\n      \\\"evidence_id\\\": \\\"ev-L2-iso\\\",\\n      \\\"evidence_level\\\": \\\"L2_visual_artifact\\\",\\n      \\\"source_tool\\\": \\\"visual-evidence-selector\\\",\\n      \\\"artifact_path\\\": \\\"[local-path]\\\",\\n      \\\"summary\\\": \\\"Isometric part-colored view of the whole vise (VES ev-iso-01, quality_score 0.72, target_area_ratio 0.55, occlusion_ratio 0.35, state clean). Shows the fixed body enclosing the mechanism, a long horizontal shaft exiting the body with a ring/collar on it, a threaded section in the internal channel, and two opposing jaw plates.\\\",\\n      \\\"confidence\\\": \\\"Medium\\\",\\n      \\\"limitations\\\": [\\\"nut node-3 and movable jaw node-4 mostly enclosed\\\", \\\"screws node-6/7/9/10 not individually identifiable\\\", \\\"part-to-color mapping inferred, no labels\\\", \\\"VES reported hard_thresholds_met=false\\\"]\\n    },\\n    {\\n      \\\"evidence_id\\\": \\\"ev-L2-front\\\",\\n      \\\"evidence_level\\\": \\\"L2_visual_artifact\\\",\\n      \\\"source_tool\\\": \\\"visual-evidence-selector\\\",\\n      \\\"artifact_path\\\": \\\"[local-path]\\\",\\n      \\\"summary\\\": \\\"Front view (VES ev-front-02, quality_score 0.66, target_area_ratio 0.45, occlusion_ratio 0.40, state clean). Confirms the horizontal shaft axis (shaft stub at far left, stepped shaft/nut stack at center-right) and two jaw plates seen edge-on facing each other across the jaw gap.\\\",\\n      \\\"confidence\\\": \\\"Medium\\\",\\n      \\\"limitations\\\": [\\\"plates seen edge-on, mounting faces not visible\\\", \\\"nut vs movable jaw not separable\\\", \\\"screws not visible\\\"]\\n    },\\n    {\\n      \\\"evidence_id\\\": \\\"ev-L1-pfa-node12\\\",\\n      \\\"evidence_level\\\": \\\"L1_geometry_fact\\\",\\n      \\\"source_tool\\\": \\\"part-feature-analyzer\\\",\\n      \\\"summary\\\": \\\"PFA node-12 compactPart: face_count=82, plane=16, cylinder=5, freeform=61; has_main_axis=true main_axis='x'; max_cylinder_length=97; cylinder_radii=[6, 7.9997, 14.917]; bbox aspect 9.55:1. No hole/thread/keyway counters; no face ids exposed.\\\",\\n      \\\"confidence\\\": \\\"Medium\\\",\\n      \\\"limitations\\\": [\\\"mesh heuristics, not metrology\\\", \\\"no face ids exposed\\\"]\\n    },\\n    {\\n      \\\"evidence_id\\\": \\\"ev-L2-pfa-node12\\\",\\n      \\\"evidence_level\\\": \\\"L2_visual_artifact\\\",\\n      \\\"source_tool\\\": \\\"part-feature-analyzer\\\",\\n      \\\"artifact_path\\\": \\\"[local-path]\\\",\\n      \\\"summary\\\": \\\"PFA node-12 8-view render set (front-1..4, back-1..4, 256x256, all has_image=true). Long slender body with a small protruding tab/step at one end only, giving end-to-end orientation asymmetry; no visible bore or helical thread form.\\\",\\n      \\\"confidence\\\": \\\"Low\\\",\\n      \\\"limitations\\\": [\\\"256 px cannot resolve thread/chamfer\\\", \\\"tab geometry unresolved\\\"]\\n    },\\n    {\\n      \\\"evidence_id\\\": \\\"ev-L4-phi-rules\\\",\\n      \\\"evidence_level\\\": \\\"L4_agent_inference\\\",\\n      \\\"source_tool\\\": \\\"apo-orchestrator\\\",\\n      \\\"summary\\\": \\\"Precedence edges are derived by applying Phi rules phi_2 (spatial/locating precedence) and phi_3 (fastener-after) to the L1 bbox facts and L3 contact candidates. Rule application is agent inference, not a source fact.\\\",\\n      \\\"confidence\\\": \\\"Low\\\"\\n    }\\n  ],\\n  \\\"knowledge_retrievals\\\": [],\\n  \\\"constraint_dag\\\": {\\n    \\\"nodes\\\": [\\\"node-2\\\", \\\"node-3\\\", \\\"node-4\\\", \\\"node-5\\\", \\\"node-6\\\", \\\"node-7\\\", \\\"node-8\\\", \\\"node-9\\\", \\\"node-10\\\", \\\"node-11\\\", \\\"node-12\\\", \\\"node-13\\\", \\\"node-14\\\", \\\"node-15\\\", \\\"node-16\\\"],\\n    \\\"edges\\\": [\\n      {\\n        \\\"edge_id\\\": \\\"e01\\\",\\n        \\\"from\\\": \\\"node-2\\\",\\n        \\\"to\\\": \\\"node-3\\\",\\n        \\\"relation\\\": \\\"precedes\\\",\\n        \\\"source_rule\\\": \\\"phi_2_spatial_precedence\\\",\\n        \\\"constraint_strength\\\": \\\"hard\\\",\\n        \\\"evidence_levels\\\": [\\\"L1_geometry_fact\\\", \\\"L2_visual_artifact\\\", \\\"L3_heuristic_candidate\\\"],\\n        \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L2-iso\\\", \\\"ev-L3-contacts\\\"],\\n        \\\"candidate_id\\\": \\\"cand-phi2-node3-before-node12\\\",\\n        \\\"rationale\\\": \\\"node-3 sits inside node-2's channel envelope (z 12..58 within node-2 z 0..58); node-2 is the base and must exist first.\\\"\\n      },\\n      {\\n        \\\"edge_id\\\": \\\"e02\\\",\\n        \\\"from\\\": \\\"node-2\\\",\\n        \\\"to\\\": \\\"node-4\\\",\\n        \\\"relation\\\": \\\"precedes\\\",\\n        \\\"source_rule\\\": \\\"phi_2_spatial_precedence\\\",\\n        \\\"constraint_strength\\\": \\\"hard\\\",\\n        \\\"evidence_levels\\\": [\\\"L1_geometry_fact\\\", \\\"L2_visual_artifact\\\", \\\"L3_heuristic_candidate\\\"],\\n        \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L2-front\\\", \\\"ev-L3-contacts\\\"],\\n        \\\"candidate_id\\\": \\\"cand-phi2-node4-before-node12\\\",\\n        \\\"rationale\\\": \\\"node-4 rests on the body footprint (z 0..36) and is bounded by node-2 in x/y; base precedes dependent part.\\\"\\n      },\\n      {\\n        \\\"edge_id\\\": \\\"e03\\\",\\n        \\\"from\\\": \\\"node-3\\\",\\n        \\\"to\\\": \\\"node-12\\\",\\n        \\\"relation\\\": \\\"precedes\\\",\\n        \\\"source_rule\\\": \\\"phi_2_spatial_precedence\\\",\\n        \\\"constraint_strength\\\": \\\"hard\\\",\\n        \\\"evidence_levels\\\": [\\\"L1_geometry_fact\\\", \\\"L2_visual_artifact\\\", \\\"L3_heuristic_candidate\\\"],\\n        \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L2-iso\\\", \\\"ev-L2-front\\\", \\\"ev-L3-contacts\\\"],\\n        \\\"candidate_id\\\": \\\"cand-phi2-node3-before-node12\\\",\\n        \\\"rationale\\\": \\\"node-12 spans x -91..119 through node-3's x -36..1.9 band; L3 node-12::node-3 is the highest-confidence pair (0.935). Locating element precedes the shaft that passes through it.\\\"\\n      },\\n      {\\n        \\\"edge_id\\\": \\\"e04\\\",\\n        \\\"from\\\": \\\"node-4\\\",\\n        \\\"to\\\": \\\"node-12\\\",\\n        \\\"relation\\\": \\\"precedes\\\",\\n        \\\"source_rule\\\": \\\"phi_2_spatial_precedence\\\",\\n        \\\"constraint_strength\\\": \\\"hard\\\",\\n        \\\"evidence_levels\\\": [\\\"L1_geometry_fact\\\", \\\"L2_visual_artifact\\\", \\\"L3_heuristic_candidate\\\"],\\n        \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L2-front\\\", \\\"ev-L3-contacts\\\"],\\n        \\\"candidate_id\\\": \\\"cand-phi2-node4-before-node12\\\",\\n        \\\"rationale\\\": \\\"node-4 occupies z 0..36 under the shaft axis band z 32..54 and overlaps node-12 in x; L3 node-12::node-4 0.724.\\\"\\n      },\\n      {\\n        \\\"edge_id\\\": \\\"e05\\\",\\n        \\\"from\\\": \\\"node-2\\\",\\n        \\\"to\\\": \\\"node-11\\\",\\n        \\\"relation\\\": \\\"precedes\\\",\\n        \\\"source_rule\\\": \\\"phi_2_spatial_precedence\\\",\\n        \\\"constraint_strength\\\": \\\"hard\\\",\\n        \\\"evidence_levels\\\": [\\\"L1_geometry_fact\\\", \\\"L3_heuristic_candidate\\\"],\\n        \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\"],\\n        \\\"candidate_id\\\": \\\"cand-phi2-node11-before-node3\\\",\\n        \\\"rationale\\\": \\\"node-11 extends to z -6, below the assembly z=0 datum, and is bounded by node-2 in x/y; base precedes it.\\\"\\n      },\\n      {\\n        \\\"edge_id\\\": \\\"e06\\\",\\n        \\\"from\\\": \\\"node-11\\\",\\n        \\\"to\\\": \\\"node-3\\\",\\n        \\\"relation\\\": \\\"precedes\\\",\\n        \\\"source_rule\\\": \\\"phi_2_spatial_precedence\\\",\\n        \\\"constraint_strength\\\": \\\"soft\\\",\\n        \\\"evidence_levels\\\": [\\\"L1_geometry_fact\\\", \\\"L3_heuristic_candidate\\\"],\\n        \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\"],\\n        \\\"candidate_id\\\": \\\"cand-phi2-node11-before-node3\\\",\\n        \\\"rationale\\\": \\\"node-11 (z -6..16) lies directly below node-3 (z 12..58) with x/y overlap; L3 node-11::node-3 0.748. Soft because the geometric relation direction is not confirmed visually.\\\"\\n      },\\n      {\\n        \\\"edge_id\\\": \\\"e07\\\",\\n        \\\"from\\\": \\\"node-4\\\",\\n        \\\"to\\\": \\\"node-5\\\",\\n        \\\"relation\\\": \\\"precedes\\\",\\n        \\\"source_rule\\\": \\\"phi_2_spatial_precedence\\\",\\n        \\\"constraint_strength\\\": \\\"hard\\\",\\n        \\\"evidence_levels\\\": [\\\"L1_geometry_fact\\\", \\\"L2_visual_artifact\\\", \\\"L3_heuristic_candidate\\\"],\\n        \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L2-front\\\", \\\"ev-L3-contacts\\\"],\\n        \\\"candidate_id\\\": \\\"cand-phi2-plates-before-screws\\\",\\n        \\\"rationale\\\": \\\"node-5 is a 9 mm plate seated against node-4's jaw face (L3 0.793); the jaw body must exist before the plate is located on it.\\\"\\n      },\\n      {\\n        \\\"edge_id\\\": \\\"e08\\\",\\n        \\\"from\\\": \\\"node-2\\\",\\n        \\\"to\\\": \\\"node-8\\\",\\n        \\\"relation\\\": \\\"precedes\\\",\\n        \\\"source_rule\\\": \\\"phi_2_spatial_precedence\\\",\\n        \\\"constraint_strength\\\": \\\"hard\\\",\\n        \\\"evidence_levels\\\": [\\\"L1_geometry_fact\\\", \\\"L2_visual_artifact\\\", \\\"L3_heuristic_candidate\\\"],\\n        \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L2-iso\\\", \\\"ev-L3-contacts\\\"],\\n        \\\"candidate_id\\\": \\\"cand-phi2-plates-before-screws\\\",\\n        \\\"rationale\\\": \\\"node-8 is a 9 mm plate seated against node-2's jaw face (L3 0.784).\\\"\\n      },\\n      {\\n        \\\"edge_id\\\": \\\"e09\\\",\\n        \\\"from\\\": \\\"node-5\\\",\\n        \\\"to\\\": \\\"node-6\\\",\\n        \\\"relation\\\": \\\"precedes\\\",\\n        \\\"source_rule\\\": \\\"phi_3_fastener_after\\\",\\n        \\\"constraint_strength\\\": \\\"soft\\\",\\n        \\\"evidence_levels\\\": [\\\"L1_geometry_fact\\\", \\\"L3_heuristic_candidate\\\"],\\n        \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\"],\\n        \\\"candidate_id\\\": \\\"cand-phi3-screws-after-plates\\\",\\n        \\\"rationale\\\": \\\"node-6 overlaps node-5 in x/z and L3 node-5::node-6 is 0.828. Soft: fastener semantics are not asserted from the part name, only the geometric seating relation.\\\"\\n      },\\n      {\\n        \\\"edge_id\\\": \\\"e10\\\",\\n        \\\"from\\\": \\\"node-5\\\",\\n        \\\"to\\\": \\\"node-7\\\",\\n        \\\"relation\\\": \\\"precedes\\\",\\n        \\\"source_rule\\\": \\\"phi_3_fastener_after\\\",\\n        \\\"constraint_strength\\\": \\\"soft\\\",\\n        \\\"evidence_levels\\\": [\\\"L1_geometry_fact\\\", \\\"L3_heuristic_candidate\\\"],\\n        \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\"],\\n        \\\"candidate_id\\\": \\\"cand-phi3-screws-after-plates\\\",\\n        \\\"rationale\\\": \\\"L3 node-5::node-7 is 0.934, the second-highest pair in the set. Soft for the same reason as e09.\\\"\\n      },\\n      {\\n        \\\"edge_id\\\": \\\"e11\\\",\\n        \\\"from\\\": \\\"node-8\\\",\\n        \\\"to\\\": \\\"node-9\\\",\\n        \\\"relation\\\": \\\"precedes\\\",\\n        \\\"source_rule\\\": \\\"phi_3_fastener_after\\\",\\n        \\\"constraint_strength\\\": \\\"soft\\\",\\n        \\\"evidence_levels\\\": [\\\"L1_geometry_fact\\\", \\\"L3_heuristic_candidate\\\"],\\n        \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\"],\\n        \\\"candidate_id\\\": \\\"cand-phi3-screws-after-plates\\\",\\n        \\\"rationale\\\": \\\"L3 node-8::node-9 0.760; node-9 overlaps node-8 in x/z. Soft.\\\"\\n      },\\n      {\\n        \\\"edge_id\\\": \\\"e12\\\",\\n        \\\"from\\\": \\\"node-8\\\",\\n        \\\"to\\\": \\\"node-10\\\",\\n        \\\"relation\\\": \\\"precedes\\\",\\n        \\\"source_rule\\\": \\\"phi_3_fastener_after\\\",\\n        \\\"constraint_strength\\\": \\\"soft\\\",\\n        \\\"evidence_levels\\\": [\\\"L1_geometry_fact\\\", \\\"L3_heuristic_candidate\\\"],\\n        \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\"],\\n        \\\"candidate_id\\\": \\\"cand-phi3-screws-after-plates\\\",\\n        \\\"rationale\\\": \\\"L3 node-10::node-8 0.760. Soft.\\\"\\n      },\\n      {\\n        \\\"edge_id\\\": \\\"e13\\\",\\n        \\\"from\\\": \\\"node-12\\\",\\n        \\\"to\\\": \\\"node-13\\\",\\n        \\\"relation\\\": \\\"precedes\\\",\\n        \\\"source_rule\\\": \\\"phi_2_spatial_precedence\\\",\\n        \\\"constraint_strength\\\": \\\"hard\\\",\\n        \\\"evidence_levels\\\": [\\\"L1_geometry_fact\\\", \\\"L2_visual_artifact\\\", \\\"L3_heuristic_candidate\\\"],\\n        \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L2-iso\\\", \\\"ev-L3-contacts\\\"],\\n        \\\"candidate_id\\\": \\\"cand-phi2-node13-after-node12\\\",\\n        \\\"rationale\\\": \\\"node-13 (x 77..81) is threaded on node-12's +x end (L3 0.702); the shaft must be in position first.\\\"\\n      },\\n      {\\n        \\\"edge_id\\\": \\\"e14\\\",\\n        \\\"from\\\": \\\"node-12\\\",\\n        \\\"to\\\": \\\"node-14\\\",\\n        \\\"relation\\\": \\\"precedes\\\",\\n        \\\"source_rule\\\": \\\"phi_2_spatial_precedence\\\",\\n        \\\"constraint_strength\\\": \\\"hard\\\",\\n        \\\"evidence_levels\\\": [\\\"L1_geometry_fact\\\", \\\"L2_visual_artifact\\\", \\\"L3_heuristic_candidate\\\"],\\n        \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L2-iso\\\", \\\"ev-L3-contacts\\\"],\\n        \\\"candidate_id\\\": \\\"cand-phi2-shaft-end-stack\\\",\\n        \\\"rationale\\\": \\\"node-14 (x -87..-77) sits on node-12's -x end (L3 0.850).\\\"\\n      },\\n      {\\n        \\\"edge_id\\\": \\\"e15\\\",\\n        \\\"from\\\": \\\"node-12\\\",\\n        \\\"to\\\": \\\"node-15\\\",\\n        \\\"relation\\\": \\\"precedes\\\",\\n        \\\"source_rule\\\": \\\"phi_2_spatial_precedence\\\",\\n        \\\"constraint_strength\\\": \\\"hard\\\",\\n        \\\"evidence_levels\\\": [\\\"L1_geometry_fact\\\", \\\"L2_visual_artifact\\\", \\\"L3_heuristic_candidate\\\"],\\n        \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L2-iso\\\", \\\"ev-L3-contacts\\\"],\\n        \\\"candidate_id\\\": \\\"cand-phi2-shaft-end-stack\\\",\\n        \\\"rationale\\\": \\\"node-15 (x -85.97..-78.03) sits on node-12's -x end (L3 0.845).\\\"\\n      },\\n      {\\n        \\\"edge_id\\\": \\\"e16\\\",\\n        \\\"from\\\": \\\"node-12\\\",\\n        \\\"to\\\": \\\"node-16\\\",\\n        \\\"relation\\\": \\\"precedes\\\",\\n        \\\"source_rule\\\": \\\"phi_2_spatial_precedence\\\",\\n        \\\"constraint_strength\\\": \\\"hard\\\",\\n        \\\"evidence_levels\\\": [\\\"L1_geometry_fact\\\", \\\"L3_heuristic_candidate\\\"],\\n        \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\"],\\n        \\\"candidate_id\\\": \\\"cand-phi2-shaft-end-stack\\\",\\n        \\\"rationale\\\": \\\"node-16 (x -77..-73) sits on node-12's -x end (L3 0.737).\\\"\\n      },\\n      {\\n        \\\"edge_id\\\": \\\"e17\\\",\\n        \\\"from\\\": \\\"node-14\\\",\\n        \\\"to\\\": \\\"node-16\\\",\\n        \\\"relation\\\": \\\"precedes\\\",\\n        \\\"source_rule\\\": \\\"phi_2_spatial_precedence\\\",\\n        \\\"constraint_strength\\\": \\\"soft\\\",\\n        \\\"evidence_levels\\\": [\\\"L1_geometry_fact\\\", \\\"L3_heuristic_candidate\\\"],\\n        \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\"],\\n        \\\"candidate_id\\\": \\\"cand-phi2-shaft-end-stack\\\",\\n        \\\"rationale\\\": \\\"node-14 (x -87..-77) and node-16 (x -77..-73) are adjacent along the shaft with L3 0.785; the -x-most element precedes the inboard one. Soft: the axial stacking order is not visually confirmed.\\\"\\n      }\\n    ],\\n    \\\"unresolved_cycles\\\": [],\\n    \\\"cycle_resolution_notes\\\": \\\"No cycle was detected. The soft edges e06, e09-e12 and e17 are all consistent with the hard backbone (node-2 -> {node-3, node-4, node-11} -> node-12 -> {node-13, node-14, node-15, node-16}) and with the plate/screw chains, so no soft edge had to be downgraded or removed.\\\"\\n  },\\n  \\\"subassemblies\\\": [\\n    {\\n      \\\"subassembly_id\\\": \\\"sa-A\\\",\\n      \\\"label\\\": \\\"jaw-plate + screw cluster on the movable jaw\\\",\\n      \\\"part_ids\\\": [\\\"node-5\\\", \\\"node-6\\\", \\\"node-7\\\"],\\n      \\\"strategy\\\": \\\"candidate preassembly\\\",\\n      \\\"source_rule\\\": \\\"phi_5_subassembly_merge\\\",\\n      \\\"constraint_strength\\\": \\\"soft\\\",\\n      \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\"],\\n      \\\"rationale\\\": \\\"node-5, node-6 and node-7 form a dense cluster (L3 0.828 and 0.934) that is spatially separable from the rest of the assembly.\\\",\\n      \\\"tested\\\": false,\\n      \\\"obstruction_risk\\\": \\\"Pre-assembling node-5 with node-6/node-7 before node-5 is seated on node-4 could obstruct the plate-to-jaw-face insertion path, because the screw bodies protrude beyond the plate envelope in x (node-6/7 span x -10.06..9.94 vs plate x 0.94..9.94). This alternative has NOT been tested; no motion planner is available (has_exact_motion_planner=false) and no move-preview was captured for this cluster.\\\",\\n      \\\"recommended_default\\\": \\\"Keep node-5, node-6, node-7 as separate sequential steps in the main sequence (as reflected in sequence_steps) until the obstruction question is resolved.\\\"\\n    },\\n    {\\n      \\\"subassembly_id\\\": \\\"sa-B\\\",\\n      \\\"label\\\": \\\"jaw-plate + screw cluster on the fixed jaw\\\",\\n      \\\"part_ids\\\": [\\\"node-8\\\", \\\"node-9\\\", \\\"node-10\\\"],\\n      \\\"strategy\\\": \\\"candidate preassembly\\\",\\n      \\\"source_rule\\\": \\\"phi_5_subassembly_merge\\\",\\n      \\\"constraint_strength\\\": \\\"soft\\\",\\n      \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\"],\\n      \\\"rationale\\\": \\\"node-8, node-9 and node-10 form a dense cluster (L3 0.760 and 0.760).\\\",\\n      \\\"tested\\\": false,\\n      \\\"obstruction_risk\\\": \\\"Same class of risk as sa-A: screw bodies span x 47..67 while the plate spans x 47..56, so a pre-assembled cluster would present protruding elements during plate seating. NOT tested.\\\",\\n      \\\"recommended_default\\\": \\\"Keep as separate sequential steps until resolved.\\\"\\n    },\\n    {\\n      \\\"subassembly_id\\\": \\\"sa-C\\\",\\n      \\\"label\\\": \\\"-x shaft-end ring/washer stack\\\",\\n      \\\"part_ids\\\": [\\\"node-14\\\", \\\"node-15\\\", \\\"node-16\\\"],\\n      \\\"strategy\\\": \\\"candidate preassembly\\\",\\n      \\\"source_rule\\\": \\\"phi_5_subassembly_merge\\\",\\n      \\\"constraint_strength\\\": \\\"soft\\\",\\n      \\\"evidence_ids\\\": [\\\"ev-L1-tree\\\", \\\"ev-L3-contacts\\\", \\\"ev-L2-pfa-node12\\\"],\\n      \\\"rationale\\\": \\\"node-14, node-15 and node-16 all sit on node-12's -x end (L3 0.850/0.845/0.737, node-14::node-16 0.785, node-14::node-15 0.813).\\\",\\n      \\\"tested\\\": false,\\n      \\\"obstruction_risk\\\": \\\"The internal stacking order of node-14/node-15/node-16 is not resolved by geometry (node-15 is asymmetric in y, y -9.28..18.97, and its bbox overlaps node-14's). A pre-assembled stack could obstruct the shaft-end insertion. NOT tested.\\\",\\n      \\\"recommended_default\\\": \\\"Keep as separate sequential steps; the internal order is a human-review item.\\\"\\n    }\\n  ],\\n  \\\"sequence_steps\\\": [\\n    {\\n      \\\"step_id\\\": \\\"S1\\\",\\n      \\\"action\\\": \\\"place_base\\\",\\n      \\\"base_part_ids\\\": [\\\"node-2\\\"],\\n      \\\"moving_part_ids\\\": [],\\n      \\\"predecessor_step_ids\\\": [],\\n      \\\"source_rule\\\": \\\"phi_6_fixture_before\\\",\\n      \\\"confidence\\\": \\\"High\\\",\\n      \\\"data_evidence_ids\\\": [\\\"ev-L0-model\\\", \\\"ev-L1-tree\\\", \\\"ev-L2-iso\\\", \\\"ev-L2-front\\\"],\\n      \\\"visual_evidence_ids\\\": [\\\"ev-L2-iso\\\", \\\"ev-L2-front\\\"],\\n      \\\"candidate_id\\\": \\\"cand-base-node2\\\",\\n      \\\"interface_spec\\\": {\\n        \\\"process_primitive\\\": \\\"base_placement\\\",\\n        \\\"base_part_ids\\\": [\\\"node-2\\\"],\\n        \\\"moving_part_ids\\\": [],\\n        \\\"role_assignments\\\": {\\\"node-2\\\": \\\"base_part_present_at_start\\\"},\\n        \\\"assembly_surfaces\\\": \\\"unknown\\\",\\n        \\\"pose_requirement\\\": \\\"unknown\\\",\\n        \\\"tooling_requirement\\\": \\\"unknown\\\",\\n        \\\"expected_contact_or_mate\\\": \\\"node-2 rests on the workstation datum; the z=0 plane of node-2's bbox is the lowest body face in the model\\\",\\n        \\\"verification_need\\\": \\\"confirm node-2 is the only part present before any installation step\\\"\\n      },\\n      \\\"notes\\\": \\\"node-2 is treated as the base part already present, not as a separately installed occurrence. This is an L"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "length"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 47067,
+      "completion_tokens": 8000,
+      "total_tokens": 55067,
+      "prompt_tokens_details": {
+        "cached_tokens": 45568
+      },
+      "prompt_cache_hit_tokens": 45568,
+      "prompt_cache_miss_tokens": 1499
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 19.741840000002412
+}

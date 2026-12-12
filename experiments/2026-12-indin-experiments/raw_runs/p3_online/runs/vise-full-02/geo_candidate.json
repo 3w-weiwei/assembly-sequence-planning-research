@@ -1,0 +1,27 @@
+{
+  "candidate_id": "p3-vise-s3",
+  "source_step_id": "s3",
+  "static_part_ids": [
+    "node-2",
+    "node-3"
+  ],
+  "moving_part_ids": [
+    "node-4"
+  ],
+  "sampling": {
+    "start_offset_axis": [
+      -0.0,
+      -0.0,
+      1.0
+    ],
+    "assembly_direction": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "travel_mm": 160,
+    "step_mm": 1,
+    "threshold_mm3": 1e-06
+  },
+  "path_derivation": "Explicit model approach vector; standard offset length selected for this interface; environment from model sequence and base roles"
+}

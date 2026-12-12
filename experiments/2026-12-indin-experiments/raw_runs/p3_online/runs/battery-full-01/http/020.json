@@ -1,0 +1,104 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_completion_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 17066,
+          "sha256": "b49690a25bf004e264b624961423cfe0a8fc1f3428aec868dd2522b2c726dbec"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 967,
+        "sha256": "8e393298cc1b6671075c1cd0a9a0d3c6eacb13277dee1f4bb7e956b88baa1e6e"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "cad_render_part_multiview",
+    "cad_render_contact_pair_multiview",
+    "cad_render_view",
+    "cad_render_section_view",
+    "cad_render_move_preview"
+  ],
+  "request_body_sha256": "0e9a52adceca06405d65cb708343f6ad0f64ba7c7656902517a12d75c267bef9",
+  "http_status": 200,
+  "latency_to_headers_s": 1.1007349999854341,
+  "reply": {
+    "id": "a3bcb5a3-30af-46fc-80fb-d12a12082c24",
+    "object": "chat.completion",
+    "created": 1797052256,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "I'll start by reading the skill file.",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_zD2mM2GjK5rDObGvhf3R1875",
+              "type": "function",
+              "function": {
+                "name": "read_file",
+                "arguments": "{\"file_path\": \"/skills/ves-targeted-visual-evidence/SKILL.md\", \"limit\": 1000}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 9734,
+      "completion_tokens": 76,
+      "total_tokens": 9810,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 9734
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 1.1015279999992345
+}

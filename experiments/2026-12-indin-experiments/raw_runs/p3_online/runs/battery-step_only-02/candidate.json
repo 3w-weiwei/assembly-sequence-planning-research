@@ -1,0 +1,725 @@
+{
+  "schema_version": "step-to-process/assembly-plan/v1",
+  "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+  "part_analyses": [
+    {
+      "part_id": "node-3",
+      "name": "dianxin"
+    },
+    {
+      "part_id": "node-4",
+      "name": "dianxin 2"
+    },
+    {
+      "part_id": "node-5",
+      "name": "dianxin 3"
+    },
+    {
+      "part_id": "node-6",
+      "name": "dianxin 4"
+    },
+    {
+      "part_id": "node-7",
+      "name": "dianxin 5"
+    },
+    {
+      "part_id": "node-8",
+      "name": "dianxin 6"
+    },
+    {
+      "part_id": "node-9",
+      "name": "dianxin 7"
+    },
+    {
+      "part_id": "node-10",
+      "name": "dianxin 8"
+    },
+    {
+      "part_id": "node-11",
+      "name": "dianxin 9"
+    },
+    {
+      "part_id": "node-12",
+      "name": "dianxin 10"
+    },
+    {
+      "part_id": "node-13",
+      "name": "dianxin 11"
+    },
+    {
+      "part_id": "node-14",
+      "name": "jueyuanban"
+    },
+    {
+      "part_id": "node-15",
+      "name": "jueyuanban"
+    },
+    {
+      "part_id": "node-16",
+      "name": "duanban"
+    },
+    {
+      "part_id": "node-17",
+      "name": "duanban"
+    },
+    {
+      "part_id": "node-18",
+      "name": "ceban"
+    },
+    {
+      "part_id": "node-19",
+      "name": "ceban"
+    },
+    {
+      "part_id": "node-20",
+      "name": "diban"
+    },
+    {
+      "part_id": "node-21",
+      "name": "geliban"
+    }
+  ],
+  "evidence_trace": [
+    {
+      "evidence_id": "ev-l0-model",
+      "source_tool": "cad_get_model_summary",
+      "evidence_level": "L0_metadata_fact",
+      "summary": "STEP zongzhuang.STEP ready; 19 parts, 2 assemblies, 658 faces, mm units, triangulated mesh; no exact contact solver or motion planner.",
+      "source_locator": "lc_e625acc9-1b3b-416e-a91a-dd3e1ea5310b"
+    },
+    {
+      "evidence_id": "ev-l1-tree",
+      "source_tool": "cad_get_assembly_tree",
+      "evidence_level": "L1_geometry_fact",
+      "summary": "Assembly tree: root node-1 with subassembly node-2 (dianxin 1..11 = node-3..node-13) plus node-14..node-21; bboxes give Z-stack pitch ~25.1 mm and enclosure extents.",
+      "source_locator": "lc_71f8c7cb-6d50-4742-b943-e493d1845e58"
+    },
+    {
+      "evidence_id": "ev-l3-contacts",
+      "source_tool": "cad_get_contact_pairs",
+      "evidence_level": "L3_heuristic_candidate",
+      "summary": "bbox_normal_area_heuristic contact candidates: consecutive dianxin plates parallel-face ~0.78; node-15::node-3 and node-13::node-14 opposing ~0.78; node-14/15::node-16/17 ~0.75; side plates ~0.68; node-21::dianxin ~0.52.",
+      "source_locator": "lc_615885f0-9e63-453b-b8c2-78c7dafb487f"
+    },
+    {
+      "evidence_id": "ev-l2-pfa-node3",
+      "source_tool": "part-feature-analyzer",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "node-3 dianxin is a stepped block with large front bore and downward stub (mixed class); candidate grasp on opposed flange side walls; bore may be thread-like; face ids unknown.",
+      "source_locator": "task:part-feature-analyzer:node-3"
+    },
+    {
+      "evidence_id": "ev-l2-ves-front",
+      "source_tool": "visual-evidence-selector",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "Front render at distance 900 shows a plate-dominated box with closed -Y face plate (consistent with node-21) and top/bottom end plates; internal stack, insulators, Z axis and +Y insertion direction NOT verified; quality 0.58 < q_min 0.65.",
+      "source_locator": "task:visual-evidence-selector:cand-front-900"
+    }
+  ],
+  "constraint_dag": {
+    "nodes": [
+      {
+        "node_id": "n-base",
+        "label": "Place diban base/support"
+      },
+      {
+        "node_id": "n-lower-insulator",
+        "label": "Place lower insulating plate"
+      },
+      {
+        "node_id": "n-stack",
+        "label": "Stack 11 dianxin cell plates"
+      },
+      {
+        "node_id": "n-upper-insulator",
+        "label": "Place upper insulating plate"
+      },
+      {
+        "node_id": "n-endplates",
+        "label": "Close +Z/-Z end plates"
+      },
+      {
+        "node_id": "n-sideplates",
+        "label": "Close +/-X side plates"
+      },
+      {
+        "node_id": "n-blocker",
+        "label": "Install -Y geliban closure"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "e-base-first",
+        "source": "n-base",
+        "target": "n-lower-insulator",
+        "dependency_type": "fixture_before",
+        "rationale": "diban spans full Z on +Y side and is the natural support datum; stack and insulators depend on it.",
+        "source_rule": "phi_6_fixture_before",
+        "constraint_strength": "soft",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L3_heuristic_candidate"
+        ],
+        "is_hard_constraint": false,
+        "confidence": "Low",
+        "evidence_ids": [
+          "ev-l1-tree",
+          "ev-l3-contacts"
+        ]
+      },
+      {
+        "edge_id": "e-insulator-before-stack",
+        "source": "n-lower-insulator",
+        "target": "n-stack",
+        "dependency_type": "spatial_precedence",
+        "rationale": "node-14 (z -305.9..-290.9) sits under node-13; opposing-face candidate 0.7814.",
+        "source_rule": "phi_2_spatial_precedence",
+        "constraint_strength": "soft",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L3_heuristic_candidate"
+        ],
+        "is_hard_constraint": false,
+        "confidence": "Low",
+        "evidence_ids": [
+          "ev-l1-tree",
+          "ev-l3-contacts"
+        ]
+      },
+      {
+        "edge_id": "e-stack-before-upper-insulator",
+        "source": "n-stack",
+        "target": "n-upper-insulator",
+        "dependency_type": "spatial_precedence",
+        "rationale": "node-15 (z -15..0) sits over node-3; opposing-face candidate 0.7814.",
+        "source_rule": "phi_2_spatial_precedence",
+        "constraint_strength": "soft",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L3_heuristic_candidate"
+        ],
+        "is_hard_constraint": false,
+        "confidence": "Low",
+        "evidence_ids": [
+          "ev-l1-tree",
+          "ev-l3-contacts"
+        ]
+      },
+      {
+        "edge_id": "e-insulators-before-endplates",
+        "source": "n-upper-insulator",
+        "target": "n-endplates",
+        "dependency_type": "enclosure_priority",
+        "rationale": "node-16 (z 0..30) and node-17 (z -335.9..-305.9) close the Z ends after node-15/node-14; opposing-face 0.7477.",
+        "source_rule": "phi_1_enclosure_priority",
+        "constraint_strength": "soft",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L3_heuristic_candidate"
+        ],
+        "is_hard_constraint": false,
+        "confidence": "Low",
+        "evidence_ids": [
+          "ev-l1-tree",
+          "ev-l3-contacts"
+        ]
+      },
+      {
+        "edge_id": "e-stack-before-sideplates",
+        "source": "n-stack",
+        "target": "n-sideplates",
+        "dependency_type": "enclosure_priority",
+        "rationale": "node-18/19 close +/-X sides after internal stack; contacts 0.6769 to node-14/15 and 0.724 to node-20.",
+        "source_rule": "phi_1_enclosure_priority",
+        "constraint_strength": "soft",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L3_heuristic_candidate"
+        ],
+        "is_hard_constraint": false,
+        "confidence": "Low",
+        "evidence_ids": [
+          "ev-l1-tree",
+          "ev-l3-contacts"
+        ]
+      },
+      {
+        "edge_id": "e-stack-before-blocker",
+        "source": "n-stack",
+        "target": "n-blocker",
+        "dependency_type": "blocking_priority",
+        "rationale": "node-21 closes -Y side; if stack is inserted along +Y it must follow the stack. Direction unverified.",
+        "source_rule": "phi_4_blocking_priority",
+        "constraint_strength": "soft",
+        "evidence_levels": [
+          "L1_geometry_fact",
+          "L2_visual_artifact",
+          "L3_heuristic_candidate"
+        ],
+        "is_hard_constraint": false,
+        "confidence": "Low",
+        "evidence_ids": [
+          "ev-l1-tree",
+          "ev-l2-ves-front",
+          "ev-l3-contacts"
+        ]
+      }
+    ],
+    "unresolved_cycles": []
+  },
+  "sequence_steps": [
+    {
+      "step_id": "s1",
+      "label": "Place diban base/support",
+      "operation": "Load and locate node-20 diban as the base/support datum.",
+      "process_primitive": "loading",
+      "interface_spec": {
+        "base_part_ids": [],
+        "moving_part_ids": [
+          "node-20"
+        ],
+        "expected_contact_or_mate": "planar support candidate against fixture/datum",
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            -1,
+            0
+          ],
+          "pose_confidence": "Low",
+          "evidence_ids": [
+            "ev-l1-tree"
+          ]
+        },
+        "verification_need": [
+          "confirm base datum and fixture support"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-l1-tree"
+          ],
+          "B_M": [
+            "ev-l1-tree"
+          ],
+          "F": [
+            "ev-l3-contacts"
+          ],
+          "Theta": [
+            "ev-l1-tree"
+          ],
+          "Gamma": [
+            "ev-l1-tree"
+          ]
+        }
+      }
+    },
+    {
+      "step_id": "s2",
+      "label": "Place lower insulating plate",
+      "operation": "Place node-14 jueyuanban at the -Z end of the stack.",
+      "process_primitive": "planar_mating",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-20"
+        ],
+        "moving_part_ids": [
+          "node-14"
+        ],
+        "expected_contact_or_mate": "planar mate candidate to base/stack lower end",
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            0,
+            1
+          ],
+          "pose_confidence": "Low",
+          "evidence_ids": [
+            "ev-l1-tree"
+          ]
+        },
+        "verification_need": [
+          "confirm node-14 seating and orientation"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-l1-tree"
+          ],
+          "B_M": [
+            "ev-l1-tree"
+          ],
+          "F": [
+            "ev-l3-contacts"
+          ],
+          "Theta": [
+            "ev-l1-tree"
+          ],
+          "Gamma": [
+            "ev-l1-tree"
+          ]
+        }
+      }
+    },
+    {
+      "step_id": "s3",
+      "label": "Stack 11 dianxin cell plates",
+      "operation": "Stack node-3..node-13 in Z order from node-13 upward to node-3 (or reverse if insertion direction is +Y).",
+      "process_primitive": "stacking",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-14",
+          "node-20"
+        ],
+        "moving_part_ids": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13"
+        ],
+        "expected_contact_or_mate": "parallel-face stacking candidates at ~25.1 mm pitch",
+        "pose_requirement": {
+          "insertion_axis": [
+            0,
+            0,
+            1
+          ],
+          "pose_confidence": "Low",
+          "evidence_ids": [
+            "ev-l1-tree",
+            "ev-l3-contacts"
+          ]
+        },
+        "verification_need": [
+          "confirm stack order and insertion direction; +Y path unverified"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-l1-tree"
+          ],
+          "B_M": [
+            "ev-l1-tree"
+          ],
+          "F": [
+            "ev-l3-contacts"
+          ],
+          "Theta": [
+            "ev-l1-tree"
+          ],
+          "Gamma": [
+            "ev-l3-contacts"
+          ]
+        }
+      }
+    },
+    {
+      "step_id": "s4",
+      "label": "Place upper insulating plate",
+      "operation": "Place node-15 jueyuanban over node-3 at the +Z end.",
+      "process_primitive": "planar_mating",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-3"
+        ],
+        "moving_part_ids": [
+          "node-15"
+        ],
+        "expected_contact_or_mate": "opposing-face candidate to node-3 (0.7814)",
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            0,
+            -1
+          ],
+          "pose_confidence": "Low",
+          "evidence_ids": [
+            "ev-l1-tree"
+          ]
+        },
+        "verification_need": [
+          "confirm node-15 seating"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-l1-tree"
+          ],
+          "B_M": [
+            "ev-l1-tree"
+          ],
+          "F": [
+            "ev-l3-contacts"
+          ],
+          "Theta": [
+            "ev-l1-tree"
+          ],
+          "Gamma": [
+            "ev-l1-tree"
+          ]
+        }
+      }
+    },
+    {
+      "step_id": "s5",
+      "label": "Close +Z/-Z end plates",
+      "operation": "Install node-16 duanban at +Z and node-17 duanban at -Z.",
+      "process_primitive": "cover_closure",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-14",
+          "node-15"
+        ],
+        "moving_part_ids": [
+          "node-16",
+          "node-17"
+        ],
+        "expected_contact_or_mate": "opposing-face candidates 0.7477 to node-15/node-14",
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            0,
+            -1
+          ],
+          "pose_confidence": "Low",
+          "evidence_ids": [
+            "ev-l1-tree"
+          ]
+        },
+        "verification_need": [
+          "confirm end-plate seating and fastening method (unknown)"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-l1-tree"
+          ],
+          "B_M": [
+            "ev-l1-tree"
+          ],
+          "F": [
+            "ev-l3-contacts"
+          ],
+          "Theta": [
+            "ev-l1-tree"
+          ],
+          "Gamma": [
+            "ev-l1-tree"
+          ]
+        }
+      }
+    },
+    {
+      "step_id": "s6",
+      "label": "Close +/-X side plates",
+      "operation": "Install node-18 ceban at -X and node-19 ceban at +X.",
+      "process_primitive": "cover_closure",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-14",
+          "node-15",
+          "node-20"
+        ],
+        "moving_part_ids": [
+          "node-18",
+          "node-19"
+        ],
+        "expected_contact_or_mate": "parallel/opposing-face candidates ~0.68-0.72",
+        "pose_requirement": {
+          "approach_direction": [
+            1,
+            0,
+            0
+          ],
+          "pose_confidence": "Low",
+          "evidence_ids": [
+            "ev-l1-tree"
+          ]
+        },
+        "verification_need": [
+          "confirm side-plate seating and fastening method (unknown)"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-l1-tree"
+          ],
+          "B_M": [
+            "ev-l1-tree"
+          ],
+          "F": [
+            "ev-l3-contacts"
+          ],
+          "Theta": [
+            "ev-l1-tree"
+          ],
+          "Gamma": [
+            "ev-l1-tree"
+          ]
+        }
+      }
+    },
+    {
+      "step_id": "s7",
+      "label": "Install -Y geliban closure",
+      "operation": "Install node-21 geliban on the -Y side after the internal stack.",
+      "process_primitive": "cover_closure",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-14",
+          "node-15",
+          "node-18",
+          "node-19"
+        ],
+        "moving_part_ids": [
+          "node-21"
+        ],
+        "expected_contact_or_mate": "opposing-face candidates ~0.52 to dianxin plates; closed -Y face plate",
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            1,
+            0
+          ],
+          "pose_confidence": "Low",
+          "evidence_ids": [
+            "ev-l1-tree",
+            "ev-l2-ves-front"
+          ]
+        },
+        "verification_need": [
+          "confirm node-21 obstruction and +Y insertion direction; not visually verified"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-l1-tree"
+          ],
+          "B_M": [
+            "ev-l1-tree"
+          ],
+          "F": [
+            "ev-l3-contacts"
+          ],
+          "Theta": [
+            "ev-l2-ves-front"
+          ],
+          "Gamma": [
+            "ev-l1-tree"
+          ]
+        }
+      }
+    }
+  ],
+  "open_risks": [
+    {
+      "risk_id": "r-insertion-direction",
+      "description": "Insertion direction for the internal stack (+Y vs +Z) is unverified; node-21 obstruction not proven.",
+      "affected_parts": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-21"
+      ],
+      "affected_steps": [
+        "s3",
+        "s7"
+      ],
+      "evidence_ids": [
+        "ev-l1-tree",
+        "ev-l2-ves-front",
+        "ev-l3-contacts"
+      ],
+      "severity": "High",
+      "recommended_review": "Run side view and move-preview or section sweep before finalizing."
+    },
+    {
+      "risk_id": "r-fastening-unknown",
+      "description": "Fastening method, torque, and fastener presence are unknown; no fastener-like parts identified.",
+      "affected_parts": [
+        "node-16",
+        "node-17",
+        "node-18",
+        "node-19",
+        "node-21"
+      ],
+      "affected_steps": [
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "evidence_ids": [
+        "ev-l0-model",
+        "ev-l1-tree"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Obtain process input on fastening."
+    }
+  ],
+  "knowledge_gaps": [
+    {
+      "gap_id": "g-stack-order",
+      "target": "s3",
+      "reason": "Stack order and insertion direction rely on L1 bbox + L3 heuristic only; visual evidence below q_min.",
+      "current_best_level": "L3_heuristic_candidate",
+      "evidence_ids": [
+        "ev-l1-tree",
+        "ev-l3-contacts"
+      ],
+      "affected_parts": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13"
+      ],
+      "affected_steps": [
+        "s3"
+      ],
+      "missing_evidence": [
+        "side view showing Z stack",
+        "move preview for +Y insertion"
+      ],
+      "max_evidence_rounds_exhausted": true,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "g-blocker",
+      "target": "s7",
+      "reason": "node-21 obstruction and +Y insertion direction not visually verified.",
+      "current_best_level": "L2_visual_artifact",
+      "evidence_ids": [
+        "ev-l1-tree",
+        "ev-l2-ves-front",
+        "ev-l3-contacts"
+      ],
+      "affected_parts": [
+        "node-21"
+      ],
+      "affected_steps": [
+        "s7"
+      ],
+      "missing_evidence": [
+        "section sweep normal to Y",
+        "move preview"
+      ],
+      "max_evidence_rounds_exhausted": true,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "tool_choice": "none",
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 17066,
+          "sha256": "b49690a25bf004e264b624961423cfe0a8fc1f3428aec868dd2522b2c726dbec"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 2127,
+        "sha256": "d73b7ddea9cfd7b4503a4fa49f3210d0aa1aaee680d97830595bb692e6e810a6"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 37,
+        "sha256": "b4efe3df0a53da98dbb40611d2e8a3d4d30f33523bf7f5cd789c0dfc2ac71136"
+      },
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 1724,
+        "sha256": "d65cae2b6bee381c11b5f991ea127d990f40e704dfd2af1b7345aeedd051556d"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 575,
+          "sha256": "eebec2b8784b85c797429bc66bbf82f6333a688ab5af1f76127a7b6fbcd2323d"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "characters": 77,
+          "sha256": "a99155f92ce8c23f1922a21bdb958d0927317b3c80bcfe79eef72ad877d57a51"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 72588,
+          "sha256": "334962a342ba513a362258d413ed38b9ca42bfd77c700d13f5a7f0a4db3c7e60"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 156,
+        "sha256": "e370112fbb3f69defd95ede21fc2ca0fbb840c668e87da4d46a2e2441584ca36"
+      },
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 575,
+          "sha256": "c974a8bdaa0a59a6982df2a7816d8a9f28398bff9f63804ad345245e17f76b45"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "characters": 77,
+          "sha256": "a99155f92ce8c23f1922a21bdb958d0927317b3c80bcfe79eef72ad877d57a51"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 52324,
+          "sha256": "42a0e0fa5c1ae5e95d8047165c1f1abe6cecc58261b1e1726453189d9701d516"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 141,
+        "sha256": "89e0bf62982d9b176d367381d8e899e085972cafb6eb496eb3942b86e443ca0c"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "cad_render_part_multiview",
+    "cad_render_contact_pair_multiview",
+    "cad_render_view",
+    "cad_render_section_view",
+    "cad_render_move_preview"
+  ],
+  "request_body_sha256": "0c9b3c2baa33fc120db9178a5ba42dd6f11bd777de91f83cbca43f70d54968f2",
+  "http_status": 200,
+  "latency_to_headers_s": 5.340557200019248,
+  "reply": {
+    "id": "55cb2d78-eb5f-4bec-8799-308c423f865e",
+    "object": "chat.completion",
+    "created": 1797053465,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"schema_version\":\"step-to-process/visual-evidence/v1\",\"project_id\":\"3f85f5b4-84d2-4670-b598-0e143402fcb2\",\"target_type\":\"evidence_scout\",\"intended_claim\":\"The assembly is a stack of 11 plate-like occurrences (node-3..node-13) sandwiched between two thin insulating plates (node-15 above at z=-15..0, node-14 below at z=-305.9..-290.9), enclosed by two end plates (node-16 at z=0..30, node-17 at z=-335.9..-305.9), two side plates (node-18 at x=-135..-130, node-19 at x=130..135), one bottom plate (node-20 at y=80..92) and one slotted/partition plate (node-21 at y=-90..-80, 106 faces). The stack axis is Z; the open insertion direction for the internal stack is +Y (toward y=+92) and the -Y side is closed by node-21.\",\"part_ids\":[\"node-3\",\"node-4\",\"node-5\",\"node-6\",\"node-7\",\"node-8\",\"node-9\",\"node-10\",\"node-11\",\"node-12\",\"node-13\",\"node-14\",\"node-15\",\"node-16\",\"node-17\",\"node-18\",\"node-19\",\"node-20\",\"node-21\"],\"face_ids\":[],\"pair_id\":null,\"selected_evidence_id\":\"cand-front-900\",\"selected_image_path\":\"[local-path]\",\"selected_source_tool\":\"cad_render_view\",\"candidates\":[{\"candidate_id\":\"cand-iso-200\",\"source_tool\":\"cad_render_view\",\"image_path\":\"[local-path]\",\"view_name\":\"iso (azimuth 45, elevation 30, distance 200)\",\"target_parts_visible\":\"no\",\"target_faces_visible\":\"no\",\"direction_visible\":\"no\",\"occlusion_level\":\"high\",\"framing_quality\":\"poor\",\"state_hygiene\":\"clean\",\"supports_claim\":\"no\",\"rationale\":\"Camera distance 200 mm is far too close for a ~270 mm tall assembly; the frame is filled by a few large plate faces (one orange, one blue/green) and the rest of the assembly is cropped out. No stack, no enclosure, no axis readable.\",\"target_area_ratio\":0.35,\"occlusion_ratio\":0.85,\"quality_score\":0.12,\"limitations\":[\"camera inside/too close to model\",\"assembly cropped out of frame\",\"no stack or enclosure readable\",\"no direction cue\"]},{\"candidate_id\":\"cand-front-900\",\"source_tool\":\"cad_render_view\",\"image_path\":\"[local-path]\",\"view_name\":\"front (azimuth 0, elevation 0, distance 900)\",\"target_parts_visible\":\"partial\",\"target_faces_visible\":\"partial\",\"direction_visible\":\"partial\",\"occlusion_level\":\"medium\",\"framing_quality\":\"good\",\"state_hygiene\":\"clean\",\"supports_claim\":\"partial\",\"rationale\":\"Whole assembly is framed and centred. Visible: a large flat rectangular face (the -Y facing plate, consistent with node-21 at y=-90..-80) with four window/partition cut-outs and circular bosses, plus a blue end plate band at the top and another at the bottom, and thin side strips at left/right. This supports the existence of a closed -Y face plate and of top/bottom end plates, and shows the assembly is a flat, plate-dominated box. It does NOT resolve the internal 11-plate stack, the two insulating plates, or the Z stack axis, because the front view looks straight down -Y and the internal stack is hidden behind node-21.\",\"target_area_ratio\":0.42,\"occlusion_ratio\":0.35,\"quality_score\":0.58,\"limitations\":[\"internal stack node-3..node-13 not visible (hidden behind the -Y face plate)\",\"insulating plates node-14/node-15 not identifiable\",\"Z stack axis not directly readable from a front view\",\"+Y insertion direction not shown (no arrow, no move preview)\",\"node-21 identity inferred from position/face count, not from a face-id overlay\"]}],\"evidence_quality\":\"Low\",\"q_min\":0.65,\"selected_quality_score\":0.58,\"hard_thresholds_met\":false,\"selection_reason\":\"Only two renders were possible within the 3-round budget. The iso render failed the framing gate outright. The front render at distance 900 is the only usable artifact: it is clean, well framed, and shows the closed -Y face plate plus the top/bottom end plates, which partially supports the enclosure part of the claim. It falls below q_min=0.65 because the internal stack, the insulating plates, the Z stack axis and the +Y insertion direction are all unverified.\",\"recapture_recommendation\":\"Re-run with a reset view state and a left or right side view (azimuth 90 or 270, elevation 0, distance ~900) so the Z stack axis and the 11-plate sandwich between node-14/node-15 and node-16/node-17 become visible edge-on. Then run cad_render_move_preview on node-8 (dianxin 6) with direction [0,1,0] and distance 60 to test the +Y clearance claim and to show whether node-21 obstructs it. If the internal stack is still hidden, request a section sweep (cad_collect_visual_evidence mode=section_sweep or cad_render_target_section) on a plane normal to Y at y~0 — note both were unavailable in this harness, so APO should record a KnowledgeGap for the +Y insertion direction and for node-21 obstruction if no section tool becomes available.\",\"final_note\":\"Claims NOT supported by the captured images: (1) that the internal stack is 11 plate-like occurrences node-3..node-13 — not visible; (2) that node-15 sits above at z=-15..0 and node-14 below at z=-305.9..-290.9 — not identifiable; (3) that the stack axis is Z — not directly readable from the front view; (4) that the open insertion direction is +Y — no direction cue in any image; (5) that node-21 would or would not obstruct a +Y insertion — the front view shows a closed -Y face plate with cut-outs, which is consistent with obstruction but does not prove it. Claims partially supported: the assembly is a flat plate-dominated box with end plates at top and bottom and a closed -Y face. No face ids were asserted; node-21 identity is inferred from position and face count only.\"}"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 8082,
+      "completion_tokens": 1463,
+      "total_tokens": 9545,
+      "prompt_tokens_details": {
+        "cached_tokens": 4992
+      },
+      "prompt_cache_hit_tokens": 4992,
+      "prompt_cache_miss_tokens": 3090
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 5.3408325999917
+}

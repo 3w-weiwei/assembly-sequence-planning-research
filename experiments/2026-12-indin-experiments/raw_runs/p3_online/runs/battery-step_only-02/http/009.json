@@ -1,0 +1,153 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 17066,
+          "sha256": "b49690a25bf004e264b624961423cfe0a8fc1f3428aec868dd2522b2c726dbec"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 2127,
+        "sha256": "d73b7ddea9cfd7b4503a4fa49f3210d0aa1aaee680d97830595bb692e6e810a6"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 37,
+        "sha256": "b4efe3df0a53da98dbb40611d2e8a3d4d30f33523bf7f5cd789c0dfc2ac71136"
+      },
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 1724,
+        "sha256": "d65cae2b6bee381c11b5f991ea127d990f40e704dfd2af1b7345aeedd051556d"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 575,
+          "sha256": "eebec2b8784b85c797429bc66bbf82f6333a688ab5af1f76127a7b6fbcd2323d"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "characters": 77,
+          "sha256": "a99155f92ce8c23f1922a21bdb958d0927317b3c80bcfe79eef72ad877d57a51"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 72588,
+          "sha256": "334962a342ba513a362258d413ed38b9ca42bfd77c700d13f5a7f0a4db3c7e60"
+        }
+      ],
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "cad_render_part_multiview",
+    "cad_render_contact_pair_multiview",
+    "cad_render_view",
+    "cad_render_section_view",
+    "cad_render_move_preview"
+  ],
+  "request_body_sha256": "a3ab1a3116131caeeebb072f3a9f3ec2b4178b8cb34543a3e386b0ece0c072c0",
+  "http_status": 200,
+  "latency_to_headers_s": 0.9226367000082973,
+  "reply": {
+    "id": "8eeee169-7087-45e4-9172-83243c5f5f7f",
+    "object": "chat.completion",
+    "created": 1797053463,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "The iso view is badly framed — the camera is inside/too close to the model, so the assembly is not readable. Let me try a front view with a larger distance.",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_dh311mIiwzcnvA24GR7C5176",
+              "type": "function",
+              "function": {
+                "name": "cad_render_view",
+                "arguments": "{\"color_mode\": \"part\", \"project_id\": \"3f85f5b4-84d2-4670-b598-0e143402fcb2\", \"view\": {\"preset\": \"front\", \"distance\": 900, \"image_max_size\": 1024}}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 11447,
+      "completion_tokens": 151,
+      "total_tokens": 11598,
+      "prompt_tokens_details": {
+        "cached_tokens": 10624
+      },
+      "prompt_cache_hit_tokens": 10624,
+      "prompt_cache_miss_tokens": 823
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 0.9227992999949493
+}

@@ -1,0 +1,2137 @@
+{
+  "ok": true,
+  "valid": false,
+  "report": {
+    "schema_version": "step-to-process/evidence-gate-report/v1",
+    "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+    "valid": false,
+    "issues": [
+      {
+        "issue_id": "gap-step-s1-1",
+        "severity": "Medium",
+        "target": "s1",
+        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+        "evidence_ids": [
+          "ev-L1-assembly-tree"
+        ],
+        "action": "knowledge_gap_added"
+      },
+      {
+        "issue_id": "gap-step-s3-2",
+        "severity": "Medium",
+        "target": "s3",
+        "reason": "Geometric feasibility gate rejected the candidate path.",
+        "evidence_ids": [
+          "ev-LKG-mating",
+          "ev-L2-pfa-node4"
+        ],
+        "action": "knowledge_gap_added"
+      },
+      {
+        "issue_id": "gap-step-s8-3",
+        "severity": "Medium",
+        "target": "s8",
+        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+        "evidence_ids": [],
+        "action": "knowledge_gap_added"
+      },
+      {
+        "issue_id": "gap-step-s10-4",
+        "severity": "Medium",
+        "target": "s10",
+        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+        "evidence_ids": [],
+        "action": "knowledge_gap_added"
+      }
+    ],
+    "added_gap_ids": [
+      "gap-step-s1-1",
+      "gap-step-s3-2",
+      "gap-step-s8-3",
+      "gap-step-s10-4"
+    ],
+    "downgraded_steps": [],
+    "downgraded_edges": [],
+    "candidate_states": {}
+  },
+  "plan": {
+    "schema_version": "step-to-process/assembly-plan/v1",
+    "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+    "model_summary": "15-part machine flat-jaw vise (虎钳装配体_complete.STEP), mm units, triangulated mesh; base casting node-2 with nut block node-3, moving jaw node-4, spindle node-12, two jaw plates node-5/node-8, four M8 screws node-6/7/9/10, special screw node-11, and spindle end stack node-13/14/15/16.",
+    "part_analyses": [
+      {
+        "part_id": "node-2",
+        "name": "固定钳身",
+        "basic_features": [],
+        "geometry_summary": "",
+        "contact_relations": [],
+        "removal_directions": [],
+        "install_directions": [],
+        "clamping_category": null,
+        "candidate_grasp_surfaces": [],
+        "process_accessibility": "unknown",
+        "evidence_ids": [],
+        "assumptions": [],
+        "confidence": "Unknown"
+      },
+      {
+        "part_id": "node-3",
+        "name": "螺母",
+        "basic_features": [],
+        "geometry_summary": "",
+        "contact_relations": [],
+        "removal_directions": [],
+        "install_directions": [],
+        "clamping_category": null,
+        "candidate_grasp_surfaces": [],
+        "process_accessibility": "unknown",
+        "evidence_ids": [],
+        "assumptions": [],
+        "confidence": "Unknown"
+      },
+      {
+        "part_id": "node-4",
+        "name": "活动钳身",
+        "basic_features": [],
+        "geometry_summary": "",
+        "contact_relations": [],
+        "removal_directions": [],
+        "install_directions": [],
+        "clamping_category": null,
+        "candidate_grasp_surfaces": [],
+        "process_accessibility": "unknown",
+        "evidence_ids": [],
+        "assumptions": [],
+        "confidence": "Unknown"
+      },
+      {
+        "part_id": "node-5",
+        "name": "护口板１",
+        "basic_features": [],
+        "geometry_summary": "",
+        "contact_relations": [],
+        "removal_directions": [],
+        "install_directions": [],
+        "clamping_category": null,
+        "candidate_grasp_surfaces": [],
+        "process_accessibility": "unknown",
+        "evidence_ids": [],
+        "assumptions": [],
+        "confidence": "Unknown"
+      },
+      {
+        "part_id": "node-6",
+        "name": "螺丝钉1",
+        "basic_features": [],
+        "geometry_summary": "",
+        "contact_relations": [],
+        "removal_directions": [],
+        "install_directions": [],
+        "clamping_category": null,
+        "candidate_grasp_surfaces": [],
+        "process_accessibility": "unknown",
+        "evidence_ids": [],
+        "assumptions": [],
+        "confidence": "Unknown"
+      },
+      {
+        "part_id": "node-7",
+        "name": "螺丝钉2",
+        "basic_features": [],
+        "geometry_summary": "",
+        "contact_relations": [],
+        "removal_directions": [],
+        "install_directions": [],
+        "clamping_category": null,
+        "candidate_grasp_surfaces": [],
+        "process_accessibility": "unknown",
+        "evidence_ids": [],
+        "assumptions": [],
+        "confidence": "Unknown"
+      },
+      {
+        "part_id": "node-8",
+        "name": "护口板2",
+        "basic_features": [],
+        "geometry_summary": "",
+        "contact_relations": [],
+        "removal_directions": [],
+        "install_directions": [],
+        "clamping_category": null,
+        "candidate_grasp_surfaces": [],
+        "process_accessibility": "unknown",
+        "evidence_ids": [],
+        "assumptions": [],
+        "confidence": "Unknown"
+      },
+      {
+        "part_id": "node-9",
+        "name": "螺丝钉3",
+        "basic_features": [],
+        "geometry_summary": "",
+        "contact_relations": [],
+        "removal_directions": [],
+        "install_directions": [],
+        "clamping_category": null,
+        "candidate_grasp_surfaces": [],
+        "process_accessibility": "unknown",
+        "evidence_ids": [],
+        "assumptions": [],
+        "confidence": "Unknown"
+      },
+      {
+        "part_id": "node-10",
+        "name": "螺丝钉4",
+        "basic_features": [],
+        "geometry_summary": "",
+        "contact_relations": [],
+        "removal_directions": [],
+        "install_directions": [],
+        "clamping_category": null,
+        "candidate_grasp_surfaces": [],
+        "process_accessibility": "unknown",
+        "evidence_ids": [],
+        "assumptions": [],
+        "confidence": "Unknown"
+      },
+      {
+        "part_id": "node-11",
+        "name": "螺钉",
+        "basic_features": [],
+        "geometry_summary": "",
+        "contact_relations": [],
+        "removal_directions": [],
+        "install_directions": [],
+        "clamping_category": null,
+        "candidate_grasp_surfaces": [],
+        "process_accessibility": "unknown",
+        "evidence_ids": [],
+        "assumptions": [],
+        "confidence": "Unknown"
+      },
+      {
+        "part_id": "node-12",
+        "name": "螺杆",
+        "basic_features": [],
+        "geometry_summary": "",
+        "contact_relations": [],
+        "removal_directions": [],
+        "install_directions": [],
+        "clamping_category": null,
+        "candidate_grasp_surfaces": [],
+        "process_accessibility": "unknown",
+        "evidence_ids": [],
+        "assumptions": [],
+        "confidence": "Unknown"
+      },
+      {
+        "part_id": "node-13",
+        "name": "垫圈",
+        "basic_features": [],
+        "geometry_summary": "",
+        "contact_relations": [],
+        "removal_directions": [],
+        "install_directions": [],
+        "clamping_category": null,
+        "candidate_grasp_surfaces": [],
+        "process_accessibility": "unknown",
+        "evidence_ids": [],
+        "assumptions": [],
+        "confidence": "Unknown"
+      },
+      {
+        "part_id": "node-14",
+        "name": "圆环",
+        "basic_features": [],
+        "geometry_summary": "",
+        "contact_relations": [],
+        "removal_directions": [],
+        "install_directions": [],
+        "clamping_category": null,
+        "candidate_grasp_surfaces": [],
+        "process_accessibility": "unknown",
+        "evidence_ids": [],
+        "assumptions": [],
+        "confidence": "Unknown"
+      },
+      {
+        "part_id": "node-15",
+        "name": "Backup of 圆杆",
+        "basic_features": [],
+        "geometry_summary": "",
+        "contact_relations": [],
+        "removal_directions": [],
+        "install_directions": [],
+        "clamping_category": null,
+        "candidate_grasp_surfaces": [],
+        "process_accessibility": "unknown",
+        "evidence_ids": [],
+        "assumptions": [],
+        "confidence": "Unknown"
+      },
+      {
+        "part_id": "node-16",
+        "name": "垫圈1",
+        "basic_features": [],
+        "geometry_summary": "",
+        "contact_relations": [],
+        "removal_directions": [],
+        "install_directions": [],
+        "clamping_category": null,
+        "candidate_grasp_surfaces": [],
+        "process_accessibility": "unknown",
+        "evidence_ids": [],
+        "assumptions": [],
+        "confidence": "Unknown"
+      }
+    ],
+    "evidence_trace": [
+      {
+        "evidence_id": "ev-L0-model-summary",
+        "source_tool": "cad_get_model_summary",
+        "evidence_level": "L0_metadata_fact",
+        "summary": "Project ready, 15 parts, 1 assembly, 1949 faces, mm units, mesh mode; no exact contact or motion solver.",
+        "project_id": null,
+        "part_ids": [],
+        "face_ids": [],
+        "pair_ids": [],
+        "artifact_path": null,
+        "raw_ref": null,
+        "source_label": null,
+        "source_locator": "cad_get_model_summary:084e4a89",
+        "cypher_query_id": null,
+        "confidence": "Unknown",
+        "method": null,
+        "limitations": []
+      },
+      {
+        "evidence_id": "ev-L1-assembly-tree",
+        "source_tool": "cad_get_assembly_tree",
+        "evidence_level": "L1_geometry_fact",
+        "summary": "Flat assembly of 15 part nodes under node-1 with bboxes; node-2 is largest and z-min=0.",
+        "project_id": null,
+        "part_ids": [],
+        "face_ids": [],
+        "pair_ids": [],
+        "artifact_path": null,
+        "raw_ref": null,
+        "source_label": null,
+        "source_locator": "cad_get_assembly_tree:node-1..node-16",
+        "cypher_query_id": null,
+        "confidence": "Unknown",
+        "method": null,
+        "limitations": []
+      },
+      {
+        "evidence_id": "ev-L3-contact-pairs",
+        "source_tool": "cad_get_contact_pairs",
+        "evidence_level": "L3_heuristic_candidate",
+        "summary": "Bbox/normal/area heuristic contact candidates: spindle-nut, nut-moving jaw, spindle-body, jaw-plate-screw, end-stack pairs.",
+        "project_id": null,
+        "part_ids": [],
+        "face_ids": [],
+        "pair_ids": [],
+        "artifact_path": null,
+        "raw_ref": null,
+        "source_label": null,
+        "source_locator": "cad_get_contact_pairs:bbox_normal_area_heuristic",
+        "cypher_query_id": null,
+        "confidence": "Unknown",
+        "method": null,
+        "limitations": []
+      },
+      {
+        "evidence_id": "ev-L2-ves-scout-iso",
+        "source_tool": "visual-evidence-selector",
+        "evidence_level": "L2_visual_artifact",
+        "summary": "Two clean iso views confirm fixed body as main casting, spindle through body, moving jaw on body with serrated plates, and end stack; nut block, four screws, washer ordering unresolved.",
+        "project_id": null,
+        "part_ids": [],
+        "face_ids": [],
+        "pair_ids": [],
+        "artifact_path": null,
+        "raw_ref": null,
+        "source_label": null,
+        "source_locator": "cand-iso-01/cand-iso-02",
+        "cypher_query_id": null,
+        "confidence": "Unknown",
+        "method": null,
+        "limitations": []
+      },
+      {
+        "evidence_id": "ev-L2-pfa-node4",
+        "source_tool": "part-feature-analyzer",
+        "evidence_level": "L2_visual_artifact",
+        "summary": "node-4 is a slab-like plate with dominant parallel top/bottom planar faces, side protrusions and an end step; cylindrical faces unresolved as bores or bosses.",
+        "project_id": null,
+        "part_ids": [],
+        "face_ids": [],
+        "pair_ids": [],
+        "artifact_path": null,
+        "raw_ref": null,
+        "source_label": null,
+        "source_locator": "part-feature-analyzer:node-4",
+        "cypher_query_id": null,
+        "confidence": "Unknown",
+        "method": null,
+        "limitations": []
+      },
+      {
+        "evidence_id": "ev-LKG-bom-mapping",
+        "source_tool": "knowledge-retriever",
+        "evidence_level": "L_KG_traceable_triple",
+        "summary": "BOM-to-STEP mapping confirmed: 固定钳座=node-2, 螺母块=node-3, 活动钳身=node-4, 钳口板=node-5/node-8, 内六角螺钉=node-6/7/9/10, 螺杆=node-12, 垫圈=node-13/node-16.",
+        "project_id": null,
+        "part_ids": [],
+        "face_ids": [],
+        "pair_ids": [],
+        "artifact_path": null,
+        "raw_ref": null,
+        "source_label": null,
+        "source_locator": "kra-q-vise-084e4a89:t26-t34",
+        "cypher_query_id": null,
+        "confidence": "Unknown",
+        "method": null,
+        "limitations": []
+      },
+      {
+        "evidence_id": "ev-LKG-mating",
+        "source_tool": "knowledge-retriever",
+        "evidence_level": "L_KG_traceable_triple",
+        "summary": "Mating triples: body-moving jaw sliding guide, nut block nested in moving jaw, spindle-nut threaded pair, spindle in body bore φ18H8/f7, jaw plates on carriers, special screw M10x1 from above moving jaw, washers on body end faces.",
+        "project_id": null,
+        "part_ids": [],
+        "face_ids": [],
+        "pair_ids": [],
+        "artifact_path": null,
+        "raw_ref": null,
+        "source_label": null,
+        "source_locator": "kra-q-vise-084e4a89:t10-t22",
+        "cypher_query_id": null,
+        "confidence": "Unknown",
+        "method": null,
+        "limitations": []
+      },
+      {
+        "evidence_id": "ev-LKG-actions-tools",
+        "source_tool": "knowledge-retriever",
+        "evidence_level": "L0_kg_document_fact",
+        "summary": "Technical requirements: clean parts before assembly, lubricate moving contact faces, no hammering on fasteners, symmetric staggered tightening, torque wrench where specified.",
+        "project_id": null,
+        "part_ids": [],
+        "face_ids": [],
+        "pair_ids": [],
+        "artifact_path": null,
+        "raw_ref": null,
+        "source_label": null,
+        "source_locator": "Design:p27,p28",
+        "cypher_query_id": null,
+        "confidence": "Unknown",
+        "method": null,
+        "limitations": []
+      }
+    ],
+    "knowledge_retrievals": [],
+    "constraint_dag": {
+      "nodes": [
+        {
+          "node_id": "s1",
+          "label": "Base placement of fixed body",
+          "parts": [],
+          "subassembly_id": null,
+          "assembly_type": "unknown",
+          "interface_spec": {
+            "process_primitive": "unknown",
+            "field_evidence_ids": {},
+            "base_part_ids": [],
+            "moving_part_ids": [],
+            "role_assignments": [],
+            "assembly_surfaces": [],
+            "pose_requirement": {
+              "approach_direction": null,
+              "insertion_axis": null,
+              "rotation_axis": null,
+              "required_rotation": null,
+              "orientation_constraints": [],
+              "pose_confidence": "Unknown",
+              "evidence_ids": []
+            },
+            "tooling_requirement": {
+              "gripper_type": "unknown",
+              "fixture_type": null,
+              "grasp_surfaces": [],
+              "keep_clear_surfaces": [],
+              "required_capabilities": [],
+              "missing_inputs": [],
+              "confidence": "Unknown"
+            },
+            "expected_contact_or_mate": null,
+            "verification_need": [],
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        {
+          "node_id": "s2",
+          "label": "Nut block into moving jaw seat",
+          "parts": [],
+          "subassembly_id": null,
+          "assembly_type": "unknown",
+          "interface_spec": {
+            "process_primitive": "unknown",
+            "field_evidence_ids": {},
+            "base_part_ids": [],
+            "moving_part_ids": [],
+            "role_assignments": [],
+            "assembly_surfaces": [],
+            "pose_requirement": {
+              "approach_direction": null,
+              "insertion_axis": null,
+              "rotation_axis": null,
+              "required_rotation": null,
+              "orientation_constraints": [],
+              "pose_confidence": "Unknown",
+              "evidence_ids": []
+            },
+            "tooling_requirement": {
+              "gripper_type": "unknown",
+              "fixture_type": null,
+              "grasp_surfaces": [],
+              "keep_clear_surfaces": [],
+              "required_capabilities": [],
+              "missing_inputs": [],
+              "confidence": "Unknown"
+            },
+            "expected_contact_or_mate": null,
+            "verification_need": [],
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        {
+          "node_id": "s3",
+          "label": "Moving jaw onto body guide",
+          "parts": [],
+          "subassembly_id": null,
+          "assembly_type": "unknown",
+          "interface_spec": {
+            "process_primitive": "unknown",
+            "field_evidence_ids": {},
+            "base_part_ids": [],
+            "moving_part_ids": [],
+            "role_assignments": [],
+            "assembly_surfaces": [],
+            "pose_requirement": {
+              "approach_direction": null,
+              "insertion_axis": null,
+              "rotation_axis": null,
+              "required_rotation": null,
+              "orientation_constraints": [],
+              "pose_confidence": "Unknown",
+              "evidence_ids": []
+            },
+            "tooling_requirement": {
+              "gripper_type": "unknown",
+              "fixture_type": null,
+              "grasp_surfaces": [],
+              "keep_clear_surfaces": [],
+              "required_capabilities": [],
+              "missing_inputs": [],
+              "confidence": "Unknown"
+            },
+            "expected_contact_or_mate": null,
+            "verification_need": [],
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        {
+          "node_id": "s4",
+          "label": "Spindle through body bore into nut block",
+          "parts": [],
+          "subassembly_id": null,
+          "assembly_type": "unknown",
+          "interface_spec": {
+            "process_primitive": "unknown",
+            "field_evidence_ids": {},
+            "base_part_ids": [],
+            "moving_part_ids": [],
+            "role_assignments": [],
+            "assembly_surfaces": [],
+            "pose_requirement": {
+              "approach_direction": null,
+              "insertion_axis": null,
+              "rotation_axis": null,
+              "required_rotation": null,
+              "orientation_constraints": [],
+              "pose_confidence": "Unknown",
+              "evidence_ids": []
+            },
+            "tooling_requirement": {
+              "gripper_type": "unknown",
+              "fixture_type": null,
+              "grasp_surfaces": [],
+              "keep_clear_surfaces": [],
+              "required_capabilities": [],
+              "missing_inputs": [],
+              "confidence": "Unknown"
+            },
+            "expected_contact_or_mate": null,
+            "verification_need": [],
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        {
+          "node_id": "s5",
+          "label": "Left end stack ring/washer",
+          "parts": [],
+          "subassembly_id": null,
+          "assembly_type": "unknown",
+          "interface_spec": {
+            "process_primitive": "unknown",
+            "field_evidence_ids": {},
+            "base_part_ids": [],
+            "moving_part_ids": [],
+            "role_assignments": [],
+            "assembly_surfaces": [],
+            "pose_requirement": {
+              "approach_direction": null,
+              "insertion_axis": null,
+              "rotation_axis": null,
+              "required_rotation": null,
+              "orientation_constraints": [],
+              "pose_confidence": "Unknown",
+              "evidence_ids": []
+            },
+            "tooling_requirement": {
+              "gripper_type": "unknown",
+              "fixture_type": null,
+              "grasp_surfaces": [],
+              "keep_clear_surfaces": [],
+              "required_capabilities": [],
+              "missing_inputs": [],
+              "confidence": "Unknown"
+            },
+            "expected_contact_or_mate": null,
+            "verification_need": [],
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        {
+          "node_id": "s6",
+          "label": "Right end washer",
+          "parts": [],
+          "subassembly_id": null,
+          "assembly_type": "unknown",
+          "interface_spec": {
+            "process_primitive": "unknown",
+            "field_evidence_ids": {},
+            "base_part_ids": [],
+            "moving_part_ids": [],
+            "role_assignments": [],
+            "assembly_surfaces": [],
+            "pose_requirement": {
+              "approach_direction": null,
+              "insertion_axis": null,
+              "rotation_axis": null,
+              "required_rotation": null,
+              "orientation_constraints": [],
+              "pose_confidence": "Unknown",
+              "evidence_ids": []
+            },
+            "tooling_requirement": {
+              "gripper_type": "unknown",
+              "fixture_type": null,
+              "grasp_surfaces": [],
+              "keep_clear_surfaces": [],
+              "required_capabilities": [],
+              "missing_inputs": [],
+              "confidence": "Unknown"
+            },
+            "expected_contact_or_mate": null,
+            "verification_need": [],
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        {
+          "node_id": "s7",
+          "label": "Jaw plates on carriers",
+          "parts": [],
+          "subassembly_id": null,
+          "assembly_type": "unknown",
+          "interface_spec": {
+            "process_primitive": "unknown",
+            "field_evidence_ids": {},
+            "base_part_ids": [],
+            "moving_part_ids": [],
+            "role_assignments": [],
+            "assembly_surfaces": [],
+            "pose_requirement": {
+              "approach_direction": null,
+              "insertion_axis": null,
+              "rotation_axis": null,
+              "required_rotation": null,
+              "orientation_constraints": [],
+              "pose_confidence": "Unknown",
+              "evidence_ids": []
+            },
+            "tooling_requirement": {
+              "gripper_type": "unknown",
+              "fixture_type": null,
+              "grasp_surfaces": [],
+              "keep_clear_surfaces": [],
+              "required_capabilities": [],
+              "missing_inputs": [],
+              "confidence": "Unknown"
+            },
+            "expected_contact_or_mate": null,
+            "verification_need": [],
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        {
+          "node_id": "s8",
+          "label": "Jaw-plate screws",
+          "parts": [],
+          "subassembly_id": null,
+          "assembly_type": "unknown",
+          "interface_spec": {
+            "process_primitive": "unknown",
+            "field_evidence_ids": {},
+            "base_part_ids": [],
+            "moving_part_ids": [],
+            "role_assignments": [],
+            "assembly_surfaces": [],
+            "pose_requirement": {
+              "approach_direction": null,
+              "insertion_axis": null,
+              "rotation_axis": null,
+              "required_rotation": null,
+              "orientation_constraints": [],
+              "pose_confidence": "Unknown",
+              "evidence_ids": []
+            },
+            "tooling_requirement": {
+              "gripper_type": "unknown",
+              "fixture_type": null,
+              "grasp_surfaces": [],
+              "keep_clear_surfaces": [],
+              "required_capabilities": [],
+              "missing_inputs": [],
+              "confidence": "Unknown"
+            },
+            "expected_contact_or_mate": null,
+            "verification_need": [],
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        {
+          "node_id": "s9",
+          "label": "Special retaining screw",
+          "parts": [],
+          "subassembly_id": null,
+          "assembly_type": "unknown",
+          "interface_spec": {
+            "process_primitive": "unknown",
+            "field_evidence_ids": {},
+            "base_part_ids": [],
+            "moving_part_ids": [],
+            "role_assignments": [],
+            "assembly_surfaces": [],
+            "pose_requirement": {
+              "approach_direction": null,
+              "insertion_axis": null,
+              "rotation_axis": null,
+              "required_rotation": null,
+              "orientation_constraints": [],
+              "pose_confidence": "Unknown",
+              "evidence_ids": []
+            },
+            "tooling_requirement": {
+              "gripper_type": "unknown",
+              "fixture_type": null,
+              "grasp_surfaces": [],
+              "keep_clear_surfaces": [],
+              "required_capabilities": [],
+              "missing_inputs": [],
+              "confidence": "Unknown"
+            },
+            "expected_contact_or_mate": null,
+            "verification_need": [],
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        {
+          "node_id": "s10",
+          "label": "Function/quality check",
+          "parts": [],
+          "subassembly_id": null,
+          "assembly_type": "unknown",
+          "interface_spec": {
+            "process_primitive": "unknown",
+            "field_evidence_ids": {},
+            "base_part_ids": [],
+            "moving_part_ids": [],
+            "role_assignments": [],
+            "assembly_surfaces": [],
+            "pose_requirement": {
+              "approach_direction": null,
+              "insertion_axis": null,
+              "rotation_axis": null,
+              "required_rotation": null,
+              "orientation_constraints": [],
+              "pose_confidence": "Unknown",
+              "evidence_ids": []
+            },
+            "tooling_requirement": {
+              "gripper_type": "unknown",
+              "fixture_type": null,
+              "grasp_surfaces": [],
+              "keep_clear_surfaces": [],
+              "required_capabilities": [],
+              "missing_inputs": [],
+              "confidence": "Unknown"
+            },
+            "expected_contact_or_mate": null,
+            "verification_need": [],
+            "evidence_ids": [],
+            "confidence": "Unknown"
+          },
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        }
+      ],
+      "edges": [
+        {
+          "edge_id": "e1",
+          "source": "s1",
+          "target": "s3",
+          "dependency_type": "fixture_before",
+          "rationale": "Moving jaw rides on the fixed body sliding guide; body must be placed first.",
+          "evidence_ids": [
+            "ev-LKG-mating",
+            "ev-L1-assembly-tree"
+          ],
+          "source_rule": "phi_6_fixture_before",
+          "constraint_strength": "hard",
+          "evidence_levels": [
+            "L_KG_traceable_triple",
+            "L1_geometry_fact"
+          ],
+          "is_hard_constraint": true,
+          "confidence": "High"
+        },
+        {
+          "edge_id": "e2",
+          "source": "s2",
+          "target": "s3",
+          "dependency_type": "enclosure_priority",
+          "rationale": "Nut block nests inside the moving jaw internal seat, so it must be inserted before the jaw closes over it.",
+          "evidence_ids": [
+            "ev-LKG-mating",
+            "ev-L3-contact-pairs"
+          ],
+          "source_rule": "phi_1_enclosure_priority",
+          "constraint_strength": "hard",
+          "evidence_levels": [
+            "L_KG_traceable_triple",
+            "L3_heuristic_candidate"
+          ],
+          "is_hard_constraint": true,
+          "confidence": "Medium"
+        },
+        {
+          "edge_id": "e3",
+          "source": "s2",
+          "target": "s4",
+          "dependency_type": "mating_order",
+          "rationale": "Spindle threads into the nut block; nut block must be present.",
+          "evidence_ids": [
+            "ev-LKG-mating"
+          ],
+          "source_rule": "phi_7_mating_order",
+          "constraint_strength": "hard",
+          "evidence_levels": [
+            "L_KG_traceable_triple"
+          ],
+          "is_hard_constraint": true,
+          "confidence": "High"
+        },
+        {
+          "edge_id": "e4",
+          "source": "s1",
+          "target": "s4",
+          "dependency_type": "spatial_precedence",
+          "rationale": "Spindle passes through the fixed body bore φ18H8/f7.",
+          "evidence_ids": [
+            "ev-LKG-mating",
+            "ev-L3-contact-pairs"
+          ],
+          "source_rule": "phi_2_spatial_precedence",
+          "constraint_strength": "hard",
+          "evidence_levels": [
+            "L_KG_traceable_triple",
+            "L3_heuristic_candidate"
+          ],
+          "is_hard_constraint": true,
+          "confidence": "High"
+        },
+        {
+          "edge_id": "e5",
+          "source": "s4",
+          "target": "s5",
+          "dependency_type": "mating_sequence",
+          "rationale": "Left end ring/washer stack mounts on the spindle end after the spindle is in place.",
+          "evidence_ids": [
+            "ev-LKG-mating",
+            "ev-L3-contact-pairs"
+          ],
+          "source_rule": "phi_7_mating_order",
+          "constraint_strength": "soft",
+          "evidence_levels": [
+            "L_KG_traceable_triple",
+            "L3_heuristic_candidate"
+          ],
+          "is_hard_constraint": false,
+          "confidence": "Medium"
+        },
+        {
+          "edge_id": "e6",
+          "source": "s4",
+          "target": "s6",
+          "dependency_type": "mating_sequence",
+          "rationale": "Right end washer bears on the body right end face around the spindle.",
+          "evidence_ids": [
+            "ev-LKG-mating",
+            "ev-L3-contact-pairs"
+          ],
+          "source_rule": "phi_7_mating_order",
+          "constraint_strength": "soft",
+          "evidence_levels": [
+            "L_KG_traceable_triple",
+            "L3_heuristic_candidate"
+          ],
+          "is_hard_constraint": false,
+          "confidence": "Medium"
+        },
+        {
+          "edge_id": "e7",
+          "source": "s3",
+          "target": "s7",
+          "dependency_type": "spatial_precedence",
+          "rationale": "Jaw plate node-5 mounts on the moving jaw; node-8 on the fixed body.",
+          "evidence_ids": [
+            "ev-LKG-mating",
+            "ev-L2-ves-scout-iso"
+          ],
+          "source_rule": "phi_2_spatial_precedence",
+          "constraint_strength": "hard",
+          "evidence_levels": [
+            "L_KG_traceable_triple",
+            "L2_visual_artifact"
+          ],
+          "is_hard_constraint": true,
+          "confidence": "High"
+        },
+        {
+          "edge_id": "e8",
+          "source": "s7",
+          "target": "s8",
+          "dependency_type": "fastener_after",
+          "rationale": "Four M8 screws fasten the jaw plates through countersunk holes.",
+          "evidence_ids": [
+            "ev-LKG-mating",
+            "ev-LKG-actions-tools"
+          ],
+          "source_rule": "phi_3_fastener_after",
+          "constraint_strength": "hard",
+          "evidence_levels": [
+            "L_KG_traceable_triple",
+            "L0_kg_document_fact"
+          ],
+          "is_hard_constraint": true,
+          "confidence": "High"
+        },
+        {
+          "edge_id": "e9",
+          "source": "s2",
+          "target": "s9",
+          "dependency_type": "fastening_prerequisite",
+          "rationale": "Special screw M10x1 retains the nut block from above the moving jaw.",
+          "evidence_ids": [
+            "ev-LKG-mating",
+            "ev-L3-contact-pairs"
+          ],
+          "source_rule": "phi_3_fastener_after",
+          "constraint_strength": "hard",
+          "evidence_levels": [
+            "L_KG_traceable_triple",
+            "L3_heuristic_candidate"
+          ],
+          "is_hard_constraint": true,
+          "confidence": "Medium"
+        },
+        {
+          "edge_id": "e10",
+          "source": "s8",
+          "target": "s10",
+          "dependency_type": "quality_gate_precedence",
+          "rationale": "Function check after all fasteners and end stack are installed.",
+          "evidence_ids": [
+            "ev-LKG-actions-tools"
+          ],
+          "source_rule": "phi_7_mating_order",
+          "constraint_strength": "soft",
+          "evidence_levels": [
+            "L0_kg_document_fact"
+          ],
+          "is_hard_constraint": false,
+          "confidence": "Medium"
+        }
+      ],
+      "unresolved_cycles": []
+    },
+    "sequence_steps": [
+      {
+        "step_id": "s1",
+        "label": "Place fixed body as base",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "process_primitive": "loading",
+        "operation": "Load and locate node-2 固定钳身 on the workstation fixture as the base casting.",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {
+            "prim": [
+              "ev-L1-assembly-tree"
+            ],
+            "B_M": [
+              "ev-L1-assembly-tree"
+            ],
+            "F": [
+              "ev-LKG-mating"
+            ],
+            "Theta": [
+              "ev-L1-assembly-tree"
+            ],
+            "Gamma": [
+              "ev-LKG-mating"
+            ]
+          },
+          "base_part_ids": [],
+          "moving_part_ids": [
+            "node-2"
+          ],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [
+              "bottom face down, spindle bore axis along x"
+            ],
+            "pose_confidence": "Medium",
+            "evidence_ids": [
+              "ev-L1-assembly-tree"
+            ]
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": "base datum on fixture; z-min face at z=0",
+          "verification_need": [
+            "confirm body seated and bore axis horizontal"
+          ],
+          "evidence_ids": [],
+          "confidence": "High"
+        },
+        "direction": null,
+        "prerequisites": [],
+        "blockers_resolved": [],
+        "data_evidence_ids": [],
+        "visual_evidence_ids": [],
+        "best_visual_evidence_id": null,
+        "assumptions": [],
+        "risks": [
+          "Step process intent does not meet tau=L2_or_LKG."
+        ],
+        "confidence": "Unknown",
+        "requires_geometric_validation": false,
+        "geometric_feasibility": null
+      },
+      {
+        "step_id": "s2",
+        "label": "Insert nut block into moving jaw seat",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "process_primitive": "planar_mating",
+        "operation": "Place node-3 螺母 into the internal seat of node-4 活动钳身 before the jaw is mounted.",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {
+            "prim": [
+              "ev-LKG-mating"
+            ],
+            "B_M": [
+              "ev-LKG-mating"
+            ],
+            "F": [
+              "ev-L3-contact-pairs"
+            ],
+            "Theta": [
+              "ev-LKG-mating"
+            ],
+            "Gamma": [
+              "ev-LKG-mating"
+            ]
+          },
+          "base_part_ids": [
+            "node-4"
+          ],
+          "moving_part_ids": [
+            "node-3"
+          ],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [
+              "threaded bore aligned with spindle axis x"
+            ],
+            "pose_confidence": "Low",
+            "evidence_ids": [
+              "ev-LKG-mating"
+            ]
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": "nested positioning pair (nut block in moving jaw seat)",
+          "verification_need": [
+            "confirm nut block fully seated and thread bore coaxial with jaw bore"
+          ],
+          "evidence_ids": [],
+          "confidence": "Medium"
+        },
+        "direction": null,
+        "prerequisites": [],
+        "blockers_resolved": [],
+        "data_evidence_ids": [],
+        "visual_evidence_ids": [],
+        "best_visual_evidence_id": null,
+        "assumptions": [],
+        "risks": [],
+        "confidence": "Unknown",
+        "requires_geometric_validation": false,
+        "geometric_feasibility": null
+      },
+      {
+        "step_id": "s3",
+        "label": "Mount moving jaw on body guide",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "process_primitive": "planar_mating",
+        "operation": "Slide node-4 活动钳身 (with nut block) onto the node-2 sliding guide.",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {
+            "prim": [
+              "ev-LKG-mating"
+            ],
+            "B_M": [
+              "ev-LKG-mating"
+            ],
+            "F": [
+              "ev-L3-contact-pairs"
+            ],
+            "Theta": [
+              "ev-L2-pfa-node4"
+            ],
+            "Gamma": [
+              "ev-LKG-mating"
+            ]
+          },
+          "base_part_ids": [
+            "node-2"
+          ],
+          "moving_part_ids": [
+            "node-4"
+          ],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "insertion_axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [
+              "jaw guide faces engaged with body guide"
+            ],
+            "pose_confidence": "Medium",
+            "evidence_ids": [
+              "ev-LKG-mating",
+              "ev-L2-pfa-node4"
+            ]
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": "sliding guide pair (导向移动副)",
+          "verification_need": [
+            "confirm free sliding travel without binding"
+          ],
+          "evidence_ids": [],
+          "confidence": "Medium"
+        },
+        "direction": null,
+        "prerequisites": [],
+        "blockers_resolved": [],
+        "data_evidence_ids": [],
+        "visual_evidence_ids": [],
+        "best_visual_evidence_id": null,
+        "assumptions": [],
+        "risks": [
+          "Geometric feasibility gate rejected the candidate path."
+        ],
+        "confidence": "Unknown",
+        "requires_geometric_validation": true,
+        "geometric_feasibility": {
+          "candidate_id": "p3-vise-s3",
+          "status": "Rejected",
+          "checked_path": true,
+          "max_interference_volume_mm3": 65599.92923891619,
+          "first_interference_offset_mm": 57.0,
+          "threshold_mm3": 1e-06,
+          "interfering_pairs": [
+            [
+              "node-2",
+              "node-4"
+            ],
+            [
+              "node-3",
+              "node-4"
+            ]
+          ],
+          "sample_count": 161,
+          "report_path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/geo_report.json",
+          "figure_paths": [],
+          "limitations": [
+            "Discrete, rigid translation at the path and samples recorded in the P3 report."
+          ]
+        }
+      },
+      {
+        "step_id": "s4",
+        "label": "Insert spindle through body into nut block",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "process_primitive": "shaft_hole_insertion",
+        "operation": "Insert node-12 螺杆 through the node-2 bore φ18H8/f7 and thread into node-3 螺母.",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {
+            "prim": [
+              "ev-LKG-mating"
+            ],
+            "B_M": [
+              "ev-LKG-mating"
+            ],
+            "F": [
+              "ev-L3-contact-pairs"
+            ],
+            "Theta": [
+              "ev-LKG-mating"
+            ],
+            "Gamma": [
+              "ev-LKG-mating"
+            ]
+          },
+          "base_part_ids": [
+            "node-2",
+            "node-3"
+          ],
+          "moving_part_ids": [
+            "node-12"
+          ],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "rotation_axis": null,
+            "required_rotation": "threaded rotation, turns unknown",
+            "orientation_constraints": [
+              "spindle axis coaxial with body bore and nut thread"
+            ],
+            "pose_confidence": "Medium",
+            "evidence_ids": [
+              "ev-LKG-mating",
+              "ev-L3-contact-pairs"
+            ]
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": "shaft-hole support pair φ18H8/f7 plus threaded transmission pair",
+          "verification_need": [
+            "confirm spindle rotates freely and drives jaw"
+          ],
+          "evidence_ids": [],
+          "confidence": "Medium"
+        },
+        "direction": null,
+        "prerequisites": [],
+        "blockers_resolved": [],
+        "data_evidence_ids": [],
+        "visual_evidence_ids": [],
+        "best_visual_evidence_id": null,
+        "assumptions": [],
+        "risks": [],
+        "confidence": "Unknown",
+        "requires_geometric_validation": false,
+        "geometric_feasibility": null
+      },
+      {
+        "step_id": "s5",
+        "label": "Install left end ring and washer",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "process_primitive": "stacking",
+        "operation": "Stack node-14 圆环 and node-16 垫圈1 on the -x spindle end against the body left face.",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {
+            "prim": [
+              "ev-LKG-mating"
+            ],
+            "B_M": [
+              "ev-LKG-mating"
+            ],
+            "F": [
+              "ev-L3-contact-pairs"
+            ],
+            "Theta": [
+              "ev-L3-contact-pairs"
+            ],
+            "Gamma": [
+              "ev-LKG-mating"
+            ]
+          },
+          "base_part_ids": [
+            "node-12",
+            "node-2"
+          ],
+          "moving_part_ids": [
+            "node-14",
+            "node-16"
+          ],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [
+              "ring then washer ordering per drawing, exact order uncertain"
+            ],
+            "pose_confidence": "Low",
+            "evidence_ids": [
+              "ev-LKG-mating",
+              "ev-L3-contact-pairs"
+            ]
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": "axial washer support on body left end face; ring on spindle",
+          "verification_need": [
+            "confirm ring/washer order and axial seating"
+          ],
+          "evidence_ids": [],
+          "confidence": "Low"
+        },
+        "direction": null,
+        "prerequisites": [],
+        "blockers_resolved": [],
+        "data_evidence_ids": [],
+        "visual_evidence_ids": [],
+        "best_visual_evidence_id": null,
+        "assumptions": [],
+        "risks": [],
+        "confidence": "Unknown",
+        "requires_geometric_validation": false,
+        "geometric_feasibility": null
+      },
+      {
+        "step_id": "s6",
+        "label": "Install right end washer",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "process_primitive": "stacking",
+        "operation": "Place node-13 垫圈 on the +x spindle end against the body right face.",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {
+            "prim": [
+              "ev-LKG-mating"
+            ],
+            "B_M": [
+              "ev-LKG-mating"
+            ],
+            "F": [
+              "ev-L3-contact-pairs"
+            ],
+            "Theta": [
+              "ev-LKG-mating"
+            ],
+            "Gamma": [
+              "ev-LKG-mating"
+            ]
+          },
+          "base_part_ids": [
+            "node-12",
+            "node-2"
+          ],
+          "moving_part_ids": [
+            "node-13"
+          ],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Medium",
+            "evidence_ids": [
+              "ev-LKG-mating"
+            ]
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": "axial washer support on body right end face",
+          "verification_need": [
+            "confirm washer flush on body end face"
+          ],
+          "evidence_ids": [],
+          "confidence": "Medium"
+        },
+        "direction": null,
+        "prerequisites": [],
+        "blockers_resolved": [],
+        "data_evidence_ids": [],
+        "visual_evidence_ids": [],
+        "best_visual_evidence_id": null,
+        "assumptions": [],
+        "risks": [],
+        "confidence": "Unknown",
+        "requires_geometric_validation": false,
+        "geometric_feasibility": null
+      },
+      {
+        "step_id": "s7",
+        "label": "Install jaw plates on carriers",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "process_primitive": "planar_mating",
+        "operation": "Mount node-5 护口板１ on node-4 and node-8 护口板2 on node-2, aligned to 2×M8-6H holes at 40 mm pitch.",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {
+            "prim": [
+              "ev-LKG-mating"
+            ],
+            "B_M": [
+              "ev-LKG-mating"
+            ],
+            "F": [
+              "ev-L3-contact-pairs"
+            ],
+            "Theta": [
+              "ev-L2-ves-scout-iso"
+            ],
+            "Gamma": [
+              "ev-LKG-mating"
+            ]
+          },
+          "base_part_ids": [
+            "node-4",
+            "node-2"
+          ],
+          "moving_part_ids": [
+            "node-5",
+            "node-8"
+          ],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [
+              "serrated face inward, countersunk holes over M8 holes"
+            ],
+            "pose_confidence": "Medium",
+            "evidence_ids": [
+              "ev-LKG-mating",
+              "ev-L2-ves-scout-iso"
+            ]
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": "jaw plate positioning on carrier faces",
+          "verification_need": [
+            "confirm plate flush and hole alignment"
+          ],
+          "evidence_ids": [],
+          "confidence": "Medium"
+        },
+        "direction": null,
+        "prerequisites": [],
+        "blockers_resolved": [],
+        "data_evidence_ids": [],
+        "visual_evidence_ids": [],
+        "best_visual_evidence_id": null,
+        "assumptions": [],
+        "risks": [],
+        "confidence": "Unknown",
+        "requires_geometric_validation": false,
+        "geometric_feasibility": null
+      },
+      {
+        "step_id": "s8",
+        "label": "Fasten jaw-plate screws",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "process_primitive": "threaded_fastening",
+        "operation": "Install node-6, node-7, node-9, node-10 M8×18 screws through countersunk holes; tighten clockwise, staggered and symmetric.",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {
+            "prim": [
+              "ev-LKG-actions-tools"
+            ],
+            "B_M": [
+              "ev-LKG-mating"
+            ],
+            "F": [
+              "ev-L3-contact-pairs"
+            ],
+            "Theta": [
+              "ev-LKG-mating"
+            ],
+            "Gamma": [
+              "ev-LKG-actions-tools"
+            ]
+          },
+          "base_part_ids": [
+            "node-5",
+            "node-8"
+          ],
+          "moving_part_ids": [
+            "node-6",
+            "node-7",
+            "node-9",
+            "node-10"
+          ],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "manual_or_unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [
+              "hex socket driver",
+              "torque control if specified"
+            ],
+            "missing_inputs": [
+              "specified tightening torque"
+            ],
+            "confidence": "Low"
+          },
+          "expected_contact_or_mate": "screw-fastened joint, 2 screws per jaw plate",
+          "verification_need": [
+            "confirm screws seated and plates clamped"
+          ],
+          "evidence_ids": [],
+          "confidence": "Medium"
+        },
+        "direction": null,
+        "prerequisites": [],
+        "blockers_resolved": [],
+        "data_evidence_ids": [],
+        "visual_evidence_ids": [],
+        "best_visual_evidence_id": null,
+        "assumptions": [],
+        "risks": [
+          "Step process intent does not meet tau=L2_or_LKG."
+        ],
+        "confidence": "Unknown",
+        "requires_geometric_validation": false,
+        "geometric_feasibility": null
+      },
+      {
+        "step_id": "s9",
+        "label": "Install special retaining screw",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "process_primitive": "threaded_fastening",
+        "operation": "Insert node-11 螺钉 M10×1-5g6g from above the moving jaw into the nut block.",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {
+            "prim": [
+              "ev-LKG-mating"
+            ],
+            "B_M": [
+              "ev-LKG-mating"
+            ],
+            "F": [
+              "ev-L3-contact-pairs"
+            ],
+            "Theta": [
+              "ev-LKG-mating"
+            ],
+            "Gamma": [
+              "ev-LKG-mating"
+            ]
+          },
+          "base_part_ids": [
+            "node-4",
+            "node-3"
+          ],
+          "moving_part_ids": [
+            "node-11"
+          ],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": "threaded rotation, turns unknown",
+            "orientation_constraints": [],
+            "pose_confidence": "Low",
+            "evidence_ids": [
+              "ev-LKG-mating"
+            ]
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": "M10x1 thread pair, retaining screw connection",
+          "verification_need": [
+            "confirm screw engages nut block thread"
+          ],
+          "evidence_ids": [],
+          "confidence": "Low"
+        },
+        "direction": null,
+        "prerequisites": [],
+        "blockers_resolved": [],
+        "data_evidence_ids": [],
+        "visual_evidence_ids": [],
+        "best_visual_evidence_id": null,
+        "assumptions": [],
+        "risks": [],
+        "confidence": "Unknown",
+        "requires_geometric_validation": false,
+        "geometric_feasibility": null
+      },
+      {
+        "step_id": "s10",
+        "label": "Function and quality check",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "process_primitive": "inspection",
+        "operation": "Verify spindle rotation drives the moving jaw, jaw plates parallel, and fasteners seated; apply lubrication to moving contact faces.",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {
+            "prim": [
+              "ev-LKG-actions-tools"
+            ],
+            "B_M": [
+              "ev-LKG-actions-tools"
+            ],
+            "F": [
+              "ev-LKG-actions-tools"
+            ],
+            "Theta": [
+              "ev-LKG-actions-tools"
+            ],
+            "Gamma": [
+              "ev-LKG-actions-tools"
+            ]
+          },
+          "base_part_ids": [
+            "node-2"
+          ],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [
+            "jaw travel smooth",
+            "jaw faces parallel",
+            "no loose fasteners"
+          ],
+          "evidence_ids": [],
+          "confidence": "Medium"
+        },
+        "direction": null,
+        "prerequisites": [],
+        "blockers_resolved": [],
+        "data_evidence_ids": [],
+        "visual_evidence_ids": [],
+        "best_visual_evidence_id": null,
+        "assumptions": [],
+        "risks": [
+          "Step process intent does not meet tau=L2_or_LKG."
+        ],
+        "confidence": "Unknown",
+        "requires_geometric_validation": false,
+        "geometric_feasibility": null
+      }
+    ],
+    "subassemblies": [],
+    "open_risks": [
+      {
+        "risk_id": "r1",
+        "description": "Nut block (node-3) not visually separable from fixed body; its nesting in the moving jaw is KG-supported but not visually confirmed.",
+        "affected_parts": [
+          "node-3",
+          "node-4"
+        ],
+        "affected_steps": [
+          "s2",
+          "s3"
+        ],
+        "evidence_ids": [
+          "ev-L2-ves-scout-iso",
+          "ev-LKG-mating"
+        ],
+        "severity": "Medium",
+        "recommended_review": "Section sweep through spindle axis to confirm nut block seat."
+      },
+      {
+        "risk_id": "r2",
+        "description": "Left end stack ordering of ring (node-14), backup rod (node-15) and washer (node-16) is only L3 heuristic plus partial visual; node-15 role unresolved.",
+        "affected_parts": [
+          "node-14",
+          "node-15",
+          "node-16"
+        ],
+        "affected_steps": [
+          "s5"
+        ],
+        "evidence_ids": [
+          "ev-L3-contact-pairs",
+          "ev-L2-ves-scout-iso"
+        ],
+        "severity": "Medium",
+        "recommended_review": "Part-focus render of spindle end stack."
+      },
+      {
+        "risk_id": "r3",
+        "description": "Preassembly of nut block into moving jaw could obstruct spindle insertion; alternative (spindle first, then jaw) has not been tested.",
+        "affected_parts": [
+          "node-3",
+          "node-4",
+          "node-12"
+        ],
+        "affected_steps": [
+          "s2",
+          "s3",
+          "s4"
+        ],
+        "evidence_ids": [
+          "ev-LKG-mating"
+        ],
+        "severity": "Medium",
+        "recommended_review": "Geometric interference check of both insertion orders."
+      },
+      {
+        "risk_id": "risk-s1-4",
+        "description": "Step process intent does not meet tau=L2_or_LKG.",
+        "affected_parts": [],
+        "affected_steps": [
+          "s1"
+        ],
+        "evidence_ids": [
+          "ev-L1-assembly-tree"
+        ],
+        "severity": "Medium",
+        "recommended_review": "Check missing evidence before manufacturing use."
+      },
+      {
+        "risk_id": "risk-s3-5",
+        "description": "Geometric feasibility gate rejected the candidate path.",
+        "affected_parts": [],
+        "affected_steps": [
+          "s3"
+        ],
+        "evidence_ids": [
+          "ev-LKG-mating",
+          "ev-L2-pfa-node4"
+        ],
+        "severity": "Medium",
+        "recommended_review": "Check missing evidence before manufacturing use."
+      },
+      {
+        "risk_id": "risk-s8-6",
+        "description": "Step process intent does not meet tau=L2_or_LKG.",
+        "affected_parts": [],
+        "affected_steps": [
+          "s8"
+        ],
+        "evidence_ids": [],
+        "severity": "Medium",
+        "recommended_review": "Check missing evidence before manufacturing use."
+      },
+      {
+        "risk_id": "risk-s10-7",
+        "description": "Step process intent does not meet tau=L2_or_LKG.",
+        "affected_parts": [],
+        "affected_steps": [
+          "s10"
+        ],
+        "evidence_ids": [],
+        "severity": "Medium",
+        "recommended_review": "Check missing evidence before manufacturing use."
+      }
+    ],
+    "knowledge_gaps": [
+      {
+        "gap_id": "g1",
+        "target": "s5",
+        "reason": "Ring/backup-rod/washer axial ordering and node-15 function not resolved by KG or visual evidence.",
+        "current_best_level": "L3_heuristic_candidate",
+        "evidence_ids": [
+          "ev-L3-contact-pairs",
+          "ev-L2-ves-scout-iso"
+        ],
+        "affected_parts": [
+          "node-14",
+          "node-15",
+          "node-16"
+        ],
+        "affected_steps": [
+          "s5"
+        ],
+        "missing_evidence": [
+          "section view of spindle end stack",
+          "KG triple for ring/rod ordering"
+        ],
+        "max_evidence_rounds_exhausted": false,
+        "recommended_action": "human_review",
+        "human_review_required": true
+      },
+      {
+        "gap_id": "g2",
+        "target": "s8",
+        "reason": "No specified tightening torque for M8×18 jaw-plate screws; only general torque table available.",
+        "current_best_level": "L0_kg_document_fact",
+        "evidence_ids": [
+          "ev-LKG-actions-tools"
+        ],
+        "affected_parts": [
+          "node-6",
+          "node-7",
+          "node-9",
+          "node-10"
+        ],
+        "affected_steps": [
+          "s8"
+        ],
+        "missing_evidence": [
+          "drawing-specified tightening torque"
+        ],
+        "max_evidence_rounds_exhausted": false,
+        "recommended_action": "human_review",
+        "human_review_required": true
+      },
+      {
+        "gap_id": "g3",
+        "target": "s4",
+        "reason": "Spindle insertion travel and thread engagement length not quantified; no exact motion planner available.",
+        "current_best_level": "L3_heuristic_candidate",
+        "evidence_ids": [
+          "ev-L3-contact-pairs",
+          "ev-LKG-mating"
+        ],
+        "affected_parts": [
+          "node-12",
+          "node-3",
+          "node-2"
+        ],
+        "affected_steps": [
+          "s4"
+        ],
+        "missing_evidence": [
+          "exact spindle travel",
+          "thread engagement length"
+        ],
+        "max_evidence_rounds_exhausted": false,
+        "recommended_action": "human_review",
+        "human_review_required": true
+      },
+      {
+        "gap_id": "gap-step-s1-1",
+        "target": "s1",
+        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+        "current_best_level": null,
+        "evidence_ids": [
+          "ev-L1-assembly-tree"
+        ],
+        "affected_parts": [],
+        "affected_steps": [
+          "s1"
+        ],
+        "missing_evidence": [
+          "valid L2 visual artifact",
+          "L_KG traceable triple",
+          "L1 geometry support"
+        ],
+        "max_evidence_rounds_exhausted": false,
+        "recommended_action": "human_review",
+        "human_review_required": true
+      },
+      {
+        "gap_id": "gap-step-s3-2",
+        "target": "s3",
+        "reason": "Geometric feasibility gate rejected the candidate path.",
+        "current_best_level": null,
+        "evidence_ids": [
+          "ev-LKG-mating",
+          "ev-L2-pfa-node4"
+        ],
+        "affected_parts": [],
+        "affected_steps": [
+          "s3"
+        ],
+        "missing_evidence": [
+          "valid L2 visual artifact",
+          "L_KG traceable triple",
+          "L1 geometry support"
+        ],
+        "max_evidence_rounds_exhausted": false,
+        "recommended_action": "human_review",
+        "human_review_required": true
+      },
+      {
+        "gap_id": "gap-step-s8-3",
+        "target": "s8",
+        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+        "current_best_level": null,
+        "evidence_ids": [],
+        "affected_parts": [],
+        "affected_steps": [
+          "s8"
+        ],
+        "missing_evidence": [
+          "valid L2 visual artifact",
+          "L_KG traceable triple",
+          "L1 geometry support"
+        ],
+        "max_evidence_rounds_exhausted": false,
+        "recommended_action": "human_review",
+        "human_review_required": true
+      },
+      {
+        "gap_id": "gap-step-s10-4",
+        "target": "s10",
+        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+        "current_best_level": null,
+        "evidence_ids": [],
+        "affected_parts": [],
+        "affected_steps": [
+          "s10"
+        ],
+        "missing_evidence": [
+          "valid L2 visual artifact",
+          "L_KG traceable triple",
+          "L1 geometry support"
+        ],
+        "max_evidence_rounds_exhausted": false,
+        "recommended_action": "human_review",
+        "human_review_required": true
+      }
+    ],
+    "global_assumptions": [
+      "All parts cleaned and inspected per Design:p27 before assembly.",
+      "Moving contact faces lubricated per Design:p27 clause 1.7.",
+      "No force, torque, or cycle-time values asserted beyond source text."
+    ],
+    "human_review_items": [
+      "Confirm nut block preassembly order vs spindle-first alternative.",
+      "Confirm left end stack ordering and node-15 role.",
+      "Confirm tightening torque for jaw-plate screws."
+    ],
+    "metadata": {
+      "evidence_gate": {
+        "tau": "L2_or_LKG",
+        "Kmax": 2,
+        "q_min": 0.65,
+        "valid": false,
+        "issue_count": 4
+      }
+    }
+  }
+}

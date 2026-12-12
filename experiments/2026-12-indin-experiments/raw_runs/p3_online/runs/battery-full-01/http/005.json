@@ -1,0 +1,116 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_completion_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 20420,
+          "sha256": "382c8a4adfd0d028f2862054c97e846ba20ee0ce1f75f8cdffde31fdb363b830"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 681,
+        "sha256": "0c215056152d79499e160e1763d0f7b384600ccaeed9bed8b83073a9e4886f34"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 80,
+        "sha256": "360491dffc273e7a5bdf0801f36783e58698de116c363c8b9ccb147d8967c8a9"
+      },
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 1773,
+        "sha256": "ceaf2c0de7956c20627b1f7196aa77512002a2b5970fb17643eaf3e0724492e1"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "cad_render_part_multiview"
+  ],
+  "request_body_sha256": "2ef017496c4f948d94d09aec1233cccc5bf7934b0cad6f09e399bc69f37c8b75",
+  "http_status": 200,
+  "latency_to_headers_s": 0.6467249999986961,
+  "reply": {
+    "id": "cfd38d80-155a-4499-9c50-48df6aad4f96",
+    "object": "chat.completion",
+    "created": 1797052124,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_jZuBkzbih5huQbL7GCU85252",
+              "type": "function",
+              "function": {
+                "name": "cad_render_part_multiview",
+                "arguments": "{\"project_id\": \"3f85f5b4-84d2-4670-b598-0e143402fcb2\", \"part_id\": \"node-3\", \"size\": 256}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 10086,
+      "completion_tokens": 101,
+      "total_tokens": 10187,
+      "prompt_tokens_details": {
+        "cached_tokens": 9600
+      },
+      "prompt_cache_hit_tokens": 9600,
+      "prompt_cache_miss_tokens": 486
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 0.6473808000155259
+}

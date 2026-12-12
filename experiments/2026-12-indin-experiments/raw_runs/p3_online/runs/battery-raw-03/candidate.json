@@ -1,0 +1,1126 @@
+{
+  "schema_version": "step-to-process/assembly-plan/v1",
+  "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+  "model_summary": "Battery module: 11 stacked cells (dianxin) between two insulating plates (jueyuanban) and two end plates (duanban), enclosed by two side plates (ceban), a bottom plate (diban) and a harness isolation plate (geliban). Sequence derived from WorkInstruction P1-P12 plus STEP bbox/contact candidates.",
+  "part_analyses": [
+    {
+      "part_id": "node-3",
+      "name": "dianxin"
+    },
+    {
+      "part_id": "node-4",
+      "name": "dianxin 2"
+    },
+    {
+      "part_id": "node-5",
+      "name": "dianxin 3"
+    },
+    {
+      "part_id": "node-6",
+      "name": "dianxin 4"
+    },
+    {
+      "part_id": "node-7",
+      "name": "dianxin 5"
+    },
+    {
+      "part_id": "node-8",
+      "name": "dianxin 6"
+    },
+    {
+      "part_id": "node-9",
+      "name": "dianxin 7"
+    },
+    {
+      "part_id": "node-10",
+      "name": "dianxin 8"
+    },
+    {
+      "part_id": "node-11",
+      "name": "dianxin 9"
+    },
+    {
+      "part_id": "node-12",
+      "name": "dianxin 10"
+    },
+    {
+      "part_id": "node-13",
+      "name": "dianxin 11"
+    },
+    {
+      "part_id": "node-14",
+      "name": "jueyuanban"
+    },
+    {
+      "part_id": "node-15",
+      "name": "jueyuanban"
+    },
+    {
+      "part_id": "node-16",
+      "name": "duanban"
+    },
+    {
+      "part_id": "node-17",
+      "name": "duanban"
+    },
+    {
+      "part_id": "node-18",
+      "name": "ceban"
+    },
+    {
+      "part_id": "node-19",
+      "name": "ceban"
+    },
+    {
+      "part_id": "node-20",
+      "name": "diban"
+    },
+    {
+      "part_id": "node-21",
+      "name": "geliban"
+    }
+  ],
+  "evidence_trace": [
+    {
+      "evidence_id": "ev-wi-p1",
+      "source_tool": "source_text",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "P1 cell loading: roller conveyor feeds tray, robot picks cells in order onto rotary table.",
+      "source_locator": "WorkInstruction:P1"
+    },
+    {
+      "evidence_id": "ev-wi-p4",
+      "source_tool": "source_text",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "P4 cell stacking: collaborative robot stacks glued cells into semi-finished module on rotary table.",
+      "source_locator": "WorkInstruction:P4"
+    },
+    {
+      "evidence_id": "ev-wi-p5",
+      "source_tool": "source_text",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "P5 end/insulation plate stacking at both module ends after cleaning and gluing.",
+      "source_locator": "WorkInstruction:P5"
+    },
+    {
+      "evidence_id": "ev-wi-p6",
+      "source_tool": "source_text",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "P6 pneumatic pusher clamps, side plate fed by suction, welding robot welds end plate to side plate.",
+      "source_locator": "WorkInstruction:P6"
+    },
+    {
+      "evidence_id": "ev-wi-p9",
+      "source_tool": "source_text",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "P9 bottom plate cleaned/glued then pressed onto module in press device.",
+      "source_locator": "WorkInstruction:P9"
+    },
+    {
+      "evidence_id": "ev-wi-p10",
+      "source_tool": "source_text",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "P10 harness isolation plate placed by vision-guided robot then laser welded.",
+      "source_locator": "WorkInstruction:P10"
+    },
+    {
+      "evidence_id": "ev-geo-stack",
+      "source_tool": "step_geometry",
+      "evidence_level": "L1_geometry_fact",
+      "summary": "Cells node-3..node-13 share 250x156x25 bbox stacked along -Z at 25.1mm pitch; jueyuanban node-15 above and node-14 below; duanban node-16 top and node-17 bottom.",
+      "source_locator": "occurrences bbox"
+    },
+    {
+      "evidence_id": "ev-geo-enclosure",
+      "source_tool": "step_geometry",
+      "evidence_level": "L1_geometry_fact",
+      "summary": "ceban node-18/19 at x=+/-132.5 span full Z; diban node-20 at y=86; geliban node-21 at y=-85; nominal contact candidates link side plates to end plates and cells.",
+      "source_locator": "nominal_contact_candidates"
+    }
+  ],
+  "constraint_dag": {
+    "nodes": [
+      {
+        "node_id": "n1",
+        "label": "Cell loading (P1)"
+      },
+      {
+        "node_id": "n2",
+        "label": "Plasma cleaning (P2)"
+      },
+      {
+        "node_id": "n3",
+        "label": "Adhesive application (P3)"
+      },
+      {
+        "node_id": "n4",
+        "label": "Cell stacking (P4)"
+      },
+      {
+        "node_id": "n5",
+        "label": "End/insulation plate stacking (P5)"
+      },
+      {
+        "node_id": "n6",
+        "label": "Side plate fit + welding (P6)"
+      },
+      {
+        "node_id": "n7",
+        "label": "Weld cleaning (P7)"
+      },
+      {
+        "node_id": "n8",
+        "label": "Low-voltage insulation test (P8)"
+      },
+      {
+        "node_id": "n9",
+        "label": "Bottom plate assembly (P9)"
+      },
+      {
+        "node_id": "n10",
+        "label": "Harness isolation plate (P10)"
+      },
+      {
+        "node_id": "n11",
+        "label": "EOL test (P11)"
+      },
+      {
+        "node_id": "n12",
+        "label": "Unloading (P12)"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "e1",
+        "source": "n1",
+        "target": "n2",
+        "dependency_type": "process_precedence",
+        "rationale": "Cells must be loaded before plasma cleaning.",
+        "evidence_ids": [
+          "ev-wi-p1"
+        ],
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "confidence": "High"
+      },
+      {
+        "edge_id": "e2",
+        "source": "n2",
+        "target": "n3",
+        "dependency_type": "process_precedence",
+        "rationale": "Cleaning precedes gluing.",
+        "evidence_ids": [
+          "ev-wi-p1"
+        ],
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "confidence": "Medium"
+      },
+      {
+        "edge_id": "e3",
+        "source": "n3",
+        "target": "n4",
+        "dependency_type": "process_precedence",
+        "rationale": "Glue applied before stacking.",
+        "evidence_ids": [
+          "ev-wi-p4"
+        ],
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "confidence": "High"
+      },
+      {
+        "edge_id": "e4",
+        "source": "n4",
+        "target": "n5",
+        "dependency_type": "mating_sequence",
+        "rationale": "End/insulation plates stack onto completed cell stack.",
+        "evidence_ids": [
+          "ev-wi-p5",
+          "ev-geo-stack"
+        ],
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "confidence": "High"
+      },
+      {
+        "edge_id": "e5",
+        "source": "n5",
+        "target": "n6",
+        "dependency_type": "fastening_prerequisite",
+        "rationale": "Side plates welded to end plates after end plates placed.",
+        "evidence_ids": [
+          "ev-wi-p6"
+        ],
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "confidence": "High"
+      },
+      {
+        "edge_id": "e6",
+        "source": "n6",
+        "target": "n7",
+        "dependency_type": "process_precedence",
+        "rationale": "Weld cleaning follows welding.",
+        "evidence_ids": [
+          "ev-wi-p6"
+        ],
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "confidence": "High"
+      },
+      {
+        "edge_id": "e7",
+        "source": "n7",
+        "target": "n8",
+        "dependency_type": "quality_gate_precedence",
+        "rationale": "Insulation test after weld cleaning.",
+        "evidence_ids": [
+          "ev-wi-p6"
+        ],
+        "constraint_strength": "soft",
+        "is_hard_constraint": false,
+        "confidence": "Medium"
+      },
+      {
+        "edge_id": "e8",
+        "source": "n8",
+        "target": "n9",
+        "dependency_type": "process_precedence",
+        "rationale": "Bottom plate pressed on after insulation test per P8->P9.",
+        "evidence_ids": [
+          "ev-wi-p9"
+        ],
+        "constraint_strength": "soft",
+        "is_hard_constraint": false,
+        "confidence": "Medium"
+      },
+      {
+        "edge_id": "e9",
+        "source": "n9",
+        "target": "n10",
+        "dependency_type": "process_precedence",
+        "rationale": "Harness isolation plate after bottom plate.",
+        "evidence_ids": [
+          "ev-wi-p10"
+        ],
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "confidence": "High"
+      },
+      {
+        "edge_id": "e10",
+        "source": "n10",
+        "target": "n11",
+        "dependency_type": "quality_gate_precedence",
+        "rationale": "EOL test after all assembly.",
+        "evidence_ids": [
+          "ev-wi-p10"
+        ],
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "confidence": "High"
+      },
+      {
+        "edge_id": "e11",
+        "source": "n11",
+        "target": "n12",
+        "dependency_type": "process_precedence",
+        "rationale": "Unloading after EOL pass.",
+        "evidence_ids": [
+          "ev-wi-p10"
+        ],
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "confidence": "High"
+      }
+    ],
+    "unresolved_cycles": []
+  },
+  "sequence_steps": [
+    {
+      "step_id": "s1",
+      "label": "Cell loading onto rotary table",
+      "operation": "Robot picks cells from tray and places onto rotary table in order",
+      "process_primitive": "loading",
+      "interface_spec": {
+        "base_part_ids": [],
+        "moving_part_ids": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13"
+        ],
+        "expected_contact_or_mate": "cell-to-table planar support",
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            0,
+            1
+          ],
+          "orientation_constraints": [
+            "upright cell orientation"
+          ],
+          "pose_confidence": "Low"
+        },
+        "tooling_requirement": {
+          "gripper_type": "parallel_jaw",
+          "required_capabilities": [
+            "vision alignment"
+          ],
+          "confidence": "Low"
+        },
+        "verification_need": [
+          "confirm cell order and polarity"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-wi-p1"
+          ],
+          "B_M": [
+            "ev-wi-p1"
+          ],
+          "F": [
+            "ev-geo-stack"
+          ],
+          "Theta": [
+            "ev-geo-stack"
+          ],
+          "Gamma": [
+            "ev-wi-p1"
+          ]
+        }
+      },
+      "confidence": "Medium",
+      "requires_geometric_validation": true
+    },
+    {
+      "step_id": "s2",
+      "label": "Plasma cleaning of cells",
+      "operation": "Three-axis robot plasma-cleans both faces of each cell",
+      "process_primitive": "plasma_cleaning",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13"
+        ],
+        "moving_part_ids": [],
+        "expected_contact_or_mate": null,
+        "tooling_requirement": {
+          "gripper_type": "manual_or_unknown",
+          "required_capabilities": [
+            "plasma nozzle standoff control"
+          ],
+          "confidence": "Low"
+        },
+        "verification_need": [
+          "surface cleanliness check"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-wi-p1"
+          ],
+          "B_M": [
+            "ev-wi-p1"
+          ]
+        }
+      },
+      "confidence": "Medium"
+    },
+    {
+      "step_id": "s3",
+      "label": "Adhesive application on cells",
+      "operation": "Three-axis glue head traces square path on cell faces",
+      "process_primitive": "adhesive_application",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13"
+        ],
+        "moving_part_ids": [],
+        "expected_contact_or_mate": null,
+        "tooling_requirement": {
+          "gripper_type": "manual_or_unknown",
+          "required_capabilities": [
+            "glue bead path control"
+          ],
+          "confidence": "Low"
+        },
+        "verification_need": [
+          "glue bead continuity"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-wi-p4"
+          ],
+          "B_M": [
+            "ev-wi-p4"
+          ]
+        }
+      },
+      "confidence": "Medium"
+    },
+    {
+      "step_id": "s4",
+      "label": "Cell stack assembly",
+      "operation": "Collaborative robot stacks glued cells into semi-finished module on rotary table",
+      "process_primitive": "stacking",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-3"
+        ],
+        "moving_part_ids": [
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13"
+        ],
+        "expected_contact_or_mate": "planar face-to-face stacking along -Z at 25.1mm pitch",
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            0,
+            -1
+          ],
+          "insertion_axis": [
+            0,
+            0,
+            -1
+          ],
+          "orientation_constraints": [
+            "align cell footprint 250x156"
+          ],
+          "pose_confidence": "Medium"
+        },
+        "tooling_requirement": {
+          "gripper_type": "parallel_jaw",
+          "required_capabilities": [
+            "compliant grasp",
+            "force control"
+          ],
+          "confidence": "Medium"
+        },
+        "verification_need": [
+          "stack height and alignment"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-wi-p4"
+          ],
+          "B_M": [
+            "ev-geo-stack"
+          ],
+          "F": [
+            "ev-geo-stack"
+          ],
+          "Theta": [
+            "ev-geo-stack"
+          ],
+          "Gamma": [
+            "ev-wi-p4"
+          ]
+        }
+      },
+      "confidence": "High",
+      "requires_geometric_validation": true
+    },
+    {
+      "step_id": "s5",
+      "label": "Insulation and end plate stacking",
+      "operation": "Robot cleans/glues and stacks insulation plates and end plates at both module ends",
+      "process_primitive": "stacking",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13"
+        ],
+        "moving_part_ids": [
+          "node-15",
+          "node-16",
+          "node-14",
+          "node-17"
+        ],
+        "expected_contact_or_mate": "planar mate: node-15 on node-3 top, node-16 on node-15; node-14 on node-13 bottom, node-17 on node-14",
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            0,
+            -1
+          ],
+          "orientation_constraints": [
+            "align 260x160 insulation footprint",
+            "align 260x120 end plate footprint"
+          ],
+          "pose_confidence": "Medium"
+        },
+        "tooling_requirement": {
+          "gripper_type": "parallel_jaw",
+          "required_capabilities": [
+            "cleaning",
+            "gluing",
+            "compliant placement"
+          ],
+          "confidence": "Medium"
+        },
+        "verification_need": [
+          "end plate flushness"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-wi-p5"
+          ],
+          "B_M": [
+            "ev-geo-stack"
+          ],
+          "F": [
+            "ev-geo-stack"
+          ],
+          "Theta": [
+            "ev-geo-stack"
+          ],
+          "Gamma": [
+            "ev-wi-p5"
+          ]
+        }
+      },
+      "confidence": "High",
+      "requires_geometric_validation": true
+    },
+    {
+      "step_id": "s6",
+      "label": "Side plate fit and welding",
+      "operation": "Pneumatic pusher clamps module; robot suctions side plates onto ends; welding robot welds",
+      "process_primitive": "welding",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-16",
+          "node-17",
+          "node-14",
+          "node-15"
+        ],
+        "moving_part_ids": [
+          "node-18",
+          "node-19"
+        ],
+        "expected_contact_or_mate": "side plate planar contact to end plates and cell sides (node-18/19 vs node-16/17/21 candidates)",
+        "pose_requirement": {
+          "approach_direction": [
+            1,
+            0,
+            0
+          ],
+          "orientation_constraints": [
+            "side plate vertical, full Z span"
+          ],
+          "pose_confidence": "Medium"
+        },
+        "tooling_requirement": {
+          "gripper_type": "vacuum_pad",
+          "fixture_type": "pneumatic pusher clamp",
+          "required_capabilities": [
+            "welding",
+            "clamping"
+          ],
+          "confidence": "Medium"
+        },
+        "verification_need": [
+          "weld seam integrity"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-wi-p6"
+          ],
+          "B_M": [
+            "ev-geo-enclosure"
+          ],
+          "F": [
+            "ev-geo-enclosure"
+          ],
+          "Theta": [
+            "ev-geo-enclosure"
+          ],
+          "Gamma": [
+            "ev-wi-p6"
+          ]
+        }
+      },
+      "confidence": "Medium",
+      "requires_geometric_validation": true
+    },
+    {
+      "step_id": "s7",
+      "label": "Weld seam cleaning",
+      "operation": "Robot holds module and passes weld seams over high-speed grinding wheel",
+      "process_primitive": "weld_cleaning",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-18",
+          "node-19",
+          "node-16",
+          "node-17"
+        ],
+        "moving_part_ids": [],
+        "expected_contact_or_mate": null,
+        "tooling_requirement": {
+          "gripper_type": "custom_fixture",
+          "required_capabilities": [
+            "grinding",
+            "module manipulation"
+          ],
+          "confidence": "Low"
+        },
+        "verification_need": [
+          "seam finish"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-wi-p6"
+          ],
+          "B_M": [
+            "ev-wi-p6"
+          ]
+        }
+      },
+      "confidence": "Medium"
+    },
+    {
+      "step_id": "s8",
+      "label": "Low-voltage insulation test",
+      "operation": "Robot places module side-plate-down in insulation tester",
+      "process_primitive": "low_voltage_inspection",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-18",
+          "node-19"
+        ],
+        "moving_part_ids": [],
+        "expected_contact_or_mate": null,
+        "pose_requirement": {
+          "orientation_constraints": [
+            "side plate facing down"
+          ],
+          "pose_confidence": "Low"
+        },
+        "tooling_requirement": {
+          "gripper_type": "custom_fixture",
+          "required_capabilities": [
+            "insulation resistance measurement"
+          ],
+          "confidence": "Low"
+        },
+        "verification_need": [
+          "insulation resistance threshold"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-wi-p6"
+          ],
+          "B_M": [
+            "ev-wi-p6"
+          ]
+        }
+      },
+      "confidence": "Medium"
+    },
+    {
+      "step_id": "s9",
+      "label": "Bottom plate assembly",
+      "operation": "Bottom plate cleaned/glued then pressed onto module in press device",
+      "process_primitive": "press_fit",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-18",
+          "node-19",
+          "node-16",
+          "node-17"
+        ],
+        "moving_part_ids": [
+          "node-20"
+        ],
+        "expected_contact_or_mate": "planar press contact of diban to side plates and end plates (node-20 vs node-18/19/14/15 candidates)",
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            -1,
+            0
+          ],
+          "orientation_constraints": [
+            "diban spans 260x310 along Z"
+          ],
+          "pose_confidence": "Medium"
+        },
+        "tooling_requirement": {
+          "gripper_type": "parallel_jaw",
+          "fixture_type": "press device",
+          "required_capabilities": [
+            "press force control"
+          ],
+          "confidence": "Medium"
+        },
+        "verification_need": [
+          "press force and flushness"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-wi-p9"
+          ],
+          "B_M": [
+            "ev-geo-enclosure"
+          ],
+          "F": [
+            "ev-geo-enclosure"
+          ],
+          "Theta": [
+            "ev-geo-enclosure"
+          ],
+          "Gamma": [
+            "ev-wi-p9"
+          ]
+        }
+      },
+      "confidence": "Medium",
+      "requires_geometric_validation": true
+    },
+    {
+      "step_id": "s10",
+      "label": "Harness isolation plate assembly",
+      "operation": "Vision-guided robot places geliban then laser-welds",
+      "process_primitive": "laser_welding",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-20",
+          "node-18",
+          "node-19",
+          "node-14",
+          "node-15"
+        ],
+        "moving_part_ids": [
+          "node-21"
+        ],
+        "expected_contact_or_mate": "planar contact of geliban to side plates and insulation plates (node-21 vs node-18/19/14/15 candidates)",
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            1,
+            0
+          ],
+          "orientation_constraints": [
+            "geliban spans 260x300 along Z"
+          ],
+          "pose_confidence": "Medium"
+        },
+        "tooling_requirement": {
+          "gripper_type": "vacuum_pad",
+          "required_capabilities": [
+            "vision alignment",
+            "laser welding"
+          ],
+          "confidence": "Medium"
+        },
+        "verification_need": [
+          "weld and placement accuracy"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-wi-p10"
+          ],
+          "B_M": [
+            "ev-geo-enclosure"
+          ],
+          "F": [
+            "ev-geo-enclosure"
+          ],
+          "Theta": [
+            "ev-geo-enclosure"
+          ],
+          "Gamma": [
+            "ev-wi-p10"
+          ]
+        }
+      },
+      "confidence": "Medium",
+      "requires_geometric_validation": true
+    },
+    {
+      "step_id": "s11",
+      "label": "EOL test",
+      "operation": "Finished module undergoes electrical, safety and mechanical end-of-line test",
+      "process_primitive": "eol_testing",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19",
+          "node-20",
+          "node-21"
+        ],
+        "moving_part_ids": [],
+        "expected_contact_or_mate": null,
+        "tooling_requirement": {
+          "gripper_type": "custom_fixture",
+          "required_capabilities": [
+            "EOL test"
+          ],
+          "confidence": "Low"
+        },
+        "verification_need": [
+          "EOL pass criteria"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-wi-p10"
+          ],
+          "B_M": [
+            "ev-wi-p10"
+          ]
+        }
+      },
+      "confidence": "Medium"
+    },
+    {
+      "step_id": "s12",
+      "label": "Module unloading",
+      "operation": "Robot places finished module onto roller conveyor",
+      "process_primitive": "unloading",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19",
+          "node-20",
+          "node-21"
+        ],
+        "moving_part_ids": [],
+        "expected_contact_or_mate": null,
+        "tooling_requirement": {
+          "gripper_type": "custom_fixture",
+          "required_capabilities": [
+            "module handling"
+          ],
+          "confidence": "Low"
+        },
+        "verification_need": [
+          "unload placement"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-wi-p10"
+          ],
+          "B_M": [
+            "ev-wi-p10"
+          ]
+        }
+      },
+      "confidence": "Medium"
+    }
+  ],
+  "subassemblies": [
+    {
+      "subassembly_id": "sa-cellstack",
+      "label": "Cell stack with insulation and end plates",
+      "parts": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17"
+      ],
+      "internal_step_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "merge_step_id": "s6",
+      "rationale": "Cells, insulation plates and end plates form the core stack before side plates are welded.",
+      "evidence_ids": [
+        "ev-wi-p4",
+        "ev-wi-p5",
+        "ev-geo-stack"
+      ],
+      "confidence": "High"
+    }
+  ],
+  "open_risks": [
+    {
+      "risk_id": "r1",
+      "description": "Preassembly of side plates before end plates could obstruct welding access; alternative not tested.",
+      "affected_parts": [
+        "node-18",
+        "node-19",
+        "node-16",
+        "node-17"
+      ],
+      "affected_steps": [
+        "s6"
+      ],
+      "evidence_ids": [
+        "ev-wi-p6"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Test side-plate-first variant for weld access."
+    },
+    {
+      "risk_id": "r2",
+      "description": "Bottom plate press after insulation test may conflict with side-plate-down test orientation.",
+      "affected_parts": [
+        "node-20"
+      ],
+      "affected_steps": [
+        "s8",
+        "s9"
+      ],
+      "evidence_ids": [
+        "ev-wi-p9"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Confirm orientation change between P8 and P9."
+    }
+  ],
+  "knowledge_gaps": [
+    {
+      "gap_id": "g1",
+      "target": "s4",
+      "reason": "Cell stacking order and polarity not specified in source text.",
+      "current_best_level": "L0_kg_document_fact",
+      "evidence_ids": [
+        "ev-wi-p4"
+      ],
+      "affected_parts": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13"
+      ],
+      "affected_steps": [
+        "s4"
+      ],
+      "missing_evidence": [
+        "cell polarity/order spec"
+      ],
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "g2",
+      "target": "s6",
+      "reason": "Weld parameters and side plate fit tolerance unknown.",
+      "current_best_level": "L0_kg_document_fact",
+      "evidence_ids": [
+        "ev-wi-p6"
+      ],
+      "affected_parts": [
+        "node-18",
+        "node-19"
+      ],
+      "affected_steps": [
+        "s6"
+      ],
+      "missing_evidence": [
+        "weld spec",
+        "fit tolerance"
+      ],
+      "recommended_action": "human_review",
+      "human_review_required": true
+    }
+  ],
+  "global_assumptions": [
+    "WorkInstruction P1-P12 order reflects actual process precedence.",
+    "STEP bbox and nominal contact candidates are heuristic, not exact CAD solver results."
+  ],
+  "human_review_items": [
+    "Verify cell stacking order/polarity.",
+    "Verify side plate weld access and preassembly alternative.",
+    "Verify bottom plate press orientation after insulation test."
+  ],
+  "metadata": {
+    "source": "indin/online-observations/v1",
+    "case": "battery"
+  }
+}

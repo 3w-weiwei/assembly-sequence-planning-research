@@ -1,0 +1,251 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 18418,
+          "sha256": "d5968df1b7b75c8be0c10788ecfc360e6399db1ba90d31b115ebd2957a2ee11d"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 3083,
+          "sha256": "d37c8add813da00d592c5ae37c6628aceb7e577f6cd01563515ce96a1f4f2903"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 11415,
+        "sha256": "5deee7ea08812c72652baea056c5b58f14ee6b9f0cf84e72928f108710891a73"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 71,
+        "sha256": "ebdb26563fd59ca4a9792df3d8da1877dfd9ebb53bddfea143c9275c8585ece1"
+      },
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2913,
+        "sha256": "6ba5fb109fe37e54c1737ed52416212a7d5a9710b5d0bdf3aae46cd73c8aac29"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 983,
+          "sha256": "016e8a442635ac755d4c00f42dd4443213722281f81b7b7f24edbd3dec0ae0aa"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 10129,
+          "sha256": "1e3c1d65dd09d99e3f648743cb281392c4e920bc5e83bba4e442de69ddb3cd5b"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 29244,
+          "sha256": "69f52f3f3e1a9a4c124801cdb0635c1b342d631ea902fd2ae3eb06899da131b6"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 103,
+        "sha256": "d69aa8cee79d68517305a7e642781ef79d11eedd460231f6e21d89ab223835ca"
+      },
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 10021,
+        "sha256": "59c084c6990788abc5e5f57eedd89ee34dac5c00e0fd665c3b6b34107c5b9cd8"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 5782,
+        "sha256": "1899cf14d993b7181316d7d4f698bc1c7ea165b2c3338e37999190d7c341586f"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 6
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 130,
+        "sha256": "c298774944e1a4207e87ddac8ed1ce2865153a2fd0dc3a1a5647af673a766a85"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 130,
+        "sha256": "727ec57a853896038c56f5b3ba760538889ab42a7393c13cd4dcb4dce694ced1"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 130,
+        "sha256": "1a8ab59fe4072e12af3e172d9ff5da3b8acbcf5c14d2de33c96801adf2da83ce"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 129,
+        "sha256": "e76a3ea7996bdf03bfbcc3231a55c1b1adc8574f45fe6c39e75fc7b9e3982757"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 1106,
+        "sha256": "43149eaa00c189d071d0bf75cc01c3b656e38f2c95808596462950b6d6ffa343"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 123,
+        "sha256": "5a3f5f927744f2496e294bd3174d916f925ef944aec32208dd37b676c43f2e51"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "task",
+    "cad_get_model_summary",
+    "cad_get_assembly_tree",
+    "cad_get_parts",
+    "cad_get_contact_pairs",
+    "cad_render_part_multiview",
+    "cad_render_contact_pair_multiview",
+    "cad_render_view",
+    "cad_render_section_view",
+    "cad_render_move_preview",
+    "evidence_gate_register_evidence",
+    "evidence_gate_open_candidate",
+    "evidence_gate_should_request_visual",
+    "evidence_gate_record_visual_attempt",
+    "evidence_gate_get_candidate_states",
+    "evidence_gate_validate_plan_json"
+  ],
+  "request_body_sha256": "16922ec6a58a4d7f163b48c72b827576bf44a9367dd6d1f8a6fbf2f6795e7863",
+  "http_status": 200,
+  "latency_to_headers_s": 1.2811507000005804,
+  "reply": {
+    "id": "5be5eaf4-ab9a-4b03-a82f-01e73896b1a9",
+    "object": "chat.completion",
+    "created": 1797053373,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_T4D2w2tePSCxnchBPmzh1430",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_register_evidence",
+                "arguments": "{\"evidence_id\": \"ev-l2-pair-node5-node6\", \"source_tool\": \"visual-evidence-selector/cad_render_contact_pair_multiview\", \"evidence_level\": \"L2_visual_artifact\", \"summary\": \"Isolated contact-pair render node-5 (jaw plate) + node-6 (screw), front-2 view (quality 0.72, target_area_ratio 0.45, occlusion 0.10, clean). Jaw plate shows a serrated face and two through-holes; one screw is visibly seated in one hole, the second hole appears empty in this view. Supports plate+screw seating; does not evidence two screws per plate.\", \"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\", \"artifact_path\": \"[local-path]\", \"confidence\": \"Medium\", \"raw_ref\": \"ves:cand-pair-node5-node6-front2\", \"pair_ids_json\": \"[\\\"node-5::node-6\\\"]\", \"part_ids_json\": \"[\\\"node-5\\\",\\\"node-6\\\"]\", \"limitations_json\": \"[\\\"only one screw rendered; second hole appears empty\\\",\\\"isolated pair removes assembly context\\\",\\\"face ids in heuristic output are not verified mating faces\\\"]\"}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 40799,
+      "completion_tokens": 415,
+      "total_tokens": 41214,
+      "prompt_tokens_details": {
+        "cached_tokens": 39552
+      },
+      "prompt_cache_hit_tokens": 39552,
+      "prompt_cache_miss_tokens": 1247
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 1.2813112000003457
+}

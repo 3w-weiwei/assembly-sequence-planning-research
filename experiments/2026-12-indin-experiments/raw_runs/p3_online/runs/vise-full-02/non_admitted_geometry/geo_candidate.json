@@ -1,0 +1,27 @@
+{
+  "candidate_id": "p3-vise-step-3",
+  "source_step_id": "step-3",
+  "static_part_ids": [
+    "node-2",
+    "node-3"
+  ],
+  "moving_part_ids": [
+    "node-4"
+  ],
+  "sampling": {
+    "start_offset_axis": [
+      -1,
+      0,
+      0
+    ],
+    "assembly_direction": [
+      1,
+      0,
+      0
+    ],
+    "travel_mm": 160,
+    "step_mm": 1,
+    "threshold_mm3": 1e-06
+  },
+  "path_derivation": "Guide axis +X from completion STEP and fixed/moving jaw interface, static group from model sequence and base roles"
+}

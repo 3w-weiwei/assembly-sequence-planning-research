@@ -1,0 +1,100 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 20420,
+          "sha256": "382c8a4adfd0d028f2862054c97e846ba20ee0ce1f75f8cdffde31fdb363b830"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 1082,
+        "sha256": "b3ef3207645a8ad312cc0ef1dd666d86a42e6249983661d187439e9f17e77fb8"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "cad_render_part_multiview"
+  ],
+  "request_body_sha256": "de8bf96088103cd5930baf755330c9bbeef1da800416668dd5ec4ba712f2ef80",
+  "http_status": 200,
+  "latency_to_headers_s": 0.782758500019554,
+  "reply": {
+    "id": "9026212d-1966-4d4a-924f-fe2bb1e18384",
+    "object": "chat.completion",
+    "created": 1797052968,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "I'll start by reading the skill file, then make the single render call.",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_sBeq8MWHkAZUBA3SCuqh0846",
+              "type": "function",
+              "function": {
+                "name": "read_file",
+                "arguments": "{\"file_path\": \"/skills/pfa-single-part-feature-analysis/SKILL.md\", \"limit\": 1000}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 9681,
+      "completion_tokens": 83,
+      "total_tokens": 9764,
+      "prompt_tokens_details": {
+        "cached_tokens": 9216
+      },
+      "prompt_cache_hit_tokens": 9216,
+      "prompt_cache_miss_tokens": 465
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 0.7835078000207432
+}

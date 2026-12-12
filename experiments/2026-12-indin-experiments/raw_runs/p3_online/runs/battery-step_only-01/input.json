@@ -1,0 +1,1650 @@
+{
+  "schema": "indin/online-observations/v1",
+  "case": "battery",
+  "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+  "question": "Generate a richly annotated assembly sequence for the supplied STEP assembly and source material. Each installed occurrence should be assigned to exactly one step as moving_part_ids (including the initial base placement). Distinguish parts already present in base_part_ids, actual product assembly from separate workstation handling, and hard assembly precedence from soft strategy. Fill prim, B_M, F, Theta, Gamma and cite traceable source references. Mark missing values as unknown, keep discordant source observations independently attributed, and do not invent settings or face identifiers. If preassembly could obstruct insertion, discuss the alternative and state whether it has actually been tested. Return precisely one JSON object in the supplied schema; do not copy any example or evidence into it as a result without support.",
+  "occurrences": [
+    {
+      "id": "node-3",
+      "name": "dianxin",
+      "bbox": {
+        "min": {
+          "x": -125,
+          "y": -80.5,
+          "z": -40
+        },
+        "max": {
+          "x": 125,
+          "y": 75.5,
+          "z": -15
+        },
+        "center": {
+          "x": 0,
+          "y": -2.5,
+          "z": -27.5
+        },
+        "size": {
+          "x": 250,
+          "y": 156,
+          "z": 25
+        }
+      },
+      "face_count": 30
+    },
+    {
+      "id": "node-4",
+      "name": "dianxin 2",
+      "bbox": {
+        "min": {
+          "x": -125,
+          "y": -80.5,
+          "z": -65.1
+        },
+        "max": {
+          "x": 125,
+          "y": 75.5,
+          "z": -40.1
+        },
+        "center": {
+          "x": 0,
+          "y": -2.5,
+          "z": -52.6
+        },
+        "size": {
+          "x": 250,
+          "y": 156,
+          "z": 25
+        }
+      },
+      "face_count": 30
+    },
+    {
+      "id": "node-5",
+      "name": "dianxin 3",
+      "bbox": {
+        "min": {
+          "x": -125,
+          "y": -80.5,
+          "z": -90.2
+        },
+        "max": {
+          "x": 125,
+          "y": 75.5,
+          "z": -65.2
+        },
+        "center": {
+          "x": 0,
+          "y": -2.5,
+          "z": -77.7
+        },
+        "size": {
+          "x": 250,
+          "y": 156,
+          "z": 25
+        }
+      },
+      "face_count": 30
+    },
+    {
+      "id": "node-6",
+      "name": "dianxin 4",
+      "bbox": {
+        "min": {
+          "x": -125,
+          "y": -80.5,
+          "z": -115.3
+        },
+        "max": {
+          "x": 125,
+          "y": 75.5,
+          "z": -90.3
+        },
+        "center": {
+          "x": 0,
+          "y": -2.5,
+          "z": -102.8
+        },
+        "size": {
+          "x": 250,
+          "y": 156,
+          "z": 25
+        }
+      },
+      "face_count": 30
+    },
+    {
+      "id": "node-7",
+      "name": "dianxin 5",
+      "bbox": {
+        "min": {
+          "x": -125,
+          "y": -80.5,
+          "z": -140.4
+        },
+        "max": {
+          "x": 125,
+          "y": 75.5,
+          "z": -115.4
+        },
+        "center": {
+          "x": 0,
+          "y": -2.5,
+          "z": -127.9
+        },
+        "size": {
+          "x": 250,
+          "y": 156,
+          "z": 25
+        }
+      },
+      "face_count": 30
+    },
+    {
+      "id": "node-8",
+      "name": "dianxin 6",
+      "bbox": {
+        "min": {
+          "x": -125,
+          "y": -80.5,
+          "z": -165.5
+        },
+        "max": {
+          "x": 125,
+          "y": 75.5,
+          "z": -140.5
+        },
+        "center": {
+          "x": 0,
+          "y": -2.5,
+          "z": -153
+        },
+        "size": {
+          "x": 250,
+          "y": 156,
+          "z": 25
+        }
+      },
+      "face_count": 30
+    },
+    {
+      "id": "node-9",
+      "name": "dianxin 7",
+      "bbox": {
+        "min": {
+          "x": -125,
+          "y": -80.5,
+          "z": -190.6
+        },
+        "max": {
+          "x": 125,
+          "y": 75.5,
+          "z": -165.6
+        },
+        "center": {
+          "x": 0,
+          "y": -2.5,
+          "z": -178.1
+        },
+        "size": {
+          "x": 250,
+          "y": 156,
+          "z": 25
+        }
+      },
+      "face_count": 30
+    },
+    {
+      "id": "node-10",
+      "name": "dianxin 8",
+      "bbox": {
+        "min": {
+          "x": -125,
+          "y": -80.5,
+          "z": -215.7
+        },
+        "max": {
+          "x": 125,
+          "y": 75.5,
+          "z": -190.7
+        },
+        "center": {
+          "x": 0,
+          "y": -2.5,
+          "z": -203.2
+        },
+        "size": {
+          "x": 250,
+          "y": 156,
+          "z": 25
+        }
+      },
+      "face_count": 30
+    },
+    {
+      "id": "node-11",
+      "name": "dianxin 9",
+      "bbox": {
+        "min": {
+          "x": -125,
+          "y": -80.5,
+          "z": -240.8
+        },
+        "max": {
+          "x": 125,
+          "y": 75.5,
+          "z": -215.8
+        },
+        "center": {
+          "x": 0,
+          "y": -2.5,
+          "z": -228.3
+        },
+        "size": {
+          "x": 250,
+          "y": 156,
+          "z": 25
+        }
+      },
+      "face_count": 30
+    },
+    {
+      "id": "node-12",
+      "name": "dianxin 10",
+      "bbox": {
+        "min": {
+          "x": -125,
+          "y": -80.5,
+          "z": -265.9
+        },
+        "max": {
+          "x": 125,
+          "y": 75.5,
+          "z": -240.9
+        },
+        "center": {
+          "x": 0,
+          "y": -2.5,
+          "z": -253.4
+        },
+        "size": {
+          "x": 250,
+          "y": 156,
+          "z": 25
+        }
+      },
+      "face_count": 30
+    },
+    {
+      "id": "node-13",
+      "name": "dianxin 11",
+      "bbox": {
+        "min": {
+          "x": -125,
+          "y": -80.5,
+          "z": -290.9
+        },
+        "max": {
+          "x": 125,
+          "y": 75.5,
+          "z": -265.9
+        },
+        "center": {
+          "x": 0,
+          "y": -2.5,
+          "z": -278.4
+        },
+        "size": {
+          "x": 250,
+          "y": 156,
+          "z": 25
+        }
+      },
+      "face_count": 30
+    },
+    {
+      "id": "node-14",
+      "name": "jueyuanban",
+      "bbox": {
+        "min": {
+          "x": -130,
+          "y": -80,
+          "z": -305.9
+        },
+        "max": {
+          "x": 130,
+          "y": 80,
+          "z": -290.9
+        },
+        "center": {
+          "x": 0,
+          "y": 0,
+          "z": -298.4
+        },
+        "size": {
+          "x": 260,
+          "y": 160,
+          "z": 15
+        }
+      },
+      "face_count": 6
+    },
+    {
+      "id": "node-15",
+      "name": "jueyuanban",
+      "bbox": {
+        "min": {
+          "x": -130,
+          "y": -80,
+          "z": -15
+        },
+        "max": {
+          "x": 130,
+          "y": 80,
+          "z": 0
+        },
+        "center": {
+          "x": 0,
+          "y": 0,
+          "z": -7.5
+        },
+        "size": {
+          "x": 260,
+          "y": 160,
+          "z": 15
+        }
+      },
+      "face_count": 6
+    },
+    {
+      "id": "node-16",
+      "name": "duanban",
+      "bbox": {
+        "min": {
+          "x": -130,
+          "y": -60,
+          "z": 0
+        },
+        "max": {
+          "x": 130,
+          "y": 60,
+          "z": 30
+        },
+        "center": {
+          "x": 0,
+          "y": 0,
+          "z": 15
+        },
+        "size": {
+          "x": 260,
+          "y": 120,
+          "z": 30
+        }
+      },
+      "face_count": 46
+    },
+    {
+      "id": "node-17",
+      "name": "duanban",
+      "bbox": {
+        "min": {
+          "x": -130,
+          "y": -60,
+          "z": -335.9
+        },
+        "max": {
+          "x": 130,
+          "y": 60,
+          "z": -305.9
+        },
+        "center": {
+          "x": 0,
+          "y": 0,
+          "z": -320.9
+        },
+        "size": {
+          "x": 260,
+          "y": 120,
+          "z": 30
+        }
+      },
+      "face_count": 46
+    },
+    {
+      "id": "node-18",
+      "name": "ceban",
+      "bbox": {
+        "min": {
+          "x": -135,
+          "y": -80,
+          "z": -332.95
+        },
+        "max": {
+          "x": -130,
+          "y": 80,
+          "z": 27.05
+        },
+        "center": {
+          "x": -132.5,
+          "y": 0,
+          "z": -152.95
+        },
+        "size": {
+          "x": 5,
+          "y": 160,
+          "z": 360
+        }
+      },
+      "face_count": 54
+    },
+    {
+      "id": "node-19",
+      "name": "ceban",
+      "bbox": {
+        "min": {
+          "x": 130,
+          "y": -80,
+          "z": -332.95
+        },
+        "max": {
+          "x": 135,
+          "y": 80,
+          "z": 27.05
+        },
+        "center": {
+          "x": 132.5,
+          "y": 0,
+          "z": -152.95
+        },
+        "size": {
+          "x": 5,
+          "y": 160,
+          "z": 360
+        }
+      },
+      "face_count": 54
+    },
+    {
+      "id": "node-20",
+      "name": "diban",
+      "bbox": {
+        "min": {
+          "x": -130,
+          "y": 80,
+          "z": -307.95
+        },
+        "max": {
+          "x": 130,
+          "y": 92,
+          "z": 2.05
+        },
+        "center": {
+          "x": 0,
+          "y": 86,
+          "z": -152.95
+        },
+        "size": {
+          "x": 260,
+          "y": 12,
+          "z": 310
+        }
+      },
+      "face_count": 10
+    },
+    {
+      "id": "node-21",
+      "name": "geliban",
+      "bbox": {
+        "min": {
+          "x": -130,
+          "y": -90,
+          "z": -302.95
+        },
+        "max": {
+          "x": 130,
+          "y": -80,
+          "z": -2.95
+        },
+        "center": {
+          "x": 0,
+          "y": -85,
+          "z": -152.95
+        },
+        "size": {
+          "x": 260,
+          "y": 10,
+          "z": 300
+        }
+      },
+      "face_count": 106
+    }
+  ],
+  "nominal_contact_candidates": [
+    {
+      "pair_id": "node-12::node-13",
+      "part_ids": [
+        "node-12",
+        "node-13"
+      ],
+      "relation_type": "parallel_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-9:face-1",
+          "mesh-10:face-1",
+          0
+        ],
+        [
+          "mesh-9:face-2",
+          "mesh-10:face-6",
+          0
+        ],
+        [
+          "mesh-9:face-5",
+          "mesh-10:face-7",
+          0
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-3::node-4",
+      "part_ids": [
+        "node-3",
+        "node-4"
+      ],
+      "relation_type": "parallel_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-0:face-1",
+          "mesh-1:face-1",
+          0.1
+        ],
+        [
+          "mesh-0:face-2",
+          "mesh-1:face-3",
+          0.1
+        ],
+        [
+          "mesh-0:face-5",
+          "mesh-1:face-5",
+          0.1
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-4::node-5",
+      "part_ids": [
+        "node-4",
+        "node-5"
+      ],
+      "relation_type": "parallel_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-1:face-1",
+          "mesh-2:face-1",
+          0.1
+        ],
+        [
+          "mesh-1:face-2",
+          "mesh-2:face-3",
+          0.1
+        ],
+        [
+          "mesh-1:face-5",
+          "mesh-2:face-5",
+          0.1
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-5::node-6",
+      "part_ids": [
+        "node-5",
+        "node-6"
+      ],
+      "relation_type": "parallel_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-2:face-1",
+          "mesh-3:face-1",
+          0.1
+        ],
+        [
+          "mesh-2:face-2",
+          "mesh-3:face-3",
+          0.1
+        ],
+        [
+          "mesh-2:face-5",
+          "mesh-3:face-5",
+          0.1
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-6::node-7",
+      "part_ids": [
+        "node-6",
+        "node-7"
+      ],
+      "relation_type": "parallel_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-3:face-1",
+          "mesh-4:face-1",
+          0.1
+        ],
+        [
+          "mesh-3:face-2",
+          "mesh-4:face-3",
+          0.1
+        ],
+        [
+          "mesh-3:face-5",
+          "mesh-4:face-5",
+          0.1
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-7::node-8",
+      "part_ids": [
+        "node-7",
+        "node-8"
+      ],
+      "relation_type": "parallel_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-4:face-1",
+          "mesh-5:face-1",
+          0.1
+        ],
+        [
+          "mesh-4:face-2",
+          "mesh-5:face-3",
+          0.1
+        ],
+        [
+          "mesh-4:face-5",
+          "mesh-5:face-5",
+          0.1
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-8::node-9",
+      "part_ids": [
+        "node-8",
+        "node-9"
+      ],
+      "relation_type": "parallel_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-5:face-1",
+          "mesh-6:face-1",
+          0.1
+        ],
+        [
+          "mesh-5:face-2",
+          "mesh-6:face-3",
+          0.1
+        ],
+        [
+          "mesh-5:face-5",
+          "mesh-6:face-5",
+          0.1
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-10::node-9",
+      "part_ids": [
+        "node-9",
+        "node-10"
+      ],
+      "relation_type": "parallel_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-6:face-1",
+          "mesh-7:face-1",
+          0.1
+        ],
+        [
+          "mesh-6:face-2",
+          "mesh-7:face-3",
+          0.1
+        ],
+        [
+          "mesh-6:face-5",
+          "mesh-7:face-5",
+          0.1
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-10::node-11",
+      "part_ids": [
+        "node-10",
+        "node-11"
+      ],
+      "relation_type": "parallel_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-7:face-1",
+          "mesh-8:face-1",
+          0.1
+        ],
+        [
+          "mesh-7:face-2",
+          "mesh-8:face-3",
+          0.1
+        ],
+        [
+          "mesh-7:face-5",
+          "mesh-8:face-5",
+          0.1
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-11::node-12",
+      "part_ids": [
+        "node-11",
+        "node-12"
+      ],
+      "relation_type": "parallel_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-8:face-1",
+          "mesh-9:face-1",
+          0.1
+        ],
+        [
+          "mesh-8:face-2",
+          "mesh-9:face-3",
+          0.1
+        ],
+        [
+          "mesh-8:face-5",
+          "mesh-9:face-5",
+          0.1
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-15::node-3",
+      "part_ids": [
+        "node-3",
+        "node-15"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-0:face-10",
+          "mesh-12:face-5",
+          0
+        ],
+        [
+          "mesh-0:face-0",
+          "mesh-12:face-5",
+          0
+        ],
+        [
+          "mesh-0:face-10",
+          "mesh-12:face-4",
+          15
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-13::node-14",
+      "part_ids": [
+        "node-13",
+        "node-14"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-10:face-10",
+          "mesh-11:face-4",
+          0
+        ],
+        [
+          "mesh-10:face-0",
+          "mesh-11:face-4",
+          0
+        ],
+        [
+          "mesh-10:face-10",
+          "mesh-11:face-5",
+          15
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-14::node-21",
+      "part_ids": [
+        "node-14",
+        "node-21"
+      ],
+      "relation_type": "parallel_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-11:face-0",
+          "mesh-18:face-32",
+          0
+        ],
+        [
+          "mesh-11:face-2",
+          "mesh-18:face-30",
+          0
+        ],
+        [
+          "mesh-11:face-1",
+          "mesh-18:face-33",
+          0
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-15::node-21",
+      "part_ids": [
+        "node-15",
+        "node-21"
+      ],
+      "relation_type": "parallel_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-12:face-0",
+          "mesh-18:face-32",
+          0
+        ],
+        [
+          "mesh-12:face-2",
+          "mesh-18:face-30",
+          0
+        ],
+        [
+          "mesh-12:face-1",
+          "mesh-18:face-33",
+          0
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-14::node-17",
+      "part_ids": [
+        "node-14",
+        "node-17"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-11:face-5",
+          "mesh-14:face-8",
+          0
+        ],
+        [
+          "mesh-11:face-5",
+          "mesh-14:face-42",
+          0
+        ],
+        [
+          "mesh-11:face-5",
+          "mesh-14:face-44",
+          0
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-15::node-16",
+      "part_ids": [
+        "node-15",
+        "node-16"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-12:face-4",
+          "mesh-13:face-8",
+          0
+        ],
+        [
+          "mesh-12:face-4",
+          "mesh-13:face-42",
+          0
+        ],
+        [
+          "mesh-12:face-4",
+          "mesh-13:face-44",
+          0
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-14::node-20",
+      "part_ids": [
+        "node-14",
+        "node-20"
+      ],
+      "relation_type": "parallel_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-11:face-0",
+          "mesh-17:face-1",
+          0
+        ],
+        [
+          "mesh-11:face-2",
+          "mesh-17:face-3",
+          0
+        ],
+        [
+          "mesh-11:face-3",
+          "mesh-17:face-0",
+          0
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-15::node-20",
+      "part_ids": [
+        "node-15",
+        "node-20"
+      ],
+      "relation_type": "parallel_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-12:face-0",
+          "mesh-17:face-1",
+          0
+        ],
+        [
+          "mesh-12:face-2",
+          "mesh-17:face-3",
+          0
+        ],
+        [
+          "mesh-12:face-3",
+          "mesh-17:face-0",
+          0
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-18::node-20",
+      "part_ids": [
+        "node-18",
+        "node-20"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-15:face-28",
+          "mesh-17:face-0",
+          0
+        ],
+        [
+          "mesh-15:face-33",
+          "mesh-17:face-1",
+          0
+        ],
+        [
+          "mesh-15:face-28",
+          "mesh-17:face-1",
+          0
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-19::node-20",
+      "part_ids": [
+        "node-19",
+        "node-20"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-16:face-28",
+          "mesh-17:face-5",
+          0
+        ],
+        [
+          "mesh-16:face-32",
+          "mesh-17:face-3",
+          0
+        ],
+        [
+          "mesh-16:face-28",
+          "mesh-17:face-3",
+          0
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-14::node-18",
+      "part_ids": [
+        "node-14",
+        "node-18"
+      ],
+      "relation_type": "parallel_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-11:face-1",
+          "mesh-15:face-22",
+          0
+        ],
+        [
+          "mesh-11:face-3",
+          "mesh-15:face-28",
+          0
+        ],
+        [
+          "mesh-11:face-0",
+          "mesh-15:face-33",
+          0
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-14::node-19",
+      "part_ids": [
+        "node-14",
+        "node-19"
+      ],
+      "relation_type": "parallel_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-11:face-1",
+          "mesh-16:face-22",
+          0
+        ],
+        [
+          "mesh-11:face-3",
+          "mesh-16:face-28",
+          0
+        ],
+        [
+          "mesh-11:face-2",
+          "mesh-16:face-32",
+          0
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-15::node-18",
+      "part_ids": [
+        "node-15",
+        "node-18"
+      ],
+      "relation_type": "parallel_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-12:face-1",
+          "mesh-15:face-22",
+          0
+        ],
+        [
+          "mesh-12:face-3",
+          "mesh-15:face-28",
+          0
+        ],
+        [
+          "mesh-12:face-0",
+          "mesh-15:face-33",
+          0
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-15::node-19",
+      "part_ids": [
+        "node-15",
+        "node-19"
+      ],
+      "relation_type": "parallel_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-12:face-1",
+          "mesh-16:face-22",
+          0
+        ],
+        [
+          "mesh-12:face-3",
+          "mesh-16:face-28",
+          0
+        ],
+        [
+          "mesh-12:face-2",
+          "mesh-16:face-32",
+          0
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-18::node-21",
+      "part_ids": [
+        "node-18",
+        "node-21"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-15:face-22",
+          "mesh-18:face-33",
+          0
+        ],
+        [
+          "mesh-15:face-33",
+          "mesh-18:face-32",
+          0
+        ],
+        [
+          "mesh-15:face-21",
+          "mesh-18:face-31",
+          0
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-19::node-21",
+      "part_ids": [
+        "node-19",
+        "node-21"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-16:face-22",
+          "mesh-18:face-33",
+          0
+        ],
+        [
+          "mesh-16:face-32",
+          "mesh-18:face-30",
+          0
+        ],
+        [
+          "mesh-16:face-21",
+          "mesh-18:face-31",
+          0
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-16::node-18",
+      "part_ids": [
+        "node-16",
+        "node-18"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-13:face-3",
+          "mesh-15:face-33",
+          0
+        ],
+        [
+          "mesh-13:face-4",
+          "mesh-15:face-24",
+          0
+        ],
+        [
+          "mesh-13:face-6",
+          "mesh-15:face-26",
+          0
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-16::node-19",
+      "part_ids": [
+        "node-16",
+        "node-19"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-13:face-5",
+          "mesh-16:face-32",
+          0
+        ],
+        [
+          "mesh-13:face-4",
+          "mesh-16:face-24",
+          0
+        ],
+        [
+          "mesh-13:face-6",
+          "mesh-16:face-26",
+          0
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-17::node-18",
+      "part_ids": [
+        "node-17",
+        "node-18"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-14:face-5",
+          "mesh-15:face-33",
+          0
+        ],
+        [
+          "mesh-14:face-4",
+          "mesh-15:face-20",
+          0
+        ],
+        [
+          "mesh-14:face-6",
+          "mesh-15:face-30",
+          0
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-17::node-19",
+      "part_ids": [
+        "node-17",
+        "node-19"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-14:face-3",
+          "mesh-16:face-32",
+          0
+        ],
+        [
+          "mesh-14:face-4",
+          "mesh-16:face-20",
+          0
+        ],
+        [
+          "mesh-14:face-6",
+          "mesh-16:face-30",
+          0
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-21::node-3",
+      "part_ids": [
+        "node-3",
+        "node-21"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-0:face-29",
+          "mesh-18:face-33",
+          0.5
+        ],
+        [
+          "mesh-0:face-17",
+          "mesh-18:face-33",
+          0.5
+        ],
+        [
+          "mesh-0:face-22",
+          "mesh-18:face-33",
+          0.5
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-21::node-4",
+      "part_ids": [
+        "node-4",
+        "node-21"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-1:face-29",
+          "mesh-18:face-33",
+          0.5
+        ],
+        [
+          "mesh-1:face-17",
+          "mesh-18:face-33",
+          0.5
+        ],
+        [
+          "mesh-1:face-22",
+          "mesh-18:face-33",
+          0.5
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-21::node-5",
+      "part_ids": [
+        "node-5",
+        "node-21"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-2:face-29",
+          "mesh-18:face-33",
+          0.5
+        ],
+        [
+          "mesh-2:face-17",
+          "mesh-18:face-33",
+          0.5
+        ],
+        [
+          "mesh-2:face-22",
+          "mesh-18:face-33",
+          0.5
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-21::node-6",
+      "part_ids": [
+        "node-6",
+        "node-21"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-3:face-29",
+          "mesh-18:face-33",
+          0.5
+        ],
+        [
+          "mesh-3:face-17",
+          "mesh-18:face-33",
+          0.5
+        ],
+        [
+          "mesh-3:face-22",
+          "mesh-18:face-33",
+          0.5
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-21::node-7",
+      "part_ids": [
+        "node-7",
+        "node-21"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-4:face-29",
+          "mesh-18:face-33",
+          0.5
+        ],
+        [
+          "mesh-4:face-17",
+          "mesh-18:face-33",
+          0.5
+        ],
+        [
+          "mesh-4:face-22",
+          "mesh-18:face-33",
+          0.5
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-21::node-8",
+      "part_ids": [
+        "node-8",
+        "node-21"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-5:face-29",
+          "mesh-18:face-33",
+          0.5
+        ],
+        [
+          "mesh-5:face-17",
+          "mesh-18:face-33",
+          0.5
+        ],
+        [
+          "mesh-5:face-22",
+          "mesh-18:face-33",
+          0.5
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-21::node-9",
+      "part_ids": [
+        "node-9",
+        "node-21"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-6:face-29",
+          "mesh-18:face-33",
+          0.5
+        ],
+        [
+          "mesh-6:face-17",
+          "mesh-18:face-33",
+          0.5
+        ],
+        [
+          "mesh-6:face-22",
+          "mesh-18:face-33",
+          0.5
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-10::node-21",
+      "part_ids": [
+        "node-10",
+        "node-21"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-7:face-29",
+          "mesh-18:face-33",
+          0.5
+        ],
+        [
+          "mesh-7:face-17",
+          "mesh-18:face-33",
+          0.5
+        ],
+        [
+          "mesh-7:face-22",
+          "mesh-18:face-33",
+          0.5
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-11::node-21",
+      "part_ids": [
+        "node-11",
+        "node-21"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-8:face-29",
+          "mesh-18:face-33",
+          0.5
+        ],
+        [
+          "mesh-8:face-17",
+          "mesh-18:face-33",
+          0.5
+        ],
+        [
+          "mesh-8:face-22",
+          "mesh-18:face-33",
+          0.5
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-12::node-21",
+      "part_ids": [
+        "node-12",
+        "node-21"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-9:face-29",
+          "mesh-18:face-33",
+          0.5
+        ],
+        [
+          "mesh-9:face-17",
+          "mesh-18:face-33",
+          0.5
+        ],
+        [
+          "mesh-9:face-22",
+          "mesh-18:face-33",
+          0.5
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-13::node-21",
+      "part_ids": [
+        "node-13",
+        "node-21"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-10:face-29",
+          "mesh-18:face-33",
+          0.5
+        ],
+        [
+          "mesh-10:face-17",
+          "mesh-18:face-33",
+          0.5
+        ],
+        [
+          "mesh-10:face-22",
+          "mesh-18:face-33",
+          0.5
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-16::node-3",
+      "part_ids": [
+        "node-3",
+        "node-16"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-0:face-10",
+          "mesh-13:face-8",
+          15
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-13::node-17",
+      "part_ids": [
+        "node-13",
+        "node-17"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-10:face-10",
+          "mesh-14:face-8",
+          15
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-20::node-8",
+      "part_ids": [
+        "node-8",
+        "node-20"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-5:face-8",
+          "mesh-17:face-9",
+          13.5
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-18::node-8",
+      "part_ids": [
+        "node-8",
+        "node-18"
+      ],
+      "relation_type": "parallel_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-5:face-7",
+          "mesh-15:face-32",
+          10
+        ],
+        [
+          "mesh-5:face-7",
+          "mesh-15:face-33",
+          5
+        ]
+      ]
+    },
+    {
+      "pair_id": "node-19::node-8",
+      "part_ids": [
+        "node-8",
+        "node-19"
+      ],
+      "relation_type": "opposing_face_candidate",
+      "top_face_pairs": [
+        [
+          "mesh-5:face-5",
+          "mesh-16:face-32",
+          5
+        ],
+        [
+          "mesh-5:face-5",
+          "mesh-16:face-33",
+          10
+        ]
+      ]
+    }
+  ],
+  "input_files": [
+    {
+      "path": "data/raw/battery/zongzhuang.STEP",
+      "sha256": "131ec2b6b905e78949f0533cc6f819cfed259f00d5feadc583ac1684a7f5cc8e",
+      "bytes": 631674
+    },
+    {
+      "path": "results/battery/案例二_原始资料/B05_cad_evidence.json",
+      "sha256": "3ca06899711feef235634853b90745f0092420110ff18dc2c5eceade9696d077",
+      "bytes": 131701
+    },
+    {
+      "path": "data/raw/battery/作业指导书/作业指导书.html",
+      "sha256": "d8cb3d9bf66a959d65bb331a778f830b5a4d7b046219062461ac3e303e618c20",
+      "bytes": 8683
+    }
+  ]
+}

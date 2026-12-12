@@ -1,0 +1,355 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_completion_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 23244,
+          "sha256": "2af74b9aca2358998a0ed7b78c5a0a111a5c65864eb591f9d9fab68cd4373900"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 847,
+        "sha256": "f71de58b68087927c31d30513dc6387fd1c54186ba97c8cee63ad8853cda1460"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 63,
+        "sha256": "ab2569e93201e1e986e935dac3c32a3333c97e587121caaa1733c13b5a2de941"
+      },
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2481,
+        "sha256": "0e31ebd86d5fc2763624fdf44c3e9d84f9f81563cdf80d60e74a230b87db4804"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 132,
+        "sha256": "21322b31ef788d19dc7570910f9ed7eeb8833afacb4df4266fa4d2e8b1bf6a2d"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 4950,
+        "sha256": "71cad7166c59339577fd50e8890a699a9841c3d74e531849f039a088f9f47841"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 1517,
+        "sha256": "4371c6034afa948c4022d8ba02ecdfcd6b1c148ba3df2e6e877dd4e2ea801914"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 99,
+        "sha256": "e988c47aa98f5711a88ddff22b83a48843b53708ab1ba731b68579ca38166398"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 32854,
+        "sha256": "9fc7a70fe3f05c3f1b8350db5179b3bcb88d9da88d102b3fdcebfa278976588d"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 4
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2713,
+        "sha256": "5eec35a191992b207b70958d5c93a151e9fffc883bbeb92266207eeef9804831"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 3090,
+        "sha256": "5e6ed54ffbb5698364b8891b36d2a7fe36e329db7a8f069e3f4cf29315428f5e"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 3070,
+        "sha256": "68eb7909bc57ba93382d7b4332244248e1191dd6664995678f3fb5854af66dbb"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 1663,
+        "sha256": "8bf126fb16ef9c8c401c8770e45b5cc9f88a81cc2c7e46e635a47854ab216c86"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 80000,
+        "sha256": "83c9c8244ab6a347e78f0b00f73624bb6abc67e6f09d407f4395d4340a40ec2f"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 4
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 50980,
+        "sha256": "00166019ee5b3bd06641eec0bb2c0d2c071d175e512b514220bbf009c223bd05"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 50703,
+        "sha256": "ef67dfaa2923a6163ae803005d02966597ecbbbb028a684c913437ede2908417"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 3081,
+        "sha256": "c57ff263eb42afbbfa428fe5d6acb0aed61a2fc543c922c1a324701f2f4dde64"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 3200,
+        "sha256": "5f3b6041f03c31a149c9f164961cad93e55d6fbdef19a9ab42eb8efe2f6d05cf"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 4
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 15624,
+        "sha256": "b16b32c39c8ac25c66bcba4b73ebeec5853f1368b4b131a463778b06861828e6"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 15667,
+        "sha256": "1ccc2db87ebdced29b2c7a0179db5798d941be047590ee1080cd5c882dabe886"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 3108,
+        "sha256": "71aac359dc1b5b57d2f0d05e69356a81334da9032522067a43e1f661133d5418"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2704,
+        "sha256": "4e44bb530a7d7de9e0482f0a63bc042801b6d91d77b94ab6026555967e10cc88"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 1663,
+        "sha256": "fcb3ea12bf29ee75e11dd54a935ec6d10be3d7d5a6a02090134e0a362b63d110"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 1663,
+        "sha256": "8dfe00ac70384abd526c2b24ca356da071a6cee139d9c618dc56bf6e82899165"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 16,
+        "sha256": "4b4d7ac22cee34f92cd16fbe4193b0eb106e185100ea38f72b0190e1affaf933"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 55,
+        "sha256": "5ac89cfee6caeae7ebc80fac8ea04a6e4ac261a164df1f06563a16ba0f8c8807"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 79936,
+        "sha256": "c8e97e66f0dafa92f0b41d2e61b1bb2a65640a0b09606dc9d9294f334fc240cf"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "kg_schema_peek",
+    "kg_health_check",
+    "kg_get_graph_statistics",
+    "kg_search_entities",
+    "kg_entity_resolve",
+    "kg_get_product_process_steps",
+    "kg_get_step_context",
+    "kg_get_drawing_context",
+    "kg_search_open_knowledge",
+    "kg_trace_part_to_process",
+    "kg_path_query"
+  ],
+  "request_body_sha256": "3d088c9b9a60610d945f45b0e73f29aa34125161c47a7a3ec6f9add89b9344af",
+  "http_status": 200,
+  "latency_to_headers_s": 0.9853067999938503,
+  "reply": {
+    "id": "54d816f3-b1c7-45b6-8f4a-57cba72dae5c",
+    "object": "chat.completion",
+    "created": 1797052228,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_wK8DBv9bz7xNkWfaREhD3154",
+              "type": "function",
+              "function": {
+                "name": "kg_search_open_knowledge",
+                "arguments": "{\"query\": \"锂电池模组 焊接 涂胶 绝缘检测 参数 质量门\", \"limit\": 20}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 151839,
+      "completion_tokens": 72,
+      "total_tokens": 151911,
+      "prompt_tokens_details": {
+        "cached_tokens": 121088
+      },
+      "prompt_cache_hit_tokens": 121088,
+      "prompt_cache_miss_tokens": 30751
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 0.9861215999990236
+}

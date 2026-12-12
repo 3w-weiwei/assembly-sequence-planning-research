@@ -1,0 +1,205 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 23244,
+          "sha256": "2af74b9aca2358998a0ed7b78c5a0a111a5c65864eb591f9d9fab68cd4373900"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 1511,
+        "sha256": "92c9b3b75adc39c7791b25c7577ada74ff008f108622fafee9ee80059cab6f18"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 82,
+        "sha256": "bf8c68370a9e7c2d1c4c14eb61a1306bfeccffec316577b1e5aadaa96b9e30b5"
+      },
+      "tool_call_count": 3
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2481,
+        "sha256": "0e31ebd86d5fc2763624fdf44c3e9d84f9f81563cdf80d60e74a230b87db4804"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 138,
+        "sha256": "8d4d135f837e159df13279ff94a00c641985dc44f43b82ff0cd42ef85eab200b"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 4950,
+        "sha256": "71cad7166c59339577fd50e8890a699a9841c3d74e531849f039a088f9f47841"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "kg_schema_peek",
+    "kg_health_check",
+    "kg_get_graph_statistics",
+    "kg_search_entities",
+    "kg_entity_resolve",
+    "kg_get_product_process_steps",
+    "kg_get_step_context",
+    "kg_get_drawing_context",
+    "kg_search_open_knowledge",
+    "kg_trace_part_to_process",
+    "kg_path_query"
+  ],
+  "request_body_sha256": "d604a22e1034217e525d967abb124931ff426c75030bd76dc833e087592e7c43",
+  "http_status": 200,
+  "latency_to_headers_s": 1.2705870000063442,
+  "reply": {
+    "id": "467c29df-1dc2-46ea-be71-28159e830aed",
+    "object": "chat.completion",
+    "created": 1797053235,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Graph is reachable. Now round 2: product sequence, part traces, and drawing context in parallel.",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_jAUs3C1pWLsc3i83KIGI2006",
+              "type": "function",
+              "function": {
+                "name": "kg_get_product_process_steps",
+                "arguments": "{\"product_name\": \"lithium-ion battery module\", \"limit\": 80}"
+              }
+            },
+            {
+              "index": 1,
+              "id": "call_01_GEpwm4YEFKJ0qof6W1mG0795",
+              "type": "function",
+              "function": {
+                "name": "kg_trace_part_to_process",
+                "arguments": "{\"part_name\": \"dianxin\", \"limit\": 50}"
+              }
+            },
+            {
+              "index": 2,
+              "id": "call_02_DSq3TrkUvMzV7tZMWUeh3287",
+              "type": "function",
+              "function": {
+                "name": "kg_trace_part_to_process",
+                "arguments": "{\"part_name\": \"jueyuanban\", \"limit\": 50}"
+              }
+            },
+            {
+              "index": 3,
+              "id": "call_03_3Tdi1nEzLgaXZwGvOXfr2437",
+              "type": "function",
+              "function": {
+                "name": "kg_trace_part_to_process",
+                "arguments": "{\"part_name\": \"duanban\", \"limit\": 50}"
+              }
+            },
+            {
+              "index": 4,
+              "id": "call_04_Qfa3oQcscUcWPtyOf7WJ6330",
+              "type": "function",
+              "function": {
+                "name": "kg_trace_part_to_process",
+                "arguments": "{\"part_name\": \"ceban\", \"limit\": 50}"
+              }
+            },
+            {
+              "index": 5,
+              "id": "call_05_tNEw7oOMvcdOPdqzvHZB0342",
+              "type": "function",
+              "function": {
+                "name": "kg_trace_part_to_process",
+                "arguments": "{\"part_name\": \"diban\", \"limit\": 50}"
+              }
+            },
+            {
+              "index": 6,
+              "id": "call_06_Hjy3TlOCWL4uNmkSxWlT7296",
+              "type": "function",
+              "function": {
+                "name": "kg_trace_part_to_process",
+                "arguments": "{\"part_name\": \"geliban\", \"limit\": 50}"
+              }
+            },
+            {
+              "index": 7,
+              "id": "call_07_asPAqiESLklAyw0S1W0K7935",
+              "type": "function",
+              "function": {
+                "name": "kg_get_drawing_context",
+                "arguments": "{\"entity_mention\": \"battery module\", \"limit\": 40}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13075,
+      "completion_tokens": 439,
+      "total_tokens": 13514,
+      "prompt_tokens_details": {
+        "cached_tokens": 10624
+      },
+      "prompt_cache_hit_tokens": 10624,
+      "prompt_cache_miss_tokens": 2451
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 1.2707431000017095
+}

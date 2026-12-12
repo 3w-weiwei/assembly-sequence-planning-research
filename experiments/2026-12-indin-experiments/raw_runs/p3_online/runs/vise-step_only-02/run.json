@@ -1,0 +1,55 @@
+{
+  "case": "vise",
+  "arm": "step_only",
+  "round": 2,
+  "started_utc": "2026-12-12T05:28:35.452974+00:00",
+  "status": "CandidateSchemaValid",
+  "runner_files": [
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/run.py",
+      "sha256": "a34661ad9670f1ec54f3a9c18d3ee33cdac4db44778f8e9f6e64865b63980f23",
+      "bytes": 25282
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/native.py",
+      "sha256": "978cb30decaa98696a2da81d27f5da2028c30a29863b4ec2af498593600bad92",
+      "bytes": 13587
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/provider.py",
+      "sha256": "4a38135e781de482a0e66667a70abe3c2b8e68095075a17048ec7b708c4daae2",
+      "bytes": 5479
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/common.py",
+      "sha256": "c81e073831a3ac5d57ade27946ace147e790867ab67071b274b3e04d73e57564",
+      "bytes": 4603
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/geo.py",
+      "sha256": "d924763eb223aa72aeb712955e711c0e582b618f9619f9aaf76772be87f0da88",
+      "bytes": 1509
+    }
+  ],
+  "schema": {
+    "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/assembly_plan.schema.json",
+    "sha256": "578650bf3eaf11b4bc755c5e9ae187f049aa9e5c4b76befc7535c8d5e27ed2ca",
+    "bytes": 43394
+  },
+  "candidate_source": "model JSON finalization using completed native observations",
+  "normalization": null,
+  "runtime_error": null,
+  "schema_errors": [],
+  "schema_error_count": 0,
+  "geogate": {
+    "status": "DisabledByMethod"
+  },
+  "evidencegate_postcheck": {
+    "called": true,
+    "schema_parsed": true,
+    "valid": false,
+    "issue_count": 13
+  },
+  "disposition": "EvidenceGateHold",
+  "wall_s": 106.62519540000358
+}

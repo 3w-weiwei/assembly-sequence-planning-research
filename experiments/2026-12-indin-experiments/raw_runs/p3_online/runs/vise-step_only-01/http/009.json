@@ -1,0 +1,153 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 17066,
+          "sha256": "b49690a25bf004e264b624961423cfe0a8fc1f3428aec868dd2522b2c726dbec"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 1648,
+        "sha256": "4649ed4e9b19387de68e65fb2784462ca18fc39c3963949d45ccd7616ca54518"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 57,
+        "sha256": "7d06a5d9d899d714a8792a1fa1f21c9f33e7844b89f73a5b13a4a944768279fc"
+      },
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 1724,
+        "sha256": "d65cae2b6bee381c11b5f991ea127d990f40e704dfd2af1b7345aeedd051556d"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 575,
+          "sha256": "5918c8a2526514afc2caf11c5935b59a839054e0fda9c97f4b84f9fa6219ab5c"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "characters": 77,
+          "sha256": "a99155f92ce8c23f1922a21bdb958d0927317b3c80bcfe79eef72ad877d57a51"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 183119,
+          "sha256": "db175679d40cb409561f76ba16c7668372356e4448b4fe08c1f2db7c071e707a"
+        }
+      ],
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "cad_render_part_multiview",
+    "cad_render_contact_pair_multiview",
+    "cad_render_view",
+    "cad_render_section_view",
+    "cad_render_move_preview"
+  ],
+  "request_body_sha256": "76f8882136ebda672f147bd1eef258faea4fbf7d354a4f5d156808fdfc25fb07",
+  "http_status": 200,
+  "latency_to_headers_s": 1.5749981999979354,
+  "reply": {
+    "id": "1f2818ac-03ff-4214-a634-7a1313173a3d",
+    "object": "chat.completion",
+    "created": 1797052658,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_n0OGbmwFHgSGmybrFS7J8805",
+              "type": "function",
+              "function": {
+                "name": "cad_render_view",
+                "arguments": "{\"color_mode\": \"part\", \"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\", \"view\": {\"preset\": \"front\", \"image_max_size\": 1024}}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 11305,
+      "completion_tokens": 111,
+      "total_tokens": 11416,
+      "prompt_tokens_details": {
+        "cached_tokens": 10496
+      },
+      "prompt_cache_hit_tokens": 10496,
+      "prompt_cache_miss_tokens": 809
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 1.5757520999759436
+}

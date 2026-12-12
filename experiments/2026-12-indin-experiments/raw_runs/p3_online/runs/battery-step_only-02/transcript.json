@@ -1,0 +1,1124 @@
+[
+  {
+    "type": "human",
+    "data": {
+      "content": "Confirm CAD with a compact call, and delegate once each to a representative part-feature-analyzer and visual-evidence-selector. Tell each subagent to finish with partial evidence after at most three tool rounds. Avoid repeated searches and shell or broad file scans. Use native EvidenceGate when possible and return the candidate directly as JSON. Use concise part analyses and only meaningful optional fields. Only write /tmp/plan.json if doing so will not delay returning the candidate. All provenance must refer to actual inputs or tool results. The top-level keys required for this trial are schema_version (step-to-process/assembly-plan/v1), project_id, part_analyses, evidence_trace, constraint_dag (nodes and edges), and sequence_steps. Each step needs step_id, label and operation, plus the meaningful interface fields. Use emitted values and uncertainties.\n\nINPUT:\n{\"case\":\"battery\",\"project_id\":\"3f85f5b4-84d2-4670-b598-0e143402fcb2\",\"question\":\"Generate a richly annotated assembly sequence for the supplied STEP assembly and source material. Each installed occurrence should be assigned to exactly one step as moving_part_ids (including the initial base placement). Distinguish parts already present in base_part_ids, actual product assembly from separate workstation handling, and hard assembly precedence from soft strategy. Fill prim, B_M, F, Theta, Gamma and cite traceable source references. Mark missing values as unknown, keep discordant source observations independently attributed, and do not invent settings or face identifiers. If preassembly could obstruct insertion, discuss the alternative and state whether it has actually been tested. Return precisely one JSON object in the supplied schema; do not copy any example or evidence into it as a result without support.\",\"occurrences\":[{\"id\":\"node-3\",\"name\":\"dianxin\",\"bbox\":{\"min\":{\"x\":-125,\"y\":-80.5,\"z\":-40},\"max\":{\"x\":125,\"y\":75.5,\"z\":-15},\"center\":{\"x\":0,\"y\":-2.5,\"z\":-27.5},\"size\":{\"x\":250,\"y\":156,\"z\":25}},\"face_count\":30},{\"id\":\"node-4\",\"name\":\"dianxin 2\",\"bbox\":{\"min\":{\"x\":-125,\"y\":-80.5,\"z\":-65.1},\"max\":{\"x\":125,\"y\":75.5,\"z\":-40.1},\"center\":{\"x\":0,\"y\":-2.5,\"z\":-52.6},\"size\":{\"x\":250,\"y\":156,\"z\":25}},\"face_count\":30},{\"id\":\"node-5\",\"name\":\"dianxin 3\",\"bbox\":{\"min\":{\"x\":-125,\"y\":-80.5,\"z\":-90.2},\"max\":{\"x\":125,\"y\":75.5,\"z\":-65.2},\"center\":{\"x\":0,\"y\":-2.5,\"z\":-77.7},\"size\":{\"x\":250,\"y\":156,\"z\":25}},\"face_count\":30},{\"id\":\"node-6\",\"name\":\"dianxin 4\",\"bbox\":{\"min\":{\"x\":-125,\"y\":-80.5,\"z\":-115.3},\"max\":{\"x\":125,\"y\":75.5,\"z\":-90.3},\"center\":{\"x\":0,\"y\":-2.5,\"z\":-102.8},\"size\":{\"x\":250,\"y\":156,\"z\":25}},\"face_count\":30},{\"id\":\"node-7\",\"name\":\"dianxin 5\",\"bbox\":{\"min\":{\"x\":-125,\"y\":-80.5,\"z\":-140.4},\"max\":{\"x\":125,\"y\":75.5,\"z\":-115.4},\"center\":{\"x\":0,\"y\":-2.5,\"z\":-127.9},\"size\":{\"x\":250,\"y\":156,\"z\":25}},\"face_count\":30},{\"id\":\"node-8\",\"name\":\"dianxin 6\",\"bbox\":{\"min\":{\"x\":-125,\"y\":-80.5,\"z\":-165.5},\"max\":{\"x\":125,\"y\":75.5,\"z\":-140.5},\"center\":{\"x\":0,\"y\":-2.5,\"z\":-153},\"size\":{\"x\":250,\"y\":156,\"z\":25}},\"face_count\":30},{\"id\":\"node-9\",\"name\":\"dianxin 7\",\"bbox\":{\"min\":{\"x\":-125,\"y\":-80.5,\"z\":-190.6},\"max\":{\"x\":125,\"y\":75.5,\"z\":-165.6},\"center\":{\"x\":0,\"y\":-2.5,\"z\":-178.1},\"size\":{\"x\":250,\"y\":156,\"z\":25}},\"face_count\":30},{\"id\":\"node-10\",\"name\":\"dianxin 8\",\"bbox\":{\"min\":{\"x\":-125,\"y\":-80.5,\"z\":-215.7},\"max\":{\"x\":125,\"y\":75.5,\"z\":-190.7},\"center\":{\"x\":0,\"y\":-2.5,\"z\":-203.2},\"size\":{\"x\":250,\"y\":156,\"z\":25}},\"face_count\":30},{\"id\":\"node-11\",\"name\":\"dianxin 9\",\"bbox\":{\"min\":{\"x\":-125,\"y\":-80.5,\"z\":-240.8},\"max\":{\"x\":125,\"y\":75.5,\"z\":-215.8},\"center\":{\"x\":0,\"y\":-2.5,\"z\":-228.3},\"size\":{\"x\":250,\"y\":156,\"z\":25}},\"face_count\":30},{\"id\":\"node-12\",\"name\":\"dianxin 10\",\"bbox\":{\"min\":{\"x\":-125,\"y\":-80.5,\"z\":-265.9},\"max\":{\"x\":125,\"y\":75.5,\"z\":-240.9},\"center\":{\"x\":0,\"y\":-2.5,\"z\":-253.4},\"size\":{\"x\":250,\"y\":156,\"z\":25}},\"face_count\":30},{\"id\":\"node-13\",\"name\":\"dianxin 11\",\"bbox\":{\"min\":{\"x\":-125,\"y\":-80.5,\"z\":-290.9},\"max\":{\"x\":125,\"y\":75.5,\"z\":-265.9},\"center\":{\"x\":0,\"y\":-2.5,\"z\":-278.4},\"size\":{\"x\":250,\"y\":156,\"z\":25}},\"face_count\":30},{\"id\":\"node-14\",\"name\":\"jueyuanban\",\"bbox\":{\"min\":{\"x\":-130,\"y\":-80,\"z\":-305.9},\"max\":{\"x\":130,\"y\":80,\"z\":-290.9},\"center\":{\"x\":0,\"y\":0,\"z\":-298.4},\"size\":{\"x\":260,\"y\":160,\"z\":15}},\"face_count\":6},{\"id\":\"node-15\",\"name\":\"jueyuanban\",\"bbox\":{\"min\":{\"x\":-130,\"y\":-80,\"z\":-15},\"max\":{\"x\":130,\"y\":80,\"z\":0},\"center\":{\"x\":0,\"y\":0,\"z\":-7.5},\"size\":{\"x\":260,\"y\":160,\"z\":15}},\"face_count\":6},{\"id\":\"node-16\",\"name\":\"duanban\",\"bbox\":{\"min\":{\"x\":-130,\"y\":-60,\"z\":0},\"max\":{\"x\":130,\"y\":60,\"z\":30},\"center\":{\"x\":0,\"y\":0,\"z\":15},\"size\":{\"x\":260,\"y\":120,\"z\":30}},\"face_count\":46},{\"id\":\"node-17\",\"name\":\"duanban\",\"bbox\":{\"min\":{\"x\":-130,\"y\":-60,\"z\":-335.9},\"max\":{\"x\":130,\"y\":60,\"z\":-305.9},\"center\":{\"x\":0,\"y\":0,\"z\":-320.9},\"size\":{\"x\":260,\"y\":120,\"z\":30}},\"face_count\":46},{\"id\":\"node-18\",\"name\":\"ceban\",\"bbox\":{\"min\":{\"x\":-135,\"y\":-80,\"z\":-332.95},\"max\":{\"x\":-130,\"y\":80,\"z\":27.05},\"center\":{\"x\":-132.5,\"y\":0,\"z\":-152.95},\"size\":{\"x\":5,\"y\":160,\"z\":360}},\"face_count\":54},{\"id\":\"node-19\",\"name\":\"ceban\",\"bbox\":{\"min\":{\"x\":130,\"y\":-80,\"z\":-332.95},\"max\":{\"x\":135,\"y\":80,\"z\":27.05},\"center\":{\"x\":132.5,\"y\":0,\"z\":-152.95},\"size\":{\"x\":5,\"y\":160,\"z\":360}},\"face_count\":54},{\"id\":\"node-20\",\"name\":\"diban\",\"bbox\":{\"min\":{\"x\":-130,\"y\":80,\"z\":-307.95},\"max\":{\"x\":130,\"y\":92,\"z\":2.05},\"center\":{\"x\":0,\"y\":86,\"z\":-152.95},\"size\":{\"x\":260,\"y\":12,\"z\":310}},\"face_count\":10},{\"id\":\"node-21\",\"name\":\"geliban\",\"bbox\":{\"min\":{\"x\":-130,\"y\":-90,\"z\":-302.95},\"max\":{\"x\":130,\"y\":-80,\"z\":-2.95},\"center\":{\"x\":0,\"y\":-85,\"z\":-152.95},\"size\":{\"x\":260,\"y\":10,\"z\":300}},\"face_count\":106}],\"nominal_contact_candidates\":[{\"pair_id\":\"node-12::node-13\",\"part_ids\":[\"node-12\",\"node-13\"],\"relation_type\":\"parallel_face_candidate\",\"top_face_pairs\":[[\"mesh-9:face-1\",\"mesh-10:face-1\",0],[\"mesh-9:face-2\",\"mesh-10:face-6\",0],[\"mesh-9:face-5\",\"mesh-10:face-7\",0]]},{\"pair_id\":\"node-3::node-4\",\"part_ids\":[\"node-3\",\"node-4\"],\"relation_type\":\"parallel_face_candidate\",\"top_face_pairs\":[[\"mesh-0:face-1\",\"mesh-1:face-1\",0.1],[\"mesh-0:face-2\",\"mesh-1:face-3\",0.1],[\"mesh-0:face-5\",\"mesh-1:face-5\",0.1]]},{\"pair_id\":\"node-4::node-5\",\"part_ids\":[\"node-4\",\"node-5\"],\"relation_type\":\"parallel_face_candidate\",\"top_face_pairs\":[[\"mesh-1:face-1\",\"mesh-2:face-1\",0.1],[\"mesh-1:face-2\",\"mesh-2:face-3\",0.1],[\"mesh-1:face-5\",\"mesh-2:face-5\",0.1]]},{\"pair_id\":\"node-5::node-6\",\"part_ids\":[\"node-5\",\"node-6\"],\"relation_type\":\"parallel_face_candidate\",\"top_face_pairs\":[[\"mesh-2:face-1\",\"mesh-3:face-1\",0.1],[\"mesh-2:face-2\",\"mesh-3:face-3\",0.1],[\"mesh-2:face-5\",\"mesh-3:face-5\",0.1]]},{\"pair_id\":\"node-6::node-7\",\"part_ids\":[\"node-6\",\"node-7\"],\"relation_type\":\"parallel_face_candidate\",\"top_face_pairs\":[[\"mesh-3:face-1\",\"mesh-4:face-1\",0.1],[\"mesh-3:face-2\",\"mesh-4:face-3\",0.1],[\"mesh-3:face-5\",\"mesh-4:face-5\",0.1]]},{\"pair_id\":\"node-7::node-8\",\"part_ids\":[\"node-7\",\"node-8\"],\"relation_type\":\"parallel_face_candidate\",\"top_face_pairs\":[[\"mesh-4:face-1\",\"mesh-5:face-1\",0.1],[\"mesh-4:face-2\",\"mesh-5:face-3\",0.1],[\"mesh-4:face-5\",\"mesh-5:face-5\",0.1]]},{\"pair_id\":\"node-8::node-9\",\"part_ids\":[\"node-8\",\"node-9\"],\"relation_type\":\"parallel_face_candidate\",\"top_face_pairs\":[[\"mesh-5:face-1\",\"mesh-6:face-1\",0.1],[\"mesh-5:face-2\",\"mesh-6:face-3\",0.1],[\"mesh-5:face-5\",\"mesh-6:face-5\",0.1]]},{\"pair_id\":\"node-10::node-9\",\"part_ids\":[\"node-9\",\"node-10\"],\"relation_type\":\"parallel_face_candidate\",\"top_face_pairs\":[[\"mesh-6:face-1\",\"mesh-7:face-1\",0.1],[\"mesh-6:face-2\",\"mesh-7:face-3\",0.1],[\"mesh-6:face-5\",\"mesh-7:face-5\",0.1]]},{\"pair_id\":\"node-10::node-11\",\"part_ids\":[\"node-10\",\"node-11\"],\"relation_type\":\"parallel_face_candidate\",\"top_face_pairs\":[[\"mesh-7:face-1\",\"mesh-8:face-1\",0.1],[\"mesh-7:face-2\",\"mesh-8:face-3\",0.1],[\"mesh-7:face-5\",\"mesh-8:face-5\",0.1]]},{\"pair_id\":\"node-11::node-12\",\"part_ids\":[\"node-11\",\"node-12\"],\"relation_type\":\"parallel_face_candidate\",\"top_face_pairs\":[[\"mesh-8:face-1\",\"mesh-9:face-1\",0.1],[\"mesh-8:face-2\",\"mesh-9:face-3\",0.1],[\"mesh-8:face-5\",\"mesh-9:face-5\",0.1]]},{\"pair_id\":\"node-15::node-3\",\"part_ids\":[\"node-3\",\"node-15\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-0:face-10\",\"mesh-12:face-5\",0],[\"mesh-0:face-0\",\"mesh-12:face-5\",0],[\"mesh-0:face-10\",\"mesh-12:face-4\",15]]},{\"pair_id\":\"node-13::node-14\",\"part_ids\":[\"node-13\",\"node-14\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-10:face-10\",\"mesh-11:face-4\",0],[\"mesh-10:face-0\",\"mesh-11:face-4\",0],[\"mesh-10:face-10\",\"mesh-11:face-5\",15]]},{\"pair_id\":\"node-14::node-21\",\"part_ids\":[\"node-14\",\"node-21\"],\"relation_type\":\"parallel_face_candidate\",\"top_face_pairs\":[[\"mesh-11:face-0\",\"mesh-18:face-32\",0],[\"mesh-11:face-2\",\"mesh-18:face-30\",0],[\"mesh-11:face-1\",\"mesh-18:face-33\",0]]},{\"pair_id\":\"node-15::node-21\",\"part_ids\":[\"node-15\",\"node-21\"],\"relation_type\":\"parallel_face_candidate\",\"top_face_pairs\":[[\"mesh-12:face-0\",\"mesh-18:face-32\",0],[\"mesh-12:face-2\",\"mesh-18:face-30\",0],[\"mesh-12:face-1\",\"mesh-18:face-33\",0]]},{\"pair_id\":\"node-14::node-17\",\"part_ids\":[\"node-14\",\"node-17\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-11:face-5\",\"mesh-14:face-8\",0],[\"mesh-11:face-5\",\"mesh-14:face-42\",0],[\"mesh-11:face-5\",\"mesh-14:face-44\",0]]},{\"pair_id\":\"node-15::node-16\",\"part_ids\":[\"node-15\",\"node-16\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-12:face-4\",\"mesh-13:face-8\",0],[\"mesh-12:face-4\",\"mesh-13:face-42\",0],[\"mesh-12:face-4\",\"mesh-13:face-44\",0]]},{\"pair_id\":\"node-14::node-20\",\"part_ids\":[\"node-14\",\"node-20\"],\"relation_type\":\"parallel_face_candidate\",\"top_face_pairs\":[[\"mesh-11:face-0\",\"mesh-17:face-1\",0],[\"mesh-11:face-2\",\"mesh-17:face-3\",0],[\"mesh-11:face-3\",\"mesh-17:face-0\",0]]},{\"pair_id\":\"node-15::node-20\",\"part_ids\":[\"node-15\",\"node-20\"],\"relation_type\":\"parallel_face_candidate\",\"top_face_pairs\":[[\"mesh-12:face-0\",\"mesh-17:face-1\",0],[\"mesh-12:face-2\",\"mesh-17:face-3\",0],[\"mesh-12:face-3\",\"mesh-17:face-0\",0]]},{\"pair_id\":\"node-18::node-20\",\"part_ids\":[\"node-18\",\"node-20\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-15:face-28\",\"mesh-17:face-0\",0],[\"mesh-15:face-33\",\"mesh-17:face-1\",0],[\"mesh-15:face-28\",\"mesh-17:face-1\",0]]},{\"pair_id\":\"node-19::node-20\",\"part_ids\":[\"node-19\",\"node-20\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-16:face-28\",\"mesh-17:face-5\",0],[\"mesh-16:face-32\",\"mesh-17:face-3\",0],[\"mesh-16:face-28\",\"mesh-17:face-3\",0]]},{\"pair_id\":\"node-14::node-18\",\"part_ids\":[\"node-14\",\"node-18\"],\"relation_type\":\"parallel_face_candidate\",\"top_face_pairs\":[[\"mesh-11:face-1\",\"mesh-15:face-22\",0],[\"mesh-11:face-3\",\"mesh-15:face-28\",0],[\"mesh-11:face-0\",\"mesh-15:face-33\",0]]},{\"pair_id\":\"node-14::node-19\",\"part_ids\":[\"node-14\",\"node-19\"],\"relation_type\":\"parallel_face_candidate\",\"top_face_pairs\":[[\"mesh-11:face-1\",\"mesh-16:face-22\",0],[\"mesh-11:face-3\",\"mesh-16:face-28\",0],[\"mesh-11:face-2\",\"mesh-16:face-32\",0]]},{\"pair_id\":\"node-15::node-18\",\"part_ids\":[\"node-15\",\"node-18\"],\"relation_type\":\"parallel_face_candidate\",\"top_face_pairs\":[[\"mesh-12:face-1\",\"mesh-15:face-22\",0],[\"mesh-12:face-3\",\"mesh-15:face-28\",0],[\"mesh-12:face-0\",\"mesh-15:face-33\",0]]},{\"pair_id\":\"node-15::node-19\",\"part_ids\":[\"node-15\",\"node-19\"],\"relation_type\":\"parallel_face_candidate\",\"top_face_pairs\":[[\"mesh-12:face-1\",\"mesh-16:face-22\",0],[\"mesh-12:face-3\",\"mesh-16:face-28\",0],[\"mesh-12:face-2\",\"mesh-16:face-32\",0]]},{\"pair_id\":\"node-18::node-21\",\"part_ids\":[\"node-18\",\"node-21\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-15:face-22\",\"mesh-18:face-33\",0],[\"mesh-15:face-33\",\"mesh-18:face-32\",0],[\"mesh-15:face-21\",\"mesh-18:face-31\",0]]},{\"pair_id\":\"node-19::node-21\",\"part_ids\":[\"node-19\",\"node-21\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-16:face-22\",\"mesh-18:face-33\",0],[\"mesh-16:face-32\",\"mesh-18:face-30\",0],[\"mesh-16:face-21\",\"mesh-18:face-31\",0]]},{\"pair_id\":\"node-16::node-18\",\"part_ids\":[\"node-16\",\"node-18\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-13:face-3\",\"mesh-15:face-33\",0],[\"mesh-13:face-4\",\"mesh-15:face-24\",0],[\"mesh-13:face-6\",\"mesh-15:face-26\",0]]},{\"pair_id\":\"node-16::node-19\",\"part_ids\":[\"node-16\",\"node-19\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-13:face-5\",\"mesh-16:face-32\",0],[\"mesh-13:face-4\",\"mesh-16:face-24\",0],[\"mesh-13:face-6\",\"mesh-16:face-26\",0]]},{\"pair_id\":\"node-17::node-18\",\"part_ids\":[\"node-17\",\"node-18\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-14:face-5\",\"mesh-15:face-33\",0],[\"mesh-14:face-4\",\"mesh-15:face-20\",0],[\"mesh-14:face-6\",\"mesh-15:face-30\",0]]},{\"pair_id\":\"node-17::node-19\",\"part_ids\":[\"node-17\",\"node-19\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-14:face-3\",\"mesh-16:face-32\",0],[\"mesh-14:face-4\",\"mesh-16:face-20\",0],[\"mesh-14:face-6\",\"mesh-16:face-30\",0]]},{\"pair_id\":\"node-21::node-3\",\"part_ids\":[\"node-3\",\"node-21\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-0:face-29\",\"mesh-18:face-33\",0.5],[\"mesh-0:face-17\",\"mesh-18:face-33\",0.5],[\"mesh-0:face-22\",\"mesh-18:face-33\",0.5]]},{\"pair_id\":\"node-21::node-4\",\"part_ids\":[\"node-4\",\"node-21\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-1:face-29\",\"mesh-18:face-33\",0.5],[\"mesh-1:face-17\",\"mesh-18:face-33\",0.5],[\"mesh-1:face-22\",\"mesh-18:face-33\",0.5]]},{\"pair_id\":\"node-21::node-5\",\"part_ids\":[\"node-5\",\"node-21\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-2:face-29\",\"mesh-18:face-33\",0.5],[\"mesh-2:face-17\",\"mesh-18:face-33\",0.5],[\"mesh-2:face-22\",\"mesh-18:face-33\",0.5]]},{\"pair_id\":\"node-21::node-6\",\"part_ids\":[\"node-6\",\"node-21\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-3:face-29\",\"mesh-18:face-33\",0.5],[\"mesh-3:face-17\",\"mesh-18:face-33\",0.5],[\"mesh-3:face-22\",\"mesh-18:face-33\",0.5]]},{\"pair_id\":\"node-21::node-7\",\"part_ids\":[\"node-7\",\"node-21\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-4:face-29\",\"mesh-18:face-33\",0.5],[\"mesh-4:face-17\",\"mesh-18:face-33\",0.5],[\"mesh-4:face-22\",\"mesh-18:face-33\",0.5]]},{\"pair_id\":\"node-21::node-8\",\"part_ids\":[\"node-8\",\"node-21\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-5:face-29\",\"mesh-18:face-33\",0.5],[\"mesh-5:face-17\",\"mesh-18:face-33\",0.5],[\"mesh-5:face-22\",\"mesh-18:face-33\",0.5]]},{\"pair_id\":\"node-21::node-9\",\"part_ids\":[\"node-9\",\"node-21\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-6:face-29\",\"mesh-18:face-33\",0.5],[\"mesh-6:face-17\",\"mesh-18:face-33\",0.5],[\"mesh-6:face-22\",\"mesh-18:face-33\",0.5]]},{\"pair_id\":\"node-10::node-21\",\"part_ids\":[\"node-10\",\"node-21\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-7:face-29\",\"mesh-18:face-33\",0.5],[\"mesh-7:face-17\",\"mesh-18:face-33\",0.5],[\"mesh-7:face-22\",\"mesh-18:face-33\",0.5]]},{\"pair_id\":\"node-11::node-21\",\"part_ids\":[\"node-11\",\"node-21\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-8:face-29\",\"mesh-18:face-33\",0.5],[\"mesh-8:face-17\",\"mesh-18:face-33\",0.5],[\"mesh-8:face-22\",\"mesh-18:face-33\",0.5]]},{\"pair_id\":\"node-12::node-21\",\"part_ids\":[\"node-12\",\"node-21\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-9:face-29\",\"mesh-18:face-33\",0.5],[\"mesh-9:face-17\",\"mesh-18:face-33\",0.5],[\"mesh-9:face-22\",\"mesh-18:face-33\",0.5]]},{\"pair_id\":\"node-13::node-21\",\"part_ids\":[\"node-13\",\"node-21\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-10:face-29\",\"mesh-18:face-33\",0.5],[\"mesh-10:face-17\",\"mesh-18:face-33\",0.5],[\"mesh-10:face-22\",\"mesh-18:face-33\",0.5]]},{\"pair_id\":\"node-16::node-3\",\"part_ids\":[\"node-3\",\"node-16\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-0:face-10\",\"mesh-13:face-8\",15]]},{\"pair_id\":\"node-13::node-17\",\"part_ids\":[\"node-13\",\"node-17\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-10:face-10\",\"mesh-14:face-8\",15]]},{\"pair_id\":\"node-20::node-8\",\"part_ids\":[\"node-8\",\"node-20\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-5:face-8\",\"mesh-17:face-9\",13.5]]},{\"pair_id\":\"node-18::node-8\",\"part_ids\":[\"node-8\",\"node-18\"],\"relation_type\":\"parallel_face_candidate\",\"top_face_pairs\":[[\"mesh-5:face-7\",\"mesh-15:face-32\",10],[\"mesh-5:face-7\",\"mesh-15:face-33\",5]]},{\"pair_id\":\"node-19::node-8\",\"part_ids\":[\"node-8\",\"node-19\"],\"relation_type\":\"opposing_face_candidate\",\"top_face_pairs\":[[\"mesh-5:face-5\",\"mesh-16:face-32\",5],[\"mesh-5:face-5\",\"mesh-16:face-33\",10]]}]}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "d68c8862-277a-4cb8-98bc-701f8abde0f9"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "I'll start by reading the APO skill and confirming the CAD model compactly.",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 138,
+          "prompt_tokens": 20811,
+          "total_tokens": 20949,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 20608
+          },
+          "prompt_cache_hit_tokens": 20608,
+          "prompt_cache_miss_tokens": 203
+        },
+        "model_provider": "openai",
+        "model_name": "deepseek-flash",
+        "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+        "id": "ca96ba6e-0538-45c4-a591-cf7beffcd348",
+        "finish_reason": "tool_calls",
+        "logprobs": null
+      },
+      "type": "ai",
+      "name": null,
+      "id": "lc_run--01a268bb-679f-72f0-9550-571e60c24ed1-0",
+      "tool_calls": [
+        {
+          "name": "read_file",
+          "args": {
+            "file_path": "/skills/apo-process-intent-planning/SKILL.md",
+            "limit": 1000
+          },
+          "id": "call_00_j3h5oOFfTQISS5yAFSTQ8511",
+          "type": "tool_call"
+        },
+        {
+          "name": "cad_get_model_summary",
+          "args": {
+            "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2"
+          },
+          "id": "call_01_Llgfu2MAxQ7eoCJ2iHM87834",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 20811,
+        "output_tokens": 138,
+        "total_tokens": 20949,
+        "input_token_details": {
+          "cache_read": 20608
+        },
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "     1\t---\n     2\tname: apo-process-intent-planning\n     3\tdescription: Use for APO assembly planning orchestration, evidence-gated constraint DAG construction, process-intent interface fields, topological sorting, and gap-aware final AssemblyPlanningResult generation.\n     4\t---\n     5\t\n     6\t# APO Process-Intent Planning Skill\n     7\t\n     8\tUse this skill when acting as the Assembly Planning Orchestrator.\n     9\t\n    10\t## Manuscript Alignment\n    11\t\n    12\tAPO is the orchestrator in the paper's stage-2 framework. It does not rely on a fixed call script. It dynamically decides when KRA, PFA, and VES are needed according to current evidence state.\n    13\t\n    14\t## Procedure\n    15\t\n    16\t1. Establish model scope with CAD metadata, assembly tree, and parts.\n    17\t2. Select only key parts for PFA using geometry salience, hierarchy position, contact density, and likely precedence impact.\n    18\t3. Ask KRA for process sequence, part-process mapping, PRECEDES, HAS_MATING, JOINED_BY, HAS_ACTION, USES_TOOL, equipment, parameters, and quality gates.\n    19\t4. Get compact contact candidates and use them as L3 heuristic evidence, not as facts.\n    20\t5. For each candidate constraint, open an evidence-gate candidate before using it in the DAG.\n    21\t6. Request VES only when evidence is below tau and a concrete claim can be visually checked.\n    22\t7. Build the constraint DAG using the Phi rules, then resolve soft cycles before reporting hard unresolved cycles.\n    23\t8. Topologically sort the DAG to produce sequence steps.\n    24\t9. Fill interface_spec fields using best-available-source priority: L_KG, then L2, then L3, then L4.\n    25\t10. Validate the plan with the EvidenceGate tools before final output.\n    26\t\n    27\t## Phi Rules\n    28\t\n    29\t- `phi_1_enclosure_priority`: internal parts precede covers/enclosing parts.\n    30\t- `phi_2_spatial_precedence`: locating/support/reference parts precede dependent parts.\n    31\t- `phi_3_fastener_after`: fastener-like parts follow the parts they secure.\n    32\t- `phi_4_blocking_priority`: blockers follow parts whose insertion/removal path they block.\n    33\t- `phi_5_subassembly_merge`: dense internal clusters may become subassemblies.\n    34\t- `phi_6_fixture_before`: base/fixture/support prerequisites precede dependent actions.\n    35\t- `phi_7_mating_order`: explicit KG/document order creates hard process precedence.\n    36\t\n    37\t## Failure Policy\n    38\t\n    39\tIf KRA, PFA, VES, or a CAD visual tool fails, do not abort. Treat the missing result as a failed evidence acquisition attempt, lower confidence, and record a knowledge gap or human-review item.\n    40\t\n    41\t## Output Policy\n    42\t\n    43\tReturn `AssemblyPlanningResult`. Every step must cite evidence ids. Unsupported process fields stay `unknown` or blank; do not invent force, torque, material, tolerance, robot trajectory, final gripper model, or cycle time.",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "read_file",
+      "id": "5b94aba3-88d8-4b56-a90f-66a01866f140",
+      "tool_call_id": "call_00_j3h5oOFfTQISS5yAFSTQ8511",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"schema_version\": \"cad-mcp/v1\",\n  \"project\": {\n    \"id\": \"3f85f5b4-84d2-4670-b598-0e143402fcb2\",\n    \"name\": \"zongzhuang.STEP\",\n    \"source_file_name\": \"zongzhuang.STEP\",\n    \"status\": \"ready\",\n    \"parser_mode\": \"occt-sidecar\",\n    \"geometry_mode\": \"triangulated-mesh\",\n    \"unit\": \"mm\"\n  },\n  \"capabilities\": {\n    \"has_triangulated_mesh\": true,\n    \"has_brep_faces\": true,\n    \"has_exact_contact_solver\": false,\n    \"has_exact_motion_planner\": false\n  },\n  \"stats\": {\n    \"partCount\": 19,\n    \"assemblyCount\": 2,\n    \"faceCount\": 658,\n    \"solidCount\": 19,\n    \"meshCount\": 19,\n    \"triangleCount\": 10308\n  },\n  \"bounds\": {\n    \"min\": {\n      \"x\": -135,\n      \"y\": -90,\n      \"z\": -335.9\n    },\n    \"max\": {\n      \"x\": 135,\n      \"y\": 92,\n      \"z\": 30\n    },\n    \"center\": {\n      \"x\": 0,\n      \"y\": 1,\n      \"z\": -152.95\n    },\n    \"size\": {\n      \"x\": 270,\n      \"y\": 182,\n      \"z\": 365.9\n    }\n  },\n  \"view_state\": {\n    \"color_mode\": \"part\",\n    \"exploded_view\": null\n  }\n}",
+          "id": "lc_e625acc9-1b3b-416e-a91a-dd3e1ea5310b"
+        }
+      ],
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "cad_get_model_summary",
+      "id": "9759a3aa-3411-427d-88f3-fa622d49b9cc",
+      "tool_call_id": "call_01_Llgfu2MAxQ7eoCJ2iHM87834",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 174,
+          "prompt_tokens": 22065,
+          "total_tokens": 22239,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 20864
+          },
+          "prompt_cache_hit_tokens": 20864,
+          "prompt_cache_miss_tokens": 1201
+        },
+        "model_provider": "openai",
+        "model_name": "deepseek-flash",
+        "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+        "id": "eca0d76f-bfb0-4cf6-861b-90b6ac201aa6",
+        "finish_reason": "tool_calls",
+        "logprobs": null
+      },
+      "type": "ai",
+      "name": null,
+      "id": "lc_run--01a268bb-6eb8-7590-b104-0a41ac2c7450-0",
+      "tool_calls": [
+        {
+          "name": "cad_get_assembly_tree",
+          "args": {
+            "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2"
+          },
+          "id": "call_00_9w2Xf5b9HCn8DOs7rCDo5436",
+          "type": "tool_call"
+        },
+        {
+          "name": "cad_get_contact_pairs",
+          "args": {
+            "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+            "compact": true,
+            "max_pairs": 40,
+            "min_confidence": 0.3
+          },
+          "id": "call_01_hcQyeiseU9sQWffbZcPI4823",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 22065,
+        "output_tokens": 174,
+        "total_tokens": 22239,
+        "input_token_details": {
+          "cache_read": 20864
+        },
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"project_id\": \"3f85f5b4-84d2-4670-b598-0e143402fcb2\",\n  \"root_id\": \"node-1\",\n  \"nodes\": [\n    {\n      \"id\": \"node-1\",\n      \"parent_id\": null,\n      \"kind\": \"assembly\",\n      \"name\": \"zongzhuang\",\n      \"children\": [\n        \"node-2\",\n        \"node-14\",\n        \"node-15\",\n        \"node-16\",\n        \"node-17\",\n        \"node-18\",\n        \"node-19\",\n        \"node-20\",\n        \"node-21\"\n      ],\n      \"path\": [\n        \"zongzhuang\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -135,\n          \"y\": -90,\n          \"z\": -335.9\n        },\n        \"max\": {\n          \"x\": 135,\n          \"y\": 92,\n          \"z\": 30\n        },\n        \"center\": {\n          \"x\": 0,\n          \"y\": 1,\n          \"z\": -152.95\n        },\n        \"size\": {\n          \"x\": 270,\n          \"y\": 182,\n          \"z\": 365.9\n        }\n      },\n      \"face_count\": 658\n    },\n    {\n      \"id\": \"node-2\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"assembly\",\n      \"name\": \"dianxinzongzhuang\",\n      \"children\": [\n        \"node-3\",\n        \"node-4\",\n        \"node-5\",\n        \"node-6\",\n        \"node-7\",\n        \"node-8\",\n        \"node-9\",\n        \"node-10\",\n        \"node-11\",\n        \"node-12\",\n        \"node-13\"\n      ],\n      \"path\": [\n        \"zongzhuang\",\n        \"dianxinzongzhuang\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -125,\n          \"y\": -80.5,\n          \"z\": -290.9\n        },\n        \"max\": {\n          \"x\": 125,\n          \"y\": 75.5,\n          \"z\": -15\n        },\n        \"center\": {\n          \"x\": 0,\n          \"y\": -2.5,\n          \"z\": -152.95\n        },\n        \"size\": {\n          \"x\": 250,\n          \"y\": 156,\n          \"z\": 275.9\n        }\n      },\n      \"face_count\": 330\n    },\n    {\n      \"id\": \"node-3\",\n      \"parent_id\": \"node-2\",\n      \"kind\": \"part\",\n      \"name\": \"dianxin\",\n      \"children\": [],\n      \"path\": [\n        \"zongzhuang\",\n        \"dianxinzongzhuang\",\n        \"dianxin\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -125,\n          \"y\": -80.5,\n          \"z\": -40\n        },\n        \"max\": {\n          \"x\": 125,\n          \"y\": 75.5,\n          \"z\": -15\n        },\n        \"center\": {\n          \"x\": 0,\n          \"y\": -2.5,\n          \"z\": -27.5\n        },\n        \"size\": {\n          \"x\": 250,\n          \"y\": 156,\n          \"z\": 25\n        }\n      },\n      \"face_count\": 30\n    },\n    {\n      \"id\": \"node-4\",\n      \"parent_id\": \"node-2\",\n      \"kind\": \"part\",\n      \"name\": \"dianxin 2\",\n      \"children\": [],\n      \"path\": [\n        \"zongzhuang\",\n        \"dianxinzongzhuang\",\n        \"dianxin 2\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -125,\n          \"y\": -80.5,\n          \"z\": -65.1\n        },\n        \"max\": {\n          \"x\": 125,\n          \"y\": 75.5,\n          \"z\": -40.1\n        },\n        \"center\": {\n          \"x\": 0,\n          \"y\": -2.5,\n          \"z\": -52.6\n        },\n        \"size\": {\n          \"x\": 250,\n          \"y\": 156,\n          \"z\": 25\n        }\n      },\n      \"face_count\": 30\n    },\n    {\n      \"id\": \"node-5\",\n      \"parent_id\": \"node-2\",\n      \"kind\": \"part\",\n      \"name\": \"dianxin 3\",\n      \"children\": [],\n      \"path\": [\n        \"zongzhuang\",\n        \"dianxinzongzhuang\",\n        \"dianxin 3\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -125,\n          \"y\": -80.5,\n          \"z\": -90.2\n        },\n        \"max\": {\n          \"x\": 125,\n          \"y\": 75.5,\n          \"z\": -65.2\n        },\n        \"center\": {\n          \"x\": 0,\n          \"y\": -2.5,\n          \"z\": -77.7\n        },\n        \"size\": {\n          \"x\": 250,\n          \"y\": 156,\n          \"z\": 25\n        }\n      },\n      \"face_count\": 30\n    },\n    {\n      \"id\": \"node-6\",\n      \"parent_id\": \"node-2\",\n      \"kind\": \"part\",\n      \"name\": \"dianxin 4\",\n      \"children\": [],\n      \"path\": [\n        \"zongzhuang\",\n        \"dianxinzongzhuang\",\n        \"dianxin 4\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -125,\n          \"y\": -80.5,\n          \"z\": -115.3\n        },\n        \"max\": {\n          \"x\": 125,\n          \"y\": 75.5,\n          \"z\": -90.3\n        },\n        \"center\": {\n          \"x\": 0,\n          \"y\": -2.5,\n          \"z\": -102.8\n        },\n        \"size\": {\n          \"x\": 250,\n          \"y\": 156,\n          \"z\": 25\n        }\n      },\n      \"face_count\": 30\n    },\n    {\n      \"id\": \"node-7\",\n      \"parent_id\": \"node-2\",\n      \"kind\": \"part\",\n      \"name\": \"dianxin 5\",\n      \"children\": [],\n      \"path\": [\n        \"zongzhuang\",\n        \"dianxinzongzhuang\",\n        \"dianxin 5\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -125,\n          \"y\": -80.5,\n          \"z\": -140.4\n        },\n        \"max\": {\n          \"x\": 125,\n          \"y\": 75.5,\n          \"z\": -115.4\n        },\n        \"center\": {\n          \"x\": 0,\n          \"y\": -2.5,\n          \"z\": -127.9\n        },\n        \"size\": {\n          \"x\": 250,\n          \"y\": 156,\n          \"z\": 25\n        }\n      },\n      \"face_count\": 30\n    },\n    {\n      \"id\": \"node-8\",\n      \"parent_id\": \"node-2\",\n      \"kind\": \"part\",\n      \"name\": \"dianxin 6\",\n      \"children\": [],\n      \"path\": [\n        \"zongzhuang\",\n        \"dianxinzongzhuang\",\n        \"dianxin 6\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -125,\n          \"y\": -80.5,\n          \"z\": -165.5\n        },\n        \"max\": {\n          \"x\": 125,\n          \"y\": 75.5,\n          \"z\": -140.5\n        },\n        \"center\": {\n          \"x\": 0,\n          \"y\": -2.5,\n          \"z\": -153\n        },\n        \"size\": {\n          \"x\": 250,\n          \"y\": 156,\n          \"z\": 25\n        }\n      },\n      \"face_count\": 30\n    },\n    {\n      \"id\": \"node-9\",\n      \"parent_id\": \"node-2\",\n      \"kind\": \"part\",\n      \"name\": \"dianxin 7\",\n      \"children\": [],\n      \"path\": [\n        \"zongzhuang\",\n        \"dianxinzongzhuang\",\n        \"dianxin 7\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -125,\n          \"y\": -80.5,\n          \"z\": -190.6\n        },\n        \"max\": {\n          \"x\": 125,\n          \"y\": 75.5,\n          \"z\": -165.6\n        },\n        \"center\": {\n          \"x\": 0,\n          \"y\": -2.5,\n          \"z\": -178.1\n        },\n        \"size\": {\n          \"x\": 250,\n          \"y\": 156,\n          \"z\": 25\n        }\n      },\n      \"face_count\": 30\n    },\n    {\n      \"id\": \"node-10\",\n      \"parent_id\": \"node-2\",\n      \"kind\": \"part\",\n      \"name\": \"dianxin 8\",\n      \"children\": [],\n      \"path\": [\n        \"zongzhuang\",\n        \"dianxinzongzhuang\",\n        \"dianxin 8\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -125,\n          \"y\": -80.5,\n          \"z\": -215.7\n        },\n        \"max\": {\n          \"x\": 125,\n          \"y\": 75.5,\n          \"z\": -190.7\n        },\n        \"center\": {\n          \"x\": 0,\n          \"y\": -2.5,\n          \"z\": -203.2\n        },\n        \"size\": {\n          \"x\": 250,\n          \"y\": 156,\n          \"z\": 25\n        }\n      },\n      \"face_count\": 30\n    },\n    {\n      \"id\": \"node-11\",\n      \"parent_id\": \"node-2\",\n      \"kind\": \"part\",\n      \"name\": \"dianxin 9\",\n      \"children\": [],\n      \"path\": [\n        \"zongzhuang\",\n        \"dianxinzongzhuang\",\n        \"dianxin 9\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -125,\n          \"y\": -80.5,\n          \"z\": -240.8\n        },\n        \"max\": {\n          \"x\": 125,\n          \"y\": 75.5,\n          \"z\": -215.8\n        },\n        \"center\": {\n          \"x\": 0,\n          \"y\": -2.5,\n          \"z\": -228.3\n        },\n        \"size\": {\n          \"x\": 250,\n          \"y\": 156,\n          \"z\": 25\n        }\n      },\n      \"face_count\": 30\n    },\n    {\n      \"id\": \"node-12\",\n      \"parent_id\": \"node-2\",\n      \"kind\": \"part\",\n      \"name\": \"dianxin 10\",\n      \"children\": [],\n      \"path\": [\n        \"zongzhuang\",\n        \"dianxinzongzhuang\",\n        \"dianxin 10\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -125,\n          \"y\": -80.5,\n          \"z\": -265.9\n        },\n        \"max\": {\n          \"x\": 125,\n          \"y\": 75.5,\n          \"z\": -240.9\n        },\n        \"center\": {\n          \"x\": 0,\n          \"y\": -2.5,\n          \"z\": -253.4\n        },\n        \"size\": {\n          \"x\": 250,\n          \"y\": 156,\n          \"z\": 25\n        }\n      },\n      \"face_count\": 30\n    },\n    {\n      \"id\": \"node-13\",\n      \"parent_id\": \"node-2\",\n      \"kind\": \"part\",\n      \"name\": \"dianxin 11\",\n      \"children\": [],\n      \"path\": [\n        \"zongzhuang\",\n        \"dianxinzongzhuang\",\n        \"dianxin 11\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -125,\n          \"y\": -80.5,\n          \"z\": -290.9\n        },\n        \"max\": {\n          \"x\": 125,\n          \"y\": 75.5,\n          \"z\": -265.9\n        },\n        \"center\": {\n          \"x\": 0,\n          \"y\": -2.5,\n          \"z\": -278.4\n        },\n        \"size\": {\n          \"x\": 250,\n          \"y\": 156,\n          \"z\": 25\n        }\n      },\n      \"face_count\": 30\n    },\n    {\n      \"id\": \"node-14\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"part\",\n      \"name\": \"jueyuanban\",\n      \"children\": [],\n      \"path\": [\n        \"zongzhuang\",\n        \"jueyuanban\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -130,\n          \"y\": -80,\n          \"z\": -305.9\n        },\n        \"max\": {\n          \"x\": 130,\n          \"y\": 80,\n          \"z\": -290.9\n        },\n        \"center\": {\n          \"x\": 0,\n          \"y\": 0,\n          \"z\": -298.4\n        },\n        \"size\": {\n          \"x\": 260,\n          \"y\": 160,\n          \"z\": 15\n        }\n      },\n      \"face_count\": 6\n    },\n    {\n      \"id\": \"node-15\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"part\",\n      \"name\": \"jueyuanban\",\n      \"children\": [],\n      \"path\": [\n        \"zongzhuang\",\n        \"jueyuanban\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -130,\n          \"y\": -80,\n          \"z\": -15\n        },\n        \"max\": {\n          \"x\": 130,\n          \"y\": 80,\n          \"z\": 0\n        },\n        \"center\": {\n          \"x\": 0,\n          \"y\": 0,\n          \"z\": -7.5\n        },\n        \"size\": {\n          \"x\": 260,\n          \"y\": 160,\n          \"z\": 15\n        }\n      },\n      \"face_count\": 6\n    },\n    {\n      \"id\": \"node-16\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"part\",\n      \"name\": \"duanban\",\n      \"children\": [],\n      \"path\": [\n        \"zongzhuang\",\n        \"duanban\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -130,\n          \"y\": -60,\n          \"z\": 0\n        },\n        \"max\": {\n          \"x\": 130,\n          \"y\": 60,\n          \"z\": 30\n        },\n        \"center\": {\n          \"x\": 0,\n          \"y\": 0,\n          \"z\": 15\n        },\n        \"size\": {\n          \"x\": 260,\n          \"y\": 120,\n          \"z\": 30\n        }\n      },\n      \"face_count\": 46\n    },\n    {\n      \"id\": \"node-17\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"part\",\n      \"name\": \"duanban\",\n      \"children\": [],\n      \"path\": [\n        \"zongzhuang\",\n        \"duanban\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -130,\n          \"y\": -60,\n          \"z\": -335.9\n        },\n        \"max\": {\n          \"x\": 130,\n          \"y\": 60,\n          \"z\": -305.9\n        },\n        \"center\": {\n          \"x\": 0,\n          \"y\": 0,\n          \"z\": -320.9\n        },\n        \"size\": {\n          \"x\": 260,\n          \"y\": 120,\n          \"z\": 30\n        }\n      },\n      \"face_count\": 46\n    },\n    {\n      \"id\": \"node-18\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"part\",\n      \"name\": \"ceban\",\n      \"children\": [],\n      \"path\": [\n        \"zongzhuang\",\n        \"ceban\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -135,\n          \"y\": -80,\n          \"z\": -332.95\n        },\n        \"max\": {\n          \"x\": -130,\n          \"y\": 80,\n          \"z\": 27.05\n        },\n        \"center\": {\n          \"x\": -132.5,\n          \"y\": 0,\n          \"z\": -152.95\n        },\n        \"size\": {\n          \"x\": 5,\n          \"y\": 160,\n          \"z\": 360\n        }\n      },\n      \"face_count\": 54\n    },\n    {\n      \"id\": \"node-19\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"part\",\n      \"name\": \"ceban\",\n      \"children\": [],\n      \"path\": [\n        \"zongzhuang\",\n        \"ceban\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": 130,\n          \"y\": -80,\n          \"z\": -332.95\n        },\n        \"max\": {\n          \"x\": 135,\n          \"y\": 80,\n          \"z\": 27.05\n        },\n        \"center\": {\n          \"x\": 132.5,\n          \"y\": 0,\n          \"z\": -152.95\n        },\n        \"size\": {\n          \"x\": 5,\n          \"y\": 160,\n          \"z\": 360\n        }\n      },\n      \"face_count\": 54\n    },\n    {\n      \"id\": \"node-20\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"part\",\n      \"name\": \"diban\",\n      \"children\": [],\n      \"path\": [\n        \"zongzhuang\",\n        \"diban\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -130,\n          \"y\": 80,\n          \"z\": -307.95\n        },\n        \"max\": {\n          \"x\": 130,\n          \"y\": 92,\n          \"z\": 2.05\n        },\n        \"center\": {\n          \"x\": 0,\n          \"y\": 86,\n          \"z\": -152.95\n        },\n        \"size\": {\n          \"x\": 260,\n          \"y\": 12,\n          \"z\": 310\n        }\n      },\n      \"face_count\": 10\n    },\n    {\n      \"id\": \"node-21\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"part\",\n      \"name\": \"geliban\",\n      \"children\": [],\n      \"path\": [\n        \"zongzhuang\",\n        \"geliban\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -130,\n          \"y\": -90,\n          \"z\": -302.95\n        },\n        \"max\": {\n          \"x\": 130,\n          \"y\": -80,\n          \"z\": -2.95\n        },\n        \"center\": {\n          \"x\": 0,\n          \"y\": -85,\n          \"z\": -152.95\n        },\n        \"size\": {\n          \"x\": 260,\n          \"y\": 10,\n          \"z\": 300\n        }\n      },\n      \"face_count\": 106\n    }\n  ]\n}",
+          "id": "lc_71f8c7cb-6d50-4742-b943-e493d1845e58"
+        }
+      ],
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "cad_get_assembly_tree",
+      "id": "89dd8c4c-814d-4d6a-af1c-422abac2a884",
+      "tool_call_id": "call_00_9w2Xf5b9HCn8DOs7rCDo5436",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"project_id\": \"3f85f5b4-84d2-4670-b598-0e143402fcb2\",\n  \"method\": \"bbox_normal_area_heuristic\",\n  \"contact_pairs\": [\n    {\n      \"pair_id\": \"node-12::node-13\",\n      \"part_a\": {\n        \"id\": \"node-12\",\n        \"name\": \"dianxin 10\"\n      },\n      \"part_b\": {\n        \"id\": \"node-13\",\n        \"name\": \"dianxin 11\"\n      },\n      \"confidence\": 0.8,\n      \"relation_type\": \"parallel_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-9:face-1\",\n          \"other_face_id\": \"mesh-10:face-1\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.8,\n          \"distance\": 0,\n          \"center_distance\": 25,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 1\n        },\n        {\n          \"face_id\": \"mesh-9:face-2\",\n          \"other_face_id\": \"mesh-10:face-6\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.8,\n          \"distance\": 0,\n          \"center_distance\": 12.5,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 1\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-3::node-4\",\n      \"part_a\": {\n        \"id\": \"node-3\",\n        \"name\": \"dianxin\"\n      },\n      \"part_b\": {\n        \"id\": \"node-4\",\n        \"name\": \"dianxin 2\"\n      },\n      \"confidence\": 0.7825,\n      \"relation_type\": \"parallel_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-0:face-1\",\n          \"other_face_id\": \"mesh-1:face-1\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.7825,\n          \"distance\": 0.1,\n          \"center_distance\": 25.1,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 1\n        },\n        {\n          \"face_id\": \"mesh-0:face-2\",\n          \"other_face_id\": \"mesh-1:face-3\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.7825,\n          \"distance\": 0.1,\n          \"center_distance\": 12.6,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 1\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-4::node-5\",\n      \"part_a\": {\n        \"id\": \"node-4\",\n        \"name\": \"dianxin 2\"\n      },\n      \"part_b\": {\n        \"id\": \"node-5\",\n        \"name\": \"dianxin 3\"\n      },\n      \"confidence\": 0.7825,\n      \"relation_type\": \"parallel_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-1:face-1\",\n          \"other_face_id\": \"mesh-2:face-1\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.7825,\n          \"distance\": 0.1,\n          \"center_distance\": 25.1,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 1\n        },\n        {\n          \"face_id\": \"mesh-1:face-2\",\n          \"other_face_id\": \"mesh-2:face-3\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.7825,\n          \"distance\": 0.1,\n          \"center_distance\": 12.6,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 1\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-5::node-6\",\n      \"part_a\": {\n        \"id\": \"node-5\",\n        \"name\": \"dianxin 3\"\n      },\n      \"part_b\": {\n        \"id\": \"node-6\",\n        \"name\": \"dianxin 4\"\n      },\n      \"confidence\": 0.7825,\n      \"relation_type\": \"parallel_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-2:face-1\",\n          \"other_face_id\": \"mesh-3:face-1\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.7825,\n          \"distance\": 0.1,\n          \"center_distance\": 25.1,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 1\n        },\n        {\n          \"face_id\": \"mesh-2:face-2\",\n          \"other_face_id\": \"mesh-3:face-3\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.7825,\n          \"distance\": 0.1,\n          \"center_distance\": 12.6,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 1\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-6::node-7\",\n      \"part_a\": {\n        \"id\": \"node-6\",\n        \"name\": \"dianxin 4\"\n      },\n      \"part_b\": {\n        \"id\": \"node-7\",\n        \"name\": \"dianxin 5\"\n      },\n      \"confidence\": 0.7825,\n      \"relation_type\": \"parallel_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-3:face-1\",\n          \"other_face_id\": \"mesh-4:face-1\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.7825,\n          \"distance\": 0.1,\n          \"center_distance\": 25.1,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 1\n        },\n        {\n          \"face_id\": \"mesh-3:face-2\",\n          \"other_face_id\": \"mesh-4:face-3\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.7825,\n          \"distance\": 0.1,\n          \"center_distance\": 12.6,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 1\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-7::node-8\",\n      \"part_a\": {\n        \"id\": \"node-7\",\n        \"name\": \"dianxin 5\"\n      },\n      \"part_b\": {\n        \"id\": \"node-8\",\n        \"name\": \"dianxin 6\"\n      },\n      \"confidence\": 0.7825,\n      \"relation_type\": \"parallel_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-4:face-1\",\n          \"other_face_id\": \"mesh-5:face-1\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.7825,\n          \"distance\": 0.1,\n          \"center_distance\": 25.1,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 1\n        },\n        {\n          \"face_id\": \"mesh-4:face-2\",\n          \"other_face_id\": \"mesh-5:face-3\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.7825,\n          \"distance\": 0.1,\n          \"center_distance\": 12.6,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 1\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-8::node-9\",\n      \"part_a\": {\n        \"id\": \"node-8\",\n        \"name\": \"dianxin 6\"\n      },\n      \"part_b\": {\n        \"id\": \"node-9\",\n        \"name\": \"dianxin 7\"\n      },\n      \"confidence\": 0.7825,\n      \"relation_type\": \"parallel_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-5:face-1\",\n          \"other_face_id\": \"mesh-6:face-1\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.7825,\n          \"distance\": 0.1,\n          \"center_distance\": 25.1,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 1\n        },\n        {\n          \"face_id\": \"mesh-5:face-2\",\n          \"other_face_id\": \"mesh-6:face-3\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.7825,\n          \"distance\": 0.1,\n          \"center_distance\": 12.6,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 1\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-10::node-9\",\n      \"part_a\": {\n        \"id\": \"node-9\",\n        \"name\": \"dianxin 7\"\n      },\n      \"part_b\": {\n        \"id\": \"node-10\",\n        \"name\": \"dianxin 8\"\n      },\n      \"confidence\": 0.7825,\n      \"relation_type\": \"parallel_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-6:face-1\",\n          \"other_face_id\": \"mesh-7:face-1\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.7825,\n          \"distance\": 0.1,\n          \"center_distance\": 25.1,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 1\n        },\n        {\n          \"face_id\": \"mesh-6:face-2\",\n          \"other_face_id\": \"mesh-7:face-3\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.7825,\n          \"distance\": 0.1,\n          \"center_distance\": 12.6,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 1\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-10::node-11\",\n      \"part_a\": {\n        \"id\": \"node-10\",\n        \"name\": \"dianxin 8\"\n      },\n      \"part_b\": {\n        \"id\": \"node-11\",\n        \"name\": \"dianxin 9\"\n      },\n      \"confidence\": 0.7825,\n      \"relation_type\": \"parallel_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-7:face-1\",\n          \"other_face_id\": \"mesh-8:face-1\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.7825,\n          \"distance\": 0.1,\n          \"center_distance\": 25.1,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 1\n        },\n        {\n          \"face_id\": \"mesh-7:face-2\",\n          \"other_face_id\": \"mesh-8:face-3\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.7825,\n          \"distance\": 0.1,\n          \"center_distance\": 12.6,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 1\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-11::node-12\",\n      \"part_a\": {\n        \"id\": \"node-11\",\n        \"name\": \"dianxin 9\"\n      },\n      \"part_b\": {\n        \"id\": \"node-12\",\n        \"name\": \"dianxin 10\"\n      },\n      \"confidence\": 0.7825,\n      \"relation_type\": \"parallel_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-8:face-1\",\n          \"other_face_id\": \"mesh-9:face-1\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.7825,\n          \"distance\": 0.1,\n          \"center_distance\": 25.1,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 1\n        },\n        {\n          \"face_id\": \"mesh-8:face-2\",\n          \"other_face_id\": \"mesh-9:face-3\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.7825,\n          \"distance\": 0.1,\n          \"center_distance\": 12.6,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 1\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-15::node-3\",\n      \"part_a\": {\n        \"id\": \"node-3\",\n        \"name\": \"dianxin\"\n      },\n      \"part_b\": {\n        \"id\": \"node-15\",\n        \"name\": \"jueyuanban\"\n      },\n      \"confidence\": 0.7814,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-0:face-10\",\n          \"other_face_id\": \"mesh-12:face-5\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.7814,\n          \"distance\": 0,\n          \"center_distance\": 0,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.9069\n        },\n        {\n          \"face_id\": \"mesh-0:face-0\",\n          \"other_face_id\": \"mesh-12:face-5\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.4751,\n          \"distance\": 0,\n          \"center_distance\": 140.5903,\n          \"normal_angle_deg\": 135,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0005\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-13::node-14\",\n      \"part_a\": {\n        \"id\": \"node-13\",\n        \"name\": \"dianxin 11\"\n      },\n      \"part_b\": {\n        \"id\": \"node-14\",\n        \"name\": \"jueyuanban\"\n      },\n      \"confidence\": 0.7814,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-10:face-10\",\n          \"other_face_id\": \"mesh-11:face-4\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.7814,\n          \"distance\": 0,\n          \"center_distance\": 0,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.9069\n        },\n        {\n          \"face_id\": \"mesh-10:face-0\",\n          \"other_face_id\": \"mesh-11:face-4\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.4751,\n          \"distance\": 0,\n          \"center_distance\": 140.5903,\n          \"normal_angle_deg\": 135,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0005\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-14::node-21\",\n      \"part_a\": {\n        \"id\": \"node-14\",\n        \"name\": \"jueyuanban\"\n      },\n      \"part_b\": {\n        \"id\": \"node-21\",\n        \"name\": \"geliban\"\n      },\n      \"confidence\": 0.76,\n      \"relation_type\": \"parallel_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-11:face-0\",\n          \"other_face_id\": \"mesh-18:face-32\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.76,\n          \"distance\": 0,\n          \"center_distance\": 168.4657,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.8\n        },\n        {\n          \"face_id\": \"mesh-11:face-2\",\n          \"other_face_id\": \"mesh-18:face-30\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.76,\n          \"distance\": 0,\n          \"center_distance\": 168.4657,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.8\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-15::node-21\",\n      \"part_a\": {\n        \"id\": \"node-15\",\n        \"name\": \"jueyuanban\"\n      },\n      \"part_b\": {\n        \"id\": \"node-21\",\n        \"name\": \"geliban\"\n      },\n      \"confidence\": 0.76,\n      \"relation_type\": \"parallel_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-12:face-0\",\n          \"other_face_id\": \"mesh-18:face-32\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.76,\n          \"distance\": 0,\n          \"center_distance\": 168.4657,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.8\n        },\n        {\n          \"face_id\": \"mesh-12:face-2\",\n          \"other_face_id\": \"mesh-18:face-30\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.76,\n          \"distance\": 0,\n          \"center_distance\": 168.4657,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.8\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-14::node-17\",\n      \"part_a\": {\n        \"id\": \"node-14\",\n        \"name\": \"jueyuanban\"\n      },\n      \"part_b\": {\n        \"id\": \"node-17\",\n        \"name\": \"duanban\"\n      },\n      \"confidence\": 0.7477,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-11:face-5\",\n          \"other_face_id\": \"mesh-14:face-8\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.7477,\n          \"distance\": 0,\n          \"center_distance\": 0,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.7385\n        },\n        {\n          \"face_id\": \"mesh-11:face-5\",\n          \"other_face_id\": \"mesh-14:face-42\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.4766,\n          \"distance\": 0,\n          \"center_distance\": 129.0039,\n          \"normal_angle_deg\": 135,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0082\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-15::node-16\",\n      \"part_a\": {\n        \"id\": \"node-15\",\n        \"name\": \"jueyuanban\"\n      },\n      \"part_b\": {\n        \"id\": \"node-16\",\n        \"name\": \"duanban\"\n      },\n      \"confidence\": 0.7477,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-12:face-4\",\n          \"other_face_id\": \"mesh-13:face-8\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.7477,\n          \"distance\": 0,\n          \"center_distance\": 0,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.7385\n        },\n        {\n          \"face_id\": \"mesh-12:face-4\",\n          \"other_face_id\": \"mesh-13:face-42\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.4766,\n          \"distance\": 0,\n          \"center_distance\": 129.0039,\n          \"normal_angle_deg\": 135,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0082\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-14::node-20\",\n      \"part_a\": {\n        \"id\": \"node-14\",\n        \"name\": \"jueyuanban\"\n      },\n      \"part_b\": {\n        \"id\": \"node-20\",\n        \"name\": \"diban\"\n      },\n      \"confidence\": 0.729,\n      \"relation_type\": \"parallel_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-11:face-0\",\n          \"other_face_id\": \"mesh-17:face-1\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.729,\n          \"distance\": 0,\n          \"center_distance\": 168.9725,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.6452\n        },\n        {\n          \"face_id\": \"mesh-11:face-2\",\n          \"other_face_id\": \"mesh-17:face-3\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.729,\n          \"distance\": 0,\n          \"center_distance\": 168.9725,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.6452\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-15::node-20\",\n      \"part_a\": {\n        \"id\": \"node-15\",\n        \"name\": \"jueyuanban\"\n      },\n      \"part_b\": {\n        \"id\": \"node-20\",\n        \"name\": \"diban\"\n      },\n      \"confidence\": 0.729,\n      \"relation_type\": \"parallel_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-12:face-0\",\n          \"other_face_id\": \"mesh-17:face-1\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.729,\n          \"distance\": 0,\n          \"center_distance\": 168.9725,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.6452\n        },\n        {\n          \"face_id\": \"mesh-12:face-2\",\n          \"other_face_id\": \"mesh-17:face-3\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.729,\n          \"distance\": 0,\n          \"center_distance\": 168.9725,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.6452\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-18::node-20\",\n      \"part_a\": {\n        \"id\": \"node-18\",\n        \"name\": \"ceban\"\n      },\n      \"part_b\": {\n        \"id\": \"node-20\",\n        \"name\": \"diban\"\n      },\n      \"confidence\": 0.724,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-15:face-28\",\n          \"other_face_id\": \"mesh-17:face-0\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.724,\n          \"distance\": 0,\n          \"center_distance\": 4,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.62\n        },\n        {\n          \"face_id\": \"mesh-15:face-33\",\n          \"other_face_id\": \"mesh-17:face-1\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.6136,\n          \"distance\": 0,\n          \"center_distance\": 86,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0679\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-19::node-20\",\n      \"part_a\": {\n        \"id\": \"node-19\",\n        \"name\": \"ceban\"\n      },\n      \"part_b\": {\n        \"id\": \"node-20\",\n        \"name\": \"diban\"\n      },\n      \"confidence\": 0.724,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-16:face-28\",\n          \"other_face_id\": \"mesh-17:face-5\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.724,\n          \"distance\": 0,\n          \"center_distance\": 4,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.62\n        },\n        {\n          \"face_id\": \"mesh-16:face-32\",\n          \"other_face_id\": \"mesh-17:face-3\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.6136,\n          \"distance\": 0,\n          \"center_distance\": 86,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0679\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-14::node-18\",\n      \"part_a\": {\n        \"id\": \"node-14\",\n        \"name\": \"jueyuanban\"\n      },\n      \"part_b\": {\n        \"id\": \"node-18\",\n        \"name\": \"ceban\"\n      },\n      \"confidence\": 0.6769,\n      \"relation_type\": \"parallel_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-11:face-1\",\n          \"other_face_id\": \"mesh-15:face-22\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.6769,\n          \"distance\": 0,\n          \"center_distance\": 196.7535,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.3846\n        },\n        {\n          \"face_id\": \"mesh-11:face-3\",\n          \"other_face_id\": \"mesh-15:face-28\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.6769,\n          \"distance\": 0,\n          \"center_distance\": 196.7535,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.3846\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-14::node-19\",\n      \"part_a\": {\n        \"id\": \"node-14\",\n        \"name\": \"jueyuanban\"\n      },\n      \"part_b\": {\n        \"id\": \"node-19\",\n        \"name\": \"ceban\"\n      },\n      \"confidence\": 0.6769,\n      \"relation_type\": \"parallel_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-11:face-1\",\n          \"other_face_id\": \"mesh-16:face-22\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.6769,\n          \"distance\": 0,\n          \"center_distance\": 196.7535,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.3846\n        },\n        {\n          \"face_id\": \"mesh-11:face-3\",\n          \"other_face_id\": \"mesh-16:face-28\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.6769,\n          \"distance\": 0,\n          \"center_distance\": 196.7535,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.3846\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-15::node-18\",\n      \"part_a\": {\n        \"id\": \"node-15\",\n        \"name\": \"jueyuanban\"\n      },\n      \"part_b\": {\n        \"id\": \"node-18\",\n        \"name\": \"ceban\"\n      },\n      \"confidence\": 0.6769,\n      \"relation_type\": \"parallel_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-12:face-1\",\n          \"other_face_id\": \"mesh-15:face-22\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.6769,\n          \"distance\": 0,\n          \"center_distance\": 196.7535,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.3846\n        },\n        {\n          \"face_id\": \"mesh-12:face-3\",\n          \"other_face_id\": \"mesh-15:face-28\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.6769,\n          \"distance\": 0,\n          \"center_distance\": 196.7535,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.3846\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-15::node-19\",\n      \"part_a\": {\n        \"id\": \"node-15\",\n        \"name\": \"jueyuanban\"\n      },\n      \"part_b\": {\n        \"id\": \"node-19\",\n        \"name\": \"ceban\"\n      },\n      \"confidence\": 0.6769,\n      \"relation_type\": \"parallel_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-12:face-1\",\n          \"other_face_id\": \"mesh-16:face-22\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.6769,\n          \"distance\": 0,\n          \"center_distance\": 196.7535,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.3846\n        },\n        {\n          \"face_id\": \"mesh-12:face-3\",\n          \"other_face_id\": \"mesh-16:face-28\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.6769,\n          \"distance\": 0,\n          \"center_distance\": 196.7535,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.3846\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-18::node-21\",\n      \"part_a\": {\n        \"id\": \"node-18\",\n        \"name\": \"ceban\"\n      },\n      \"part_b\": {\n        \"id\": \"node-21\",\n        \"name\": \"geliban\"\n      },\n      \"confidence\": 0.6397,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-15:face-22\",\n          \"other_face_id\": \"mesh-18:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.6397,\n          \"distance\": 0,\n          \"center_distance\": 132.5,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.1983\n        },\n        {\n          \"face_id\": \"mesh-15:face-33\",\n          \"other_face_id\": \"mesh-18:face-32\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.6109,\n          \"distance\": 0,\n          \"center_distance\": 85,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0547\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-19::node-21\",\n      \"part_a\": {\n        \"id\": \"node-19\",\n        \"name\": \"ceban\"\n      },\n      \"part_b\": {\n        \"id\": \"node-21\",\n        \"name\": \"geliban\"\n      },\n      \"confidence\": 0.6397,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-16:face-22\",\n          \"other_face_id\": \"mesh-18:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.6397,\n          \"distance\": 0,\n          \"center_distance\": 132.5,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.1983\n        },\n        {\n          \"face_id\": \"mesh-16:face-32\",\n          \"other_face_id\": \"mesh-18:face-30\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.6109,\n          \"distance\": 0,\n          \"center_distance\": 85,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0547\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-16::node-18\",\n      \"part_a\": {\n        \"id\": \"node-16\",\n        \"name\": \"duanban\"\n      },\n      \"part_b\": {\n        \"id\": \"node-18\",\n        \"name\": \"ceban\"\n      },\n      \"confidence\": 0.6114,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-13:face-3\",\n          \"other_face_id\": \"mesh-15:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.6114,\n          \"distance\": 0,\n          \"center_distance\": 167.95,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0569\n        },\n        {\n          \"face_id\": \"mesh-13:face-4\",\n          \"other_face_id\": \"mesh-15:face-24\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.6074,\n          \"distance\": 0,\n          \"center_distance\": 132.5328,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0369\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-16::node-19\",\n      \"part_a\": {\n        \"id\": \"node-16\",\n        \"name\": \"duanban\"\n      },\n      \"part_b\": {\n        \"id\": \"node-19\",\n        \"name\": \"ceban\"\n      },\n      \"confidence\": 0.6114,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-13:face-5\",\n          \"other_face_id\": \"mesh-16:face-32\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.6114,\n          \"distance\": 0,\n          \"center_distance\": 167.95,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0569\n        },\n        {\n          \"face_id\": \"mesh-13:face-4\",\n          \"other_face_id\": \"mesh-16:face-24\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.6074,\n          \"distance\": 0,\n          \"center_distance\": 132.5328,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0369\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-17::node-18\",\n      \"part_a\": {\n        \"id\": \"node-17\",\n        \"name\": \"duanban\"\n      },\n      \"part_b\": {\n        \"id\": \"node-18\",\n        \"name\": \"ceban\"\n      },\n      \"confidence\": 0.6114,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-14:face-5\",\n          \"other_face_id\": \"mesh-15:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.6114,\n          \"distance\": 0,\n          \"center_distance\": 167.95,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0569\n        },\n        {\n          \"face_id\": \"mesh-14:face-4\",\n          \"other_face_id\": \"mesh-15:face-20\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.6074,\n          \"distance\": 0,\n          \"center_distance\": 132.5328,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0369\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-17::node-19\",\n      \"part_a\": {\n        \"id\": \"node-17\",\n        \"name\": \"duanban\"\n      },\n      \"part_b\": {\n        \"id\": \"node-19\",\n        \"name\": \"ceban\"\n      },\n      \"confidence\": 0.6114,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-14:face-3\",\n          \"other_face_id\": \"mesh-16:face-32\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.6114,\n          \"distance\": 0,\n          \"center_distance\": 167.95,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0569\n        },\n        {\n          \"face_id\": \"mesh-14:face-4\",\n          \"other_face_id\": \"mesh-16:face-20\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.6074,\n          \"distance\": 0,\n          \"center_distance\": 132.5328,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0369\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-21::node-3\",\n      \"part_a\": {\n        \"id\": \"node-3\",\n        \"name\": \"dianxin\"\n      },\n      \"part_b\": {\n        \"id\": \"node-21\",\n        \"name\": \"geliban\"\n      },\n      \"confidence\": 0.5194,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-0:face-29\",\n          \"other_face_id\": \"mesh-18:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.5194,\n          \"distance\": 0.5,\n          \"center_distance\": 125.451,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0344\n        },\n        {\n          \"face_id\": \"mesh-0:face-17\",\n          \"other_face_id\": \"mesh-18:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.5185,\n          \"distance\": 0.5,\n          \"center_distance\": 168.5058,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0298\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-21::node-4\",\n      \"part_a\": {\n        \"id\": \"node-4\",\n        \"name\": \"dianxin 2\"\n      },\n      \"part_b\": {\n        \"id\": \"node-21\",\n        \"name\": \"geliban\"\n      },\n      \"confidence\": 0.5194,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-1:face-29\",\n          \"other_face_id\": \"mesh-18:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.5194,\n          \"distance\": 0.5,\n          \"center_distance\": 100.3512,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0344\n        },\n        {\n          \"face_id\": \"mesh-1:face-17\",\n          \"other_face_id\": \"mesh-18:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.5185,\n          \"distance\": 0.5,\n          \"center_distance\": 150.7535,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0298\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-21::node-5\",\n      \"part_a\": {\n        \"id\": \"node-5\",\n        \"name\": \"dianxin 3\"\n      },\n      \"part_b\": {\n        \"id\": \"node-21\",\n        \"name\": \"geliban\"\n      },\n      \"confidence\": 0.5194,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-2:face-29\",\n          \"other_face_id\": \"mesh-18:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.5194,\n          \"distance\": 0.5,\n          \"center_distance\": 75.2517,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0344\n        },\n        {\n          \"face_id\": \"mesh-2:face-17\",\n          \"other_face_id\": \"mesh-18:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.5185,\n          \"distance\": 0.5,\n          \"center_distance\": 135.3479,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0298\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-21::node-6\",\n      \"part_a\": {\n        \"id\": \"node-6\",\n        \"name\": \"dianxin 4\"\n      },\n      \"part_b\": {\n        \"id\": \"node-21\",\n        \"name\": \"geliban\"\n      },\n      \"confidence\": 0.5194,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-3:face-29\",\n          \"other_face_id\": \"mesh-18:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.5194,\n          \"distance\": 0.5,\n          \"center_distance\": 50.1525,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0344\n        },\n        {\n          \"face_id\": \"mesh-3:face-17\",\n          \"other_face_id\": \"mesh-18:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.5185,\n          \"distance\": 0.5,\n          \"center_distance\": 123.1727,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0298\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-21::node-7\",\n      \"part_a\": {\n        \"id\": \"node-7\",\n        \"name\": \"dianxin 5\"\n      },\n      \"part_b\": {\n        \"id\": \"node-21\",\n        \"name\": \"geliban\"\n      },\n      \"confidence\": 0.5194,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-4:face-29\",\n          \"other_face_id\": \"mesh-18:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.5194,\n          \"distance\": 0.5,\n          \"center_distance\": 25.055,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0344\n        },\n        {\n          \"face_id\": \"mesh-4:face-17\",\n          \"other_face_id\": \"mesh-18:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.5185,\n          \"distance\": 0.5,\n          \"center_distance\": 115.2562,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0298\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-21::node-8\",\n      \"part_a\": {\n        \"id\": \"node-8\",\n        \"name\": \"dianxin 6\"\n      },\n      \"part_b\": {\n        \"id\": \"node-21\",\n        \"name\": \"geliban\"\n      },\n      \"confidence\": 0.5194,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-5:face-29\",\n          \"other_face_id\": \"mesh-18:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.5194,\n          \"distance\": 0.5,\n          \"center_distance\": 0.5025,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0344\n        },\n        {\n          \"face_id\": \"mesh-5:face-17\",\n          \"other_face_id\": \"mesh-18:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.5185,\n          \"distance\": 0.5,\n          \"center_distance\": 112.5011,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0298\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-21::node-9\",\n      \"part_a\": {\n        \"id\": \"node-9\",\n        \"name\": \"dianxin 7\"\n      },\n      \"part_b\": {\n        \"id\": \"node-21\",\n        \"name\": \"geliban\"\n      },\n      \"confidence\": 0.5194,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-6:face-29\",\n          \"other_face_id\": \"mesh-18:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.5194,\n          \"distance\": 0.5,\n          \"center_distance\": 25.155,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0344\n        },\n        {\n          \"face_id\": \"mesh-6:face-17\",\n          \"other_face_id\": \"mesh-18:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.5185,\n          \"distance\": 0.5,\n          \"center_distance\": 115.278,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0298\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-10::node-21\",\n      \"part_a\": {\n        \"id\": \"node-10\",\n        \"name\": \"dianxin 8\"\n      },\n      \"part_b\": {\n        \"id\": \"node-21\",\n        \"name\": \"geliban\"\n      },\n      \"confidence\": 0.5194,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-7:face-29\",\n          \"other_face_id\": \"mesh-18:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.5194,\n          \"distance\": 0.5,\n          \"center_distance\": 50.2525,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0344\n        },\n        {\n          \"face_id\": \"mesh-7:face-17\",\n          \"other_face_id\": \"mesh-18:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.5185,\n          \"distance\": 0.5,\n          \"center_distance\": 123.2135,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0298\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-11::node-21\",\n      \"part_a\": {\n        \"id\": \"node-11\",\n        \"name\": \"dianxin 9\"\n      },\n      \"part_b\": {\n        \"id\": \"node-21\",\n        \"name\": \"geliban\"\n      },\n      \"confidence\": 0.5194,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-8:face-29\",\n          \"other_face_id\": \"mesh-18:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.5194,\n          \"distance\": 0.5,\n          \"center_distance\": 75.3517,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0344\n        },\n        {\n          \"face_id\": \"mesh-8:face-17\",\n          \"other_face_id\": \"mesh-18:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.5185,\n          \"distance\": 0.5,\n          \"center_distance\": 135.4036,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0298\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-12::node-21\",\n      \"part_a\": {\n        \"id\": \"node-12\",\n        \"name\": \"dianxin 10\"\n      },\n      \"part_b\": {\n        \"id\": \"node-21\",\n        \"name\": \"geliban\"\n      },\n      \"confidence\": 0.5194,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-9:face-29\",\n          \"other_face_id\": \"mesh-18:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.5194,\n          \"distance\": 0.5,\n          \"center_distance\": 100.4512,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0344\n        },\n        {\n          \"face_id\": \"mesh-9:face-17\",\n          \"other_face_id\": \"mesh-18:face-33\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.5185,\n          \"distance\": 0.5,\n          \"center_distance\": 150.8201,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0298\n        }\n      ]\n    }\n  ]\n}",
+          "id": "lc_615885f0-9e63-453b-b8c2-78c7dafb487f"
+        }
+      ],
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "cad_get_contact_pairs",
+      "id": "ed869cba-b8a7-40fe-b602-919a82e6e773",
+      "tool_call_id": "call_01_hcQyeiseU9sQWffbZcPI4823",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "Model scope confirmed. Now delegating one PFA (representative cell part) and one VES (evidence scout) in parallel.",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 1073,
+          "prompt_tokens": 39854,
+          "total_tokens": 40927,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 22144
+          },
+          "prompt_cache_hit_tokens": 22144,
+          "prompt_cache_miss_tokens": 17710
+        },
+        "model_provider": "openai",
+        "model_name": "deepseek-flash",
+        "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+        "id": "9718a376-8810-417a-bfa9-ac279f313a91",
+        "finish_reason": "tool_calls",
+        "logprobs": null
+      },
+      "type": "ai",
+      "name": null,
+      "id": "lc_run--01a268bb-7789-7e23-a7a5-1d9c2d951b46-0",
+      "tool_calls": [
+        {
+          "name": "task",
+          "args": {
+            "description": "Analyze ONE part only: project_id=3f85f5b4-84d2-4670-b598-0e143402fcb2, part_id=node-3 (name \"dianxin\", a 250x156x25 mm plate-like occurrence in subassembly node-2 \"dianxinzongzhuang\").\n\nRead /skills/pfa-single-part-feature-analysis/SKILL.md first (limit=1000) and follow it.\n\nHARD BUDGET: at most 3 tool rounds total. Make exactly ONE cad_render_part_multiview call (size=256, 8 views) and then finish. Do not call any other CAD tool, do not re-render, do not search files, do not run shell commands.\n\nReturn a COMPACT PartFeatureAnalysisResult JSON with only meaningful fields:\n- part_id, name, geometric_class (e.g. plate/laminate), symmetry notes, dominant_axis and thickness direction from bbox,\n- candidate_mating_surfaces (top/bottom large planar faces with face ids ONLY if the tool output actually gives them; otherwise omit ids and say unknown),\n- candidate_grasp_or_support_surfaces, orientation_features, clamping_strategy_hint (cautious, low confidence),\n- confidence per field, and explicit unknowns (material, fit, torque, fastening method must stay unknown).\n- Include the image paths you actually received as visual_artifact_paths.\n\nDo not invent face ids, materials, fits, or forces. If the render call fails, return partial evidence with the failure recorded. Finish with partial evidence rather than retrying.",
+            "subagent_type": "part-feature-analyzer"
+          },
+          "id": "call_00_e0R3mc4D94klnkil3Ox68535",
+          "type": "tool_call"
+        },
+        {
+          "name": "task",
+          "args": {
+            "description": "Evidence scout for project_id=3f85f5b4-84d2-4670-b598-0e143402fcb2 (STEP assembly \"zongzhuang\", 19 parts, mm units).\n\nRead /skills/ves-targeted-visual-evidence/SKILL.md first (limit=1000) and follow it.\n\nHARD BUDGET: at most 3 tool rounds total. Note cad_reset_view_state, cad_render_target_section and cad_collect_visual_evidence are UNAVAILABLE in this harness — do not attempt them. Do not run shell commands or broad file scans.\n\ntarget_type: evidence_scout\nintended_claim: \"The assembly is a stack of 11 plate-like occurrences (node-3..node-13) sandwiched between two thin insulating plates (node-15 above at z=-15..0, node-14 below at z=-305.9..-290.9), enclosed by two end plates (node-16 at z=0..30, node-17 at z=-335.9..-305.9), two side plates (node-18 at x=-135..-130, node-19 at x=130..135), one bottom plate (node-20 at y=80..92) and one slotted/partition plate (node-21 at y=-90..-80, 106 faces). The stack axis is Z; the open insertion direction for the internal stack is +Y (toward y=+92) and the -Y side is closed by node-21.\"\n\nGoal: capture a small set of high-information images that let a planner judge (a) the overall stack/enclosure layout, (b) whether the internal stack is inserted along +Y or along Z, and (c) whether node-21 (the 106-face plate at y=-90..-80) would obstruct a +Y insertion of the internal plates.\n\nSuggested minimal plan (adapt if a call fails): one cad_render_view with preset \"iso\" (whole assembly), then one cad_render_view with preset \"front\" or \"left\" showing the stack axis, and optionally one cad_render_move_preview of node-8 (dianxin 6, the middle plate) along direction [0,1,0] distance 60 to test the +Y clearance claim. Keep total tool calls <= 3.\n\nReturn a COMPACT VisualEvidenceSelectionResult JSON: for each artifact give image_path (must be a real returned path), view/preset, what it supports, quality_score (0-1), target_area_ratio, occlusion_ratio, and whether the hard gates (target_area_ratio>=0.15, occlusion_ratio<=0.40, clean state, claim support) are met. State explicitly which claims are NOT supported by the images you got. Do not invent paths or face ids.",
+            "subagent_type": "visual-evidence-selector"
+          },
+          "id": "call_01_C4lhdcl6zGxr9xdZnWAb6245",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 39854,
+        "output_tokens": 1073,
+        "total_tokens": 40927,
+        "input_token_details": {
+          "cache_read": 22144
+        },
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"schema_version\":\"step-to-process/part-feature/v1\",\"project_id\":\"3f85f5b4-84d2-4670-b598-0e143402fcb2\",\"part_id\":\"node-3\",\"part_name\":\"dianxin\",\"geometric_class\":\"mixed\",\"assembly_features\":[{\"feature_type\":\"planar_surface\",\"description\":\"Large flat top face of the upper flange/plate section; visually the dominant planar face and consistent with max_plane_area=37725 (mesh heuristic).\",\"location_hint\":\"top face of upper flange\",\"evidence\":[\"front-1/front-4/back-1/back-4 views show a broad flat top\",\"compactPart max_plane_area=37725, plane_face_count=25/30\"],\"confidence\":\"High\",\"evidence_level\":\"L2_visual_artifact\"},{\"feature_type\":\"step\",\"description\":\"Stepped shoulder: a wider upper flange block transitions down to a narrower lower body, forming a visible step/shoulder on both sides.\",\"location_hint\":\"side walls, mid-height\",\"evidence\":[\"front-1 and back-1 show T-shaped silhouette with shoulder\",\"front-2/front-3 show stepped side profile\"],\"confidence\":\"High\",\"evidence_level\":\"L2_visual_artifact\"},{\"feature_type\":\"hole\",\"description\":\"A large circular opening through the front face of the upper block; appears to be a through opening in the front-back direction. Interior shows concentric ring-like shading that may be a modeled thread or a tessellation artifact.\",\"location_hint\":\"front face of upper block, roughly centered\",\"evidence\":[\"front-1/back-1 show circular opening\",\"front-2/front-3/back-2/back-3 show the bore with concentric rings\"],\"confidence\":\"Medium\",\"evidence_level\":\"L2_visual_artifact\"},{\"feature_type\":\"thread_like\",\"description\":\"Concentric ring pattern inside the bore is thread-like in appearance, but this is a visual/tessellation cue only; no thread standard, pitch, or diameter is asserted.\",\"location_hint\":\"inner bore surface\",\"evidence\":[\"concentric rings visible in front-2, front-3, back-2, back-3\"],\"confidence\":\"Low\",\"evidence_level\":\"L2_visual_artifact\"},{\"feature_type\":\"boss\",\"description\":\"A cylindrical-looking protrusion extends downward from the lower body; visually reads as a boss/stub, though compactPart reports cylinder_face_count=0 so it is likely a faceted (low-segment) cylinder.\",\"location_hint\":\"bottom, below lower body\",\"evidence\":[\"front-1/back-1 show a downward stub\",\"front-2/front-3 show a rounded stub below the block\"],\"confidence\":\"Medium\",\"evidence_level\":\"L2_visual_artifact\"},{\"feature_type\":\"cylindrical_surface\",\"description\":\"Outer surface of the downward stub appears cylindrical but is not confirmed by mesh statistics (cylinder_face_count=0, has_main_axis=false).\",\"location_hint\":\"outer surface of lower stub\",\"evidence\":[\"visual rounded silhouette\",\"compactPart cylinder_face_count=0 contradicts\"],\"confidence\":\"Low\",\"evidence_level\":\"L2_visual_artifact\"}],\"candidate_surfaces\":[{\"surface_label\":\"top planar face of upper flange\",\"role\":\"candidate_support_surface\",\"geometry_type\":\"planar\",\"quality\":\"good\",\"reason\":\"Largest flat planar region; suitable as a datum/support or placement face. Face id not provided by tool output.\",\"risks\":[\"face id unknown\",\"flatness not measured\"],\"confidence\":\"Medium\",\"evidence_level\":\"L2_visual_artifact\"},{\"surface_label\":\"bottom planar face of upper flange (underside of shoulder)\",\"role\":\"candidate_assembly_surface\",\"geometry_type\":\"planar\",\"quality\":\"usable\",\"reason\":\"Shoulder underside is a natural seating/mating face against a mating part in the subassembly. Face id unknown.\",\"risks\":[\"partially occluded in views\",\"face id unknown\"],\"confidence\":\"Low\",\"evidence_level\":\"L4_agent_inference\"},{\"surface_label\":\"outer side walls of upper flange block\",\"role\":\"candidate_grasp_surface\",\"geometry_type\":\"planar\",\"quality\":\"usable\",\"reason\":\"Two opposed flat side walls give parallel-jaw grasp candidates.\",\"risks\":[\"wall height only ~25 mm in bbox z\",\"grasp force limits unknown\"],\"confidence\":\"Medium\",\"evidence_level\":\"L4_agent_inference\"},{\"surface_label\":\"inner bore surface\",\"role\":\"avoid_if_possible\",\"geometry_type\":\"cylindrical\",\"quality\":\"unknown\",\"reason\":\"Bore may be a functional/threaded interface; contact risks damaging or contaminating it.\",\"risks\":[\"possible thread-like geometry\",\"functional interface unknown\"],\"confidence\":\"Low\",\"evidence_level\":\"L4_agent_inference\"},{\"surface_label\":\"downward stub outer surface\",\"role\":\"candidate_orientation_surface\",\"geometry_type\":\"cylindrical\",\"quality\":\"unknown\",\"reason\":\"Stub could serve as an orientation/centering reference, but its exact geometry is unconfirmed.\",\"risks\":[\"cylinder status unconfirmed by mesh stats\",\"small contact area\"],\"confidence\":\"Low\",\"evidence_level\":\"L4_agent_inference\"}],\"symmetry_and_orientation\":{\"symmetry_type\":\"mirror\",\"main_axis\":null,\"has_orientation_feature\":\"yes\",\"orientation_features\":[\"stepped shoulder (T-shaped silhouette)\",\"front-face bore offset from the vertical center of the lower body\",\"downward stub on one side only\"],\"front_back_difference\":\"unknown\",\"notes\":\"Silhouette is mirror-symmetric about the vertical plane through the bore axis in front/back views, but the part is clearly not axisymmetric: the bore is on one face and the stub protrudes on one side, giving a distinct up/down and front/back polarity. compactPart has_main_axis=false, so no CAD main axis is asserted.\",\"confidence\":\"Medium\",\"evidence_level\":\"L2_visual_artifact\"},\"dimensional_heuristics\":{\"bbox_aspect\":\"250 x 156 x 25 mm -> aspect 10.0 : 6.24 : 1.0; thin in Z\",\"length_to_diameter_ratio\":null,\"max_plane_area_hint\":\"max_plane_area=37725 (mesh units^2)\",\"cylindrical_surface_hint\":\"cylinder_face_count=0, max_cylinder_length=0, max_cylinder_radius=0, cylinder_radii=[]\",\"face_composition_hint\":\"30 faces total: 25 plane, 0 cylinder, 5 freeform; 220 triangles; 1 solid\",\"method\":\"mesh_heuristic\",\"limitations\":[\"compactPart statistics are tessellation-derived, not metrology\",\"no cylinder faces detected despite visually cylindrical stub\",\"no face ids or per-face areas exposed\",\"bbox thickness 25 mm is the Z extent, but the part is not a simple flat plate: it has a stepped block plus a protruding stub\"],\"evidence_level\":\"L1_geometry_fact\"},\"clamping_strategy\":{\"predicted_category\":\"unknown\",\"recommended_gripper_or_fixture\":[\"soft_parallel_gripper\",\"v_block\",\"support_fixture_with_datum_plate\"],\"candidate_grasp_surfaces\":[{\"surface_label\":\"opposed flat side walls of upper flange\",\"role\":\"candidate_grasp_surface\",\"geometry_type\":\"planar\",\"quality\":\"usable\",\"reason\":\"Parallel flat walls allow a parallel-jaw grasp on the widest block section.\",\"risks\":[\"grasp may obstruct the front bore\",\"thin 25 mm section\"],\"confidence\":\"Low\",\"evidence_level\":\"L4_agent_inference\"}],\"forbidden_or_uncertain_surfaces\":[{\"surface_label\":\"inner bore / possible thread-like surface\",\"role\":\"avoid_if_possible\",\"geometry_type\":\"cylindrical\",\"quality\":\"unknown\",\"reason\":\"Possible functional or threaded interface; contact should be avoided pending process input.\",\"risks\":[\"thread standard unknown\",\"functional role unknown\"],\"confidence\":\"Low\",\"evidence_level\":\"L4_agent_inference\"},{\"surface_label\":\"downward stub end face\",\"role\":\"unknown\",\"geometry_type\":\"unknown\",\"quality\":\"unknown\",\"reason\":\"Stub may be a mating/insertion feature; suitability as a contact face is unresolved.\",\"risks\":[\"geometry unconfirmed\"],\"confidence\":\"Unknown\",\"evidence_level\":\"L4_agent_inference\"}],\"required_process_inputs\":[\"material and surface finish requirements\",\"whether the bore is threaded and its functional role\",\"mating part geometry and required assembly orientation\",\"allowed contact/forbidden zones\",\"part mass and required grasp force\",\"tolerance and cleanliness requirements\"],\"rationale\":\"The part is a stepped block with a large front bore and a downward stub, not a simple flat plate, so no single clamping category is well supported. A datum-plate support on the large top planar face plus a soft parallel grasp on the opposed flange side walls is the most plausible cautious option. This is L4 process inference only; no fixture decision should be finalized without the listed process inputs.\",\"confidence\":\"Low\",\"evidence_level\":\"L4_agent_inference\"},\"visual_evidence_paths\":[\"[local-path]\",\"[local-path]\",\"[local-path]\",\"[local-path]\",\"[local-path]\",\"[local-path]\",\"[local-path]\",\"[local-path]\"],\"evidence_summary\":[\"cad_render_part_multiview succeeded once with size=256 and returned 8 views (front-1..4, back-1..4), all has_image=true.\",\"The tool returned image_path values as the literal placeholder '[local-path]' rather than resolvable file paths; the 8 images were nevertheless delivered inline and inspected.\",\"bbox size 250 x 156 x 25 mm, center (0, -2.5, -27.5); dominant extent along X, thickness direction is Z.\",\"compactPart: 30 faces (25 plane, 0 cylinder, 5 freeform), 220 triangles, 1 solid, max_plane_area=37725, has_main_axis=false.\",\"Visual silhouette is a T-shaped stepped block with a large circular front bore and a downward stub, so the part is classified mixed rather than plate despite the 25 mm Z thickness.\",\"No face ids, per-face areas, or feature ids were exposed by the tool output.\"],\"uncertain_information\":[\"Material, density, magnetism, and stiffness are unknown; no external process input was provided.\",\"Whether the bore is a through hole or blind hole is not confirmed by the tool output; it appears open on the front face and the back views also show an opening, but this is visual only.\",\"Whether the concentric rings in the bore are a real thread or a tessellation artifact is unresolved; no thread standard, pitch, or diameter is asserted.\",\"Whether the downward stub is a true cylinder is unconfirmed: it looks cylindrical but compactPart reports cylinder_face_count=0 and has_main_axis=false.\",\"Fits, tolerances, torque, fastening method, assembly force, and surface roughness are all unknown and must not be inferred from these images.\",\"Forbidden fixture zones and any magnetic-adsorption suitability are unknown without process input.\",\"All face ids are unknown; candidate surfaces are described by location only.\"],\"final_note\":\"Single render call completed successfully; analysis is based on 8 inline views plus compactPart mesh heuristics. Geometric class is mixed (stepped block with bore and stub), not a simple plate, despite the 250x156x25 mm bbox. Clamping strategy is L4 inference at low confidence and must not be treated as a fixture decision.\",\"confidence\":\"Medium\",\"evidence_level\":\"L2_visual_artifact\"}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "task",
+      "id": "4cb601c5-cf1a-4144-9f25-df4cdbf19e0b",
+      "tool_call_id": "call_00_e0R3mc4D94klnkil3Ox68535",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"schema_version\":\"step-to-process/visual-evidence/v1\",\"project_id\":\"3f85f5b4-84d2-4670-b598-0e143402fcb2\",\"target_type\":\"evidence_scout\",\"intended_claim\":\"The assembly is a stack of 11 plate-like occurrences (node-3..node-13) sandwiched between two thin insulating plates (node-15 above at z=-15..0, node-14 below at z=-305.9..-290.9), enclosed by two end plates (node-16 at z=0..30, node-17 at z=-335.9..-305.9), two side plates (node-18 at x=-135..-130, node-19 at x=130..135), one bottom plate (node-20 at y=80..92) and one slotted/partition plate (node-21 at y=-90..-80, 106 faces). The stack axis is Z; the open insertion direction for the internal stack is +Y (toward y=+92) and the -Y side is closed by node-21.\",\"part_ids\":[\"node-3\",\"node-4\",\"node-5\",\"node-6\",\"node-7\",\"node-8\",\"node-9\",\"node-10\",\"node-11\",\"node-12\",\"node-13\",\"node-14\",\"node-15\",\"node-16\",\"node-17\",\"node-18\",\"node-19\",\"node-20\",\"node-21\"],\"face_ids\":[],\"pair_id\":null,\"selected_evidence_id\":\"cand-front-900\",\"selected_image_path\":\"[local-path]\",\"selected_source_tool\":\"cad_render_view\",\"candidates\":[{\"candidate_id\":\"cand-iso-200\",\"source_tool\":\"cad_render_view\",\"image_path\":\"[local-path]\",\"view_name\":\"iso (azimuth 45, elevation 30, distance 200)\",\"target_parts_visible\":\"no\",\"target_faces_visible\":\"no\",\"direction_visible\":\"no\",\"occlusion_level\":\"high\",\"framing_quality\":\"poor\",\"state_hygiene\":\"clean\",\"supports_claim\":\"no\",\"rationale\":\"Camera distance 200 mm is far too close for a ~270 mm tall assembly; the frame is filled by a few large plate faces (one orange, one blue/green) and the rest of the assembly is cropped out. No stack, no enclosure, no axis readable.\",\"target_area_ratio\":0.35,\"occlusion_ratio\":0.85,\"quality_score\":0.12,\"limitations\":[\"camera inside/too close to model\",\"assembly cropped out of frame\",\"no stack or enclosure readable\",\"no direction cue\"]},{\"candidate_id\":\"cand-front-900\",\"source_tool\":\"cad_render_view\",\"image_path\":\"[local-path]\",\"view_name\":\"front (azimuth 0, elevation 0, distance 900)\",\"target_parts_visible\":\"partial\",\"target_faces_visible\":\"partial\",\"direction_visible\":\"partial\",\"occlusion_level\":\"medium\",\"framing_quality\":\"good\",\"state_hygiene\":\"clean\",\"supports_claim\":\"partial\",\"rationale\":\"Whole assembly is framed and centred. Visible: a large flat rectangular face (the -Y facing plate, consistent with node-21 at y=-90..-80) with four window/partition cut-outs and circular bosses, plus a blue end plate band at the top and another at the bottom, and thin side strips at left/right. This supports the existence of a closed -Y face plate and of top/bottom end plates, and shows the assembly is a flat, plate-dominated box. It does NOT resolve the internal 11-plate stack, the two insulating plates, or the Z stack axis, because the front view looks straight down -Y and the internal stack is hidden behind node-21.\",\"target_area_ratio\":0.42,\"occlusion_ratio\":0.35,\"quality_score\":0.58,\"limitations\":[\"internal stack node-3..node-13 not visible (hidden behind the -Y face plate)\",\"insulating plates node-14/node-15 not identifiable\",\"Z stack axis not directly readable from a front view\",\"+Y insertion direction not shown (no arrow, no move preview)\",\"node-21 identity inferred from position/face count, not from a face-id overlay\"]}],\"evidence_quality\":\"Low\",\"q_min\":0.65,\"selected_quality_score\":0.58,\"hard_thresholds_met\":false,\"selection_reason\":\"Only two renders were possible within the 3-round budget. The iso render failed the framing gate outright. The front render at distance 900 is the only usable artifact: it is clean, well framed, and shows the closed -Y face plate plus the top/bottom end plates, which partially supports the enclosure part of the claim. It falls below q_min=0.65 because the internal stack, the insulating plates, the Z stack axis and the +Y insertion direction are all unverified.\",\"recapture_recommendation\":\"Re-run with a reset view state and a left or right side view (azimuth 90 or 270, elevation 0, distance ~900) so the Z stack axis and the 11-plate sandwich between node-14/node-15 and node-16/node-17 become visible edge-on. Then run cad_render_move_preview on node-8 (dianxin 6) with direction [0,1,0] and distance 60 to test the +Y clearance claim and to show whether node-21 obstructs it. If the internal stack is still hidden, request a section sweep (cad_collect_visual_evidence mode=section_sweep or cad_render_target_section) on a plane normal to Y at y~0 — note both were unavailable in this harness, so APO should record a KnowledgeGap for the +Y insertion direction and for node-21 obstruction if no section tool becomes available.\",\"final_note\":\"Claims NOT supported by the captured images: (1) that the internal stack is 11 plate-like occurrences node-3..node-13 — not visible; (2) that node-15 sits above at z=-15..0 and node-14 below at z=-305.9..-290.9 — not identifiable; (3) that the stack axis is Z — not directly readable from the front view; (4) that the open insertion direction is +Y — no direction cue in any image; (5) that node-21 would or would not obstruct a +Y insertion — the front view shows a closed -Y face plate with cut-outs, which is consistent with obstruction but does not prove it. Claims partially supported: the assembly is a flat plate-dominated box with end plates at top and bottom and a closed -Y face. No face ids were asserted; node-21 identity is inferred from position and face count only.\"}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "task",
+      "id": "ac1eaff0-d2a7-4aa0-9ef2-b09dfb00198f",
+      "tool_call_id": "call_01_C4lhdcl6zGxr9xdZnWAb6245",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 1817,
+          "prompt_tokens": 44873,
+          "total_tokens": 46690,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 40832
+          },
+          "prompt_cache_hit_tokens": 40832,
+          "prompt_cache_miss_tokens": 4041
+        },
+        "model_provider": "openai",
+        "model_name": "deepseek-flash",
+        "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+        "id": "8ea448cc-a0c6-4eee-97f1-30219e42d90a",
+        "finish_reason": "tool_calls",
+        "logprobs": null
+      },
+      "type": "ai",
+      "name": null,
+      "id": "lc_run--01a268bb-dc55-7e21-99c9-be0284007288-0",
+      "tool_calls": [
+        {
+          "name": "evidence_gate_register_evidence",
+          "args": {
+            "evidence_id": "ev-l0-model",
+            "source_tool": "cad_get_model_summary",
+            "evidence_level": "L0_metadata_fact",
+            "summary": "zongzhuang.STEP, unit mm, 19 parts, 2 assemblies, 658 faces, 10308 triangles; bounds x[-135,135] y[-90,92] z[-335.9,30]; no exact contact solver, no exact motion planner.",
+            "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+            "confidence": "High",
+            "raw_ref": "cad_get_model_summary"
+          },
+          "id": "call_00_uuJJayK0O7C3e6FRoL6j1851",
+          "type": "tool_call"
+        },
+        {
+          "name": "evidence_gate_register_evidence",
+          "args": {
+            "evidence_id": "ev-l1-tree",
+            "source_tool": "cad_get_assembly_tree",
+            "evidence_level": "L1_geometry_fact",
+            "summary": "Root node-1 has 9 children: subassembly node-2 (dianxinzongzhuang, 11 parts node-3..node-13) plus 8 top-level parts node-14..node-21. Per-part bboxes give a Z-stacked laminate: node-3..node-13 each 250x156x25 at 25.1 mm Z pitch; node-15 z[-15,0], node-14 z[-305.9,-290.9], node-16 z[0,30], node-17 z[-335.9,-305.9], node-18 x[-135,-130], node-19 x[130,135], node-20 y[80,92], node-21 y[-90,-80] (106 faces).",
+            "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+            "confidence": "High",
+            "raw_ref": "cad_get_assembly_tree"
+          },
+          "id": "call_01_i87DKctmyPST5M5zxBXS8410",
+          "type": "tool_call"
+        },
+        {
+          "name": "evidence_gate_register_evidence",
+          "args": {
+            "evidence_id": "ev-l3-contacts",
+            "source_tool": "cad_get_contact_pairs",
+            "evidence_level": "L3_heuristic_candidate",
+            "summary": "bbox_normal_area_heuristic contact candidates: consecutive cell pairs node-3..node-13 at confidence 0.7825 (distance 0.1 mm, parallel faces); node-15::node-3 and node-13::node-14 opposing-face 0.7814; node-14::node-21 and node-15::node-21 0.76; node-14::node-17 and node-15::node-16 0.7477; node-14/15::node-20 0.729; node-18/19::node-20 0.724; node-14/15::node-18/19 0.6769; node-18/19::node-21 0.6397; node-16/17::node-18/19 0.6114; node-21::node-3..node-13 0.5194. Heuristic only, not a solved contact set.",
+            "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+            "confidence": "Low",
+            "method": "bbox_normal_area_heuristic",
+            "limitations_json": "[\"heuristic, not exact contact solver\",\"overlap_score 0 for all pairs\",\"no face-level verification\"]"
+          },
+          "id": "call_02_J3Ftczy0SKxoPFWFvn5z3424",
+          "type": "tool_call"
+        },
+        {
+          "name": "evidence_gate_register_evidence",
+          "args": {
+            "evidence_id": "ev-l2-pfa-node3",
+            "source_tool": "part-feature-analyzer",
+            "evidence_level": "L2_visual_artifact",
+            "summary": "PFA node-3 (dianxin): 8-view render (size 256) shows a stepped block with a large front bore and a downward stub, not a plain plate; 30 faces (25 plane, 0 cylinder, 5 freeform), max_plane_area 37725, has_main_axis=false. Candidate support = large top planar face; candidate grasp = opposed flange side walls. Material, fit, torque, thread standard, mass all unknown. Image paths returned as placeholder '[local-path]'.",
+            "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+            "part_ids_json": "[\"node-3\"]",
+            "confidence": "Medium",
+            "artifact_path": "[local-path]",
+            "limitations_json": "[\"image_path returned as placeholder, not resolvable\",\"no face ids exposed\",\"single part only, not representative of all 11 cells\"]"
+          },
+          "id": "call_03_RBMBtwdrvYEXWHvyKAP95962",
+          "type": "tool_call"
+        },
+        {
+          "name": "evidence_gate_register_evidence",
+          "args": {
+            "evidence_id": "ev-l2-ves-front",
+            "source_tool": "visual-evidence-selector",
+            "evidence_level": "L2_visual_artifact",
+            "summary": "VES evidence_scout: front view (azimuth 0, elevation 0, distance 900) frames the whole assembly and shows a closed -Y face plate with four window cut-outs and circular bosses plus top/bottom end-plate bands and thin side strips. quality_score 0.58, target_area_ratio 0.42, occlusion_ratio 0.35, hard_thresholds_met=false (below q_min 0.65). Supports only: plate-dominated box with closed -Y face and top/bottom end plates. Does NOT support internal stack, Z axis, or +Y insertion direction. An iso render at distance 200 failed framing (quality 0.12).",
+            "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+            "part_ids_json": "[\"node-3\",\"node-4\",\"node-5\",\"node-6\",\"node-7\",\"node-8\",\"node-9\",\"node-10\",\"node-11\",\"node-12\",\"node-13\",\"node-14\",\"node-15\",\"node-16\",\"node-17\",\"node-18\",\"node-19\",\"node-20\",\"node-21\"]",
+            "confidence": "Low",
+            "artifact_path": "[local-path]",
+            "limitations_json": "[\"quality_score 0.58 < q_min 0.65\",\"internal stack hidden behind -Y face plate\",\"no direction cue for +Y insertion\",\"image_path placeholder only\"]"
+          },
+          "id": "call_04_CqEQqGoeRaAKf2B123Tu8493",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 44873,
+        "output_tokens": 1817,
+        "total_tokens": 46690,
+        "input_token_details": {
+          "cache_read": 40832
+        },
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"evidence_id\": \"ev-l0-model\", \"candidate_id\": null, \"registered_count\": 1, \"state\": null, \"tau\": \"L2_or_LKG\"}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_register_evidence",
+      "id": "154b833d-a1d3-4230-a0e5-3263f192b896",
+      "tool_call_id": "call_00_uuJJayK0O7C3e6FRoL6j1851",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"evidence_id\": \"ev-l1-tree\", \"candidate_id\": null, \"registered_count\": 2, \"state\": null, \"tau\": \"L2_or_LKG\"}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_register_evidence",
+      "id": "38a39824-db42-492d-8814-7ca4a2a7c4e3",
+      "tool_call_id": "call_01_i87DKctmyPST5M5zxBXS8410",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"evidence_id\": \"ev-l3-contacts\", \"candidate_id\": null, \"registered_count\": 3, \"state\": null, \"tau\": \"L2_or_LKG\"}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_register_evidence",
+      "id": "8269e5a7-b894-46ab-882b-41e675c9ee9a",
+      "tool_call_id": "call_02_J3Ftczy0SKxoPFWFvn5z3424",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"evidence_id\": \"ev-l2-pfa-node3\", \"candidate_id\": null, \"registered_count\": 4, \"state\": null, \"tau\": \"L2_or_LKG\"}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_register_evidence",
+      "id": "99c76104-e3e4-40ee-964b-659861c0072e",
+      "tool_call_id": "call_03_RBMBtwdrvYEXWHvyKAP95962",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"evidence_id\": \"ev-l2-ves-front\", \"candidate_id\": null, \"registered_count\": 5, \"state\": null, \"tau\": \"L2_or_LKG\"}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_register_evidence",
+      "id": "934c9bcf-63e3-4949-8556-b47e5d69e77d",
+      "tool_call_id": "call_04_CqEQqGoeRaAKf2B123Tu8493",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 1072,
+          "prompt_tokens": 46960,
+          "total_tokens": 48032,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 46592
+          },
+          "prompt_cache_hit_tokens": 46592,
+          "prompt_cache_miss_tokens": 368
+        },
+        "model_provider": "openai",
+        "model_name": "deepseek-flash",
+        "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+        "id": "955c8550-1a4a-4f0e-a7e3-b4ed3be09a81",
+        "finish_reason": "tool_calls",
+        "logprobs": null
+      },
+      "type": "ai",
+      "name": null,
+      "id": "lc_run--01a268bb-f025-77a1-be0d-36f12a7e708c-0",
+      "tool_calls": [
+        {
+          "name": "evidence_gate_open_candidate",
+          "args": {
+            "candidate_id": "cand-phi1-enclosure",
+            "evidence_ids_json": "[\"ev-l1-tree\",\"ev-l3-contacts\",\"ev-l2-ves-front\"]",
+            "rationale": "phi_1: internal stack node-3..node-13 must precede enclosing plates node-14..node-21. Supported by L1 bbox containment (all internal parts lie inside the enclosure bbox) and L3 contact candidates; L2 front view confirms a closed -Y face plate."
+          },
+          "id": "call_00_07IlRB56aQDF4Yn12EgR0048",
+          "type": "tool_call"
+        },
+        {
+          "name": "evidence_gate_open_candidate",
+          "args": {
+            "candidate_id": "cand-phi2-stack-order",
+            "evidence_ids_json": "[\"ev-l1-tree\",\"ev-l3-contacts\"]",
+            "rationale": "phi_2: consecutive cell plates node-3..node-13 form a Z-stack with 25.1 mm pitch and 0.1 mm face gaps; lower plate precedes the plate above it. L1 bbox + L3 contact only."
+          },
+          "id": "call_01_XolMC5UdT7sLTjgpdKRq9989",
+          "type": "tool_call"
+        },
+        {
+          "name": "evidence_gate_open_candidate",
+          "args": {
+            "candidate_id": "cand-phi2-insulator",
+            "evidence_ids_json": "[\"ev-l1-tree\",\"ev-l3-contacts\"]",
+            "rationale": "phi_2: node-14 (z -305.9..-290.9) is the lower insulating plate under node-13; node-15 (z -15..0) is the upper insulating plate over node-3. L1 bbox adjacency + L3 opposing-face candidates 0.7814."
+          },
+          "id": "call_02_HUbIIZPkl5PNTYDbI8pu6983",
+          "type": "tool_call"
+        },
+        {
+          "name": "evidence_gate_open_candidate",
+          "args": {
+            "candidate_id": "cand-phi6-base",
+            "evidence_ids_json": "[\"ev-l1-tree\",\"ev-l3-contacts\"]",
+            "rationale": "phi_6: node-20 (diban, y 80..92, 260x12x310) is the only part spanning the full Z length on the +Y side and is the natural base/support datum; it precedes the stack. L1 bbox + L3 contacts to node-14/15/18/19."
+          },
+          "id": "call_03_syuv8W85Mlb9c53LXE4Z6685",
+          "type": "tool_call"
+        },
+        {
+          "name": "evidence_gate_open_candidate",
+          "args": {
+            "candidate_id": "cand-phi4-blocker",
+            "evidence_ids_json": "[\"ev-l1-tree\",\"ev-l3-contacts\",\"ev-l2-ves-front\"]",
+            "rationale": "phi_4: node-21 (geliban, y -90..-80, 106 faces) closes the -Y side; if the internal stack is inserted along +Y it must be installed after the stack. L1 bbox + L3 contacts + L2 front view showing a closed -Y face plate with cut-outs. Direction itself unverified."
+          },
+          "id": "call_04_2e6Gk8Vo9Cc1R0nvrVrZ1089",
+          "type": "tool_call"
+        },
+        {
+          "name": "evidence_gate_open_candidate",
+          "args": {
+            "candidate_id": "cand-phi1-endplates",
+            "evidence_ids_json": "[\"ev-l1-tree\",\"ev-l3-contacts\"]",
+            "rationale": "phi_1: end plates node-16 (z 0..30) and node-17 (z -335.9..-305.9) close the +Z and -Z ends and follow node-15 / node-14 respectively. L1 bbox + L3 opposing-face 0.7477."
+          },
+          "id": "call_05_CCw86Lz7CS1pHVobrp2Q4307",
+          "type": "tool_call"
+        },
+        {
+          "name": "evidence_gate_open_candidate",
+          "args": {
+            "candidate_id": "cand-phi1-sideplates",
+            "evidence_ids_json": "[\"ev-l1-tree\",\"ev-l3-contacts\"]",
+            "rationale": "phi_1: side plates node-18 (x -135..-130) and node-19 (x 130..135) close the +/-X sides and follow the internal stack. L1 bbox + L3 contacts 0.6769 to node-14/15 and 0.724 to node-20."
+          },
+          "id": "call_06_Iaov72dVjLltQp00BO957966",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 46960,
+        "output_tokens": 1072,
+        "total_tokens": 48032,
+        "input_token_details": {
+          "cache_read": 46592
+        },
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"state\": {\"candidate_id\": \"cand-phi1-enclosure\", \"evidence_ids\": [\"ev-l1-tree\", \"ev-l2-ves-front\", \"ev-l3-contacts\"], \"visual_rounds\": 0, \"status\": \"candidate\", \"gap_reason\": null}, \"rationale\": \"phi_1: internal stack node-3..node-13 must precede enclosing plates node-14..node-21. Supported by L1 bbox containment (all internal parts lie inside the enclosure bbox) and L3 contact candidates; L2 front view confirms a closed -Y face plate.\"}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_open_candidate",
+      "id": "2a610293-b07f-4197-87d2-ebbe8abfe41d",
+      "tool_call_id": "call_00_07IlRB56aQDF4Yn12EgR0048",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"state\": {\"candidate_id\": \"cand-phi2-stack-order\", \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"visual_rounds\": 0, \"status\": \"candidate\", \"gap_reason\": null}, \"rationale\": \"phi_2: consecutive cell plates node-3..node-13 form a Z-stack with 25.1 mm pitch and 0.1 mm face gaps; lower plate precedes the plate above it. L1 bbox + L3 contact only.\"}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_open_candidate",
+      "id": "dfa669e2-2c69-4a4a-ac4b-f214844b62b3",
+      "tool_call_id": "call_01_XolMC5UdT7sLTjgpdKRq9989",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"state\": {\"candidate_id\": \"cand-phi2-insulator\", \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"visual_rounds\": 0, \"status\": \"candidate\", \"gap_reason\": null}, \"rationale\": \"phi_2: node-14 (z -305.9..-290.9) is the lower insulating plate under node-13; node-15 (z -15..0) is the upper insulating plate over node-3. L1 bbox adjacency + L3 opposing-face candidates 0.7814.\"}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_open_candidate",
+      "id": "e096c529-5bd1-4159-817e-1c85f35481b8",
+      "tool_call_id": "call_02_HUbIIZPkl5PNTYDbI8pu6983",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"state\": {\"candidate_id\": \"cand-phi6-base\", \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"visual_rounds\": 0, \"status\": \"candidate\", \"gap_reason\": null}, \"rationale\": \"phi_6: node-20 (diban, y 80..92, 260x12x310) is the only part spanning the full Z length on the +Y side and is the natural base/support datum; it precedes the stack. L1 bbox + L3 contacts to node-14/15/18/19.\"}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_open_candidate",
+      "id": "9b3293a3-5597-495a-83a9-9312cdfdae75",
+      "tool_call_id": "call_03_syuv8W85Mlb9c53LXE4Z6685",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"state\": {\"candidate_id\": \"cand-phi4-blocker\", \"evidence_ids\": [\"ev-l1-tree\", \"ev-l2-ves-front\", \"ev-l3-contacts\"], \"visual_rounds\": 0, \"status\": \"candidate\", \"gap_reason\": null}, \"rationale\": \"phi_4: node-21 (geliban, y -90..-80, 106 faces) closes the -Y side; if the internal stack is inserted along +Y it must be installed after the stack. L1 bbox + L3 contacts + L2 front view showing a closed -Y face plate with cut-outs. Direction itself unverified.\"}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_open_candidate",
+      "id": "80d6ca31-b31b-4f64-b19a-fb94f4845ecd",
+      "tool_call_id": "call_04_2e6Gk8Vo9Cc1R0nvrVrZ1089",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"state\": {\"candidate_id\": \"cand-phi1-endplates\", \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"visual_rounds\": 0, \"status\": \"candidate\", \"gap_reason\": null}, \"rationale\": \"phi_1: end plates node-16 (z 0..30) and node-17 (z -335.9..-305.9) close the +Z and -Z ends and follow node-15 / node-14 respectively. L1 bbox + L3 opposing-face 0.7477.\"}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_open_candidate",
+      "id": "c5d4a480-b8ab-46c9-9a8e-a469376b135a",
+      "tool_call_id": "call_05_CCw86Lz7CS1pHVobrp2Q4307",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"state\": {\"candidate_id\": \"cand-phi1-sideplates\", \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"visual_rounds\": 0, \"status\": \"candidate\", \"gap_reason\": null}, \"rationale\": \"phi_1: side plates node-18 (x -135..-130) and node-19 (x 130..135) close the +/-X sides and follow the internal stack. L1 bbox + L3 contacts 0.6769 to node-14/15 and 0.724 to node-20.\"}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_open_candidate",
+      "id": "16791f6d-d04f-469c-9349-64b4f008fc05",
+      "tool_call_id": "call_06_Iaov72dVjLltQp00BO957966",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 522,
+          "prompt_tokens": 49038,
+          "total_tokens": 49560,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 48000
+          },
+          "prompt_cache_hit_tokens": 48000,
+          "prompt_cache_miss_tokens": 1038
+        },
+        "model_provider": "openai",
+        "model_name": "deepseek-flash",
+        "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+        "id": "b9d56890-1219-45dd-b5c3-9401a0fe61bb",
+        "finish_reason": "tool_calls",
+        "logprobs": null
+      },
+      "type": "ai",
+      "name": null,
+      "id": "lc_run--01a268bb-fe77-7f00-8f6d-f34ab36b8fac-0",
+      "tool_calls": [
+        {
+          "name": "evidence_gate_should_request_visual",
+          "args": {
+            "candidate_id": "cand-phi1-enclosure",
+            "evidence_ids_json": "[\"ev-l1-tree\",\"ev-l3-contacts\",\"ev-l2-ves-front\"]"
+          },
+          "id": "call_00_nydf7YqpfiWdiYzeZKJ40269",
+          "type": "tool_call"
+        },
+        {
+          "name": "evidence_gate_should_request_visual",
+          "args": {
+            "candidate_id": "cand-phi2-stack-order",
+            "evidence_ids_json": "[\"ev-l1-tree\",\"ev-l3-contacts\"]"
+          },
+          "id": "call_01_H4RYDVebjUvMIH2Ix5Kx3193",
+          "type": "tool_call"
+        },
+        {
+          "name": "evidence_gate_should_request_visual",
+          "args": {
+            "candidate_id": "cand-phi2-insulator",
+            "evidence_ids_json": "[\"ev-l1-tree\",\"ev-l3-contacts\"]"
+          },
+          "id": "call_02_7jqOPW4nb4bhwOLIukYF4263",
+          "type": "tool_call"
+        },
+        {
+          "name": "evidence_gate_should_request_visual",
+          "args": {
+            "candidate_id": "cand-phi6-base",
+            "evidence_ids_json": "[\"ev-l1-tree\",\"ev-l3-contacts\"]"
+          },
+          "id": "call_03_LGACTXMdQTnferd7Y1vb0603",
+          "type": "tool_call"
+        },
+        {
+          "name": "evidence_gate_should_request_visual",
+          "args": {
+            "candidate_id": "cand-phi4-blocker",
+            "evidence_ids_json": "[\"ev-l1-tree\",\"ev-l3-contacts\",\"ev-l2-ves-front\"]"
+          },
+          "id": "call_04_zckDvDTVRnO2HwISk9UX5470",
+          "type": "tool_call"
+        },
+        {
+          "name": "evidence_gate_should_request_visual",
+          "args": {
+            "candidate_id": "cand-phi1-endplates",
+            "evidence_ids_json": "[\"ev-l1-tree\",\"ev-l3-contacts\"]"
+          },
+          "id": "call_05_quF4FxhxDZryeoKZlpEM1537",
+          "type": "tool_call"
+        },
+        {
+          "name": "evidence_gate_should_request_visual",
+          "args": {
+            "candidate_id": "cand-phi1-sideplates",
+            "evidence_ids_json": "[\"ev-l1-tree\",\"ev-l3-contacts\"]"
+          },
+          "id": "call_06_8IJdKK7wOoIeCNPxR4vL0180",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 49038,
+        "output_tokens": 522,
+        "total_tokens": 49560,
+        "input_token_details": {
+          "cache_read": 48000
+        },
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"candidate_id\": \"cand-phi1-enclosure\", \"should_request_visual\": false, \"state\": {\"candidate_id\": \"cand-phi1-enclosure\", \"evidence_ids\": [\"ev-l1-tree\", \"ev-l2-ves-front\", \"ev-l3-contacts\"], \"visual_rounds\": 0, \"status\": \"accepted\", \"gap_reason\": null}, \"registered_evidence_ids\": [\"ev-l0-model\", \"ev-l1-tree\", \"ev-l2-pfa-node3\", \"ev-l2-ves-front\", \"ev-l3-contacts\"], \"tau\": \"L2_or_LKG\", \"Kmax\": 2}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_should_request_visual",
+      "id": "defdfd4d-d7c1-41d6-a3a1-e8245704dcab",
+      "tool_call_id": "call_00_nydf7YqpfiWdiYzeZKJ40269",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"candidate_id\": \"cand-phi2-stack-order\", \"should_request_visual\": true, \"state\": {\"candidate_id\": \"cand-phi2-stack-order\", \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"visual_rounds\": 0, \"status\": \"needs_visual_evidence\", \"gap_reason\": null}, \"registered_evidence_ids\": [\"ev-l0-model\", \"ev-l1-tree\", \"ev-l2-pfa-node3\", \"ev-l2-ves-front\", \"ev-l3-contacts\"], \"tau\": \"L2_or_LKG\", \"Kmax\": 2}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_should_request_visual",
+      "id": "679b04e4-8123-4790-b420-bd1ed189472e",
+      "tool_call_id": "call_01_H4RYDVebjUvMIH2Ix5Kx3193",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"candidate_id\": \"cand-phi2-insulator\", \"should_request_visual\": true, \"state\": {\"candidate_id\": \"cand-phi2-insulator\", \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"visual_rounds\": 0, \"status\": \"needs_visual_evidence\", \"gap_reason\": null}, \"registered_evidence_ids\": [\"ev-l0-model\", \"ev-l1-tree\", \"ev-l2-pfa-node3\", \"ev-l2-ves-front\", \"ev-l3-contacts\"], \"tau\": \"L2_or_LKG\", \"Kmax\": 2}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_should_request_visual",
+      "id": "b3e0ab4d-46ba-4230-9dd0-aee5a97b03a0",
+      "tool_call_id": "call_02_7jqOPW4nb4bhwOLIukYF4263",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"candidate_id\": \"cand-phi6-base\", \"should_request_visual\": true, \"state\": {\"candidate_id\": \"cand-phi6-base\", \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"visual_rounds\": 0, \"status\": \"needs_visual_evidence\", \"gap_reason\": null}, \"registered_evidence_ids\": [\"ev-l0-model\", \"ev-l1-tree\", \"ev-l2-pfa-node3\", \"ev-l2-ves-front\", \"ev-l3-contacts\"], \"tau\": \"L2_or_LKG\", \"Kmax\": 2}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_should_request_visual",
+      "id": "bdaa6c7b-8714-46c5-bc0a-0e3a7ed20e43",
+      "tool_call_id": "call_03_LGACTXMdQTnferd7Y1vb0603",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"candidate_id\": \"cand-phi4-blocker\", \"should_request_visual\": false, \"state\": {\"candidate_id\": \"cand-phi4-blocker\", \"evidence_ids\": [\"ev-l1-tree\", \"ev-l2-ves-front\", \"ev-l3-contacts\"], \"visual_rounds\": 0, \"status\": \"accepted\", \"gap_reason\": null}, \"registered_evidence_ids\": [\"ev-l0-model\", \"ev-l1-tree\", \"ev-l2-pfa-node3\", \"ev-l2-ves-front\", \"ev-l3-contacts\"], \"tau\": \"L2_or_LKG\", \"Kmax\": 2}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_should_request_visual",
+      "id": "5e9d273b-9ba8-4ede-bc24-21fbccc8883e",
+      "tool_call_id": "call_04_zckDvDTVRnO2HwISk9UX5470",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"candidate_id\": \"cand-phi1-endplates\", \"should_request_visual\": true, \"state\": {\"candidate_id\": \"cand-phi1-endplates\", \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"visual_rounds\": 0, \"status\": \"needs_visual_evidence\", \"gap_reason\": null}, \"registered_evidence_ids\": [\"ev-l0-model\", \"ev-l1-tree\", \"ev-l2-pfa-node3\", \"ev-l2-ves-front\", \"ev-l3-contacts\"], \"tau\": \"L2_or_LKG\", \"Kmax\": 2}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_should_request_visual",
+      "id": "93a57bd9-603e-4003-bd83-9f49d9a143c8",
+      "tool_call_id": "call_05_quF4FxhxDZryeoKZlpEM1537",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"candidate_id\": \"cand-phi1-sideplates\", \"should_request_visual\": true, \"state\": {\"candidate_id\": \"cand-phi1-sideplates\", \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"visual_rounds\": 0, \"status\": \"needs_visual_evidence\", \"gap_reason\": null}, \"registered_evidence_ids\": [\"ev-l0-model\", \"ev-l1-tree\", \"ev-l2-pfa-node3\", \"ev-l2-ves-front\", \"ev-l3-contacts\"], \"tau\": \"L2_or_LKG\", \"Kmax\": 2}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_should_request_visual",
+      "id": "7da6a5b2-b4a3-4d0d-921c-52d1fe6cd7b1",
+      "tool_call_id": "call_06_8IJdKK7wOoIeCNPxR4vL0180",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 631,
+          "prompt_tokens": 50654,
+          "total_tokens": 51285,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 49536
+          },
+          "prompt_cache_hit_tokens": 49536,
+          "prompt_cache_miss_tokens": 1118
+        },
+        "model_provider": "openai",
+        "model_name": "deepseek-flash",
+        "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+        "id": "c8b7b829-0c96-46b0-9603-3901ff679075",
+        "finish_reason": "tool_calls",
+        "logprobs": null
+      },
+      "type": "ai",
+      "name": null,
+      "id": "lc_run--01a268bc-064c-7ce3-9b99-77e9b6010157-0",
+      "tool_calls": [
+        {
+          "name": "evidence_gate_record_visual_attempt",
+          "args": {
+            "candidate_id": "cand-phi2-stack-order",
+            "evidence_quality": "Low",
+            "hard_thresholds_met": false,
+            "quality_score": 0.58,
+            "selected_evidence_id": "ev-l2-ves-front"
+          },
+          "id": "call_00_IB1WHiAmxS8QlzdemTRj2215",
+          "type": "tool_call"
+        },
+        {
+          "name": "evidence_gate_record_visual_attempt",
+          "args": {
+            "candidate_id": "cand-phi2-insulator",
+            "evidence_quality": "Low",
+            "hard_thresholds_met": false,
+            "quality_score": 0.58,
+            "selected_evidence_id": "ev-l2-ves-front"
+          },
+          "id": "call_01_IzytvMm5KKdQCfskndTQ0087",
+          "type": "tool_call"
+        },
+        {
+          "name": "evidence_gate_record_visual_attempt",
+          "args": {
+            "candidate_id": "cand-phi6-base",
+            "evidence_quality": "Low",
+            "hard_thresholds_met": false,
+            "quality_score": 0.58,
+            "selected_evidence_id": "ev-l2-ves-front"
+          },
+          "id": "call_02_4ZbOBpaCHb2Edj39ott17681",
+          "type": "tool_call"
+        },
+        {
+          "name": "evidence_gate_record_visual_attempt",
+          "args": {
+            "candidate_id": "cand-phi1-endplates",
+            "evidence_quality": "Low",
+            "hard_thresholds_met": false,
+            "quality_score": 0.58,
+            "selected_evidence_id": "ev-l2-ves-front"
+          },
+          "id": "call_03_DXzrBx9wtMZXs9HqDngx6278",
+          "type": "tool_call"
+        },
+        {
+          "name": "evidence_gate_record_visual_attempt",
+          "args": {
+            "candidate_id": "cand-phi1-sideplates",
+            "evidence_quality": "Low",
+            "hard_thresholds_met": false,
+            "quality_score": 0.58,
+            "selected_evidence_id": "ev-l2-ves-front"
+          },
+          "id": "call_04_D4IC0umW6d8mPEpXwPMz5581",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 50654,
+        "output_tokens": 631,
+        "total_tokens": 51285,
+        "input_token_details": {
+          "cache_read": 49536
+        },
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"state\": {\"candidate_id\": \"cand-phi2-stack-order\", \"evidence_ids\": [\"ev-l1-tree\", \"ev-l2-ves-front\", \"ev-l3-contacts\"], \"visual_rounds\": 1, \"status\": \"needs_visual_evidence\", \"gap_reason\": null}, \"Kmax\": 2, \"q_min\": 0.65}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_record_visual_attempt",
+      "id": "a3e36f6e-5cdc-4d32-9ac7-263f6805b67b",
+      "tool_call_id": "call_00_IB1WHiAmxS8QlzdemTRj2215",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"state\": {\"candidate_id\": \"cand-phi2-insulator\", \"evidence_ids\": [\"ev-l1-tree\", \"ev-l2-ves-front\", \"ev-l3-contacts\"], \"visual_rounds\": 1, \"status\": \"needs_visual_evidence\", \"gap_reason\": null}, \"Kmax\": 2, \"q_min\": 0.65}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_record_visual_attempt",
+      "id": "f35ef35f-af3b-40e7-b12c-42b8c6ec0a75",
+      "tool_call_id": "call_01_IzytvMm5KKdQCfskndTQ0087",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"state\": {\"candidate_id\": \"cand-phi6-base\", \"evidence_ids\": [\"ev-l1-tree\", \"ev-l2-ves-front\", \"ev-l3-contacts\"], \"visual_rounds\": 1, \"status\": \"needs_visual_evidence\", \"gap_reason\": null}, \"Kmax\": 2, \"q_min\": 0.65}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_record_visual_attempt",
+      "id": "73368140-d38f-4b42-8cf6-4def06297bdb",
+      "tool_call_id": "call_02_4ZbOBpaCHb2Edj39ott17681",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"state\": {\"candidate_id\": \"cand-phi1-endplates\", \"evidence_ids\": [\"ev-l1-tree\", \"ev-l2-ves-front\", \"ev-l3-contacts\"], \"visual_rounds\": 1, \"status\": \"needs_visual_evidence\", \"gap_reason\": null}, \"Kmax\": 2, \"q_min\": 0.65}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_record_visual_attempt",
+      "id": "a43a3bd2-a909-4c2c-b736-9970692ba42b",
+      "tool_call_id": "call_03_DXzrBx9wtMZXs9HqDngx6278",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "content": "{\"ok\": true, \"state\": {\"candidate_id\": \"cand-phi1-sideplates\", \"evidence_ids\": [\"ev-l1-tree\", \"ev-l2-ves-front\", \"ev-l3-contacts\"], \"visual_rounds\": 1, \"status\": \"needs_visual_evidence\", \"gap_reason\": null}, \"Kmax\": 2, \"q_min\": 0.65}",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "tool",
+      "name": "evidence_gate_record_visual_attempt",
+      "id": "87c3f37e-26ba-4c33-9efb-c041bf504572",
+      "tool_call_id": "call_04_D4IC0umW6d8mPEpXwPMz5581",
+      "artifact": null,
+      "status": "success"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "{\n  \"schema_version\": \"step-to-process/assembly-plan/v1\",\n  \"project_id\": \"3f85f5b4-84d2-4670-b598-0e143402fcb2\",\n  \"model\": {\n    \"name\": \"zongzhuang.STEP\",\n    \"unit\": \"mm\",\n    \"part_count\": 19,\n    \"assembly_count\": 2,\n    \"face_count\": 658,\n    \"bounds\": {\"min\": {\"x\": -135, \"y\": -90, \"z\": -335.9}, \"max\": {\"x\": 135, \"y\": 92, \"z\": 30}},\n    \"capabilities\": {\"has_exact_contact_solver\": false, \"has_exact_motion_planner\": false}\n  },\n  \"evidence_regime\": {\n    \"allowed_levels\": [\"L0_metadata_fact\", \"L1_geometry_fact\", \"L2_visual_artifact\", \"L3_heuristic_candidate\", \"L4_agent_inference\"],\n    \"kg_used\": false,\n    \"knowledge_retrievals\": [],\n    \"note\": \"STEP-only isolation: no KG/document/external process knowledge was queried. All process semantics below are geometry-derived or explicitly labelled agent inference.\"\n  },\n  \"part_analyses\": [\n    {\n      \"part_id\": \"node-3\",\n      \"name\": \"dianxin\",\n      \"role_in_assembly\": \"lowest occurrence of the 11-part internal stack (node-2 dianxinzongzhuang)\",\n      \"geometric_class\": \"mixed (stepped block with front bore and downward stub), not a plain plate\",\n      \"bbox_size\": {\"x\": 250, \"y\": 156, \"z\": 25},\n      \"face_composition\": {\"total\": 30, \"plane\": 25, \"cylinder\": 0, \"freeform\": 5, \"max_plane_area\": 37725, \"has_main_axis\": false},\n      \"candidate_support_surface\": \"large top planar face of upper flange (face id unknown)\",\n      \"candidate_grasp_surfaces\": \"opposed flat side walls of upper flange (face ids unknown)\",\n      \"avoid_surfaces\": \"inner bore (possible thread-like rings, unresolved), downward stub end face\",\n      \"orientation_features\": [\"stepped shoulder / T-shaped silhouette\", \"front-face bore\", \"single downward stub\"],\n      \"clamping_strategy_hint\": \"datum-plate support on large top planar face plus soft parallel grasp on opposed flange walls; L4 inference, low confidence, not a fixture decision\",\n      \"confidence\": \"Medium\",\n      \"evidence_ids\": [\"ev-l2-pfa-node3\", \"ev-l1-tree\"],\n      \"unknowns\": [\"material\", \"mass\", \"fit/tolerance\", \"torque\", \"fastening method\", \"thread standard\", \"surface finish\", \"all face ids\"]\n    },\n    {\n      \"part_id\": \"node-4..node-13\",\n      \"name\": \"dianxin 2 .. dianxin 11\",\n      \"role_in_assembly\": \"remaining 10 occurrences of the internal stack\",\n      \"geometric_class\": \"unknown; bbox-identical to node-3 (250x156x25, 30 faces each) but not individually rendered\",\n      \"bbox_pitch\": \"25.1 mm Z pitch, 0.1 mm nominal face gap between consecutive occurrences\",\n      \"confidence\": \"Low\",\n      \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"],\n      \"unknowns\": [\"whether geometry is identical to node-3\", \"individual feature content\", \"material\", \"fit\", \"fastening\"]\n    },\n    {\n      \"part_id\": \"node-14\",\n      \"name\": \"jueyuanban\",\n      \"role_in_assembly\": \"lower thin plate (z -305.9..-290.9, 260x160x15, 6 faces) directly under node-13\",\n      \"geometric_class\": \"thin flat plate (6 planar faces)\",\n      \"confidence\": \"Medium\",\n      \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"],\n      \"unknowns\": [\"material/insulating function is name-derived only and NOT asserted\", \"fastening\"]\n    },\n    {\n      \"part_id\": \"node-15\",\n      \"name\": \"jueyuanban\",\n      \"role_in_assembly\": \"upper thin plate (z -15..0, 260x160x15, 6 faces) directly over node-3\",\n      \"geometric_class\": \"thin flat plate (6 planar faces)\",\n      \"confidence\": \"Medium\",\n      \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"],\n      \"unknowns\": [\"material/insulating function is name-derived only and NOT asserted\", \"fastening\"]\n    },\n    {\n      \"part_id\": \"node-16\",\n      \"name\": \"duanban\",\n      \"role_in_assembly\": \"+Z end plate (z 0..30, 260x120x30, 46 faces)\",\n      \"geometric_class\": \"thick plate with 46 faces (feature content unknown)\",\n      \"confidence\": \"Medium\",\n      \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"],\n      \"unknowns\": [\"hole/boss content\", \"fastening\", \"material\"]\n    },\n    {\n      \"part_id\": \"node-17\",\n      \"name\": \"duanban\",\n      \"role_in_assembly\": \"-Z end plate (z -335.9..-305.9, 260x120x30, 46 faces)\",\n      \"geometric_class\": \"thick plate with 46 faces (feature content unknown)\",\n      \"confidence\": \"Medium\",\n      \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"],\n      \"unknowns\": [\"hole/boss content\", \"fastening\", \"material\"]\n    },\n    {\n      \"part_id\": \"node-18\",\n      \"name\": \"ceban\",\n      \"role_in_assembly\": \"-X side plate (x -135..-130, 5x160x360, 54 faces)\",\n      \"geometric_class\": \"thin tall side plate\",\n      \"confidence\": \"Medium\",\n      \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"],\n      \"unknowns\": [\"fastening\", \"material\", \"whether it is a structural or a cover element\"]\n    },\n    {\n      \"part_id\": \"node-19\",\n      \"name\": \"ceban\",\n      \"role_in_assembly\": \"+X side plate (x 130..135, 5x160x360, 54 faces)\",\n      \"geometric_class\": \"thin tall side plate\",\n      \"confidence\": \"Medium\",\n      \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"],\n      \"unknowns\": [\"fastening\", \"material\", \"structural vs cover role\"]\n    },\n    {\n      \"part_id\": \"node-20\",\n      \"name\": \"diban\",\n      \"role_in_assembly\": \"+Y bottom/base plate (y 80..92, 260x12x310, 10 faces); only part spanning the full Z length on the +Y side\",\n      \"geometric_class\": \"thin base plate\",\n      \"confidence\": \"Medium\",\n      \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"],\n      \"unknowns\": [\"whether it is a datum/fixture surface\", \"fastening\", \"material\"]\n    },\n    {\n      \"part_id\": \"node-21\",\n      \"name\": \"geliban\",\n      \"role_in_assembly\": \"-Y face plate (y -90..-80, 260x10x300, 106 faces); closes the -Y side\",\n      \"geometric_class\": \"thin plate with high face count (106) indicating many cut-outs/partitions\",\n      \"confidence\": \"Medium\",\n      \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\", \"ev-l2-ves-front\"],\n      \"unknowns\": [\"exact cut-out/partition geometry\", \"fastening\", \"material\", \"whether it is removable after assembly\"]\n    }\n  ],\n  \"evidence_trace\": [\n    {\n      \"evidence_id\": \"ev-l0-model\",\n      \"evidence_level\": \"L0_metadata_fact\",\n      \"source_tool\": \"cad_get_model_summary\",\n      \"summary\": \"zongzhuang.STEP, mm, 19 parts, 2 assemblies, 658 faces, 10308 triangles; bounds x[-135,135] y[-90,92] z[-335.9,30]; no exact contact solver, no exact motion planner.\",\n      \"confidence\": \"High\"\n    },\n    {\n      \"evidence_id\": \"ev-l1-tree\",\n      \"evidence_level\": \"L1_geometry_fact\",\n      \"source_tool\": \"cad_get_assembly_tree\",\n      \"summary\": \"Root node-1 has 9 children: subassembly node-2 (11 parts node-3..node-13) plus 8 top-level parts node-14..node-21. Per-part bboxes give a Z-stacked laminate with 25.1 mm pitch; enclosure plates at z/y/x extremes as listed in part_analyses.\",\n      \"confidence\": \"High\"\n    },\n    {\n      \"evidence_id\": \"ev-l3-contacts\",\n      \"evidence_level\": \"L3_heuristic_candidate\",\n      \"source_tool\": \"cad_get_contact_pairs\",\n      \"method\": \"bbox_normal_area_heuristic\",\n      \"summary\": \"Consecutive cell pairs node-3..node-13 at 0.7825 (distance 0.1 mm, parallel faces); node-15::node-3 and node-13::node-14 opposing-face 0.7814; node-14/15::node-21 0.76; node-14::node-17 and node-15::node-16 0.7477; node-14/15::node-20 0.729; node-18/19::node-20 0.724; node-14/15::node-18/19 0.6769; node-18/19::node-21 0.6397; node-16/17::node-18/19 0.6114; node-21::node-3..node-13 0.5194.\",\n      \"confidence\": \"Low\",\n      \"limitations\": [\"heuristic, not an exact contact solver\", \"overlap_score 0 for all pairs\", \"no face-level verification\"]\n    },\n    {\n      \"evidence_id\": \"ev-l2-pfa-node3\",\n      \"evidence_level\": \"L2_visual_artifact\",\n      \"source_tool\": \"part-feature-analyzer\",\n      \"artifact_path\": \"[local-path]\",\n      \"summary\": \"8-view render (size 256) of node-3: stepped block with large front bore and downward stub; 30 faces (25 plane, 0 cylinder, 5 freeform); max_plane_area 37725; has_main_axis=false.\",\n      \"confidence\": \"Medium\",\n      \"limitations\": [\"image_path returned as placeholder, not resolvable\", \"no face ids exposed\", \"single part only\"]\n    },\n    {\n      \"evidence_id\": \"ev-l2-ves-front\",\n      \"evidence_level\": \"L2_visual_artifact\",\n      \"source_tool\": \"visual-evidence-selector\",\n      \"artifact_path\": \"[local-path]\",\n      \"summary\": \"Front view (azimuth 0, elevation 0, distance 900) frames the whole assembly: closed -Y face plate with four window cut-outs and circular bosses, top/bottom end-plate bands, thin side strips. quality_score 0.58, target_area_ratio 0.42, occlusion_ratio 0.35, hard_thresholds_met=false (below q_min 0.65).\",\n      \"confidence\": \"Low\",\n      \"supports\": [\"plate-dominated box\", \"closed -Y face plate\", \"top and bottom end plates\"],\n      \"does_not_support\": [\"internal 11-part stack\", \"Z stack axis\", \"+Y insertion direction\", \"node-21 obstruction\"],\n      \"limitations\": [\"quality_score 0.58 < q_min 0.65\", \"internal stack hidden behind -Y face plate\", \"no direction cue\", \"image_path placeholder only\"]\n    },\n    {\n      \"evidence_id\": \"ev-l2-ves-iso-failed\",\n      \"evidence_level\": \"L2_visual_artifact\",\n      \"source_tool\": \"visual-evidence-selector\",\n      \"artifact_path\": \"[local-path]\",\n      \"summary\": \"Iso render at distance 200: camera too close, assembly cropped, quality_score 0.12, occlusion_ratio 0.85. Rejected as evidence.\",\n      \"confidence\": \"Unknown\",\n      \"limitations\": [\"failed framing gate\", \"not used to support any claim\"]\n    },\n    {\n      \"evidence_id\": \"ev-l4-inference\",\n      \"evidence_level\": \"L4_agent_inference\",\n      \"source_tool\": \"apo-orchestrator\",\n      \"summary\": \"Agent inference: the assembly is a Z-stacked laminate enclosed on five sides, with the +Y side open and the -Y side closed by node-21. Insertion direction, fastening method, and whether the stack is pre-assembled off-line are NOT established by any tool result.\",\n      \"confidence\": \"Low\"\n    }\n  ],\n  \"constraint_dag\": {\n    \"nodes\": [\n      {\"node_id\": \"n-node-20\", \"part_id\": \"node-20\", \"label\": \"diban base plate\", \"role\": \"base/support\"},\n      {\"node_id\": \"n-node-14\", \"part_id\": \"node-14\", \"label\": \"lower thin plate\", \"role\": \"internal\"},\n      {\"node_id\": \"n-node-3\", \"part_id\": \"node-3\", \"label\": \"dianxin (stack occurrence 1)\", \"role\": \"internal\"},\n      {\"node_id\": \"n-node-4\", \"part_id\": \"node-4\", \"label\": \"dianxin 2\", \"role\": \"internal\"},\n      {\"node_id\": \"n-node-5\", \"part_id\": \"node-5\", \"label\": \"dianxin 3\", \"role\": \"internal\"},\n      {\"node_id\": \"n-node-6\", \"part_id\": \"node-6\", \"label\": \"dianxin 4\", \"role\": \"internal\"},\n      {\"node_id\": \"n-node-7\", \"part_id\": \"node-7\", \"label\": \"dianxin 5\", \"role\": \"internal\"},\n      {\"node_id\": \"n-node-8\", \"part_id\": \"node-8\", \"label\": \"dianxin 6\", \"role\": \"internal\"},\n      {\"node_id\": \"n-node-9\", \"part_id\": \"node-9\", \"label\": \"dianxin 7\", \"role\": \"internal\"},\n      {\"node_id\": \"n-node-10\", \"part_id\": \"node-10\", \"label\": \"dianxin 8\", \"role\": \"internal\"},\n      {\"node_id\": \"n-node-11\", \"part_id\": \"node-11\", \"label\": \"dianxin 9\", \"role\": \"internal\"},\n      {\"node_id\": \"n-node-12\", \"part_id\": \"node-12\", \"label\": \"dianxin 10\", \"role\": \"internal\"},\n      {\"node_id\": \"n-node-13\", \"part_id\": \"node-13\", \"label\": \"dianxin 11\", \"role\": \"internal\"},\n      {\"node_id\": \"n-node-15\", \"part_id\": \"node-15\", \"label\": \"upper thin plate\", \"role\": \"internal\"},\n      {\"node_id\": \"n-node-17\", \"part_id\": \"node-17\", \"label\": \"-Z end plate\", \"role\": \"enclosure\"},\n      {\"node_id\": \"n-node-16\", \"part_id\": \"node-16\", \"label\": \"+Z end plate\", \"role\": \"enclosure\"},\n      {\"node_id\": \"n-node-18\", \"part_id\": \"node-18\", \"label\": \"-X side plate\", \"role\": \"enclosure\"},\n      {\"node_id\": \"n-node-19\", \"part_id\": \"node-19\", \"label\": \"+X side plate\", \"role\": \"enclosure\"},\n      {\"node_id\": \"n-node-21\", \"part_id\": \"node-21\", \"label\": \"-Y face plate\", \"role\": \"enclosure/blocker\"}\n    ],\n    \"edges\": [\n      {\"edge_id\": \"e01\", \"from\": \"n-node-20\", \"to\": \"n-node-14\", \"source_rule\": \"phi_6_fixture_before\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"candidate_id\": \"cand-phi6-base\", \"confidence\": \"Medium\", \"rationale\": \"node-20 spans the full Z length on the +Y side and is the only plausible base datum; L3 contacts to node-14/15/18/19 at 0.729/0.724.\"},\n      {\"edge_id\": \"e02\", \"from\": \"n-node-14\", \"to\": \"n-node-3\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"candidate_id\": \"cand-phi2-insulator\", \"confidence\": \"Medium\", \"rationale\": \"node-14 z[-305.9,-290.9] sits directly below node-3 z[-40,-15] as the bottom of the stack; opposing-face candidate 0.7814.\"},\n      {\"edge_id\": \"e03\", \"from\": \"n-node-3\", \"to\": \"n-node-4\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"candidate_id\": \"cand-phi2-stack-order\", \"confidence\": \"Medium\", \"rationale\": \"Consecutive Z-stack occurrences, 25.1 mm pitch, 0.1 mm face gap, parallel-face candidate 0.7825.\"},\n      {\"edge_id\": \"e04\", \"from\": \"n-node-4\", \"to\": \"n-node-5\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"candidate_id\": \"cand-phi2-stack-order\", \"confidence\": \"Medium\", \"rationale\": \"Consecutive Z-stack occurrences, 0.7825.\"},\n      {\"edge_id\": \"e05\", \"from\": \"n-node-5\", \"to\": \"n-node-6\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"candidate_id\": \"cand-phi2-stack-order\", \"confidence\": \"Medium\", \"rationale\": \"Consecutive Z-stack occurrences, 0.7825.\"},\n      {\"edge_id\": \"e06\", \"from\": \"n-node-6\", \"to\": \"n-node-7\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"candidate_id\": \"cand-phi2-stack-order\", \"confidence\": \"Medium\", \"rationale\": \"Consecutive Z-stack occurrences, 0.7825.\"},\n      {\"edge_id\": \"e07\", \"from\": \"n-node-7\", \"to\": \"n-node-8\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"candidate_id\": \"cand-phi2-stack-order\", \"confidence\": \"Medium\", \"rationale\": \"Consecutive Z-stack occurrences, 0.7825.\"},\n      {\"edge_id\": \"e08\", \"from\": \"n-node-8\", \"to\": \"n-node-9\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"candidate_id\": \"cand-phi2-stack-order\", \"confidence\": \"Medium\", \"rationale\": \"Consecutive Z-stack occurrences, 0.7825.\"},\n      {\"edge_id\": \"e09\", \"from\": \"n-node-9\", \"to\": \"n-node-10\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"candidate_id\": \"cand-phi2-stack-order\", \"confidence\": \"Medium\", \"rationale\": \"Consecutive Z-stack occurrences, 0.7825.\"},\n      {\"edge_id\": \"e10\", \"from\": \"n-node-10\", \"to\": \"n-node-11\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"candidate_id\": \"cand-phi2-stack-order\", \"confidence\": \"Medium\", \"rationale\": \"Consecutive Z-stack occurrences, 0.7825.\"},\n      {\"edge_id\": \"e11\", \"from\": \"n-node-11\", \"to\": \"n-node-12\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"candidate_id\": \"cand-phi2-stack-order\", \"confidence\": \"Medium\", \"rationale\": \"Consecutive Z-stack occurrences, 0.7825.\"},\n      {\"edge_id\": \"e12\", \"from\": \"n-node-12\", \"to\": \"n-node-13\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"candidate_id\": \"cand-phi2-stack-order\", \"confidence\": \"Medium\", \"rationale\": \"Consecutive Z-stack occurrences, 0.8.\"},\n      {\"edge_id\": \"e13\", \"from\": \"n-node-13\", \"to\": \"n-node-15\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"candidate_id\": \"cand-phi2-insulator\", \"confidence\": \"Medium\", \"rationale\": \"node-15 z[-15,0] sits directly above node-3 and closes the top of the stack; opposing-face candidate 0.7814 to node-3.\"},\n      {\"edge_id\": \"e14\", \"from\": \"n-node-14\", \"to\": \"n-node-17\", \"source_rule\": \"phi_1_enclosure_priority\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"candidate_id\": \"cand-phi1-endplates\", \"confidence\": \"Medium\", \"rationale\": \"node-17 z[-335.9,-305.9] closes the -Z end outside node-14; opposing-face candidate 0.7477.\"},\n      {\"edge_id\": \"e15\", \"from\": \"n-node-15\", \"to\": \"n-node-16\", \"source_rule\": \"phi_1_enclosure_priority\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"candidate_id\": \"cand-phi1-endplates\", \"confidence\": \"Medium\", \"rationale\": \"node-16 z[0,30] closes the +Z end outside node-15; opposing-face candidate 0.7477.\"},\n      {\"edge_id\": \"e16\", \"from\": \"n-node-15\", \"to\": \"n-node-18\", \"source_rule\": \"phi_1_enclosure_priority\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"candidate_id\": \"cand-phi1-sideplates\", \"confidence\": \"Medium\", \"rationale\": \"node-18 x[-135,-130] is outside the internal stack in X; contacts to node-14/15 at 0.6769 and to node-20 at 0.724.\"},\n      {\"edge_id\": \"e17\", \"from\": \"n-node-15\", \"to\": \"n-node-19\", \"source_rule\": \"phi_1_enclosure_priority\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"candidate_id\": \"cand-phi1-sideplates\", \"confidence\": \"Medium\", \"rationale\": \"node-19 x[130,135] is outside the internal stack in X; contacts to node-14/15 at 0.6769 and to node-20 at 0.724.\"},\n      {\"edge_id\": \"e18\", \"from\": \"n-node-13\", \"to\": \"n-node-21\", \"source_rule\": \"phi_4_blocking_priority\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\", \"L2_visual_artifact\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\", \"ev-l2-ves-front\"], \"candidate_id\": \"cand-phi4-blocker\", \"confidence\": \"Medium\", \"rationale\": \"node-21 y[-90,-80] closes the -Y side of the stack; the front view shows a closed -Y face plate with cut-outs. Soft because the actual insertion direction is unverified.\"},\n      {\"edge_id\": \"e19\", \"from\": \"n-node-16\", \"to\": \"n-node-21\", \"source_rule\": \"phi_1_enclosure_priority\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"candidate_id\": \"cand-phi1-enclosure\", \"confidence\": \"Low\", \"rationale\": \"node-21 is the last enclosing face; ordering relative to the end plates is a strategy choice, not a geometric necessity.\"}\n    ],\n    \"unresolved_cycles\": [],\n    \"cycle_resolution_notes\": \"No cycle detected. The soft edge e18 (node-13 -> node-21) and e19 (node-16 -> node-21) are consistent with the hard enclosure edges; no soft edge had to be removed.\"\n  },\n  \"sequence_steps\": [\n    {\n      \"step_id\": \"S01\",\n      \"label\": \"Place base plate node-20 (diban) as the assembly datum\",\n      \"operation\": \"base_placement\",\n      \"moving_part_ids\": [\"node-20\"],\n      \"base_part_ids\": [],\n      \"constraint_edges\": [\"e01\"],\n      \"confidence\": \"Medium\",\n      \"data_evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"],\n      \"visual_evidence_ids\": [],\n      \"interface_spec\": {\n        \"process_primitive\": \"loading\",\n        \"base_part_ids\": [],\n        \"moving_part_ids\": [\"node-20\"],\n        \"role_assignments\": {\"node-20\": \"base/support datum\"},\n        \"assembly_surfaces\": \"unknown (face ids not exposed by any tool result)\",\n        \"pose_requirement\": \"part long axis along Z, thin 12 mm dimension along Y, per bbox y[80,92]\",\n        \"tooling_requirement\": \"unknown; a support/fixture is implied by the base role but no fixture is specified\",\n        \"expected_contact_or_mate\": \"planar contact with node-14/15/18/19 per L3 candidates 0.729/0.724\",\n        \"verification_need\": \"confirm the base is seated and square before stacking\"\n      },\n      \"notes\": \"Base placement is a workstation handling action, not a product-internal assembly relation.\"\n    },\n    {\n      \"step_id\": \"S02\",\n      \"label\": \"Place lower thin plate node-14 (jueyuanban) on the base\",\n      \"operation\": \"install\",\n      \"moving_part_ids\": [\"node-14\"],\n      \"base_part_ids\": [\"node-20\"],\n      \"constraint_edges\": [\"e01\", \"e02\"],\n      \"confidence\": \"Medium\",\n      \"data_evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"],\n      \"visual_evidence_ids\": [],\n      \"interface_spec\": {\n        \"process_primitive\": \"loading\",\n        \"base_part_ids\": [\"node-20\"],\n        \"moving_part_ids\": [\"node-14\"],\n        \"role_assignments\": {\"node-20\": \"support\", \"node-14\": \"first internal layer\"},\n        \"assembly_surfaces\": \"unknown (face ids not exposed)\",\n        \"pose_requirement\": \"260x160x15 plate, 15 mm along Z, at z[-305.9,-290.9]\",\n        \"tooling_requirement\": \"unknown\",\n        \"expected_contact_or_mate\": \"planar face contact with node-20 and with node-3 above\",\n        \"verification_need\": \"confirm full seating on the base plane\"\n      },\n      \"notes\": \"Material/insulating function is name-derived only and is NOT asserted.\"\n    },\n    {\n      \"step_id\": \"S03\",\n      \"label\": \"Install stack occurrence node-3 (dianxin)\",\n      \"operation\": \"install\",\n      \"moving_part_ids\": [\"node-3\"],\n      \"base_part_ids\": [\"node-20\", \"node-14\"],\n      \"constraint_edges\": [\"e02\"],\n      \"confidence\": \"Medium\",\n      \"data_evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\", \"ev-l2-pfa-node3\"],\n      \"visual_evidence_ids\": [\"ev-l2-pfa-node3\"],\n      \"interface_spec\": {\n        \"process_primitive\": \"loading\",\n        \"base_part_ids\": [\"node-20\", \"node-14\"],\n        \"moving_part_ids\": [\"node-3\"],\n        \"role_assignments\": {\"node-14\": \"support\", \"node-3\": \"first stack occurrence\"},\n        \"assembly_surfaces\": \"large top planar face of upper flange as support datum; opposed flange side walls as grasp surfaces (face ids unknown)\",\n        \"pose_requirement\": \"250x156x25, 25 mm along Z, stepped shoulder and front bore give a distinct up/down and front/back polarity; orientation must be resolved before insertion\",\n        \"tooling_requirement\": \"candidate: datum-plate support plus soft parallel grasp on opposed flange walls (L4 inference, low confidence, not a fixture decision)\",\n        \"expected_contact_or_mate\": \"planar contact with node-14 below and node-4 above (L3 0.7814 / 0.7825)\",\n        \"verification_need\": \"verify orientation polarity and seating; bore/stub geometry unresolved\"\n      },\n      \"notes\": \"Only node-3 was rendered; the other 10 occurrences are assumed bbox-identical but not individually verified.\"\n    },\n    {\n      \"step_id\": \"S04\",\n      \"label\": \"Install stack occurrence node-4 (dianxin 2)\",\n      \"operation\": \"install\",\n      \"moving_part_ids\": [\"node-4\"],\n      \"base_part_ids\": [\"node-20\", \"node-14\", \"node-3\"],\n      \"constraint_edges\": [\"e03\"],\n      \"confidence\": \"Medium\",\n      \"data_evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"],\n      \"visual_evidence_ids\": [],\n      \"interface_spec\": {\n        \"process_primitive\": \"loading\",\n        \"base_part_ids\": [\"node-20\", \"node-14\", \"node-3\"],\n        \"moving_part_ids\": [\"node-4\"],\n        \"role_assignments\": {\"node-3\": \"support\", \"node-4\": \"stack occurrence 2\"},\n        \"assembly_surfaces\": \"unknown (face ids not exposed)\",\n        \"pose_requirement\": \"250x156x25 at z[-65.1,-40.1], 25.1 mm pitch above node-3\",\n        \"tooling_requirement\": \"unknown\",\n        \"expected_contact_or_mate\": \"parallel-face contact with node-3 (0.7825) and node-5 (0.7825)\",\n        \"verification_need\": \"confirm 0.1 mm nominal gap is not a real clearance requirement\"\n      },\n      \"notes\": \"Order within the stack is a geometric Z-precedence, not a functional process requirement.\"\n    },\n    {\n      \"step_id\": \"S05\",\n      \"label\": \"Install stack occurrence node-5 (dianxin 3)\",\n      \"operation\": \"install\",\n      \"moving_part_ids\": [\"node-5\"],\n      \"base_part_ids\": [\"node-20\", \"node-14\", \"node-3\", \"node-4\"],\n      \"constraint_edges\": [\"e04\"],\n      \"confidence\": \"Medium\",\n      \"data_evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"],\n      \"visual_evidence_ids\": [],\n      \"interface_spec\": {\n        \"process_primitive\": \"loading\",\n        \"base_part_ids\": [\"node-20\", \"node-14\", \"node-3\", \"node-4\"],\n        \"moving_part_ids\": [\"node-5\"],\n        \"role_assignments\": {\"node-4\": \"support\", \"node-5\": \"stack occurrence 3\"},\n        \"assembly_surfaces\": \"unknown\",\n        \"pose_requirement\":",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 8000,
+          "prompt_tokens": 44336,
+          "total_tokens": 52336,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 13184
+          },
+          "prompt_cache_hit_tokens": 13184,
+          "prompt_cache_miss_tokens": 31152
+        },
+        "model_provider": "openai",
+        "model_name": "deepseek-flash",
+        "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+        "id": "22320fe6-4cf2-4c15-81a9-a1c073781178",
+        "finish_reason": "length",
+        "logprobs": null
+      },
+      "type": "ai",
+      "name": null,
+      "id": "lc_run--01a268bc-0d61-7bb1-8421-f9343ee803a1-0",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 44336,
+        "output_tokens": 8000,
+        "total_tokens": 52336,
+        "input_token_details": {
+          "cache_read": 13184
+        },
+        "output_token_details": {}
+      }
+    }
+  }
+]

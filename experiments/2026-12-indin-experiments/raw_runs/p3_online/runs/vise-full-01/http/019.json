@@ -1,0 +1,382 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_completion_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 23244,
+          "sha256": "2af74b9aca2358998a0ed7b78c5a0a111a5c65864eb591f9d9fab68cd4373900"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 751,
+        "sha256": "963100593aa3663ed63b83eff7f63a7a28f8bc71811b46f9c2aa826c2d4d19cc"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 63,
+        "sha256": "ab2569e93201e1e986e935dac3c32a3333c97e587121caaa1733c13b5a2de941"
+      },
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2481,
+        "sha256": "0e31ebd86d5fc2763624fdf44c3e9d84f9f81563cdf80d60e74a230b87db4804"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 132,
+        "sha256": "21322b31ef788d19dc7570910f9ed7eeb8833afacb4df4266fa4d2e8b1bf6a2d"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 4747,
+        "sha256": "bcf517da29c4473c88c7ef07aced68f035de32150ff3d9e03771ac55683e7cb4"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 1314,
+        "sha256": "d81d0a0fc8602424bb83916591b27f42217c8567323740557003e85545d19f4c"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 3
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 308,
+        "sha256": "4b8616b1da477c6cbf484e37694d4df4d33c0400e2e14c2f723e581444f33c3d"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 93,
+        "sha256": "1620b1ea26cdab64f182ffb723c90d0c23ba517bdb3dbd74f3765f5895ad0e42"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 195,
+        "sha256": "b1f9695f09b342ff3417109c7c788f26f42b914b05116e478d9725ce8b67eb30"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 4248,
+        "sha256": "5a74bed28dcbbb7fe3c69861eafc040b0035b3aaef138508e566e8d57a5b5a63"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 1663,
+        "sha256": "522c937709ca166076d2537b4002d1ed7048d54682e2de105561b00b54c8ac19"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 80000,
+        "sha256": "1bf3240db44959d960fffee05ddbd6f8773627b92b3bc1be680dface06aa1f05"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 4
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 55,
+        "sha256": "721546c9f2083aff3f8bfe39a394be19bf80a413d3b2bdd603c1aa639803eee2"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 55,
+        "sha256": "721546c9f2083aff3f8bfe39a394be19bf80a413d3b2bdd603c1aa639803eee2"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 16,
+        "sha256": "4b4d7ac22cee34f92cd16fbe4193b0eb106e185100ea38f72b0190e1affaf933"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 16,
+        "sha256": "4b4d7ac22cee34f92cd16fbe4193b0eb106e185100ea38f72b0190e1affaf933"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 80070,
+        "sha256": "8f031a31d4439209d3558df456fc3fed55e754ae7390fc96c032a4e60c5a8c34"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 8509,
+        "sha256": "079b7795c3dd44c103c2257b71e0162522be63bb90989e484de2596f2b6cacfe"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 17111,
+        "sha256": "61dd21220c875a299f6208063349bbf17af38ca24e363f2869a919981f141f15"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 7570,
+        "sha256": "9e2a605e5b82c9ba945477cf5b752d90f1970fc0dc1893e679c588e6409cca09"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 7567,
+        "sha256": "f7c0297ec0c0de64e47071fd99da2d65b5f41d92ec968913be2ab42d0412c579"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "kg_schema_peek",
+    "kg_health_check",
+    "kg_get_graph_statistics",
+    "kg_search_entities",
+    "kg_entity_resolve",
+    "kg_get_product_process_steps",
+    "kg_get_step_context",
+    "kg_get_drawing_context",
+    "kg_search_open_knowledge",
+    "kg_trace_part_to_process",
+    "kg_path_query"
+  ],
+  "request_body_sha256": "1728d6d3be957f84deaf0b5c323421903e4469eba956117fdc04fc9f8b33fa9c",
+  "http_status": 200,
+  "latency_to_headers_s": 1.3710200999921653,
+  "reply": {
+    "id": "04c0ec61-d830-465b-9e95-92d34bda3081",
+    "object": "chat.completion",
+    "created": 1797051841,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_5BKuTbVORKRdHYe7bjMh7043",
+              "type": "function",
+              "function": {
+                "name": "kg_search_open_knowledge",
+                "arguments": "{\"query\": \"双螺母 薄螺母 厚螺母 露出 螺距 贴合\", \"limit\": 30}"
+              }
+            },
+            {
+              "index": 1,
+              "id": "call_01_m4pLGKFopZ5ytARwU4Zg0412",
+              "type": "function",
+              "function": {
+                "name": "kg_search_open_knowledge",
+                "arguments": "{\"query\": \"防护罩 平底步鞋 漆膜 电瓶 踩踏\", \"limit\": 30}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 107092,
+      "completion_tokens": 134,
+      "total_tokens": 107226,
+      "prompt_tokens_details": {
+        "cached_tokens": 98304
+      },
+      "prompt_cache_hit_tokens": 98304,
+      "prompt_cache_miss_tokens": 8788
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 1.3719071999948937
+}

@@ -1,0 +1,187 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "tool_choice": "none",
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 17066,
+          "sha256": "b49690a25bf004e264b624961423cfe0a8fc1f3428aec868dd2522b2c726dbec"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 2041,
+        "sha256": "eae893208abadf72498808556cf9c94069c44cdeb343293ba96d11bfc744ebc0"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 60,
+        "sha256": "5b5547e0712ef3f075aa8060acbd676fda3d79ef919918828f276e1e7795b42c"
+      },
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 1724,
+        "sha256": "d65cae2b6bee381c11b5f991ea127d990f40e704dfd2af1b7345aeedd051556d"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 575,
+          "sha256": "eebec2b8784b85c797429bc66bbf82f6333a688ab5af1f76127a7b6fbcd2323d"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "characters": 77,
+          "sha256": "a99155f92ce8c23f1922a21bdb958d0927317b3c80bcfe79eef72ad877d57a51"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 72588,
+          "sha256": "334962a342ba513a362258d413ed38b9ca42bfd77c700d13f5a7f0a4db3c7e60"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 117,
+        "sha256": "cf47afaf50a2f2dbc8420a9a3b5242ab5724bd47de7e43c4abdd0ff1778cd76f"
+      },
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 579,
+          "sha256": "24fa00d75bfb953ebd4c3bfa5f29d93e7875ba20d948ad69cc57dc9dd84ac322"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "characters": 77,
+          "sha256": "a99155f92ce8c23f1922a21bdb958d0927317b3c80bcfe79eef72ad877d57a51"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 104349,
+          "sha256": "00fc76a541e9ee2d61c88e401ff07570a466df0a2a7ddd5c7e7bfc55155be7d1"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 141,
+        "sha256": "89e0bf62982d9b176d367381d8e899e085972cafb6eb496eb3942b86e443ca0c"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "cad_render_part_multiview",
+    "cad_render_contact_pair_multiview",
+    "cad_render_view",
+    "cad_render_section_view",
+    "cad_render_move_preview"
+  ],
+  "request_body_sha256": "3b4d2e9f2b64fbd6415415ff8cdfaf477407e9f37e4a49aa14db43d338112412",
+  "http_status": 200,
+  "latency_to_headers_s": 4.983294800011208,
+  "reply": {
+    "id": "d1c3577e-752b-42eb-a25f-5bde750b5171",
+    "object": "chat.completion",
+    "created": 1797052984,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"schema_version\":\"step-to-process/visual-evidence/v1\",\"project_id\":\"3f85f5b4-84d2-4670-b598-0e143402fcb2\",\"target_type\":\"evidence_scout\",\"intended_claim\":\"The 11 stacked plate occurrences node-3..node-13 form a dense internal stack inside the enclosure formed by node-14/node-15 (thin plates at z=-305.9..-290.9 and z=-15..0), node-16/node-17 (end plates at z=0..30 and z=-335.9..-305.9), node-18/node-19 (side plates at x=+-130..135), node-20 (plate at y=80..92) and node-21 (plate at y=-90..-80); the enclosure plates therefore surround the stack and the stack must be built before the enclosing plates are closed.\",\"part_ids\":[\"node-3\",\"node-4\",\"node-5\",\"node-6\",\"node-7\",\"node-8\",\"node-9\",\"node-10\",\"node-11\",\"node-12\",\"node-13\",\"node-14\",\"node-15\",\"node-16\",\"node-17\",\"node-18\",\"node-19\",\"node-20\",\"node-21\"],\"face_ids\":[],\"pair_id\":null,\"selected_evidence_id\":\"ev-002\",\"selected_image_path\":\"[local-path]\",\"selected_source_tool\":\"cad_render_view\",\"candidates\":[{\"candidate_id\":\"ev-001\",\"source_tool\":\"cad_render_view\",\"image_path\":\"[local-path]\",\"view_name\":\"iso (azimuth 45, elevation 30, distance 200)\",\"target_parts_visible\":\"partial\",\"target_faces_visible\":\"no\",\"direction_visible\":\"no\",\"occlusion_level\":\"high\",\"framing_quality\":\"poor\",\"state_hygiene\":\"clean\",\"supports_claim\":\"no\",\"rationale\":\"Camera distance far too small; only a few large plate faces fill the frame and the assembly is cropped on all sides. No stack or enclosure relationship is readable.\",\"target_area_ratio\":0.35,\"occlusion_ratio\":0.75,\"quality_score\":0.2,\"limitations\":[\"severe cropping\",\"camera too close\",\"no stack-to-enclosure relationship visible\",\"no stacking axis readable\"]},{\"candidate_id\":\"ev-002\",\"source_tool\":\"cad_render_view\",\"image_path\":\"[local-path]\",\"view_name\":\"iso (azimuth 45, elevation 25, distance 900)\",\"target_parts_visible\":\"partial\",\"target_faces_visible\":\"partial\",\"direction_visible\":\"partial\",\"occlusion_level\":\"medium\",\"framing_quality\":\"good\",\"state_hygiene\":\"clean\",\"supports_claim\":\"partial\",\"rationale\":\"Whole assembly is fully framed and clean (no highlights, no section, no exploded state). The outer enclosure is clearly visible as a closed box: a large blue top/end plate, a green side plate with a regular grid of circular and rectangular cut-outs, and a blue side plate with triangular rib pattern. This supports the claim that the stack region is surrounded/closed by outer plates. However, the 11 internal stacked plates node-3..node-13 are NOT individually resolvable: the enclosure plates occlude the interior, so the count of 11 plates, their individual identity, and the precise stacking axis (z) cannot be verified from this image alone. The cut-out grid on the green plate hints at the internal stack pattern but does not prove it.\",\"target_area_ratio\":0.55,\"occlusion_ratio\":0.35,\"quality_score\":0.62,\"limitations\":[\"internal stack node-3..node-13 not individually visible\",\"stacking axis only inferable from part geometry data, not directly readable\",\"no section/transparency used, so enclosure interior is hidden\",\"cannot confirm 11 distinct plate occurrences visually\"]}],\"evidence_quality\":\"Low\",\"q_min\":0.65,\"selected_quality_score\":0.62,\"hard_thresholds_met\":false,\"selection_reason\":\"ev-002 is the only admissible image: it is fully framed, clean viewer state, and shows the outer enclosure plates (node-14..node-21) forming a closed box around the interior region, which partially supports the 'enclosure surrounds the stack' half of the claim. It does not reach q_min=0.65 because the internal stack (node-3..node-13) is occluded and the stacking axis is not directly readable, so the '11 stacked plates' and 'stack must be built first' parts of the claim remain visually unverified.\",\"recapture_recommendation\":\"Re-capture with an interior-revealing view, since section sweep and collect_visual_evidence are unavailable in this harness: (1) call cad_render_view with transparency enabled for the enclosure parts node-14..node-21 (or set part_transforms/transparency on those part ids) at azimuth 45 / elevation 25 / distance 900 to expose the internal stack; (2) alternatively render a front view (azimuth 0, elevation 0, distance 900) and a side view (azimuth 90, elevation 0) to make the z-stacking axis of node-3..node-13 readable as a layered edge profile; (3) if transparency is unsupported, use cad_render_part_multiview on a representative stack plate (e.g. node-8) plus a move-preview along +z for one stack plate to demonstrate the insertion direction. Target: stack plates individually resolvable, target_area_ratio >= 0.15, occlusion_ratio <= 0.40.\",\"final_note\":\"Only 2 of the 3 allowed tool rounds were used; the third was cut off by the round budget. cad_reset_view_state, cad_render_target_section and cad_collect_visual_evidence were unavailable as instructed. The enclosure-surrounds-stack relationship is visually supported; the 11-plate stack count and the z stacking/insertion direction are NOT visually confirmed and should be recorded as a knowledge gap or re-scouted with transparency.\"}"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 8040,
+      "completion_tokens": 1308,
+      "total_tokens": 9348,
+      "prompt_tokens_details": {
+        "cached_tokens": 4992
+      },
+      "prompt_cache_hit_tokens": 4992,
+      "prompt_cache_miss_tokens": 3048
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 4.983482000010554
+}

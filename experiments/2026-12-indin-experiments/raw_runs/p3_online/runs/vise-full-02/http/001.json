@@ -1,0 +1,129 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 17123,
+          "sha256": "a7a9c575696d0dceea9b38eb2d99c1c80b7851aad54334bf3682f526adfe701c"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 3427,
+          "sha256": "da16c50a5d9389ed9089d4425ebb885ed39a0af061ebb1d5a821b11e04d62450"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 14919,
+        "sha256": "acd23476de65a7196ca91596a46d814051479cb79c377de25bc48ac88b1fd9d3"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "task",
+    "cad_get_model_summary",
+    "cad_get_assembly_tree",
+    "cad_get_parts",
+    "cad_get_contact_pairs",
+    "cad_render_part_multiview",
+    "cad_render_contact_pair_multiview",
+    "cad_render_view",
+    "cad_render_section_view",
+    "cad_render_move_preview",
+    "evidence_gate_register_evidence",
+    "evidence_gate_open_candidate",
+    "evidence_gate_should_request_visual",
+    "evidence_gate_record_visual_attempt",
+    "evidence_gate_get_candidate_states",
+    "evidence_gate_validate_plan_json"
+  ],
+  "request_body_sha256": "32cd21d353266bf3f191dbcf0e75f5e180ad3e34a1afb9e99ea94d019c6e62e4",
+  "http_status": 200,
+  "latency_to_headers_s": 1.1628832999849692,
+  "reply": {
+    "id": "425c273f-c273-4541-b650-989ce1bc7ef7",
+    "object": "chat.completion",
+    "created": 1797053088,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "I'll start by reading the APO skill and establishing CAD scope.",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_S7qixhgjRLuP1d11j9nV3136",
+              "type": "function",
+              "function": {
+                "name": "read_file",
+                "arguments": "{\"file_path\": \"/skills/apo-process-intent-planning/SKILL.md\", \"limit\": 1000}"
+              }
+            },
+            {
+              "index": 1,
+              "id": "call_01_tlbmc77jlwepxQzax7fk4413",
+              "type": "function",
+              "function": {
+                "name": "cad_get_model_summary",
+                "arguments": "{\"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\"}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 20447,
+      "completion_tokens": 136,
+      "total_tokens": 20583,
+      "prompt_tokens_details": {
+        "cached_tokens": 13824
+      },
+      "prompt_cache_hit_tokens": 13824,
+      "prompt_cache_miss_tokens": 6623
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 1.1629807999997865
+}

@@ -1,0 +1,278 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 17123,
+          "sha256": "a7a9c575696d0dceea9b38eb2d99c1c80b7851aad54334bf3682f526adfe701c"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 3427,
+          "sha256": "da16c50a5d9389ed9089d4425ebb885ed39a0af061ebb1d5a821b11e04d62450"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 14919,
+        "sha256": "acd23476de65a7196ca91596a46d814051479cb79c377de25bc48ac88b1fd9d3"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 63,
+        "sha256": "2ee10cc91bf20133b8dec63f41d1084169123bfaf359c91190b1ebbe64c19b91"
+      },
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2913,
+        "sha256": "6ba5fb109fe37e54c1737ed52416212a7d5a9710b5d0bdf3aae46cd73c8aac29"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 983,
+          "sha256": "016e8a442635ac755d4c00f42dd4443213722281f81b7b7f24edbd3dec0ae0aa"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 10129,
+          "sha256": "1e3c1d65dd09d99e3f648743cb281392c4e920bc5e83bba4e442de69ddb3cd5b"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 33774,
+          "sha256": "fd829330335e8a0a1ea978b5e541e3968968e89d73f0b8b1e1c09baa3c19dc0d"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 88,
+        "sha256": "46f7610fd542856216b538f7fc4a2c0482b485dcbba080bda12d20053cdc2484"
+      },
+      "tool_call_count": 3
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 11078,
+        "sha256": "c34d8daeae476704d5c94958d3424b2b7f80d8c4dfbcc576fe3591c23d739fd7"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 5248,
+        "sha256": "97dbf06d0eb585c2f9fce3eb62c01e8137e40c6f061d997f9e38ed80d85f9eed"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 22290,
+        "sha256": "87eb490feba8f425cc11a554ee5edfe35c561d0d653c423e82009fe3a07ca95b"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 5
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 130,
+        "sha256": "25b097b782f3a756ef84f017f8ddc14f751785206ca73294ba9307f56cb81add"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 130,
+        "sha256": "1df0d2244b99995bc88576c8bb0175db497dc4b8e6ad200dfc7562e5e0cc3c67"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 130,
+        "sha256": "322faa3e03701eb5f9c4acdf6c26333b6fc427d7b9ba87d016767ae01c672c3e"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 130,
+        "sha256": "f8934d7dac5f0bfb823ea44e3764f56bb20fb35ebd35f7b713dfddad4edb8b2d"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 126,
+        "sha256": "36cca0fda4eeeb541bef1f3a0bcbcea03dc3bae3dbf19cce66a328c836e524e3"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "task",
+    "cad_get_model_summary",
+    "cad_get_assembly_tree",
+    "cad_get_parts",
+    "cad_get_contact_pairs",
+    "cad_render_part_multiview",
+    "cad_render_contact_pair_multiview",
+    "cad_render_view",
+    "cad_render_section_view",
+    "cad_render_move_preview",
+    "evidence_gate_register_evidence",
+    "evidence_gate_open_candidate",
+    "evidence_gate_should_request_visual",
+    "evidence_gate_record_visual_attempt",
+    "evidence_gate_get_candidate_states",
+    "evidence_gate_validate_plan_json"
+  ],
+  "request_body_sha256": "c804e664d2c68acf28b827b014a1e879e62f3aeef6b8f394a184574a17dea754",
+  "http_status": 200,
+  "latency_to_headers_s": 4.6844747999857645,
+  "reply": {
+    "id": "1465b476-b699-47f3-ad9e-c5653b6c77f8",
+    "object": "chat.completion",
+    "created": 1797053152,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Now registering the KRA triples as L_KG evidence.",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_y29jgAMhfBTWXhlEBjXa6020",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_register_evidence",
+                "arguments": "{\"confidence\": \"High\", \"evidence_id\": \"ev-LKG-bom-mapping\", \"evidence_level\": \"L_KG_traceable_triple\", \"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\", \"raw_ref\": \"knowledge-retriever:kra-q-vise-084e4a89 t01-t09,t26-t34\", \"source_label\": \"机用虎钳装配图.png BOM\", \"source_locator\": \"BOM items 1,2,3,4,5,8,9,10,11 + STEP occurrence mapping\", \"source_tool\": \"knowledge-retriever\", \"summary\": \"BOM HAS_COMPONENT + MAPS_TO triples (sigma source 机用虎钳装配图.png): 固定钳座 qty1 HT200 -> 固定钳身 node-2; 螺母块 qty1 Q235A -> 螺母 node-3; 活动钳身 qty1 HT200 -> node-4; 钳口板 qty2 45 -> 护口板１ node-5 (活动钳身侧) and 护口板2 node-8 (固定钳座侧); 内六角螺钉 GB/T68 qty4 -> 螺丝钉1 node-6, 螺丝钉2 node-7, 螺丝钉3 node-9, 螺丝钉4 node-10; 专用螺钉 M10×1-5g6g qty1 Q235 -> 螺钉 node-11; 螺杆 qty1 45 -> node-12; 大垫圈 φ30/φ19×4 -> node-13; 小垫圈 φ24/φ13×4 -> node-16. All mapping_status=confirmed.\"}"
+              }
+            },
+            {
+              "index": 1,
+              "id": "call_01_3w2jUx4anDK6f3YoYeqY3788",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_register_evidence",
+                "arguments": "{\"confidence\": \"High\", \"evidence_id\": \"ev-LKG-mating\", \"evidence_level\": \"L_KG_traceable_triple\", \"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\", \"raw_ref\": \"knowledge-retriever:kra-q-vise-084e4a89 t10-t22\", \"source_label\": \"机用虎钳装配图.png / 钳口板零件工作图.png / 小零件图.png\", \"source_locator\": \"main section, A-A view, BOM items 1,2,3,4,5,8,9,10,11\", \"source_tool\": \"knowledge-retriever\", \"summary\": \"HAS_MATING / JOINED_BY triples: 固定钳座-活动钳身 sliding_guide_pair (导向移动副); 固定钳座-钳口板 jaw_plate_positioning (钳口板B); 活动钳身-钳口板 jaw_plate_positioning (钳口板A); 钳口板-内六角螺钉 screw_fastened_joint, 2 countersunk holes per plate, 4 total; 活动钳身-螺母块 nested_positioning_pair (螺母块位于活动钳身内部安装位); 螺母块-螺杆 threaded_transmission_pair; 螺母块-专用螺钉 M10x1_thread_pair; 活动钳身-专用螺钉 retaining_screw_connection (从活动钳身上方装入); 固定钳座-螺杆 shaft_hole_support_pair fit φ18H8/f7; 固定钳座-大垫圈 right_axial_washer_support (右端面贴合); 固定钳座-小垫圈 left_axial_washer_support (左端面贴合).\"}"
+              }
+            },
+            {
+              "index": 2,
+              "id": "call_02_TKuEc9mjS1R2jHdyHPDM5765",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_register_evidence",
+                "arguments": "{\"confidence\": \"High\", \"evidence_id\": \"ev-LKG-params\", \"evidence_level\": \"L_KG_traceable_triple\", \"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\", \"raw_ref\": \"knowledge-retriever:kra-q-vise-084e4a89 t23-t25\", \"source_label\": \"固定钳座零件工作图.png / 活动钳身零件图.PNG / 钳口板零件工作图.png\", \"source_locator\": \"A-A view upper holes; front view note; A-A and main views\", \"source_tool\": \"knowledge-retriever\", \"summary\": \"HAS_PARAMETER triples: 固定钳座 jaw-plate threaded holes 2×M8-6H 深14 mm; 活动钳身 jaw-plate threaded holes 2×M8-6H 深14 mm; 钳口板 countersink group 2×(φ9/φ17, 90°), hole pitch 40 mm. Spindle support fit φ18H8/f7 (from t20).\"}"
+              }
+            },
+            {
+              "index": 3,
+              "id": "call_03_tA7UEwoMxOs4i7cy6lQc1076",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_register_evidence",
+                "arguments": "{\"confidence\": \"High\", \"evidence_id\": \"ev-LKG-actions-tools\", \"evidence_level\": \"L_KG_traceable_triple\", \"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\", \"raw_ref\": \"knowledge-retriever:kra-q-vise-084e4a89 t35-t41,a01-a04\", \"source_label\": \"零件装配图技术要求 (Design:p27/p28)\", \"source_locator\": \"page 1 clauses 1.2-1.7; page 2 clauses 2.1.1-2.1.3\", \"source_tool\": \"knowledge-retriever\", \"summary\": \"HAS_ACTION/USES_TOOL triples: 清理和清洗 before assembly (clause 1.4); 紧固 and 螺纹紧固 actions (clause 2.1); USES_TOOL 力矩扳手 (2.1.2), 旋具 (2.1.1), 板手 (2.1.1). Auxiliary: clean environment + qualified parts (1.2-1.3); relative-motion parts lubricated on contact faces (1.7); multi-screw tightening clockwise/staggered/symmetric starting near locating pins (2.1.3). No explicit PRECEDES step chain exists in the graph.\"}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 51647,
+      "completion_tokens": 1774,
+      "total_tokens": 53421,
+      "prompt_tokens_details": {
+        "cached_tokens": 51328
+      },
+      "prompt_cache_hit_tokens": 51328,
+      "prompt_cache_miss_tokens": 319
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 4.684671199996956
+}

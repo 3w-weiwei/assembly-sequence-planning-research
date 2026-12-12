@@ -1,0 +1,16 @@
+{
+  "case": "battery",
+  "arm": "full",
+  "round": 1,
+  "started_utc": "2026-12-12T05:04:30.001710+00:00",
+  "status": "NoCandidate",
+  "schema": {
+    "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/assembly_plan.schema.json",
+    "sha256": "578650bf3eaf11b4bc755c5e9ae187f049aa9e5c4b76befc7535c8d5e27ed2ca",
+    "bytes": 43394
+  },
+  "candidate_source": null,
+  "normalization": null,
+  "runtime_error": "APIConnectionError",
+  "wall_s": 411.9659587999922
+}

@@ -1,0 +1,234 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 18418,
+          "sha256": "d5968df1b7b75c8be0c10788ecfc360e6399db1ba90d31b115ebd2957a2ee11d"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 3083,
+          "sha256": "d37c8add813da00d592c5ae37c6628aceb7e577f6cd01563515ce96a1f4f2903"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 16412,
+        "sha256": "0977315be25de9e654186ec6a0bb065f671d51e7c55d1ad0dd2f5e4b64217da7"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 75,
+        "sha256": "e9f6936c36fa0c6a28184a55a208ea62a4608f90f756d50d2f46cc2f8eb49bcf"
+      },
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2913,
+        "sha256": "6ba5fb109fe37e54c1737ed52416212a7d5a9710b5d0bdf3aae46cd73c8aac29"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 986,
+          "sha256": "016f343f34fba0b859bc285f3544754e05d9f0f759e266a302a26458e532a770"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 13546,
+          "sha256": "6bf7175cb4d94fcaa3ea4800c2ff808443f5e9fd94a7a56789584bbb4d9bbada"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 41721,
+          "sha256": "ce7c70fffa79429bf9a7ef05ecad057da6ef823d99b5d0bdbbd949e92ec3f5aa"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 114,
+        "sha256": "ef463094b9116e9bdd040609c4d5cd163ce593228801b3cb47a353999f6e4796"
+      },
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 10381,
+        "sha256": "4cc618db4e881877093bc4ef1fa26de347340665ca5e47297873933b44d271ad"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 5413,
+        "sha256": "d09fd07247dd8d1b07295922f8b488659ac516fdd0bbaef0cca9264446715cf9"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "task",
+    "cad_get_model_summary",
+    "cad_get_assembly_tree",
+    "cad_get_parts",
+    "cad_get_contact_pairs",
+    "cad_render_part_multiview",
+    "cad_render_contact_pair_multiview",
+    "cad_render_view",
+    "cad_render_section_view",
+    "cad_render_move_preview",
+    "evidence_gate_register_evidence",
+    "evidence_gate_open_candidate",
+    "evidence_gate_should_request_visual",
+    "evidence_gate_record_visual_attempt",
+    "evidence_gate_get_candidate_states",
+    "evidence_gate_validate_plan_json"
+  ],
+  "request_body_sha256": "5ed1f2511d899e07af43f58e82cf0ca4940577b535c8fcac4b51d9117d37eafb",
+  "http_status": 200,
+  "latency_to_headers_s": 4.931006700004218,
+  "reply": {
+    "id": "8ea448cc-a0c6-4eee-97f1-30219e42d90a",
+    "object": "chat.completion",
+    "created": 1797053471,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_uuJJayK0O7C3e6FRoL6j1851",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_register_evidence",
+                "arguments": "{\"evidence_id\": \"ev-l0-model\", \"source_tool\": \"cad_get_model_summary\", \"evidence_level\": \"L0_metadata_fact\", \"summary\": \"zongzhuang.STEP, unit mm, 19 parts, 2 assemblies, 658 faces, 10308 triangles; bounds x[-135,135] y[-90,92] z[-335.9,30]; no exact contact solver, no exact motion planner.\", \"project_id\": \"3f85f5b4-84d2-4670-b598-0e143402fcb2\", \"confidence\": \"High\", \"raw_ref\": \"cad_get_model_summary\"}"
+              }
+            },
+            {
+              "index": 1,
+              "id": "call_01_i87DKctmyPST5M5zxBXS8410",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_register_evidence",
+                "arguments": "{\"evidence_id\": \"ev-l1-tree\", \"source_tool\": \"cad_get_assembly_tree\", \"evidence_level\": \"L1_geometry_fact\", \"summary\": \"Root node-1 has 9 children: subassembly node-2 (dianxinzongzhuang, 11 parts node-3..node-13) plus 8 top-level parts node-14..node-21. Per-part bboxes give a Z-stacked laminate: node-3..node-13 each 250x156x25 at 25.1 mm Z pitch; node-15 z[-15,0], node-14 z[-305.9,-290.9], node-16 z[0,30], node-17 z[-335.9,-305.9], node-18 x[-135,-130], node-19 x[130,135], node-20 y[80,92], node-21 y[-90,-80] (106 faces).\", \"project_id\": \"3f85f5b4-84d2-4670-b598-0e143402fcb2\", \"confidence\": \"High\", \"raw_ref\": \"cad_get_assembly_tree\"}"
+              }
+            },
+            {
+              "index": 2,
+              "id": "call_02_J3Ftczy0SKxoPFWFvn5z3424",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_register_evidence",
+                "arguments": "{\"evidence_id\": \"ev-l3-contacts\", \"source_tool\": \"cad_get_contact_pairs\", \"evidence_level\": \"L3_heuristic_candidate\", \"summary\": \"bbox_normal_area_heuristic contact candidates: consecutive cell pairs node-3..node-13 at confidence 0.7825 (distance 0.1 mm, parallel faces); node-15::node-3 and node-13::node-14 opposing-face 0.7814; node-14::node-21 and node-15::node-21 0.76; node-14::node-17 and node-15::node-16 0.7477; node-14/15::node-20 0.729; node-18/19::node-20 0.724; node-14/15::node-18/19 0.6769; node-18/19::node-21 0.6397; node-16/17::node-18/19 0.6114; node-21::node-3..node-13 0.5194. Heuristic only, not a solved contact set.\", \"project_id\": \"3f85f5b4-84d2-4670-b598-0e143402fcb2\", \"confidence\": \"Low\", \"method\": \"bbox_normal_area_heuristic\", \"limitations_json\": \"[\\\"heuristic, not exact contact solver\\\",\\\"overlap_score 0 for all pairs\\\",\\\"no face-level verification\\\"]\"}"
+              }
+            },
+            {
+              "index": 3,
+              "id": "call_03_RBMBtwdrvYEXWHvyKAP95962",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_register_evidence",
+                "arguments": "{\"evidence_id\": \"ev-l2-pfa-node3\", \"source_tool\": \"part-feature-analyzer\", \"evidence_level\": \"L2_visual_artifact\", \"summary\": \"PFA node-3 (dianxin): 8-view render (size 256) shows a stepped block with a large front bore and a downward stub, not a plain plate; 30 faces (25 plane, 0 cylinder, 5 freeform), max_plane_area 37725, has_main_axis=false. Candidate support = large top planar face; candidate grasp = opposed flange side walls. Material, fit, torque, thread standard, mass all unknown. Image paths returned as placeholder '[local-path]'.\", \"project_id\": \"3f85f5b4-84d2-4670-b598-0e143402fcb2\", \"part_ids_json\": \"[\\\"node-3\\\"]\", \"confidence\": \"Medium\", \"artifact_path\": \"[local-path]\", \"limitations_json\": \"[\\\"image_path returned as placeholder, not resolvable\\\",\\\"no face ids exposed\\\",\\\"single part only, not representative of all 11 cells\\\"]\"}"
+              }
+            },
+            {
+              "index": 4,
+              "id": "call_04_CqEQqGoeRaAKf2B123Tu8493",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_register_evidence",
+                "arguments": "{\"evidence_id\": \"ev-l2-ves-front\", \"source_tool\": \"visual-evidence-selector\", \"evidence_level\": \"L2_visual_artifact\", \"summary\": \"VES evidence_scout: front view (azimuth 0, elevation 0, distance 900) frames the whole assembly and shows a closed -Y face plate with four window cut-outs and circular bosses plus top/bottom end-plate bands and thin side strips. quality_score 0.58, target_area_ratio 0.42, occlusion_ratio 0.35, hard_thresholds_met=false (below q_min 0.65). Supports only: plate-dominated box with closed -Y face and top/bottom end plates. Does NOT support internal stack, Z axis, or +Y insertion direction. An iso render at distance 200 failed framing (quality 0.12).\", \"project_id\": \"3f85f5b4-84d2-4670-b598-0e143402fcb2\", \"part_ids_json\": \"[\\\"node-3\\\",\\\"node-4\\\",\\\"node-5\\\",\\\"node-6\\\",\\\"node-7\\\",\\\"node-8\\\",\\\"node-9\\\",\\\"node-10\\\",\\\"node-11\\\",\\\"node-12\\\",\\\"node-13\\\",\\\"node-14\\\",\\\"node-15\\\",\\\"node-16\\\",\\\"node-17\\\",\\\"node-18\\\",\\\"node-19\\\",\\\"node-20\\\",\\\"node-21\\\"]\", \"confidence\": \"Low\", \"artifact_path\": \"[local-path]\", \"limitations_json\": \"[\\\"quality_score 0.58 < q_min 0.65\\\",\\\"internal stack hidden behind -Y face plate\\\",\\\"no direction cue for +Y insertion\\\",\\\"image_path placeholder only\\\"]\"}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 44873,
+      "completion_tokens": 1817,
+      "total_tokens": 46690,
+      "prompt_tokens_details": {
+        "cached_tokens": 40832
+      },
+      "prompt_cache_hit_tokens": 40832,
+      "prompt_cache_miss_tokens": 4041
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 4.9313098000129685
+}

@@ -1,0 +1,184 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "tool_choice": "none",
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 17066,
+          "sha256": "b49690a25bf004e264b624961423cfe0a8fc1f3428aec868dd2522b2c726dbec"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 1048,
+        "sha256": "409672316d508c4f93c8acb675d89608466f6372f04cfa4166278b56f263e88c"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 37,
+        "sha256": "b4efe3df0a53da98dbb40611d2e8a3d4d30f33523bf7f5cd789c0dfc2ac71136"
+      },
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 1724,
+        "sha256": "d65cae2b6bee381c11b5f991ea127d990f40e704dfd2af1b7345aeedd051556d"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 575,
+          "sha256": "5918c8a2526514afc2caf11c5935b59a839054e0fda9c97f4b84f9fa6219ab5c"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "characters": 77,
+          "sha256": "a99155f92ce8c23f1922a21bdb958d0927317b3c80bcfe79eef72ad877d57a51"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 183119,
+          "sha256": "db175679d40cb409561f76ba16c7668372356e4448b4fe08c1f2db7c071e707a"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 580,
+          "sha256": "6df00eded975025b4806e55c035f683849134dbb3503f885eba876ad4f61ab4d"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "characters": 77,
+          "sha256": "a99155f92ce8c23f1922a21bdb958d0927317b3c80bcfe79eef72ad877d57a51"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 170358,
+          "sha256": "a306a5cfbeae39f4a9d19aa25d993cc925c77fc691a4a83d5a6ff2e7ccfede01"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 141,
+        "sha256": "89e0bf62982d9b176d367381d8e899e085972cafb6eb496eb3942b86e443ca0c"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "cad_render_part_multiview",
+    "cad_render_contact_pair_multiview",
+    "cad_render_view",
+    "cad_render_section_view",
+    "cad_render_move_preview"
+  ],
+  "request_body_sha256": "034a7819d6bf080553121a98da7c6b8cae97ad144da5b4bbe72cf9dec2eac255",
+  "http_status": 200,
+  "latency_to_headers_s": 5.248308600013843,
+  "reply": {
+    "id": "d265b4dc-3c0f-4d7b-aa51-83acb038b8f6",
+    "object": "chat.completion",
+    "created": 1797053115,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"schema_version\":\"step-to-process/visual-evidence/v1\",\"project_id\":\"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\",\"target_type\":\"evidence_scout\",\"intended_claim\":\"The vise assembly consists of a fixed body (node-2) carrying a nut block (node-3) and a spindle (node-12) that passes through the fixed body and nut block, with a moving jaw (node-4) riding on the fixed body, jaw plates (node-5, node-8) fastened by four screws (node-6, node-7, node-9, node-10), and a spindle end stack of ring (node-14), backup rod (node-15), washer (node-16) and washer (node-13).\",\"part_ids\":[\"node-2\",\"node-3\",\"node-4\",\"node-5\",\"node-8\",\"node-12\",\"node-14\",\"node-15\",\"node-16\"],\"face_ids\":[],\"pair_id\":null,\"selected_evidence_id\":\"cand-iso-01\",\"selected_image_path\":\"[local-path]\",\"selected_source_tool\":\"cad_render_view\",\"candidates\":[{\"candidate_id\":\"cand-iso-01\",\"source_tool\":\"cad_render_view\",\"image_path\":\"[local-path]\",\"view_name\":\"iso (azimuth 45, elevation 30, distance 200)\",\"target_parts_visible\":\"partial\",\"target_faces_visible\":\"partial\",\"direction_visible\":\"unknown\",\"occlusion_level\":\"medium\",\"framing_quality\":\"usable\",\"state_hygiene\":\"clean\",\"supports_claim\":\"partial\",\"rationale\":\"Single clean iso view of the whole vise. Shows the large fixed body (node-2) as the dominant teal casting, the threaded spindle (node-12) running through the body, the moving jaw (node-4) with its serrated jaw plate (node-5/node-8) and the opposing serrated plate on the fixed side, plus the spindle end stack (green ring node-14 and blue backup rod/washer node-15/node-16) protruding at the upper right. Supports the global layout and the spindle-through-body and moving-jaw-on-body relations. Does not resolve the nut block (node-3) separately, the four fastening screws (node-6, node-7, node-9, node-10), or washer node-13, and no face ids are asserted.\",\"target_area_ratio\":0.55,\"occlusion_ratio\":0.3,\"quality_score\":0.72,\"limitations\":[\"nut block (node-3) not visually separable from fixed body (node-2) in this view\",\"four jaw-plate screws (node-6, node-7, node-9, node-10) not identifiable\",\"washer node-13 not distinguishable from the end-stack cluster\",\"no face-level evidence; no face ids asserted\",\"part colors are not a reliable per-part legend, so part-to-color mapping is inferred from geometry only\"]},{\"candidate_id\":\"cand-iso-02\",\"source_tool\":\"cad_render_view\",\"image_path\":\"[local-path]\",\"view_name\":\"azimuth 135, elevation 22, distance 200\",\"target_parts_visible\":\"partial\",\"target_faces_visible\":\"partial\",\"direction_visible\":\"unknown\",\"occlusion_level\":\"medium\",\"framing_quality\":\"usable\",\"state_hygiene\":\"clean\",\"supports_claim\":\"partial\",\"rationale\":\"Complementary rear/opposite-side view. Confirms the fixed body (node-2) as the load-bearing casting, the moving jaw (node-4) with serrated jaw plate riding in the body channel, the spindle (node-12) exiting through the body end with the green ring (node-14) and blue backup rod/washer stack, and a second serrated plate on the fixed jaw side. Adds the opposite-side confirmation of the spindle-through-body relation and the end-stack ordering (ring then rod/washer).\",\"target_area_ratio\":0.5,\"occlusion_ratio\":0.35,\"quality_score\":0.68,\"limitations\":[\"nut block (node-3) still not separable from the fixed body\",\"screws (node-6, node-7, node-9, node-10) not identifiable\",\"washer node-13 vs node-16 ordering within the end stack not resolvable\",\"no face-level evidence; no face ids asserted\"]}],\"evidence_quality\":\"Medium\",\"q_min\":0.65,\"selected_quality_score\":0.72,\"hard_thresholds_met\":false,\"selection_reason\":\"The iso view (cand-iso-01) is the single most informative artifact: it shows the fixed body, the spindle passing through it, the moving jaw with its serrated jaw plate, and the spindle end stack in one clean, unoccluded-enough frame, so it best supports the global composition part of the claim. The second view (cand-iso-02) is kept as corroboration for the spindle-through-body and end-stack ordering. Hard thresholds are not met because the claim also asserts the nut block, four fastening screws, and a four-element end stack, none of which are individually resolvable in these two overview renders.\",\"recapture_recommendation\":\"Run one cad_collect_visual_evidence(mode=\\\"part_focus\\\") pass on the jaw-plate screw cluster (node-6, node-7, node-9, node-10) to make the four fasteners individually visible, and one cad_collect_visual_evidence(mode=\\\"section_sweep\\\") through the spindle axis to expose the nut block (node-3) and the internal spindle/nut interface. A tight part_focus on the spindle end stack (node-13, node-14, node-15, node-16) is also needed to establish the washer/ring/rod ordering. Do not repeat the two overview views already captured.\",\"final_note\":\"Partial evidence only. Confirmed visually: fixed body as the main casting, spindle passing through the body, moving jaw riding on the body with serrated jaw plates, and a spindle end stack of ring plus rod/washer. Unconfirmed: nut block (node-3) as a distinct part, the four jaw-plate screws, and the washer node-13 vs node-16 ordering. No face ids were invented; face_ids is empty. APO should record a KnowledgeGap for the nut block, screw fastening, and end-stack ordering rather than lowering the gate.\"}"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 7760,
+      "completion_tokens": 1399,
+      "total_tokens": 9159,
+      "prompt_tokens_details": {
+        "cached_tokens": 4992
+      },
+      "prompt_cache_hit_tokens": 4992,
+      "prompt_cache_miss_tokens": 2768
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 5.248493300023256
+}

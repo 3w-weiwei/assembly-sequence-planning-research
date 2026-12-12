@@ -1,0 +1,184 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "tool_choice": "none",
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 17066,
+          "sha256": "b49690a25bf004e264b624961423cfe0a8fc1f3428aec868dd2522b2c726dbec"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 1648,
+        "sha256": "4649ed4e9b19387de68e65fb2784462ca18fc39c3963949d45ccd7616ca54518"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 57,
+        "sha256": "7d06a5d9d899d714a8792a1fa1f21c9f33e7844b89f73a5b13a4a944768279fc"
+      },
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 1724,
+        "sha256": "d65cae2b6bee381c11b5f991ea127d990f40e704dfd2af1b7345aeedd051556d"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 575,
+          "sha256": "5918c8a2526514afc2caf11c5935b59a839054e0fda9c97f4b84f9fa6219ab5c"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "characters": 77,
+          "sha256": "a99155f92ce8c23f1922a21bdb958d0927317b3c80bcfe79eef72ad877d57a51"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 183119,
+          "sha256": "db175679d40cb409561f76ba16c7668372356e4448b4fe08c1f2db7c071e707a"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 575,
+          "sha256": "1cc3efed95bc80d0b6b3123dd8ee8735d2aab06af8b97b6acce9eca32a956c4d"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "characters": 77,
+          "sha256": "a99155f92ce8c23f1922a21bdb958d0927317b3c80bcfe79eef72ad877d57a51"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 83300,
+          "sha256": "5e2ca10f83141707dff476e9bac7f3fba7f49503a871578f72da1e1449143cb8"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 141,
+        "sha256": "89e0bf62982d9b176d367381d8e899e085972cafb6eb496eb3942b86e443ca0c"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "cad_render_part_multiview",
+    "cad_render_contact_pair_multiview",
+    "cad_render_view",
+    "cad_render_section_view",
+    "cad_render_move_preview"
+  ],
+  "request_body_sha256": "0db2f3099bfaf7cb9165bdaede179ce7880bd390f848f69843e22fd11ddfc9db",
+  "http_status": 200,
+  "latency_to_headers_s": 5.9604260000051,
+  "reply": {
+    "id": "833f215a-c4b4-4356-b920-4ec3aa57ecd8",
+    "object": "chat.completion",
+    "created": 1797052670,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"schema_version\":\"step-to-process/visual-evidence/v1\",\"project_id\":\"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\",\"target_type\":\"evidence_scout\",\"intended_claim\":\"The assembly consists of a fixed body (node-2) carrying a long horizontal shaft (node-12) that passes through a nut (node-3) and a movable jaw (node-4); two jaw plates (node-5, node-8) are mounted on the jaw faces and secured by four screws (node-6, node-7, node-9, node-10); washers/rings (node-13, node-14, node-15, node-16) sit on the shaft ends.\",\"part_ids\":[\"node-2\",\"node-3\",\"node-4\",\"node-5\",\"node-8\",\"node-12\",\"node-13\",\"node-14\",\"node-15\",\"node-16\"],\"face_ids\":[],\"pair_id\":null,\"selected_evidence_id\":\"ev-iso-01\",\"selected_image_path\":\"[local-path]\",\"selected_source_tool\":\"cad_render_view\",\"candidates\":[{\"candidate_id\":\"ev-iso-01\",\"source_tool\":\"cad_render_view\",\"image_path\":\"[local-path]\",\"view_name\":\"iso\",\"target_parts_visible\":\"partial\",\"target_faces_visible\":\"partial\",\"direction_visible\":\"partial\",\"occlusion_level\":\"medium\",\"framing_quality\":\"usable\",\"state_hygiene\":\"clean\",\"supports_claim\":\"partial\",\"rationale\":\"Isometric part-colored view of the whole vise. Shows the large fixed body (teal, node-2) enclosing the mechanism, a long horizontal shaft/lead-screw (blue, node-12) exiting the body at upper right with a green ring/collar (node-13/14/15/16 family) on it, a threaded screw section visible in the internal channel, a purple/maroon jaw plate (node-5 or node-8) on the left jaw face, and a second serrated jaw plate plus blue jaw block at lower center-right. Supports the general layout claim (body + horizontal shaft + jaw plates) but the nut (node-3) and movable jaw (node-4) are largely hidden inside the body, the four screws (node-6/7/9/10) are not individually resolvable, and the washer/ring set on the far shaft end is only partially visible.\",\"target_area_ratio\":0.55,\"occlusion_ratio\":0.35,\"quality_score\":0.72,\"limitations\":[\"nut (node-3) and movable jaw (node-4) mostly enclosed by body node-2\",\"four screws node-6/7/9/10 not individually identifiable\",\"only one shaft-end ring visible; node-15/node-16 not confirmed\",\"no part labels or highlight, so part-to-color mapping is inferred\"]},{\"candidate_id\":\"ev-front-02\",\"source_tool\":\"cad_render_view\",\"image_path\":\"[local-path]\",\"view_name\":\"front\",\"target_parts_visible\":\"partial\",\"target_faces_visible\":\"partial\",\"direction_visible\":\"yes\",\"occlusion_level\":\"medium\",\"framing_quality\":\"usable\",\"state_hygiene\":\"clean\",\"supports_claim\":\"partial\",\"rationale\":\"Front (azimuth 0, elevation 0) view. Confirms the horizontal shaft axis: a blue shaft stub protrudes at far left and a stepped blue shaft/nut stack (node-12/node-3 region) rises at center-right, with a green ring visible at its top. Two jaw plates are seen edge-on (blue serrated plate at left, maroon plate at center) facing each other across the jaw gap, consistent with two plates mounted on opposing jaw faces. The body (teal, node-2) spans the full width and a cylindrical boss sits below. Supports the horizontal-shaft-through-body and two-opposing-jaw-plates parts of the claim; does not resolve the nut/jaw interface or the screws.\",\"target_area_ratio\":0.45,\"occlusion_ratio\":0.40,\"quality_score\":0.66,\"limitations\":[\"plates seen edge-on, mounting faces not visible\",\"nut (node-3) vs movable jaw (node-4) not separable in the blue stack\",\"screws node-6/7/9/10 not visible\",\"shaft-end washers/rings only partially visible (one green ring)\",\"front view is a silhouette-like projection; depth relations inferred\"]}],\"evidence_quality\":\"Medium\",\"q_min\":0.65,\"selected_quality_score\":0.72,\"hard_thresholds_met\":false,\"selection_reason\":\"The iso view is the single most informative artifact: it shows the fixed body, the long horizontal shaft with a ring on it, the internal threaded section, and both jaw plates in one frame, so it supports the overall layout and the shaft/jaw region at q=0.72 (above q_min). The front view adds independent confirmation of the horizontal shaft axis and the two opposing jaw plates at q=0.66. Neither image resolves the nut (node-3) / movable jaw (node-4) interface, the four screws, or all four shaft-end washers/rings, so hard_thresholds_met is false and the claim is only partially supported.\",\"recapture_recommendation\":\"Capture a contact-pair multiview for pair_id \\\"node-12::node-3\\\" (and, if budget allows, \\\"node-4::node-5\\\" / \\\"node-4::node-8\\\") to expose the nut/shaft and jaw-plate/screw interfaces, plus a top or side view with the body (node-2) set to semi-transparent so the internal nut, movable jaw and the four screws become visible. A section view through the shaft axis would be the strongest single artifact for the hidden internal interfaces.\",\"final_note\":\"Budget-limited evidence_scout: 2 of 3 allowed image calls used (iso, front); cad_reset_view_state, cad_render_target_section and cad_collect_visual_evidence were unavailable per instructions, and the planned contact-pair render for node-12::node-3 was not reached. Part-to-color mapping is inferred from geometry and naming, not from labels. Unresolved: nut (node-3) vs movable jaw (node-4) separation, screw count/placement (node-6/7/9/10), and identity of node-15/node-16 on the shaft ends — these should be recorded as a KnowledgeGap rather than assumed.\"}"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 7901,
+      "completion_tokens": 1410,
+      "total_tokens": 9311,
+      "prompt_tokens_details": {
+        "cached_tokens": 4992
+      },
+      "prompt_cache_hit_tokens": 4992,
+      "prompt_cache_miss_tokens": 2909
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 5.963138799997978
+}

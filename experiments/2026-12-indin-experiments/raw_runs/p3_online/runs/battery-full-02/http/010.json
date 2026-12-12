@@ -1,0 +1,315 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 23244,
+          "sha256": "2af74b9aca2358998a0ed7b78c5a0a111a5c65864eb591f9d9fab68cd4373900"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 1511,
+        "sha256": "92c9b3b75adc39c7791b25c7577ada74ff008f108622fafee9ee80059cab6f18"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 82,
+        "sha256": "bf8c68370a9e7c2d1c4c14eb61a1306bfeccffec316577b1e5aadaa96b9e30b5"
+      },
+      "tool_call_count": 3
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2481,
+        "sha256": "0e31ebd86d5fc2763624fdf44c3e9d84f9f81563cdf80d60e74a230b87db4804"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 138,
+        "sha256": "8d4d135f837e159df13279ff94a00c641985dc44f43b82ff0cd42ef85eab200b"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 4950,
+        "sha256": "71cad7166c59339577fd50e8890a699a9841c3d74e531849f039a088f9f47841"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 96,
+        "sha256": "59f17cb80aacffd45f60fba93cb7ced2fdd85a5baf5b88ac9943445d3298e219"
+      },
+      "tool_call_count": 8
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 33082,
+        "sha256": "b7bc44429ca90cd2fe438c776584fd030561cd8056b6644c46cea68b32b5331e"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 1663,
+        "sha256": "48e4e813949a2777af7b8a8e677cbe3016d825c03523b4e907240dd29a4ef0a9"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 29889,
+        "sha256": "0434cd50bdfdfcee514601a7b7c1a484beec7a0152374ad9f39bb27f5160046c"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 59530,
+        "sha256": "56bc2d75b65425aea8782799a8173f3b94bca2578d4ca345013ab24b33ae1093"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 29703,
+        "sha256": "b4c26b6bfee71790811a91d8dc811680578ba78c06b130b173ecc3358257fca4"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 14908,
+        "sha256": "39fb72cd2e0151a7db5cc836f982d7984191cdcf363ce9984e00091427793fbb"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 14949,
+        "sha256": "a57fa0fbfccf304684877b535003dbed5495d8b68bd509560602ed4bbeaf55b0"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 132,
+        "sha256": "ad3a0047bc5fc5aef828f6749dc43d51f0ab1dd5b7cf387f01efaad31f639749"
+      },
+      "tool_call_count": 13
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2713,
+        "sha256": "5eec35a191992b207b70958d5c93a151e9fffc883bbeb92266207eeef9804831"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 3090,
+        "sha256": "5e6ed54ffbb5698364b8891b36d2a7fe36e329db7a8f069e3f4cf29315428f5e"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 3070,
+        "sha256": "68eb7909bc57ba93382d7b4332244248e1191dd6664995678f3fb5854af66dbb"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 1663,
+        "sha256": "3894b9d738c19116d081e5844bc02ba903877a5f028de47393f90aa45154cb37"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 50980,
+        "sha256": "00166019ee5b3bd06641eec0bb2c0d2c071d175e512b514220bbf009c223bd05"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 50703,
+        "sha256": "ef67dfaa2923a6163ae803005d02966597ecbbbb028a684c913437ede2908417"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 3081,
+        "sha256": "c57ff263eb42afbbfa428fe5d6acb0aed61a2fc543c922c1a324701f2f4dde64"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 3200,
+        "sha256": "5f3b6041f03c31a149c9f164961cad93e55d6fbdef19a9ab42eb8efe2f6d05cf"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 15624,
+        "sha256": "b16b32c39c8ac25c66bcba4b73ebeec5853f1368b4b131a463778b06861828e6"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 15667,
+        "sha256": "1ccc2db87ebdced29b2c7a0179db5798d941be047590ee1080cd5c882dabe886"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 3108,
+        "sha256": "71aac359dc1b5b57d2f0d05e69356a81334da9032522067a43e1f661133d5418"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2704,
+        "sha256": "4e44bb530a7d7de9e0482f0a63bc042801b6d91d77b94ab6026555967e10cc88"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "kg_schema_peek",
+    "kg_health_check",
+    "kg_get_graph_statistics",
+    "kg_search_entities",
+    "kg_entity_resolve",
+    "kg_get_product_process_steps",
+    "kg_get_step_context",
+    "kg_get_drawing_context",
+    "kg_search_open_knowledge",
+    "kg_trace_part_to_process",
+    "kg_path_query"
+  ],
+  "request_body_sha256": "86c2d62167430d917be29049554140b880dc9af70d91fe0aae2e36ff27f26b8e",
+  "http_status": 200,
+  "latency_to_headers_s": 17.3048875000095,
+  "reply": {
+    "id": "73a59055-d299-4ff9-96a2-633381c35268",
+    "object": "chat.completion",
+    "created": 1797053241,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"schema_version\": \"step-to-process/kra/v1\",\n  \"query_id\": \"kra-q-battery-module-3f85f5b4\",\n  \"query\": \"Retrieve traceable process knowledge for lithium-ion battery module assembly (project 3f85f5b4-84d2-4670-b598-0e143402fcb2, zongzhuang.STEP): product process sequence (PRECEDES), part-to-process mapping for dianxin/jueyuanban/duanban/ceban/diban/geliban, process primitives, JOINED_BY/HAS_MATING, HAS_ACTION, USES_TOOL/REQUIRES_FIXTURE, quality gates, process parameters, drawing parameters and open auxiliary knowledge.\",\n  \"status\": \"partial\",\n  \"query_plan\": {\n    \"query_id\": \"kra-q-battery-module-3f85f5b4\",\n    \"need\": \"Ordered process sequence plus per-step actions, equipment, operated parts, mating/joint relations, parameters and quality gates for the battery module case.\",\n    \"query_type\": \"product_process_sequence\",\n    \"target_entities\": [\n      {\"type\": \"Product\", \"mention\": \"lithium-ion battery module\"},\n      {\"type\": \"Part\", \"mention\": \"dianxin / jueyuanban / duanban / ceban / diban / geliban\"},\n      {\"type\": \"Step\", \"mention\": \"steps 1-12\"}\n    ],\n    \"target_relations\": [\"HAS_STEP\", \"PRECEDES\", \"HAS_ACTION\", \"USES_TOOL\", \"REQUIRES_FIXTURE\", \"OPERATES_ON\", \"HAS_MATING\", \"JOINED_BY\", \"HAS_PARAMETER\", \"MAPS_TO\"],\n    \"allowed_entity_types\": [\"Product\", \"Assembly\", \"Part\", \"Step\", \"Action\", \"Equipment\", \"Parameter\", \"MatingFeature\", \"JointType\", \"StepComponent\"],\n    \"max_hops\": 2,\n    \"require_source_sigma\": true,\n    \"fallback\": \"return_empty_with_gap\"\n  },\n  \"product_name\": \"lithium-ion battery module\",\n  \"part_names\": [\"dianxin\", \"jueyuanban\", \"duanban\", \"ceban\", \"diban\", \"geliban\"],\n  \"process_names\": [\"loading\", \"plasma_cleaning\", \"adhesive_application\", \"stacking\", \"welding\", \"weld_cleaning\", \"low_voltage_inspection\", \"press_fit\", \"laser_welding\", \"eol_testing\", \"unloading\"],\n  \"query_intent\": \"product_process_sequence\",\n  \"matched_entities\": [\n    {\"entity_id\": \"4:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1768\", \"name\": \"锂电池模组自动化装配产线工艺流程 (Doc, file 作业指导书.html)\", \"labels\": [\"Doc\", \"KGNode\", \"Document\"], \"match_reason\": \"source document holding all 12 steps via HAS_STEP\", \"source_ids\": [\"doc:锂电池模组自动化装配产线工艺流程\"], \"confidence\": \"High\"},\n    {\"entity_id\": \"4:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1769\", \"name\": \"Step 1 电芯上料\", \"labels\": [\"Step\", \"KGNode\"], \"match_reason\": \"product process step\", \"source_ids\": [\"document_chunk:47f908abe403db14951b64de73f773a4c73ef337\"], \"confidence\": \"High\"},\n    {\"entity_id\": \"4:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1785\", \"name\": \"Step 2 电芯等离子清洗\", \"labels\": [\"Step\", \"KGNode\"], \"match_reason\": \"product process step\", \"source_ids\": [\"document_chunk:21e3dd392ab859809ac24bf16baa7b2e39359df9\"], \"confidence\": \"High\"},\n    {\"entity_id\": \"4:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1797\", \"name\": \"Step 3 电芯涂胶\", \"labels\": [\"Step\", \"KGNode\"], \"match_reason\": \"product process step\", \"source_ids\": [\"document_chunk:2b7ce06f4d375cbdf6ee221ad51e1c8feefadd08\"], \"confidence\": \"High\"},\n    {\"entity_id\": \"4:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1808\", \"name\": \"Step 4 电芯堆叠组装\", \"labels\": [\"Step\", \"KGNode\"], \"match_reason\": \"product process step\", \"source_ids\": [\"document_chunk:5b73a9dfd8d3c14a6675e1c02c0d0f98c07d0ca6\"], \"confidence\": \"High\"},\n    {\"entity_id\": \"4:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1822\", \"name\": \"Step 5 端板/绝缘板堆叠\", \"labels\": [\"Step\", \"KGNode\"], \"match_reason\": \"product process step\", \"source_ids\": [\"document_chunk:e85e9961e9eb79d5d3775a00ad2211f55f46ec6d\"], \"confidence\": \"High\"},\n    {\"entity_id\": \"4:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1836\", \"name\": \"Step 6 端板与侧板焊接\", \"labels\": [\"Step\", \"KGNode\"], \"match_reason\": \"product process step\", \"source_ids\": [\"document_chunk:c1dcd5c3ba0718bc1b27f43bf6d21d48801c5daf\"], \"confidence\": \"High\"},\n    {\"entity_id\": \"4:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1851\", \"name\": \"Step 7 焊缝清理\", \"labels\": [\"Step\", \"KGNode\"], \"match_reason\": \"product process step\", \"source_ids\": [\"document_chunk:9e89e4474f968a4b7c0b4f6eb460e92a808274be\"], \"confidence\": \"High\"},\n    {\"entity_id\": \"4:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1863\", \"name\": \"Step 8 模组低压绝缘检测\", \"labels\": [\"Step\", \"KGNode\"], \"match_reason\": \"product process step\", \"source_ids\": [\"document_chunk:cdcc7abdff44d6a956c8c428b0f6e6eb436a7882\"], \"confidence\": \"High\"},\n    {\"entity_id\": \"4:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1876\", \"name\": \"Step 9 底板组装\", \"labels\": [\"Step\", \"KGNode\"], \"match_reason\": \"product process step\", \"source_ids\": [\"document_chunk:e0d8ee52863b37dee8122b73283bc5a0a04477b0\"], \"confidence\": \"High\"},\n    {\"entity_id\": \"4:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1889\", \"name\": \"Step 10 线束隔离板组装\", \"labels\": [\"Step\", \"KGNode\"], \"match_reason\": \"product process step\", \"source_ids\": [\"document_chunk:48295547e1d1a801648c8dc0330834d1f844736d\"], \"confidence\": \"High\"},\n    {\"entity_id\": \"4:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1903\", \"name\": \"Step 11 模组EOL测试\", \"labels\": [\"Step\", \"KGNode\"], \"match_reason\": \"product process step\", \"source_ids\": [\"document_chunk:fe30850ec43ee39efaf0fba5a6e96c95553f2f7b\"], \"confidence\": \"High\"},\n    {\"entity_id\": \"4:77bb4a6d-ee6e-404a-b97c-ca3713cf3d61:1913\", \"name\": \"Step 12 模组下线\", \"labels\": [\"Step\", \"KGNode\"], \"match_reason\": \"product process step\", \"source_ids\": [\"document_chunk:3cfb3fcc119360356fe01131b6a56cf36547391e\"], \"confidence\": \"High\"},\n    {\"entity_id\": \"part_502623c0bc46\", \"name\": \"zongzhuang/dianxin#7 (component_type=dianxin)\", \"labels\": [\"Part\", \"KGNode\"], \"match_reason\": \"STEP component path match on 'dianxin'\", \"source_ids\": [\"step_component:zongzhuang/dianxin#7\"], \"confidence\": \"High\"},\n    {\"entity_id\": \"part_5ddbbb64ec03\", \"name\": \"zongzhuang/dianxinzongzhuang/jueyuanban\", \"labels\": [\"Part\", \"KGNode\"], \"match_reason\": \"STEP component path match on 'jueyuanban'\", \"source_ids\": [\"step_component:zongzhuang/dianxinzongzhuang/jueyuanban\"], \"confidence\": \"High\"},\n    {\"entity_id\": \"part_9b967588a9a0\", \"name\": \"zongzhuang/dianxinzongzhuang/duanban\", \"labels\": [\"Part\", \"KGNode\"], \"match_reason\": \"STEP component path match on 'duanban'\", \"source_ids\": [\"step_component:zongzhuang/dianxinzongzhuang/duanban\"], \"confidence\": \"High\"},\n    {\"entity_id\": \"part_0412d34f6d3f\", \"name\": \"zongzhuang/dianxinzongzhuang/ceban\", \"labels\": [\"Part\", \"KGNode\"], \"match_reason\": \"STEP component path match on 'ceban'\", \"source_ids\": [\"step_component:zongzhuang/dianxinzongzhuang/ceban\"], \"confidence\": \"High\"},\n    {\"entity_id\": \"part_ed935a49b4af\", \"name\": \"zongzhuang/dianxinzongzhuang/diban\", \"labels\": [\"Part\", \"KGNode\"], \"match_reason\": \"STEP component path match on 'diban'\", \"source_ids\": [\"step_component:zongzhuang/dianxinzongzhuang/diban\"], \"confidence\": \"High\"},\n    {\"entity_id\": \"part_defa90e1e06b\", \"name\": \"zongzhuang/dianxinzongzhuang/geliban\", \"labels\": [\"Part\", \"KGNode\"], \"match_reason\": \"STEP component path match on 'geliban'\", \"source_ids\": [\"step_component:zongzhuang/dianxinzongzhuang/geliban\"], \"confidence\": \"High\"}\n  ],\n  \"triples\": [\n    {\"triple_id\": \"t01\", \"head\": \"Doc:锂电池模组自动化装配产线工艺流程\", \"relation\": \"HAS_STEP\", \"tail\": \"Step 1 电芯上料\", \"sigma\": {\"source_document\": \"锂电池模组自动化装配产线工艺流程\", \"file_name\": \"作业指导书.html\", \"locator\": \"table/tbody/tr[1]\", \"chunk_uid\": \"document_chunk:47f908abe403db14951b64de73f773a4c73ef337\"}, \"source_ids\": [\"document_chunk:47f908abe403db14951b64de73f773a4c73ef337\"], \"cypher_query_id\": \"q-product-steps\", \"properties\": {\"step_no\": 1, \"description\": \"滚筒输送机将盛具输送至上料位，机器人按次序夹取电芯，放置到回转工作台。\"}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t02\", \"head\": \"Step 1 电芯上料\", \"relation\": \"PRECEDES\", \"tail\": \"Step 2 电芯等离子清洗\", \"sigma\": {\"locator\": \"table/tbody/tr[1:2]\", \"chunk_uid\": \"document_chunk:30b8a2b4f07c7761f4c78ee846571fed1b347ff3\", \"text_excerpt\": \"1. 电芯上料 → 2. 电芯等离子清洗\"}, \"source_ids\": [\"document_chunk:30b8a2b4f07c7761f4c78ee846571fed1b347ff3\"], \"cypher_query_id\": \"q-product-steps\", \"properties\": {}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t03\", \"head\": \"Step 2 电芯等离子清洗\", \"relation\": \"PRECEDES\", \"tail\": \"Step 3 电芯涂胶\", \"sigma\": {\"locator\": \"table/tbody/tr[2:3]\", \"chunk_uid\": \"document_chunk:1318d714fa8b667d1fb401f9270da4661d0c54c3\", \"text_excerpt\": \"2. 电芯等离子清洗 → 3. 电芯涂胶\"}, \"source_ids\": [\"document_chunk:1318d714fa8b667d1fb401f9270da4661d0c54c3\"], \"cypher_query_id\": \"q-product-steps\", \"properties\": {}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t04\", \"head\": \"Step 3 电芯涂胶\", \"relation\": \"PRECEDES\", \"tail\": \"Step 4 电芯堆叠组装\", \"sigma\": {\"locator\": \"table/tbody/tr[3:4]\", \"chunk_uid\": \"document_chunk:e1de4eb81473814a8574e404519c472d30ddf143\", \"text_excerpt\": \"3. 电芯涂胶 → 4. 电芯堆叠组装\"}, \"source_ids\": [\"document_chunk:e1de4eb81473814a8574e404519c472d30ddf143\"], \"cypher_query_id\": \"q-product-steps\", \"properties\": {}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t05\", \"head\": \"Step 4 电芯堆叠组装\", \"relation\": \"PRECEDES\", \"tail\": \"Step 5 端板/绝缘板堆叠\", \"sigma\": {\"locator\": \"table/tbody/tr[4:5]\", \"chunk_uid\": \"document_chunk:8af6c0f45c1886553746ad6b254053fc8b7d7e90\", \"text_excerpt\": \"4. 电芯堆叠组装 → 5. 端板/绝缘板堆叠\"}, \"source_ids\": [\"document_chunk:8af6c0f45c1886553746ad6b254053fc8b7d7e90\"], \"cypher_query_id\": \"q-product-steps\", \"properties\": {}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t06\", \"head\": \"Step 5 端板/绝缘板堆叠\", \"relation\": \"PRECEDES\", \"tail\": \"Step 6 端板与侧板焊接\", \"sigma\": {\"locator\": \"table/tbody/tr[5:6]\", \"chunk_uid\": \"document_chunk:f0e6e0372558db5bae8cad661ce2a6c36d9fa4a8\", \"text_excerpt\": \"5. 端板/绝缘板堆叠 → 6. 端板与侧板焊接\"}, \"source_ids\": [\"document_chunk:f0e6e0372558db5bae8cad661ce2a6c36d9fa4a8\"], \"cypher_query_id\": \"q-product-steps\", \"properties\": {}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t07\", \"head\": \"Step 6 端板与侧板焊接\", \"relation\": \"PRECEDES\", \"tail\": \"Step 7 焊缝清理\", \"sigma\": {\"locator\": \"table/tbody/tr[6:7]\", \"chunk_uid\": \"document_chunk:8bb6d5fa9b77a7fb1f47f92f4c9ccf01cedc34cf\", \"text_excerpt\": \"6. 端板与侧板焊接 → 7. 焊缝清理\"}, \"source_ids\": [\"document_chunk:8bb6d5fa9b77a7fb1f47f92f4c9ccf01cedc34cf\"], \"cypher_query_id\": \"q-product-steps\", \"properties\": {}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t08\", \"head\": \"Step 7 焊缝清理\", \"relation\": \"PRECEDES\", \"tail\": \"Step 8 模组低压绝缘检测\", \"sigma\": {\"locator\": \"table/tbody/tr[7:8]\", \"chunk_uid\": \"document_chunk:a160f8e3dcf0fcd02ba278c3c0dcc22d7e01f3c7\", \"text_excerpt\": \"7. 焊缝清理 → 8. 模组低压绝缘检测\"}, \"source_ids\": [\"document_chunk:a160f8e3dcf0fcd02ba278c3c0dcc22d7e01f3c7\"], \"cypher_query_id\": \"q-product-steps\", \"properties\": {}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t09\", \"head\": \"Step 8 模组低压绝缘检测\", \"relation\": \"PRECEDES\", \"tail\": \"Step 9 底板组装\", \"sigma\": {\"locator\": \"table/tbody/tr[8:9]\", \"chunk_uid\": \"document_chunk:7ad30b74e5bd139d5c463a1ff080f2eda0bdc218\", \"text_excerpt\": \"8. 模组低压绝缘检测 → 9. 底板组装\"}, \"source_ids\": [\"document_chunk:7ad30b74e5bd139d5c463a1ff080f2eda0bdc218\"], \"cypher_query_id\": \"q-product-steps\", \"properties\": {}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t10\", \"head\": \"Step 9 底板组装\", \"relation\": \"PRECEDES\", \"tail\": \"Step 10 线束隔离板组装\", \"sigma\": {\"locator\": \"table/tbody/tr[9:10]\", \"chunk_uid\": \"document_chunk:e3678acea62af328f40eea1dd00a4e7bcaad4272\", \"text_excerpt\": \"9. 底板组装 → 10. 线束隔离板组装\"}, \"source_ids\": [\"document_chunk:e3678acea62af328f40eea1dd00a4e7bcaad4272\"], \"cypher_query_id\": \"q-product-steps\", \"properties\": {}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t11\", \"head\": \"Step 10 线束隔离板组装\", \"relation\": \"PRECEDES\", \"tail\": \"Step 11 模组EOL测试\", \"sigma\": {\"locator\": \"table/tbody/tr[10:11]\", \"chunk_uid\": \"document_chunk:fe9c86ea49d181f86f3ff4e732b24f73f0771dae\", \"text_excerpt\": \"10. 线束隔离板组装 → 11. 模组EOL测试\"}, \"source_ids\": [\"document_chunk:fe9c86ea49d181f86f3ff4e732b24f73f0771dae\"], \"cypher_query_id\": \"q-product-steps\", \"properties\": {}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t12\", \"head\": \"Step 11 模组EOL测试\", \"relation\": \"PRECEDES\", \"tail\": \"Step 12 模组下线\", \"sigma\": {\"locator\": \"table/tbody/tr[11:12]\", \"chunk_uid\": \"document_chunk:405862cc3c2d4cd19779b87761d78685e07a1dca\", \"text_excerpt\": \"11. 模组EOL测试 → 12. 模组下线\"}, \"source_ids\": [\"document_chunk:405862cc3c2d4cd19779b87761d78685e07a1dca\"], \"cypher_query_id\": \"q-product-steps\", \"properties\": {}, \"confidence\": \"High\"},\n\n    {\"triple_id\": \"t13\", \"head\": \"Step 1 电芯上料\", \"relation\": \"HAS_ACTION\", \"tail\": \"Action 夹取\", \"sigma\": {\"locator\": \"table/tbody/tr[1]\", \"chunk_uid\": \"document_chunk:47f908abe403db14951b64de73f773a4c73ef337\"}, \"source_ids\": [\"document_chunk:47f908abe403db14951b64de73f773a4c73ef337\"], \"cypher_query_id\": \"q-step-context\", \"properties\": {\"action_uid\": \"battery_action_e2b27d93aa\", \"action_type\": \"夹取\"}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t14\", \"head\": \"Step 1 电芯上料\", \"relation\": \"HAS_ACTION\", \"tail\": \"Action 放置/定位\", \"sigma\": {\"locator\": \"table/tbody/tr[1]\", \"chunk_uid\": \"document_chunk:47f908abe403db14951b64de73f773a4c73ef337\"}, \"source_ids\": [\"document_chunk:47f908abe403db14951b64de73f773a4c73ef337\"], \"cypher_query_id\": \"q-step-context\", \"properties\": {\"action_uid\": \"battery_action_bf4c514b7c\"}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t15\", \"head\": \"Step 1 电芯上料\", \"relation\": \"HAS_ACTION\", \"tail\": \"Action 输送\", \"sigma\": {\"locator\": \"table/tbody/tr[1]\", \"chunk_uid\": \"document_chunk:47f908abe403db14951b64de73f773a4c73ef337\"}, \"source_ids\": [\"document_chunk:47f908abe403db14951b64de73f773a4c73ef337\"], \"cypher_query_id\": \"q-step-context\", \"properties\": {\"action_uid\": \"battery_action_7eb9b7aed9\"}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t16\", \"head\": \"Step 1 电芯上料\", \"relation\": \"USES_TOOL\", \"tail\": \"Equipment 滚筒输送机\", \"sigma\": {\"locator\": \"table/tbody/tr[1]\", \"chunk_uid\": \"document_chunk:47f908abe403db14951b64de73f773a4c73ef337\"}, \"source_ids\": [\"document_chunk:47f908abe403db14951b64de73f773a4c73ef337\"], \"cypher_query_id\": \"q-step-context\", \"properties\": {\"equipment_uid\": \"battery_equipment_b4f3312e9a\"}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t17\", \"head\": \"Step 1 电芯上料\", \"relation\": \"USES_TOOL\", \"tail\": \"Equipment 六轴上料机器人\", \"sigma\": {\"locator\": \"table/tbody/tr[1]\", \"chunk_uid\": \"document_chunk:47f908abe403db14951b64de73f773a4c73ef337\", \"text_excerpt\": \"六轴上料机器人\"}, \"source_ids\": [\"document_chunk:47f908abe403db14951b64de73f773a4c73ef337\"], \"cypher_query_id\": \"q-step-context\", \"properties\": {\"equipment_uid\": \"battery_equipment_16da0b9b85\"}, \"confidence\": \"High\"},\n\n    {\"triple_id\": \"t18\", \"head\": \"Step 2 电芯等离子清洗\", \"relation\": \"HAS_ACTION\", \"tail\": \"Action 清洗\", \"sigma\": {\"locator\": \"table/tbody/tr[2]\", \"chunk_uid\": \"document_chunk:21e3dd392ab859809ac24bf16baa7b2e39359df9\"}, \"source_ids\": [\"document_chunk:21e3dd392ab859809ac24bf16baa7b2e39359df9\"], \"cypher_query_id\": \"q-step-context\", \"properties\": {\"action_uid\": \"battery_action_cd56476f56\"}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t19\", \"head\": \"Step 2 电芯等离子清洗\", \"relation\": \"USES_TOOL\", \"tail\": \"Equipment 三轴直角坐标机器人\", \"sigma\": {\"locator\": \"table/tbody/tr[2]\", \"chunk_uid\": \"document_chunk:21e3dd392ab859809ac24bf16baa7b2e39359df9\"}, \"source_ids\": [\"document_chunk:21e3dd392ab859809ac24bf16baa7b2e39359df9\"], \"cypher_query_id\": \"q-step-context\", \"properties\": {\"equipment_uid\": \"battery_equipment_3ab029b2d9\"}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t20\", \"head\": \"Step 2 电芯等离子清洗\", \"relation\": \"USES_TOOL\", \"tail\": \"Equipment 等离子喷头\", \"sigma\": {\"locator\": \"table/tbody/tr[2]\", \"chunk_uid\": \"document_chunk:21e3dd392ab859809ac24bf16baa7b2e39359df9\", \"text_excerpt\": \"等离子喷头\"}, \"source_ids\": [\"document_chunk:21e3dd392ab859809ac24bf16baa7b2e39359df9\"], \"cypher_query_id\": \"q-step-context\", \"properties\": {\"equipment_uid\": \"battery_equipment_114393b0f5\"}, \"confidence\": \"High\"},\n\n    {\"triple_id\": \"t21\", \"head\": \"Step 3 电芯涂胶\", \"relation\": \"HAS_ACTION\", \"tail\": \"Action 涂胶\", \"sigma\": {\"locator\": \"table/tbody/tr[3]\", \"chunk_uid\": \"document_chunk:2b7ce06f4d375cbdf6ee221ad51e1c8feefadd08\"}, \"source_ids\": [\"document_chunk:2b7ce06f4d375cbdf6ee221ad51e1c8feefadd08\"], \"cypher_query_id\": \"q-step-context\", \"properties\": {\"action_uid\": \"battery_action_c2c707639c\"}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t22\", \"head\": \"Step 3 电芯涂胶\", \"relation\": \"USES_TOOL\", \"tail\": \"Equipment 三轴直角坐标机器人\", \"sigma\": {\"locator\": \"table/tbody/tr[3]\", \"chunk_uid\": \"document_chunk:2b7ce06f4d375cbdf6ee221ad51e1c8feefadd08\"}, \"source_ids\": [\"document_chunk:2b7ce06f4d375cbdf6ee221ad51e1c8feefadd08\"], \"cypher_query_id\": \"q-step-context\", \"properties\": {\"equipment_uid\": \"battery_equipment_3ab029b2d9\"}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t23\", \"head\": \"Step 3 电芯涂胶\", \"relation\": \"USES_TOOL\", \"tail\": \"Equipment 涂胶系统\", \"sigma\": {\"locator\": \"table/tbody/tr[3]\", \"chunk_uid\": \"document_chunk:2b7ce06f4d375cbdf6ee221ad51e1c8feefadd08\", \"text_excerpt\": \"涂胶系统\"}, \"source_ids\": [\"document_chunk:2b7ce06f4d375cbdf6ee221ad51e1c8feefadd08\"], \"cypher_query_id\": \"q-step-context\", \"properties\": {\"equipment_uid\": \"battery_equipment_6c0908706d\"}, \"confidence\": \"High\"},\n\n    {\"triple_id\": \"t24\", \"head\": \"Step 4 电芯堆叠组装\", \"relation\": \"HAS_ACTION\", \"tail\": \"Action 夹取\", \"sigma\": {\"locator\": \"table/tbody/tr[4]\", \"chunk_uid\": \"document_chunk:5b73a9dfd8d3c14a6675e1c02c0d0f98c07d0ca6\"}, \"source_ids\": [\"document_chunk:5b73a9dfd8d3c14a6675e1c02c0d0f98c07d0ca6\"], \"cypher_query_id\": \"q-step-context\", \"properties\": {\"action_uid\": \"battery_action_e2b27d93aa\"}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t25\", \"head\": \"Step 4 电芯堆叠组装\", \"relation\": \"HAS_ACTION\", \"tail\": \"Action 涂胶\", \"sigma\": {\"locator\": \"table/tbody/tr[4]\", \"chunk_uid\": \"document_chunk:5b73a9dfd8d3c14a6675e1c02c0d0f98c07d0ca6\"}, \"source_ids\": [\"document_chunk:5b73a9dfd8d3c14a6675e1c02c0d0f98c07d0ca6\"], \"cypher_query_id\": \"q-step-context\", \"properties\": {\"action_uid\": \"battery_action_c2c707639c\"}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t26\", \"head\": \"Step 4 电芯堆叠组装\", \"relation\": \"HAS_ACTION\", \"tail\": \"Action 堆叠\", \"sigma\": {\"locator\": \"table/tbody/tr[4]\", \"chunk_uid\": \"document_chunk:5b73a9dfd8d3c14a6675e1c02c0d0f98c07d0ca6\"}, \"source_ids\": [\"document_chunk:5b73a9dfd8d3c14a6675e1c02c0d0f98c07d0ca6\"], \"cypher_query_id\": \"q-step-context\", \"properties\": {\"action_uid\": \"battery_action_04faec38d6\"}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t27\", \"head\": \"Step 4 电芯堆叠组装\", \"relation\": \"USES_TOOL\", \"tail\": \"Equipment 六轴协作机器人\", \"sigma\": {\"locator\": \"table/tbody/tr[4]\", \"chunk_uid\": \"document_chunk:5b73a9dfd8d3c14a6675e1c02c0d0f98c07d0ca6\"}, \"source_ids\": [\"document_chunk:5b73a9dfd8d3c14a6675e1c02c0d0f98c07d0ca6\"], \"cypher_query_id\": \"q-step-context\", \"properties\": {\"equipment_uid\": \"battery_equipment_aaad9df936\"}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t28\", \"head\": \"Step 4 电芯堆叠组装\", \"relation\": \"USES_TOOL\", \"tail\": \"Equipment 旋转工作台\", \"sigma\": {\"locator\": \"table/tbody/tr[4]\", \"chunk_uid\": \"document_chunk:5b73a9dfd8d3c14a6675e1c02c0d0f98c07d0ca6\", \"text_excerpt\": \"旋转工作台\"}, \"source_ids\": [\"document_chunk:5b73a9dfd8d3c14a6675e1c02c0d0f98c07d0ca6\"], \"cypher_query_id\": \"q-step-context\", \"properties\": {\"equipment_uid\": \"battery_equipment_eab0c31ed2\"}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t29\", \"head\": \"Step 4 电芯堆叠组装\", \"relation\": \"OPERATES_ON\", \"tail\": \"Part zongzhuang/dianxin#7\", \"sigma\": {\"locator\": \"table/tbody/tr[4]\", \"chunk_uid\": \"document_chunk:5b73a9dfd8d3c14a6675e1c02c0d0f98c07d0ca6\", \"cross_source_alignment\": \"zongzhuang/dianxin#8\"}, \"source_ids\": [\"document_chunk:5b73a9dfd8d3c14a6675e1c02c0d0f98c07d0ca6\", \"step_component:zongzhuang/dianxin#7\"], \"cypher_query_id\": \"q-part-trace\", \"properties\": {\"part_id\": \"part_502623c0bc46\", \"component_type\": \"dianxin\", \"bbox_size\": [260.0, 12.0, 310.0]}, \"confidence\": \"High\"},\n\n    {\"triple_id\": \"t30\", \"head\": \"Step 5 端板/绝缘板堆叠\", \"relation\": \"HAS_ACTION\", \"tail\": \"Action 夹取\", \"sigma\": {\"locator\": \"table/tbody/tr[5]\", \"chunk_uid\": \"document_chunk:e85e9961e9eb79d5d3775a00ad2211f55f46ec6d\"}, \"source_ids\": [\"document_chunk:e85e9961e9eb79d5d3775a00ad2211f55f46ec6d\"], \"cypher_query_id\": \"q-step-context\", \"properties\": {\"action_uid\": \"battery_action_e2b27d93aa\"}, \"confidence\": \"High\"},\n    {\"triple_id\": \"t31\", \"head\": \"Step 5 端板/绝缘板"
+        },
+        "logprobs": null,
+        "finish_reason": "length"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 147818,
+      "completion_tokens": 8000,
+      "total_tokens": 155818,
+      "prompt_tokens_details": {
+        "cached_tokens": 87168
+      },
+      "prompt_cache_hit_tokens": 87168,
+      "prompt_cache_miss_tokens": 60650
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 17.305430799984606
+}

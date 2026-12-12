@@ -1,0 +1,43 @@
+{
+  "case": "vise",
+  "arm": "raw",
+  "round": 2,
+  "started_utc": "2026-12-12T05:23:49.938161+00:00",
+  "status": "UnparseableModelOutput",
+  "runner_files": [
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/run.py",
+      "sha256": "a30ba507255346fd1c3431f2d58fa22a411c277a972df4a49550e7020899ffea",
+      "bytes": 24112
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/native.py",
+      "sha256": "978cb30decaa98696a2da81d27f5da2028c30a29863b4ec2af498593600bad92",
+      "bytes": 13587
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/provider.py",
+      "sha256": "2bb79df7597582be96d37ea2241b24393bc50f930b7ddd5c08b548cc461073e5",
+      "bytes": 5420
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/common.py",
+      "sha256": "c81e073831a3ac5d57ade27946ace147e790867ab67071b274b3e04d73e57564",
+      "bytes": 4603
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/geo.py",
+      "sha256": "d924763eb223aa72aeb712955e711c0e582b618f9619f9aaf76772be87f0da88",
+      "bytes": 1509
+    }
+  ],
+  "schema": {
+    "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/assembly_plan.schema.json",
+    "sha256": "578650bf3eaf11b4bc755c5e9ae187f049aa9e5c4b76befc7535c8d5e27ed2ca",
+    "bytes": 43394
+  },
+  "candidate_source": "direct assistant JSON",
+  "normalization": null,
+  "runtime_error": "JSONDecodeError",
+  "wall_s": 18.879406399995787
+}

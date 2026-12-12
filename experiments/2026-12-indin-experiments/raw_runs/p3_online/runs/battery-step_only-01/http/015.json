@@ -1,0 +1,325 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "tool_choice": "none",
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 18418,
+          "sha256": "d5968df1b7b75c8be0c10788ecfc360e6399db1ba90d31b115ebd2957a2ee11d"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 3083,
+          "sha256": "d37c8add813da00d592c5ae37c6628aceb7e577f6cd01563515ce96a1f4f2903"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 16412,
+        "sha256": "0977315be25de9e654186ec6a0bb065f671d51e7c55d1ad0dd2f5e4b64217da7"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 75,
+        "sha256": "e9f6936c36fa0c6a28184a55a208ea62a4608f90f756d50d2f46cc2f8eb49bcf"
+      },
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2913,
+        "sha256": "6ba5fb109fe37e54c1737ed52416212a7d5a9710b5d0bdf3aae46cd73c8aac29"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 986,
+          "sha256": "016f343f34fba0b859bc285f3544754e05d9f0f759e266a302a26458e532a770"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 13546,
+          "sha256": "6bf7175cb4d94fcaa3ea4800c2ff808443f5e9fd94a7a56789584bbb4d9bbada"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 41721,
+          "sha256": "ce7c70fffa79429bf9a7ef05ecad057da6ef823d99b5d0bdbbd949e92ec3f5aa"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 7650,
+        "sha256": "3b6f6f93688d93abbb17cd63fec520e4cb1422381da9488b2f09076b04456e6a"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 5055,
+        "sha256": "89ec1202d17fd1cb78b70c45b61293028f1016f88d244f116f742c318d7fd83a"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 575,
+          "sha256": "476eefc9aed435177aeaf394a5aae223e749b39c1c10a55f9c7f237baf2115c2"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "characters": 77,
+          "sha256": "a99155f92ce8c23f1922a21bdb958d0927317b3c80bcfe79eef72ad877d57a51"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 102207,
+          "sha256": "981540cad98cafaa1e22add37976e74dc89f30c92dc172fb2247ffcede6247d5"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 575,
+          "sha256": "c974a8bdaa0a59a6982df2a7816d8a9f28398bff9f63804ad345245e17f76b45"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "characters": 77,
+          "sha256": "a99155f92ce8c23f1922a21bdb958d0927317b3c80bcfe79eef72ad877d57a51"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 52324,
+          "sha256": "42a0e0fa5c1ae5e95d8047165c1f1abe6cecc58261b1e1726453189d9701d516"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 575,
+          "sha256": "78cb34aff28d4744f4c6e497a4056513eb8727f3f55fd60143b57f2d0a71a227"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "characters": 77,
+          "sha256": "a99155f92ce8c23f1922a21bdb958d0927317b3c80bcfe79eef72ad877d57a51"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 29675,
+          "sha256": "05e0e34cffacb9b915b532754f4e0d70d5ea347984902c8cb72febe5b752d4ac"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 574,
+          "sha256": "913bb97f384746c9cc22eeb9f55012efb7a6e2642f5b1bcc9e93a7dc8d29b4ff"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "characters": 77,
+          "sha256": "a99155f92ce8c23f1922a21bdb958d0927317b3c80bcfe79eef72ad877d57a51"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 27367,
+          "sha256": "09ea03fe90ac519dbdf391ae65e32a43064cd61169716e16e10484be5ccfd280"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 141,
+        "sha256": "89e0bf62982d9b176d367381d8e899e085972cafb6eb496eb3942b86e443ca0c"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "task",
+    "cad_get_model_summary",
+    "cad_get_assembly_tree",
+    "cad_get_parts",
+    "cad_get_contact_pairs",
+    "cad_render_part_multiview",
+    "cad_render_contact_pair_multiview",
+    "cad_render_view",
+    "cad_render_section_view",
+    "cad_render_move_preview",
+    "evidence_gate_register_evidence",
+    "evidence_gate_open_candidate",
+    "evidence_gate_should_request_visual",
+    "evidence_gate_record_visual_attempt",
+    "evidence_gate_get_candidate_states",
+    "evidence_gate_validate_plan_json"
+  ],
+  "request_body_sha256": "19cf885fbabd1f1445d62319d54faffdc30ad8f41e86b8bd486639904224cbee",
+  "http_status": 200,
+  "latency_to_headers_s": 20.976913999998942,
+  "reply": {
+    "id": "226bcdec-b164-4315-97c8-8c802216025b",
+    "object": "chat.completion",
+    "created": 1797052997,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"schema_version\": \"step-to-process/assembly-plan/v1\",\n  \"project_id\": \"3f85f5b4-84d2-4670-b598-0e143402fcb2\",\n  \"part_analyses\": [\n    {\n      \"part_id\": \"node-21\",\n      \"part_name\": \"geliban\",\n      \"geometric_class\": \"plate\",\n      \"evidence_levels\": [\"L1_geometry_fact\", \"L4_agent_inference\"],\n      \"facts\": {\n        \"bbox_size_mm\": {\"x\": 260, \"y\": 10, \"z\": 300},\n        \"face_count\": 106,\n        \"thickness_ratio\": 0.033\n      },\n      \"candidate_surfaces\": [\n        {\"surface_label\": \"large Y-normal planar faces\", \"role\": \"candidate_assembly_surface\", \"confidence\": \"Low\"},\n        {\"surface_label\": \"10 mm perimeter edge band\", \"role\": \"candidate_grasp_surface\", \"confidence\": \"Low\"},\n        {\"surface_label\": \"large planar face\", \"role\": \"candidate_support_surface\", \"confidence\": \"Low\"}\n      ],\n      \"unknowns\": [\"feature layout (holes/slots/steps) unclassified\", \"symmetry and orientation features\", \"material, stiffness, mass\", \"allowed/forbidden contact zones\"],\n      \"limitations\": \"PFA multiview render failed with 'Part not found: node-21'; no compactPart statistics or face ids. Class 'plate' retained only as bbox/face-count heuristic.\",\n      \"evidence_ids\": [\"ev-l1-tree\", \"ev-l1-parts\", \"ev-pfa-node21\"]\n    },\n    {\n      \"part_id\": \"node-3..node-13\",\n      \"part_name\": \"dianxin / dianxin 2..11 (11 occurrences)\",\n      \"geometric_class\": \"plate_like_occurrence_series\",\n      \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"],\n      \"facts\": {\n        \"bbox_size_mm_each\": {\"x\": 250, \"y\": 156, \"z\": 25},\n        \"face_count_each\": 30,\n        \"z_centers_mm\": [-27.5, -52.6, -77.7, -102.8, -127.9, -153.0, -178.1, -203.2, -228.3, -253.4, -278.4],\n        \"z_pitch_mm\": 25.1,\n        \"z_gap_between_bboxes_mm\": 0.1\n      },\n      \"candidate_surfaces\": [\n        {\"surface_label\": \"Z-normal parallel faces between consecutive occurrences\", \"role\": \"candidate_assembly_surface\", \"confidence\": \"Medium\", \"source\": \"L3 contact pairs node-3::node-4 ... node-12::node-13, distance 0.1 mm, normal_angle 0 deg\"}\n      ],\n      \"unknowns\": [\"internal feature layout\", \"whether the 0.1 mm bbox gap is a real clearance or a tessellation artifact\", \"material and function\"],\n      \"evidence_ids\": [\"ev-l1-tree\", \"ev-l1-parts\", \"ev-l3-contacts\"]\n    },\n    {\n      \"part_id\": \"node-14,node-15\",\n      \"part_name\": \"jueyuanban (2 occurrences)\",\n      \"geometric_class\": \"thin_plate\",\n      \"evidence_levels\": [\"L1_geometry_fact\"],\n      \"facts\": {\"bbox_size_mm\": {\"x\": 260, \"y\": 160, \"z\": 15}, \"face_count\": 6, \"z_spans_mm\": [[-305.9, -290.9], [-15.0, 0.0]]},\n      \"unknowns\": [\"material\", \"electrical/insulating function is NOT asserted (name only)\"],\n      \"evidence_ids\": [\"ev-l1-tree\", \"ev-l1-parts\"]\n    },\n    {\n      \"part_id\": \"node-16,node-17\",\n      \"part_name\": \"duanban (2 occurrences)\",\n      \"geometric_class\": \"end_plate\",\n      \"evidence_levels\": [\"L1_geometry_fact\"],\n      \"facts\": {\"bbox_size_mm\": {\"x\": 260, \"y\": 120, \"z\": 30}, \"face_count\": 46, \"z_spans_mm\": [[0.0, 30.0], [-335.9, -305.9]]},\n      \"unknowns\": [\"feature layout of the 46 faces\", \"fastener presence not established\"],\n      \"evidence_ids\": [\"ev-l1-tree\", \"ev-l1-parts\"]\n    },\n    {\n      \"part_id\": \"node-18,node-19\",\n      \"part_name\": \"ceban (2 occurrences)\",\n      \"geometric_class\": \"side_plate\",\n      \"evidence_levels\": [\"L1_geometry_fact\", \"L2_visual_artifact\"],\n      \"facts\": {\"bbox_size_mm\": {\"x\": 5, \"y\": 160, \"z\": 360}, \"face_count\": 54, \"x_spans_mm\": [[-135, -130], [130, 135]]},\n      \"visual_note\": \"The green side plate in ev-l2-iso-900 and ev-l2-front-900 shows a regular grid of circular and rectangular cut-outs; the blue side plate shows a triangular rib pattern. Cut-out/rib geometry is visible but its function is not asserted.\",\n      \"unknowns\": [\"cut-out function\", \"whether cut-outs are for fasteners, cooling, or weight\"],\n      \"evidence_ids\": [\"ev-l1-tree\", \"ev-l1-parts\", \"ev-l2-iso-900\", \"ev-l2-front-900\"]\n    },\n    {\n      \"part_id\": \"node-20\",\n      \"part_name\": \"diban\",\n      \"geometric_class\": \"plate\",\n      \"evidence_levels\": [\"L1_geometry_fact\"],\n      \"facts\": {\"bbox_size_mm\": {\"x\": 260, \"y\": 12, \"z\": 310}, \"face_count\": 10, \"y_span_mm\": [80, 92]},\n      \"unknowns\": [\"whether this is a base or a cover; not asserted\"],\n      \"evidence_ids\": [\"ev-l1-tree\", \"ev-l1-parts\"]\n    }\n  ],\n  \"evidence_trace\": [\n    {\"evidence_id\": \"ev-l0-summary\", \"evidence_level\": \"L0_metadata_fact\", \"source_tool\": \"cad_get_model_summary\", \"claim\": \"Project zongzhuang.STEP, unit mm, 19 parts, 2 assemblies, 658 faces, 10308 triangles; has_triangulated_mesh=true, has_brep_faces=true, has_exact_contact_solver=false, has_exact_motion_planner=false.\", \"artifact_path\": null},\n    {\"evidence_id\": \"ev-l1-tree\", \"evidence_level\": \"L1_geometry_fact\", \"source_tool\": \"cad_get_assembly_tree\", \"claim\": \"Root node-1 'zongzhuang' with sub-assembly node-2 'dianxinzongzhuang' (children node-3..node-13) and 8 direct part children node-14..node-21. Bboxes as listed in part_analyses.\", \"artifact_path\": null},\n    {\"evidence_id\": \"ev-l1-parts\", \"evidence_level\": \"L1_geometry_fact\", \"source_tool\": \"cad_get_parts (via assembly tree node records)\", \"claim\": \"Per-occurrence bbox, center, size and face_count for all 19 occurrences.\", \"artifact_path\": null},\n    {\"evidence_id\": \"ev-l3-contacts\", \"evidence_level\": \"L3_heuristic_candidate\", \"source_tool\": \"cad_get_contact_pairs\", \"claim\": \"bbox_normal_area_heuristic contact candidates: 10 consecutive stack pairs (confidence 0.7825-0.8, distance 0.1 mm), stack-to-jueyuanban pairs (0.7814), jueyuanban-to-duanban (0.7477), jueyuanban/ceban/diban/geliban pairs (0.5194-0.76). Heuristic only, not exact contact.\", \"artifact_path\": null},\n    {\"evidence_id\": \"ev-l2-iso-900\", \"evidence_level\": \"L2_visual_artifact\", \"source_tool\": \"cad_render_view\", \"claim\": \"Iso view (az 45, el 30, d 900) of the whole assembly: a closed box formed by a blue top/end plate, a green side plate with a grid of circular and rectangular cut-outs, and a blue side plate with triangular rib pattern. Interior stack not individually resolvable.\", \"artifact_path\": \"[local-path]\", \"quality\": {\"target_area_ratio\": 0.55, \"occlusion_ratio\": 0.35, \"viewer_state_clean\": true, \"supports_claim\": \"partial\"}},\n    {\"evidence_id\": \"ev-l2-front-900\", \"evidence_level\": \"L2_visual_artifact\", \"source_tool\": \"cad_render_view\", \"claim\": \"Front view (az 0, el 0, d 900): green side plate with 4 circular cut-outs and rectangular windows; blue end plates visible above and below with triangular rib pattern; no internal stack visible.\", \"artifact_path\": \"[local-path]\", \"quality\": {\"target_area_ratio\": 0.5, \"occlusion_ratio\": 0.4, \"viewer_state_clean\": true, \"supports_claim\": \"partial\"}},\n    {\"evidence_id\": \"ev-l2-left-900\", \"evidence_level\": \"L2_visual_artifact\", \"source_tool\": \"cad_render_view\", \"claim\": \"Left view (az 90, el 0, d 900): large blue plate face with small circular holes near the corners; thin green plate edges visible at top and bottom. Shows the assembly is closed on this side.\", \"artifact_path\": \"[local-path]\", \"quality\": {\"target_area_ratio\": 0.45, \"occlusion_ratio\": 0.3, \"viewer_state_clean\": true, \"supports_claim\": \"partial\"}},\n    {\"evidence_id\": \"ev-l2-top-900\", \"evidence_level\": \"L2_visual_artifact\", \"source_tool\": \"cad_render_view\", \"claim\": \"Top view (az 0, el 90, d 900): blue plate with two circular holes; green plate edges visible on both sides. Confirms the assembly is closed on the +Y side.\", \"artifact_path\": \"[local-path]\", \"quality\": {\"target_area_ratio\": 0.45, \"occlusion_ratio\": 0.3, \"viewer_state_clean\": true, \"supports_claim\": \"partial\"}},\n    {\"evidence_id\": \"ev-pfa-node21\", \"evidence_level\": \"L4_agent_inference\", \"source_tool\": \"part-feature-analyzer\", \"claim\": \"node-21 classified as thin plate from bbox/face-count only; multiview render failed ('Part not found: node-21'), so no feature layout, symmetry, or grasp-surface confirmation.\", \"artifact_path\": null},\n    {\"evidence_id\": \"ev-ves-scout\", \"evidence_level\": \"L2_visual_artifact\", \"source_tool\": \"visual-evidence-selector\", \"claim\": \"Evidence scout selected one admissible iso image (quality 0.62, below q_min 0.65): enclosure-surrounds-stack is visually supported; the 11-plate stack count and the z stacking axis are NOT visually confirmed. Recapture advice: transparency on node-14..node-21, or front/side views, or a move preview along +z.\", \"artifact_path\": \"[local-path]\", \"quality\": {\"quality_score\": 0.62, \"target_area_ratio\": 0.55, \"occlusion_ratio\": 0.35, \"hard_thresholds_met\": false}}\n  ],\n  \"constraint_dag\": {\n    \"nodes\": [\n      {\"node_id\": \"n-node-20\", \"part_ids\": [\"node-20\"], \"role\": \"plate\", \"note\": \"y=80..92 plate; base-vs-cover role unknown\"},\n      {\"node_id\": \"n-node-21\", \"part_ids\": [\"node-21\"], \"role\": \"plate\", \"note\": \"y=-90..-80 plate; base-vs-cover role unknown\"},\n      {\"node_id\": \"n-node-18\", \"part_ids\": [\"node-18\"], \"role\": \"side_plate\", \"note\": \"x=-135..-130\"},\n      {\"node_id\": \"n-node-19\", \"part_ids\": [\"node-19\"], \"role\": \"side_plate\", \"note\": \"x=130..135\"},\n      {\"node_id\": \"n-node-14\", \"part_ids\": [\"node-14\"], \"role\": \"thin_plate\", \"note\": \"z=-305.9..-290.9\"},\n      {\"node_id\": \"n-node-15\", \"part_ids\": [\"node-15\"], \"role\": \"thin_plate\", \"note\": \"z=-15..0\"},\n      {\"node_id\": \"n-node-17\", \"part_ids\": [\"node-17\"], \"role\": \"end_plate\", \"note\": \"z=-335.9..-305.9\"},\n      {\"node_id\": \"n-node-16\", \"part_ids\": [\"node-16\"], \"role\": \"end_plate\", \"note\": \"z=0..30\"},\n      {\"node_id\": \"n-stack\", \"part_ids\": [\"node-3\", \"node-4\", \"node-5\", \"node-6\", \"node-7\", \"node-8\", \"node-9\", \"node-10\", \"node-11\", \"node-12\", \"node-13\"], \"role\": \"internal_stack\", \"note\": \"11 occurrences, 25.1 mm z pitch, 0.1 mm bbox gap\"}\n    ],\n    \"edges\": [\n      {\"edge_id\": \"e-01\", \"from\": \"n-node-20\", \"to\": \"n-node-21\", \"relation\": \"precedes\", \"source_rule\": \"phi_6_fixture_before\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"rationale\": \"Both are large plates on opposite Y sides; one must be placed first as the working support. Which one is the base is not established by STEP evidence, so this is a soft strategy choice, not a hard precedence.\", \"confidence\": \"Low\"},\n      {\"edge_id\": \"e-02\", \"from\": \"n-node-20\", \"to\": \"n-node-18\", \"relation\": \"precedes\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"rationale\": \"Side plate node-18 (x=-135..-130) spans z=-332.95..27.05 and overlaps the y=80..92 plate band; contact candidate node-18::node-20 confidence 0.724. Placing the Y plate first gives a reference for the side plate.\", \"confidence\": \"Medium\"},\n      {\"edge_id\": \"e-03\", \"from\": \"n-node-20\", \"to\": \"n-node-19\", \"relation\": \"precedes\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"rationale\": \"Mirror of e-02 for node-19 (contact candidate node-19::node-20, 0.724).\", \"confidence\": \"Medium\"},\n      {\"edge_id\": \"e-04\", \"from\": \"n-node-21\", \"to\": \"n-node-14\", \"relation\": \"precedes\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"rationale\": \"node-14 (z=-305.9..-290.9) contacts node-21 (y=-90..-80) with parallel-face candidate confidence 0.76; the Y plate provides the reference plane for the thin plate.\", \"confidence\": \"Medium\"},\n      {\"edge_id\": \"e-05\", \"from\": \"n-node-21\", \"to\": \"n-node-15\", \"relation\": \"precedes\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"rationale\": \"node-15 (z=-15..0) contacts node-21 with parallel-face candidate confidence 0.76.\", \"confidence\": \"Medium\"},\n      {\"edge_id\": \"e-06\", \"from\": \"n-node-14\", \"to\": \"n-node-17\", \"relation\": \"precedes\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"rationale\": \"node-14 and node-17 are coplanar-adjacent at z=-305.9 (opposing-face candidate 0.7477); the thin plate is the inner reference for the end plate.\", \"confidence\": \"Medium\"},\n      {\"edge_id\": \"e-07\", \"from\": \"n-node-15\", \"to\": \"n-node-16\", \"relation\": \"precedes\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"rationale\": \"node-15 and node-16 are coplanar-adjacent at z=0 (opposing-face candidate 0.7477).\", \"confidence\": \"Medium\"},\n      {\"edge_id\": \"e-08\", \"from\": \"n-node-14\", \"to\": \"n-stack\", \"relation\": \"precedes\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"rationale\": \"node-14 is the z=-305.9..-290.9 boundary of the stack; the stack's lowest occurrence node-13 (z=-290.9..-265.9) sits directly on it (opposing-face candidate node-13::node-14, 0.7814).\", \"confidence\": \"Medium\"},\n      {\"edge_id\": \"e-09\", \"from\": \"n-node-18\", \"to\": \"n-stack\", \"relation\": \"precedes\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"rationale\": \"node-18 spans the full stack height in z and is a lateral boundary; it is a candidate lateral reference for the stack. Soft because the contact candidates to the stack are weak (0.5194, area_ratio 0.034).\", \"confidence\": \"Low\"},\n      {\"edge_id\": \"e-10\", \"from\": \"n-node-19\", \"to\": \"n-stack\", \"relation\": \"precedes\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"rationale\": \"Mirror of e-09 for node-19.\", \"confidence\": \"Low\"},\n      {\"edge_id\": \"e-11\", \"from\": \"n-stack\", \"to\": \"n-node-15\", \"relation\": \"precedes\", \"source_rule\": \"phi_1_enclosure_priority\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L1_geometry_fact\", \"L2_visual_artifact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l2-iso-900\", \"ev-l2-front-900\", \"ev-l3-contacts\"], \"rationale\": \"node-15 (z=-15..0) closes the +z end of the stack: the topmost occurrence node-3 (z=-40..-15) abuts it (opposing-face candidate 0.7814, area_ratio 0.9069). The stack cannot be inserted through a closed plate, so the stack must precede this closure plate. Visual support: iso and front views show the assembly closed on all visible sides.\", \"confidence\": \"Medium\"},\n      {\"edge_id\": \"e-12\", \"from\": \"n-stack\", \"to\": \"n-node-16\", \"relation\": \"precedes\", \"source_rule\": \"phi_1_enclosure_priority\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L1_geometry_fact\", \"L2_visual_artifact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l2-iso-900\", \"ev-l3-contacts\"], \"rationale\": \"node-16 (z=0..30) is the outer end plate beyond node-15; it closes the +z end and must follow the stack.\", \"confidence\": \"Medium\"},\n      {\"edge_id\": \"e-13\", \"from\": \"n-stack\", \"to\": \"n-node-17\", \"relation\": \"precedes\", \"source_rule\": \"phi_1_enclosure_priority\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L1_geometry_fact\", \"L2_visual_artifact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l2-iso-900\", \"ev-l3-contacts\"], \"rationale\": \"node-17 (z=-335.9..-305.9) is the outer end plate at the -z end; it closes that end and must follow the stack.\", \"confidence\": \"Medium\"},\n      {\"edge_id\": \"e-14\", \"from\": \"n-stack\", \"to\": \"n-node-21\", \"relation\": \"precedes\", \"source_rule\": \"phi_1_enclosure_priority\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L1_geometry_fact\", \"L2_visual_artifact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l2-iso-900\", \"ev-l2-top-900\", \"ev-l3-contacts\"], \"rationale\": \"node-21 (y=-90..-80) is a full-face plate on the -Y side of the stack (stack y=-80.5..75.5). Closing it before the stack would block insertion from -Y. Visual support: iso and top views show the assembly closed on the -Y side.\", \"confidence\": \"Medium\"},\n      {\"edge_id\": \"e-15\", \"from\": \"n-stack\", \"to\": \"n-node-20\", \"relation\": \"precedes\", \"source_rule\": \"phi_1_enclosure_priority\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L1_geometry_fact\", \"L2_visual_artifact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l2-iso-900\", \"ev-l2-left-900\", \"ev-l3-contacts\"], \"rationale\": \"node-20 (y=80..92) is a full-face plate on the +Y side of the stack. Closing it before the stack would block insertion from +Y. Visual support: iso and left views show the assembly closed on the +Y side.\", \"confidence\": \"Medium\"},\n      {\"edge_id\": \"e-16\", \"from\": \"n-stack\", \"to\": \"n-node-18\", \"relation\": \"precedes\", \"source_rule\": \"phi_1_enclosure_priority\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L1_geometry_fact\", \"L2_visual_artifact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l2-front-900\", \"ev-l3-contacts\"], \"rationale\": \"node-18 (x=-135..-130) is a full-height side plate on the -X side of the stack (stack x=-125..125). It closes the -X side and must follow the stack. Visual support: front view shows the side plate covering the stack region.\", \"confidence\": \"Medium\"},\n      {\"edge_id\": \"e-17\", \"from\": \"n-stack\", \"to\": \"n-node-19\", \"relation\": \"precedes\", \"source_rule\": \"phi_1_enclosure_priority\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L1_geometry_fact\", \"L2_visual_artifact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l2-front-900\", \"ev-l3-contacts\"], \"rationale\": \"node-19 (x=130..135) is the mirror side plate on the +X side; it closes the +X side and must follow the stack.\", \"confidence\": \"Medium\"},\n      {\"edge_id\": \"e-18\", \"from\": \"n-node-3\", \"to\": \"n-node-4\", \"relation\": \"precedes\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"rationale\": \"Consecutive stack occurrences with 0.1 mm bbox gap and parallel Z-normal faces (0.7825). Ordering within the stack is a strategy choice: the sequence is taken as monotone in -z (node-3 first, node-13 last) so each new occurrence lands on the previous one. The reverse order is geometrically equivalent under this evidence and has NOT been tested.\", \"confidence\": \"Low\"},\n      {\"edge_id\": \"e-19\", \"from\": \"n-node-4\", \"to\": \"n-node-5\", \"relation\": \"precedes\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"rationale\": \"Same as e-18.\", \"confidence\": \"Low\"},\n      {\"edge_id\": \"e-20\", \"from\": \"n-node-5\", \"to\": \"n-node-6\", \"relation\": \"precedes\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"rationale\": \"Same as e-18.\", \"confidence\": \"Low\"},\n      {\"edge_id\": \"e-21\", \"from\": \"n-node-6\", \"to\": \"n-node-7\", \"relation\": \"precedes\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"rationale\": \"Same as e-18.\", \"confidence\": \"Low\"},\n      {\"edge_id\": \"e-22\", \"from\": \"n-node-7\", \"to\": \"n-node-8\", \"relation\": \"precedes\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"rationale\": \"Same as e-18.\", \"confidence\": \"Low\"},\n      {\"edge_id\": \"e-23\", \"from\": \"n-node-8\", \"to\": \"n-node-9\", \"relation\": \"precedes\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"rationale\": \"Same as e-18.\", \"confidence\": \"Low\"},\n      {\"edge_id\": \"e-24\", \"from\": \"n-node-9\", \"to\": \"n-node-10\", \"relation\": \"precedes\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"rationale\": \"Same as e-18.\", \"confidence\": \"Low\"},\n      {\"edge_id\": \"e-25\", \"from\": \"n-node-10\", \"to\": \"n-node-11\", \"relation\": \"precedes\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"rationale\": \"Same as e-18.\", \"confidence\": \"Low\"},\n      {\"edge_id\": \"e-26\", \"from\": \"n-node-11\", \"to\": \"n-node-12\", \"relation\": \"precedes\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"rationale\": \"Same as e-18.\", \"confidence\": \"Low\"},\n      {\"edge_id\": \"e-27\", \"from\": \"n-node-12\", \"to\": \"n-node-13\", \"relation\": \"precedes\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"], \"rationale\": \"Same as e-18.\", \"confidence\": \"Low\"}\n    ],\n    \"unresolved_cycles\": [],\n    \"cycle_resolution_notes\": \"No cycle was produced. The soft edges e-02/e-03 (node-20 before node-18/node-19) and e-09/e-10 (node-18/node-19 before stack) are consistent with the hard edges e-16/e-17 (stack before node-18/node-19) only because e-09/e-10 were kept as soft lateral-reference edges and are NOT used to order the side plates before the stack. If a future run promotes e-09/e-10 to hard, a hard cycle with e-16/e-17 would appear and must be reported as unresolved rather than silently resolved.\"\n  },\n  \"sequence_steps\": [\n    {\n      \"step_id\": \"s01\",\n      \"label\": \"Place base plate node-20\",\n      \"operation\": \"place\",\n      \"moving_part_ids\": [\"node-20\"],\n      \"base_part_ids\": [],\n      \"precedence_type\": \"soft_strategy\",\n      \"source_rule\": \"phi_6_fixture_before\",\n      \"confidence\": \"Low\",\n      \"data_evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"],\n      \"visual_evidence_ids\": [],\n      \"interface_spec\": {\n        \"process_primitive\": \"place\",\n        \"base_part_ids\": [],\n        \"moving_part_ids\": [\"node-20\"],\n        \"role_assignments\": {\"node-20\": \"candidate_base_or_support\"},\n        \"assembly_surfaces\": [{\"part_id\": \"node-20\", \"face_ids\": [], \"note\": \"face ids not asserted; bbox y=80..92 plate\"}],\n        \"pose_requirement\": \"unknown\",\n        \"tooling_requirement\": \"unknown\",\n        \"expected_contact_or_mate\": \"none (first placement)\",\n        \"verification_need\": \"confirm which of node-20 / node-21 is the intended base; STEP evidence does not establish it\"\n      },\n      \"notes\": \"node-20 is chosen as the first placement because it is a large full-face plate on the +Y side and the assembly is closed on all sides, so some plate must be placed first. This is a strategy choice, not a hard precedence. The alternative (node-21 first) is geometrically equivalent under the available evidence and has NOT been tested.\"\n    },\n    {\n      \"step_id\": \"s02\",\n      \"label\": \"Place side plate node-18\",\n      \"operation\": \"place\",\n      \"moving_part_ids\": [\"node-18\"],\n      \"base_part_ids\": [\"node-20\"],\n      \"precedence_type\": \"soft_strategy\",\n      \"source_rule\": \"phi_2_spatial_precedence\",\n      \"confidence\": \"Low\",\n      \"data_evidence_ids\": [\"ev-l1-tree\", \"ev-l3-contacts\"],\n      \"visual_evidence_ids\": [\"ev-l2-front-900\"],\n      \"interface_spec\": {\n        \"process_primitive\": \"place\",\n        \"base_part_ids\": [\"node-20\"],\n        \"moving_part_ids\": [\"node-18\"],\n        \"role_assignments\": {\"node-20\": \"support\", \"node-18\": \"side_boundary\"},\n        \"assembly_surfaces\": [{\"part_id\": \"node-18\", \"face_ids\": [], \"note\": \"contact candidate node-18::node-20, confidence 0.724, area_ratio 0.62\"}],\n        \"pose_requirement\": \"unknown\",\n        \"tooling_requirement\": \"unknown\",\n        \"expected_contact_or_mate\": \"node-18 to node-20 (L3 candidate, not confirmed)\",\n        \"verification_need\": \"confirm side plate is a lateral reference rather than a closure that must come last\"\n      },\n      \"notes\": \"Soft: node-18 spans the full stack height and could equally be treated as a closure. Placing it early is a strategy choice to give a lateral reference; the alternative (place it after the stack) is also"
+        },
+        "logprobs": null,
+        "finish_reason": "length"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39988,
+      "completion_tokens": 8000,
+      "total_tokens": 47988,
+      "prompt_tokens_details": {
+        "cached_tokens": 6528
+      },
+      "prompt_cache_hit_tokens": 6528,
+      "prompt_cache_miss_tokens": 33460
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 20.977536899998086
+}

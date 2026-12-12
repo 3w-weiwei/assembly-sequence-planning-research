@@ -1,0 +1,423 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 17123,
+          "sha256": "a7a9c575696d0dceea9b38eb2d99c1c80b7851aad54334bf3682f526adfe701c"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 3427,
+          "sha256": "da16c50a5d9389ed9089d4425ebb885ed39a0af061ebb1d5a821b11e04d62450"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 14919,
+        "sha256": "acd23476de65a7196ca91596a46d814051479cb79c377de25bc48ac88b1fd9d3"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 63,
+        "sha256": "2ee10cc91bf20133b8dec63f41d1084169123bfaf359c91190b1ebbe64c19b91"
+      },
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2913,
+        "sha256": "6ba5fb109fe37e54c1737ed52416212a7d5a9710b5d0bdf3aae46cd73c8aac29"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 983,
+          "sha256": "016e8a442635ac755d4c00f42dd4443213722281f81b7b7f24edbd3dec0ae0aa"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 10129,
+          "sha256": "1e3c1d65dd09d99e3f648743cb281392c4e920bc5e83bba4e442de69ddb3cd5b"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 33774,
+          "sha256": "fd829330335e8a0a1ea978b5e541e3968968e89d73f0b8b1e1c09baa3c19dc0d"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 88,
+        "sha256": "46f7610fd542856216b538f7fc4a2c0482b485dcbba080bda12d20053cdc2484"
+      },
+      "tool_call_count": 3
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 11078,
+        "sha256": "c34d8daeae476704d5c94958d3424b2b7f80d8c4dfbcc576fe3591c23d739fd7"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 5248,
+        "sha256": "97dbf06d0eb585c2f9fce3eb62c01e8137e40c6f061d997f9e38ed80d85f9eed"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 22290,
+        "sha256": "87eb490feba8f425cc11a554ee5edfe35c561d0d653c423e82009fe3a07ca95b"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 5
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 130,
+        "sha256": "25b097b782f3a756ef84f017f8ddc14f751785206ca73294ba9307f56cb81add"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 130,
+        "sha256": "1df0d2244b99995bc88576c8bb0175db497dc4b8e6ad200dfc7562e5e0cc3c67"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 130,
+        "sha256": "322faa3e03701eb5f9c4acdf6c26333b6fc427d7b9ba87d016767ae01c672c3e"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 130,
+        "sha256": "f8934d7dac5f0bfb823ea44e3764f56bb20fb35ebd35f7b713dfddad4edb8b2d"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 126,
+        "sha256": "36cca0fda4eeeb541bef1f3a0bcbcea03dc3bae3dbf19cce66a328c836e524e3"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 49,
+        "sha256": "74be2ae7078c0b38bc52f4c7232180ed573c02b80337a505ea3d493a0d426309"
+      },
+      "tool_call_count": 4
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 129,
+        "sha256": "9c8e2e263bfb49435ef5d9195ed249f0e9fa56de5e3bb2da1728a7b0aaa23c08"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 124,
+        "sha256": "f0ea9eee066b47d94ea4eace82f5c5789219a26fba13bdeff9f9e4e366a80737"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 124,
+        "sha256": "da522209906d08152e739f64b0af98b60d151c801a3c9b2bc72dab40694aa1cb"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 131,
+        "sha256": "d6049b1991330f4b7bb7f5e2e62162d14c7b093e917e462361eee92dc221954c"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 8
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 436,
+        "sha256": "071edf1de299ca2432e6d60663f133d963ffa9988dd726fb0ed2b6352bb7ce16"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 461,
+        "sha256": "be6c1ceb9e293945190d57d83809a851c56df26d1c007cb8823cc65f22b987b7"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 379,
+        "sha256": "30b5d93657bc75e45e822cb74059a7d40bb4527ba92403d48fd473ce42fbe05e"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 422,
+        "sha256": "be8e7df850d9529bb58763461b0623777df0a776d91951e3863458fedeb1bc15"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 430,
+        "sha256": "3fc4183805be55e56a5e65ac77491cdf97957f93671cd2a7e8437f933ca81d45"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 407,
+        "sha256": "8af900e6583daa46ad4c889a9ce7d06c087733a68c45765d1f7b0fe82cd3d12e"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 391,
+        "sha256": "975dd5659d3224541e7cfee208e20a04cf8bf0464311f7f0043a3e1b3360dc38"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 370,
+        "sha256": "0cd769df404af889d7e5e835cf3e129eeb185482478894466edb2c4fd0ee6762"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "task",
+    "cad_get_model_summary",
+    "cad_get_assembly_tree",
+    "cad_get_parts",
+    "cad_get_contact_pairs",
+    "cad_render_part_multiview",
+    "cad_render_contact_pair_multiview",
+    "cad_render_view",
+    "cad_render_section_view",
+    "cad_render_move_preview",
+    "evidence_gate_register_evidence",
+    "evidence_gate_open_candidate",
+    "evidence_gate_should_request_visual",
+    "evidence_gate_record_visual_attempt",
+    "evidence_gate_get_candidate_states",
+    "evidence_gate_validate_plan_json"
+  ],
+  "request_body_sha256": "3a0e7c6e1fd044f621ea03487bd5d3fa7bcfdf1ecc85346837981ab61ed3dd63",
+  "http_status": 200,
+  "latency_to_headers_s": 2.7081959000206552,
+  "reply": {
+    "id": "88859203-5a3f-4cf6-b100-2722cf834cd0",
+    "object": "chat.completion",
+    "created": 1797053163,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_Qw8ebLGvdSWdWyPdk9WI3580",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_should_request_visual",
+                "arguments": "{\"candidate_id\": \"cand-base-node2\", \"evidence_ids_json\": \"[\\\"ev-L1-assembly-tree\\\",\\\"ev-LKG-bom-mapping\\\",\\\"ev-LKG-mating\\\",\\\"ev-L2-ves-scout-iso\\\"]\"}"
+              }
+            },
+            {
+              "index": 1,
+              "id": "call_01_6VayRePEWblZBaTGhUkv7960",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_should_request_visual",
+                "arguments": "{\"candidate_id\": \"cand-nut-node3\", \"evidence_ids_json\": \"[\\\"ev-LKG-mating\\\",\\\"ev-LKG-bom-mapping\\\",\\\"ev-L3-contact-pairs\\\",\\\"ev-L1-assembly-tree\\\"]\"}"
+              }
+            },
+            {
+              "index": 2,
+              "id": "call_02_AB7COjbVcOk7v08RprH18073",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_should_request_visual",
+                "arguments": "{\"candidate_id\": \"cand-movjaw-node4\", \"evidence_ids_json\": \"[\\\"ev-LKG-mating\\\",\\\"ev-L3-contact-pairs\\\",\\\"ev-L2-ves-scout-iso\\\",\\\"ev-L2-pfa-node4\\\"]\"}"
+              }
+            },
+            {
+              "index": 3,
+              "id": "call_03_6omGWYZDKDTCeHbSb87s1825",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_should_request_visual",
+                "arguments": "{\"candidate_id\": \"cand-spindle-node12\", \"evidence_ids_json\": \"[\\\"ev-LKG-mating\\\",\\\"ev-L3-contact-pairs\\\",\\\"ev-L2-ves-scout-iso\\\",\\\"ev-L1-assembly-tree\\\"]\"}"
+              }
+            },
+            {
+              "index": 4,
+              "id": "call_04_jKvinJUhsU98cO9BhS7B9145",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_should_request_visual",
+                "arguments": "{\"candidate_id\": \"cand-endstack\", \"evidence_ids_json\": \"[\\\"ev-LKG-mating\\\",\\\"ev-L3-contact-pairs\\\",\\\"ev-L2-ves-scout-iso\\\",\\\"ev-L1-assembly-tree\\\"]\"}"
+              }
+            },
+            {
+              "index": 5,
+              "id": "call_05_iVCX9XdLcRhSFCzWHldK6717",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_should_request_visual",
+                "arguments": "{\"candidate_id\": \"cand-jawplates\", \"evidence_ids_json\": \"[\\\"ev-LKG-mating\\\",\\\"ev-LKG-params\\\",\\\"ev-L3-contact-pairs\\\",\\\"ev-L2-ves-scout-iso\\\"]\"}"
+              }
+            },
+            {
+              "index": 6,
+              "id": "call_06_7vLB6h2b808OlJeeSPIt8697",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_should_request_visual",
+                "arguments": "{\"candidate_id\": \"cand-jawplate-screws\", \"evidence_ids_json\": \"[\\\"ev-LKG-mating\\\",\\\"ev-LKG-params\\\",\\\"ev-LKG-actions-tools\\\",\\\"ev-L3-contact-pairs\\\"]\"}"
+              }
+            },
+            {
+              "index": 7,
+              "id": "call_07_lEe9wYntHhfBsuvIAEbI1918",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_should_request_visual",
+                "arguments": "{\"candidate_id\": \"cand-special-screw-node11\", \"evidence_ids_json\": \"[\\\"ev-LKG-mating\\\",\\\"ev-LKG-bom-mapping\\\",\\\"ev-L3-contact-pairs\\\"]\"}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 56011,
+      "completion_tokens": 710,
+      "total_tokens": 56721,
+      "prompt_tokens_details": {
+        "cached_tokens": 54784
+      },
+      "prompt_cache_hit_tokens": 54784,
+      "prompt_cache_miss_tokens": 1227
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 2.7086450000060722
+}

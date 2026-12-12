@@ -1,0 +1,28 @@
+{
+  "status": "Rejected",
+  "triggered": true,
+  "path": {
+    "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/non_admitted_geometry/geo_report.json",
+    "sha256": "b1d6794a244394f9dedc1818d471508afbcf19dc3e07eac9a6bd4010ef398faa",
+    "bytes": 27552
+  },
+  "wall_s": 8.092231200018432,
+  "candidate_id": "p3-vise-step-3",
+  "source_step_id": "step-3",
+  "sample_count": 161,
+  "first_interference_offset_mm": 34.0,
+  "max_interference_volume_mm3": 2434.3556179031134,
+  "interfering_pairs": [
+    [
+      "node-3",
+      "node-4"
+    ]
+  ],
+  "tested_moving_part_ids": [
+    "node-4"
+  ],
+  "tested_static_part_ids": [
+    "node-2",
+    "node-3"
+  ]
+}

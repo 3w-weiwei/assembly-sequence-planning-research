@@ -1,0 +1,997 @@
+{
+  "schema_version": "step-to-process/assembly-plan/v1",
+  "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+  "model_summary": "Machine bench vise (机用平口虎钳): fixed seat base, moving jaw on guide, nut block driven by spindle, jaw plates and screws, spindle retained by ring/washer/pin. Sequence derived from BOM, geometry bboxes, nominal contact candidates and design text; no CAD interference check performed.",
+  "part_analyses": [
+    {
+      "part_id": "node-2",
+      "name": "固定钳身"
+    },
+    {
+      "part_id": "node-3",
+      "name": "螺母"
+    },
+    {
+      "part_id": "node-4",
+      "name": "活动钳身"
+    },
+    {
+      "part_id": "node-5",
+      "name": "护口板１"
+    },
+    {
+      "part_id": "node-6",
+      "name": "螺丝钉1"
+    },
+    {
+      "part_id": "node-7",
+      "name": "螺丝钉2"
+    },
+    {
+      "part_id": "node-8",
+      "name": "护口板2"
+    },
+    {
+      "part_id": "node-9",
+      "name": "螺丝钉3"
+    },
+    {
+      "part_id": "node-10",
+      "name": "螺丝钉4"
+    },
+    {
+      "part_id": "node-11",
+      "name": "螺钉"
+    },
+    {
+      "part_id": "node-12",
+      "name": "螺杆"
+    },
+    {
+      "part_id": "node-13",
+      "name": "垫圈"
+    },
+    {
+      "part_id": "node-14",
+      "name": "圆环"
+    },
+    {
+      "part_id": "node-15",
+      "name": "Backup of 圆杆"
+    },
+    {
+      "part_id": "node-16",
+      "name": "垫圈1"
+    }
+  ],
+  "evidence_trace": [
+    {
+      "evidence_id": "ev-bom",
+      "source_tool": "input_assembly_drawing_bom",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "BOM lists fixed seat, 2 jaw plates, special screw, moving jaw, washer, ring, pin 4x20, spindle, nut block, 4x M8x18 screws, washer; spindle passes through seat and nut block, pin through ring/spindle.",
+      "source_locator": "AssemblyDrawing:BOM"
+    },
+    {
+      "evidence_id": "ev-p10",
+      "source_tool": "input_design_text",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "Vise composed of 躯座/固定钳身, 活动钳口, 螺母, 螺杆; guide-rail and jaw perpendicularity/parallelism requirements stated.",
+      "source_locator": "Design:p10"
+    },
+    {
+      "evidence_id": "ev-p27",
+      "source_tool": "input_design_text",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "Assembly tech requirements: clean parts, no burrs, lubricate moving contact surfaces, accurate relative positions.",
+      "source_locator": "Design:p27"
+    },
+    {
+      "evidence_id": "ev-p28",
+      "source_tool": "input_design_text",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "Screw/bolt fastening rules: no impact, torque wrench where specified, cross/symmetric progressive tightening, 1-2 thread protrusion.",
+      "source_locator": "Design:p28"
+    },
+    {
+      "evidence_id": "ev-small",
+      "source_tool": "input_small_parts",
+      "evidence_level": "L0_metadata_fact",
+      "summary": "Washer OD24/bore13/t4; ring has paired Ø4 pin hole; screw M10x1-5g6g; item11 washer OD30/bore19/t4.",
+      "source_locator": "SmallParts:5,6,3; SmallParts:11"
+    },
+    {
+      "evidence_id": "ev-geo",
+      "source_tool": "input_occurrence_bboxes",
+      "evidence_level": "L1_geometry_fact",
+      "summary": "Bboxes: spindle along X (x -91..119, z 32..54); nut block near x -36..2 z12..58; moving jaw x -56..8 z0..36; ring/washer at spindle ends x -87..-73 and 77..81.",
+      "source_locator": "occurrences"
+    },
+    {
+      "evidence_id": "ev-contact",
+      "source_tool": "input_nominal_contact_candidates",
+      "evidence_level": "L3_heuristic_candidate",
+      "summary": "Candidate mates: spindle-nut, spindle-seat, spindle-ring, spindle-washer, nut-moving jaw, moving jaw-seat, jaw plate-screw, jaw plate-seat, screw-nut.",
+      "source_locator": "nominal_contact_candidates"
+    }
+  ],
+  "constraint_dag": {
+    "nodes": [
+      {
+        "node_id": "n-base",
+        "label": "Place fixed seat base"
+      },
+      {
+        "node_id": "n-nut",
+        "label": "Insert nut block into seat cavity"
+      },
+      {
+        "node_id": "n-movjaw",
+        "label": "Mount moving jaw on guide"
+      },
+      {
+        "node_id": "n-spindle",
+        "label": "Insert spindle through seat and nut"
+      },
+      {
+        "node_id": "n-ring",
+        "label": "Fit ring and backup rod on spindle tail"
+      },
+      {
+        "node_id": "n-washer",
+        "label": "Fit washer on spindle head"
+      },
+      {
+        "node_id": "n-pin",
+        "label": "Insert pin through ring/spindle"
+      },
+      {
+        "node_id": "n-plates",
+        "label": "Attach jaw plates"
+      },
+      {
+        "node_id": "n-screws",
+        "label": "Fasten jaw plate screws"
+      },
+      {
+        "node_id": "n-setscrew",
+        "label": "Tighten special screw"
+      },
+      {
+        "node_id": "n-inspect",
+        "label": "Inspection and function test"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "e1",
+        "source": "n-base",
+        "target": "n-nut",
+        "dependency_type": "spatial_precedence",
+        "rationale": "Nut block sits in seat cavity; seat must be placed first.",
+        "evidence_ids": [
+          "ev-geo",
+          "ev-contact"
+        ],
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "confidence": "Medium"
+      },
+      {
+        "edge_id": "e2",
+        "source": "n-base",
+        "target": "n-movjaw",
+        "dependency_type": "spatial_precedence",
+        "rationale": "Moving jaw rides on seat guide rails.",
+        "evidence_ids": [
+          "ev-geo",
+          "ev-contact"
+        ],
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "confidence": "Medium"
+      },
+      {
+        "edge_id": "e3",
+        "source": "n-nut",
+        "target": "n-spindle",
+        "dependency_type": "mating_sequence",
+        "rationale": "Spindle threads must engage nut block; nut must be in place.",
+        "evidence_ids": [
+          "ev-bom",
+          "ev-contact"
+        ],
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "confidence": "Medium"
+      },
+      {
+        "edge_id": "e4",
+        "source": "n-movjaw",
+        "target": "n-spindle",
+        "dependency_type": "mating_sequence",
+        "rationale": "Spindle passes through moving jaw region and nut; jaw must be positioned.",
+        "evidence_ids": [
+          "ev-geo",
+          "ev-contact"
+        ],
+        "constraint_strength": "soft",
+        "confidence": "Low"
+      },
+      {
+        "edge_id": "e5",
+        "source": "n-spindle",
+        "target": "n-ring",
+        "dependency_type": "fastener_after",
+        "rationale": "Ring and backup rod mount on spindle tail after spindle insertion.",
+        "evidence_ids": [
+          "ev-bom",
+          "ev-geo"
+        ],
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "confidence": "Medium"
+      },
+      {
+        "edge_id": "e6",
+        "source": "n-spindle",
+        "target": "n-washer",
+        "dependency_type": "fastener_after",
+        "rationale": "Washer fits on spindle head after insertion.",
+        "evidence_ids": [
+          "ev-bom",
+          "ev-geo"
+        ],
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "confidence": "Medium"
+      },
+      {
+        "edge_id": "e7",
+        "source": "n-ring",
+        "target": "n-pin",
+        "dependency_type": "mating_sequence",
+        "rationale": "Pin passes through ring/spindle; ring must be fitted first.",
+        "evidence_ids": [
+          "ev-bom",
+          "ev-small"
+        ],
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "confidence": "Medium"
+      },
+      {
+        "edge_id": "e8",
+        "source": "n-movjaw",
+        "target": "n-plates",
+        "dependency_type": "spatial_precedence",
+        "rationale": "Jaw plates mount on jaw faces; jaws must be assembled.",
+        "evidence_ids": [
+          "ev-geo",
+          "ev-contact"
+        ],
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "confidence": "Medium"
+      },
+      {
+        "edge_id": "e9",
+        "source": "n-plates",
+        "target": "n-screws",
+        "dependency_type": "fastening_prerequisite",
+        "rationale": "Screws fasten jaw plates after plates seated.",
+        "evidence_ids": [
+          "ev-bom",
+          "ev-p28"
+        ],
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "confidence": "High"
+      },
+      {
+        "edge_id": "e10",
+        "source": "n-screws",
+        "target": "n-setscrew",
+        "dependency_type": "fastening_prerequisite",
+        "rationale": "Special screw final tightening after plate screws per symmetric tightening rule.",
+        "evidence_ids": [
+          "ev-p28",
+          "ev-small"
+        ],
+        "constraint_strength": "soft",
+        "confidence": "Low"
+      },
+      {
+        "edge_id": "e11",
+        "source": "n-pin",
+        "target": "n-inspect",
+        "dependency_type": "quality_gate_precedence",
+        "rationale": "Function/inspection after all mechanical assembly complete.",
+        "evidence_ids": [
+          "ev-p10",
+          "ev-p27"
+        ],
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "confidence": "Medium"
+      }
+    ],
+    "unresolved_cycles": []
+  },
+  "sequence_steps": [
+    {
+      "step_id": "s1",
+      "label": "Place fixed seat base",
+      "operation": "Load and orient 固定钳身 on workstation fixture, bottom face down",
+      "process_primitive": "loading",
+      "interface_spec": {
+        "base_part_ids": [],
+        "moving_part_ids": [
+          "node-2"
+        ],
+        "expected_contact_or_mate": "seat bottom plane on fixture datum",
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            0,
+            -1
+          ],
+          "orientation_constraints": [
+            "bottom face down, guide rails up"
+          ],
+          "pose_confidence": "Medium",
+          "evidence_ids": [
+            "ev-geo"
+          ]
+        },
+        "verification_need": [
+          "seat seated flat on datum"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-bom"
+          ],
+          "B_M": [
+            "ev-geo"
+          ],
+          "F": [
+            "ev-contact"
+          ],
+          "Theta": [
+            "ev-geo"
+          ],
+          "Gamma": [
+            "ev-p27"
+          ]
+        }
+      },
+      "confidence": "Medium"
+    },
+    {
+      "step_id": "s2",
+      "label": "Insert nut block into seat cavity",
+      "operation": "Insert 螺母 into seat cavity aligned with spindle axis",
+      "process_primitive": "planar_mating",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-2"
+        ],
+        "moving_part_ids": [
+          "node-3"
+        ],
+        "expected_contact_or_mate": "nut block opposing-face candidate with seat (node-2::node-3)",
+        "pose_requirement": {
+          "insertion_axis": [
+            1,
+            0,
+            0
+          ],
+          "pose_confidence": "Low",
+          "evidence_ids": [
+            "ev-geo"
+          ]
+        },
+        "verification_need": [
+          "nut free to translate along guide, thread axis aligned to spindle bore"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-bom"
+          ],
+          "B_M": [
+            "ev-geo"
+          ],
+          "F": [
+            "ev-contact"
+          ],
+          "Theta": [
+            "ev-geo"
+          ],
+          "Gamma": [
+            "ev-p27"
+          ]
+        }
+      },
+      "prerequisites": [
+        "s1"
+      ],
+      "confidence": "Low",
+      "requires_geometric_validation": true
+    },
+    {
+      "step_id": "s3",
+      "label": "Mount moving jaw on guide",
+      "operation": "Slide 活动钳身 onto seat guide rails",
+      "process_primitive": "planar_mating",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-2"
+        ],
+        "moving_part_ids": [
+          "node-4"
+        ],
+        "expected_contact_or_mate": "moving jaw opposing-face candidate with seat (node-2::node-4)",
+        "pose_requirement": {
+          "insertion_axis": [
+            1,
+            0,
+            0
+          ],
+          "orientation_constraints": [
+            "jaw faces toward fixed jaw"
+          ],
+          "pose_confidence": "Low",
+          "evidence_ids": [
+            "ev-geo"
+          ]
+        },
+        "verification_need": [
+          "jaw slides freely on rails, no rocking"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-bom"
+          ],
+          "B_M": [
+            "ev-geo"
+          ],
+          "F": [
+            "ev-contact"
+          ],
+          "Theta": [
+            "ev-geo"
+          ],
+          "Gamma": [
+            "ev-p27"
+          ]
+        }
+      },
+      "prerequisites": [
+        "s1"
+      ],
+      "confidence": "Low",
+      "requires_geometric_validation": true
+    },
+    {
+      "step_id": "s4",
+      "label": "Insert spindle through seat and nut",
+      "operation": "Insert 螺杆 along +X through seat bore and nut block thread",
+      "process_primitive": "shaft_hole_insertion",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-2",
+          "node-3",
+          "node-4"
+        ],
+        "moving_part_ids": [
+          "node-12"
+        ],
+        "expected_contact_or_mate": "spindle-nut parallel-face/thread candidate (node-12::node-3); spindle-seat (node-12::node-2)",
+        "pose_requirement": {
+          "insertion_axis": [
+            1,
+            0,
+            0
+          ],
+          "required_rotation": "threaded rotation, turns unknown",
+          "pose_confidence": "Medium",
+          "evidence_ids": [
+            "ev-geo"
+          ]
+        },
+        "verification_need": [
+          "spindle engages nut thread and rotates freely"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-bom"
+          ],
+          "B_M": [
+            "ev-geo"
+          ],
+          "F": [
+            "ev-contact"
+          ],
+          "Theta": [
+            "ev-geo"
+          ],
+          "Gamma": [
+            "ev-p27"
+          ]
+        }
+      },
+      "prerequisites": [
+        "s2",
+        "s3"
+      ],
+      "confidence": "Medium",
+      "requires_geometric_validation": true
+    },
+    {
+      "step_id": "s5",
+      "label": "Fit ring and backup rod on spindle tail",
+      "operation": "Place 圆环 and Backup of 圆杆 onto spindle tail (-X end)",
+      "process_primitive": "cylindrical_insertion",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-12"
+        ],
+        "moving_part_ids": [
+          "node-14",
+          "node-15"
+        ],
+        "expected_contact_or_mate": "spindle-ring opposing-face candidate (node-12::node-14); ring-backup rod parallel candidate (node-14::node-15)",
+        "pose_requirement": {
+          "insertion_axis": [
+            1,
+            0,
+            0
+          ],
+          "pose_confidence": "Low",
+          "evidence_ids": [
+            "ev-geo"
+          ]
+        },
+        "verification_need": [
+          "ring seats against spindle shoulder, pin hole aligned"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-bom"
+          ],
+          "B_M": [
+            "ev-geo"
+          ],
+          "F": [
+            "ev-contact"
+          ],
+          "Theta": [
+            "ev-geo"
+          ],
+          "Gamma": [
+            "ev-p27"
+          ]
+        }
+      },
+      "prerequisites": [
+        "s4"
+      ],
+      "confidence": "Low"
+    },
+    {
+      "step_id": "s6",
+      "label": "Fit washer on spindle head",
+      "operation": "Place 垫圈 onto spindle head (+X end)",
+      "process_primitive": "cylindrical_insertion",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-12"
+        ],
+        "moving_part_ids": [
+          "node-13"
+        ],
+        "expected_contact_or_mate": "spindle-washer opposing-face candidate (node-12::node-13)",
+        "pose_requirement": {
+          "insertion_axis": [
+            -1,
+            0,
+            0
+          ],
+          "pose_confidence": "Low",
+          "evidence_ids": [
+            "ev-geo"
+          ]
+        },
+        "verification_need": [
+          "washer flat against spindle shoulder"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-bom"
+          ],
+          "B_M": [
+            "ev-geo"
+          ],
+          "F": [
+            "ev-contact"
+          ],
+          "Theta": [
+            "ev-geo"
+          ],
+          "Gamma": [
+            "ev-p27"
+          ]
+        }
+      },
+      "prerequisites": [
+        "s4"
+      ],
+      "confidence": "Low"
+    },
+    {
+      "step_id": "s7",
+      "label": "Insert pin through ring/spindle",
+      "operation": "Insert Ø4x20 pin through ring and spindle hole",
+      "process_primitive": "pin_insertion",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-12",
+          "node-14"
+        ],
+        "moving_part_ids": [
+          "node-16"
+        ],
+        "expected_contact_or_mate": "pin through ring/spindle paired Ø4 hole (BOM)",
+        "pose_requirement": {
+          "insertion_axis": [
+            0,
+            1,
+            0
+          ],
+          "pose_confidence": "Low",
+          "evidence_ids": [
+            "ev-small"
+          ]
+        },
+        "verification_need": [
+          "pin fully seated, ring axially retained"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-bom",
+            "ev-small"
+          ],
+          "B_M": [
+            "ev-geo"
+          ],
+          "F": [
+            "ev-contact"
+          ],
+          "Theta": [
+            "ev-geo"
+          ],
+          "Gamma": [
+            "ev-p28"
+          ]
+        }
+      },
+      "prerequisites": [
+        "s5"
+      ],
+      "confidence": "Low",
+      "requires_geometric_validation": true
+    },
+    {
+      "step_id": "s8",
+      "label": "Attach jaw plates",
+      "operation": "Seat 护口板１ on moving jaw and 护口板2 on fixed jaw",
+      "process_primitive": "planar_mating",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-2",
+          "node-4"
+        ],
+        "moving_part_ids": [
+          "node-5",
+          "node-8"
+        ],
+        "expected_contact_or_mate": "jaw plate opposing-face candidates with jaws (node-4::node-5, node-2::node-8)",
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            0,
+            -1
+          ],
+          "pose_confidence": "Low",
+          "evidence_ids": [
+            "ev-geo"
+          ]
+        },
+        "verification_need": [
+          "plate faces flush, screw holes aligned"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-bom"
+          ],
+          "B_M": [
+            "ev-geo"
+          ],
+          "F": [
+            "ev-contact"
+          ],
+          "Theta": [
+            "ev-geo"
+          ],
+          "Gamma": [
+            "ev-p27"
+          ]
+        }
+      },
+      "prerequisites": [
+        "s3"
+      ],
+      "confidence": "Medium"
+    },
+    {
+      "step_id": "s9",
+      "label": "Fasten jaw plate screws",
+      "operation": "Install 螺丝钉1/2 into 护口板１ and 螺丝钉3/4 into 护口板2, cross-tighten",
+      "process_primitive": "threaded_fastening",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-5",
+          "node-8"
+        ],
+        "moving_part_ids": [
+          "node-6",
+          "node-7",
+          "node-9",
+          "node-10"
+        ],
+        "expected_contact_or_mate": "screw-plate opposing-face candidates (node-5::node-6, node-5::node-7, node-8::node-9, node-8::node-10)",
+        "tooling_requirement": {
+          "gripper_type": "magnetic_driver",
+          "required_capabilities": [
+            "torque control",
+            "symmetric progressive tightening"
+          ],
+          "confidence": "Medium"
+        },
+        "verification_need": [
+          "screws flush, 1-2 thread protrusion, torque per spec"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-bom"
+          ],
+          "B_M": [
+            "ev-geo"
+          ],
+          "F": [
+            "ev-contact"
+          ],
+          "Theta": [
+            "ev-geo"
+          ],
+          "Gamma": [
+            "ev-p28"
+          ]
+        }
+      },
+      "prerequisites": [
+        "s8"
+      ],
+      "confidence": "Medium"
+    },
+    {
+      "step_id": "s10",
+      "label": "Tighten special screw",
+      "operation": "Install/tighten 螺钉 (M10x1) at nut block region",
+      "process_primitive": "threaded_fastening",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-3",
+          "node-4"
+        ],
+        "moving_part_ids": [
+          "node-11"
+        ],
+        "expected_contact_or_mate": "screw-nut parallel candidate (node-11::node-3); screw-jaw candidate (node-11::node-4)",
+        "tooling_requirement": {
+          "gripper_type": "magnetic_driver",
+          "required_capabilities": [
+            "torque control"
+          ],
+          "confidence": "Low"
+        },
+        "verification_need": [
+          "screw seated, no interference with spindle travel"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-bom",
+            "ev-small"
+          ],
+          "B_M": [
+            "ev-geo"
+          ],
+          "F": [
+            "ev-contact"
+          ],
+          "Theta": [
+            "ev-geo"
+          ],
+          "Gamma": [
+            "ev-p28"
+          ]
+        }
+      },
+      "prerequisites": [
+        "s2",
+        "s4"
+      ],
+      "confidence": "Low",
+      "requires_geometric_validation": true
+    },
+    {
+      "step_id": "s11",
+      "label": "Inspection and function test",
+      "operation": "Verify jaw parallelism, spindle rotation, jaw travel, appearance",
+      "process_primitive": "inspection",
+      "interface_spec": {
+        "base_part_ids": [
+          "node-2"
+        ],
+        "moving_part_ids": [],
+        "expected_contact_or_mate": null,
+        "verification_need": [
+          "jaw face parallelism",
+          "spindle free rotation",
+          "no burrs/damage"
+        ],
+        "field_evidence_ids": {
+          "prim": [
+            "ev-p10"
+          ],
+          "B_M": [
+            "ev-geo"
+          ],
+          "F": [
+            "ev-contact"
+          ],
+          "Theta": [
+            "ev-geo"
+          ],
+          "Gamma": [
+            "ev-p27"
+          ]
+        }
+      },
+      "prerequisites": [
+        "s6",
+        "s7",
+        "s9",
+        "s10"
+      ],
+      "confidence": "Medium"
+    }
+  ],
+  "subassemblies": [
+    {
+      "subassembly_id": "sub-spindle",
+      "label": "Spindle tail retention (ring+backup rod+pin)",
+      "parts": [
+        "node-12",
+        "node-14",
+        "node-15",
+        "node-16"
+      ],
+      "internal_step_ids": [
+        "s5",
+        "s7"
+      ],
+      "merge_step_id": "s4",
+      "rationale": "Ring/backup rod/pin mount on spindle tail; could be preassembled off-line but not tested.",
+      "evidence_ids": [
+        "ev-bom",
+        "ev-small"
+      ],
+      "confidence": "Low"
+    }
+  ],
+  "open_risks": [
+    {
+      "risk_id": "r1",
+      "description": "Preassembling ring/backup rod/pin on spindle before insertion may obstruct spindle passage through seat/nut; alternative not tested.",
+      "affected_parts": [
+        "node-12",
+        "node-14",
+        "node-15",
+        "node-16"
+      ],
+      "affected_steps": [
+        "s4",
+        "s5",
+        "s7"
+      ],
+      "evidence_ids": [
+        "ev-geo",
+        "ev-bom"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Check insertion clearance with preassembled tail."
+    },
+    {
+      "risk_id": "r2",
+      "description": "No CAD interference check performed; insertion axes inferred from bboxes only.",
+      "affected_parts": [
+        "node-3",
+        "node-4",
+        "node-12"
+      ],
+      "affected_steps": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "evidence_ids": [
+        "ev-geo"
+      ],
+      "severity": "High",
+      "recommended_review": "Run geometric feasibility check."
+    }
+  ],
+  "knowledge_gaps": [
+    {
+      "gap_id": "g1",
+      "target": "s4",
+      "reason": "Spindle thread engagement and insertion path not verified geometrically.",
+      "current_best_level": "L3_heuristic_candidate",
+      "evidence_ids": [
+        "ev-geo",
+        "ev-contact"
+      ],
+      "affected_parts": [
+        "node-3",
+        "node-12"
+      ],
+      "affected_steps": [
+        "s4"
+      ],
+      "missing_evidence": [
+        "CAD interference check",
+        "thread spec"
+      ],
+      "recommended_action": "human_review"
+    },
+    {
+      "gap_id": "g2",
+      "target": "s10",
+      "reason": "Special screw (M10x1) location/function ambiguous; contact candidates weak.",
+      "current_best_level": "L3_heuristic_candidate",
+      "evidence_ids": [
+        "ev-small",
+        "ev-contact"
+      ],
+      "affected_parts": [
+        "node-11"
+      ],
+      "affected_steps": [
+        "s10"
+      ],
+      "missing_evidence": [
+        "assembly drawing section for item 3"
+      ],
+      "recommended_action": "human_review"
+    }
+  ],
+  "global_assumptions": [
+    "Parts cleaned and lubricated per Design:p27 before assembly.",
+    "Torque values unknown; use appendix reference only if specified."
+  ],
+  "human_review_items": [
+    "Confirm spindle insertion direction and thread engagement.",
+    "Confirm special screw location and whether it is a locking screw."
+  ]
+}

@@ -90,6 +90,56 @@ V-G4a 的两次串行尝试在并行复试完成前均未写出最终报告。�
 <offline-python> -X utf8 raw_runs/p2/verify_delivery.py --check
 ```
 
+## P3 官方模型在线对照
+
+本批沿用已推送的 P2 确定性证据，以 `48e6240a7c85c5caf5eaf4e843a72c5a85ef3b51` 为起点。在线三组登记为 Single-LLM Raw、原生 STEP-Only Multi-Agent 和原生 Full。P2 上表的零次在线结果仍描述先前一批。请求只发至 `https://api.deepseek.com/chat/completions`，固定 `deepseek-flash`、`temperature=0`、`thinking=disabled`，单次最大输出 8,000 Token。官方定价页将此 ID 对应至 DeepSeek-V4.1-Flash-1017，现场保留提供方响应的原始 `model` 字段。[官方模型与费用](https://api-docs.deepseek.com/quick_start/pricing/) · [官方图片输入规范](https://api-docs.deepseek.com/guides/vision/)
+
+### Phase A
+
+两案均通过已有本机图库的只读连通检查、原生 CAD MCP 项目摘要和 Electron 单视图工具。虎钳和电池各取得一张可复核 PNG，并以 `image_url` 送进原生 `ChatOpenAI` 适配器的 JSON 预检请求，均 HTTP 200 并解析到期待值。两案分别通过原生函数选取与真实本地诊断工具往返，工具值均为 `ALPHA`。预检三次 API 壁钟分别为虎钳 0.874、0.499、0.543 s，电池 1.095、0.514、0.381 s。这是当前批次的新测结果，另记作者此前提供的联通、图片和工具实测。原 `start_server.py` 和 `cad_agent.py` 源码作为输入校验，在线通过同一原生图对象直接调用，未对外启动 LangGraph HTTP 服务。[虎钳预检](raw_runs/p3_online/runs/vise-preflight-01/status.json) · [电池预检](raw_runs/p3_online/runs/battery-preflight-01/status.json)
+
+### 方法与边界
+
+三组共用 STEP 实例清单、名义几何候选及生成问题。Raw 和 Full 可用公开源文本，原生 `STEP_ONLY` 按其证据隔离规则仅接收 STEP，且未启用图库连接配置。Raw 独立一次请求，提示包含统一版本 Schema。两种原生方法从对应运行副本导入 `cad_agent.step_only_agent` 与 `cad_agent.agent`，使用项目自身 `AgentMode`、子智能体和证据门。Schema 验证在产物层统一，native 模式还沿用其内置结构提示，兼容差异单列。原生组使用 22 次模型请求上限、图递归上限 28 和串行工具。原生图墙钟软上限 420 s，OCC 子进程另限 175 s。请求均保留输入块哈希、调用模型、工具名、返回内容与实际 usage。
+
+薄包装注入经过验证的官方 Chat Completions 客户端，将原生文件工作区和运行记录定向到实验临时目录，禁用 shell 与外部遥测。CAD MCP 使用同一实际 STEP 缓存的校验副本，允许本地只读工具并启用内联图片。当 MCP 返回图片块时，包装在同一工具结果之后增加带校验哈希的官方 `image_url` 消息。动态图谱只开放项目内置 KRA 查询工具，移除了任意 Cypher 工具。包装不改仓库实现或原始 CAD 输入。原始候选与门后产物独立保存，GeoGate 仅执行从本轮候选映射出的有明确运动集合和环境的离散平移，历史 V-G1/V-G3/B-G1-S6 仅用于论文背景与范围对照。
+
+复算规则以 `moving_part_ids` 为实例计数单位，覆盖分母为 15 和 19。DAG 区分空图、缺失端点、有效硬边和循环的强连通分量。辅助和独立的非装配活动按原语及标签检查。五字段分母为有效步骤对象数，分别记录具体填写、明示待核和可匹配来源的字段。来源匹配是可追溯性审计，数值语义还需核对原文。参数规则标记输出位置和值，分列待定、明确假设、未核证、缺少可追溯证据和核实构造项。保留全部逐项证据。[评分入口](raw_runs/p3_online/evaluate_online_comparison.py)
+
+### 首轮故障与有限恢复
+
+首轮两案 Full 的前 22 次请求均 HTTP 200。长工具链用完外层请求预算，图未返回可解析计划。SDK 外层将取证预算中止包装成 `APIConnectionError`。原始日志里的模型回复和图像入模仍可查。早期跟踪钩子对 LangGraph `Command` 序列化不完整，缺失的工具事件不能由请求日志补成确证执行。首轮 Raw 两案均产生回复，提供方 `finish_reason=length` 且报告 8,000 输出 Token，保存截断的原始字符串，未补齐 JSON。虎钳原生 STEP-Only 首轮已实际调用 PFA、VES、EvidenceGate；最后的证据门验证函数参数在长度上限处截断，未得到可解析候选。
+
+恢复尝试保留原模型、温度、Schema 和外层预算。Raw 在提示中明确压缩可选输出。原生图仍执行原来的任务工具和子智能体，增加每角色的工具轮次上限，KRA 为 4、PFA/VES 为 3、APO 为 7，然后由同一角色基于已有观察输出。包装将 SDK 的 `max_completion_tokens` 参数名映射成官方 `max_tokens`，8,000 值不变。若原生图完整返回了已执行的子智能体观察却没有可解析候选，剩余预算可用于一次同模型紧凑 JSON 收尾，仍独立调用项目 EvidenceGate。首轮和恢复分别记录，调用和 Token 累计以实际轨迹为准。
+
+### Phase B 与 C 结果
+
+六组首轮均已实际运行。全批共 14 次组内尝试，发出 155 次规划或恢复请求，均 HTTP 200。另有 6 次 HTTP 200 的 Phase A 预检请求。按官方返回的缓存命中、未命中与输出 Token 分项和发布的非高峰费率估计，规划及恢复约 US$0.350。费用为据用量估算。下表的耗时和 Token 为每组表述所依据的末次尝试，原始失败与其他尝试全部保留。[完整运行与计量表](raw_runs/p3_online/online_comparison.csv) · [逐项评分与调用记录](raw_runs/p3_online/online_comparison.json)
+
+| 案例 | 方法 | 尝试 / Schema 合规 / 留存 | 覆盖 | DAG 节点 / 有效边 / 循环分量 | 末次壁钟 s | 请求 / Token | 图像块 | 末次门控 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| 虎钳 | Raw | 3 / 1 / 1 | 15/15 | 11 / 11 / 0 | 14.642 | 1 / 17,153 | 0 | 两道门按方法禁用 |
+| 虎钳 | STEP-Only | 2 / 1 / 0 | 15/15 | 15 / 15 / 0 | 106.625 | 16 / 418,926 | 18 | EvidenceGate 13 项，保留降级候选 |
+| 虎钳 | Full | 2 / 1 / 0 | 14/15 | 10 / 10 / 0 | 187.864 | 22 / 651,864 | 11 | GeoGate 拒绝，EvidenceGate 4 项 |
+| 电池 | Raw | 3 / 1 / 1 | 19/19 | 12 / 11 / 0 | 14.202 | 1 / 18,778 | 0 | 两道门按方法禁用 |
+| 电池 | STEP-Only | 2 / 1 / 0 | 19/19 | 7 / 6 / 0 | 92.717 | 16 / 456,508 | 11 | EvidenceGate 7 项，保留降级候选 |
+| 电池 | Full | 2 / 0 / 0 | 未通过 Schema | 无合规 DAG | 145.779 | 22 / 859,461 | 11 | 早期无效候选另做 OCC，未进入最终计划 |
+
+两案 Raw 的第二次回复也在 8,000 Token 截断，第三次通过限制冗余字段取得合规结果。两案原生 STEP-Only 的实际请求和工具日志均未发现 KRA 暴露或调用。Full 两案的工具跟踪包含 KRA/Neo4j、PFA 和 VES，图像块计数来自实际官方请求，可用请求记录与 PNG 哈希对应。多轮请求可能重复传同一截图，表中计数按实际传入的块数。终态留存仅指按该方法规则留存的结构化输出，Raw 的范围错误照常计入评分。
+
+虎钳 Full 合规候选把螺母块排在活动钳身之前，遗漏 `node-15`。实测按模型指定的 `−Z` 方向，运动 `node-4`，静态 `node-2/node-3`。161 个位姿中，首碰剩余 57 mm，首碰对象为 `node-2/node-4` 与 `node-3/node-4`，最大交集 65,599.929 mm³。此前未达到 Schema 的同轮候选另以 STEP 的 `+X` 导向检验，首碰剩余 34 mm，`node-3/node-4`，最大交集 2,434.356 mm³。两次均有独立运行记录。模型的文字提出了别的预装阻挡假设，三件预装的精确识别和 S6→S7 纠偏均无证据。三组代表候选均未同时保留大垫圈外径 ⌀30 与 ⌀28 mm。[虎钳 Full 门控](raw_runs/p3_online/runs/vise-full-02/schema_continuation.json) · [本轮布尔采样](raw_runs/p3_online/runs/vise-full-02/geo_report.json) · [证据门输出](raw_runs/p3_online/runs/vise-full-02/native_evidencegate_review.json)
+
+电池 Full 第二次从原生观察得到的初稿仍有 70 处统一 Schema 错误，两次预算内收尾分别在长度上限和有语法错误的返回时终止。针对初稿已明确的线束隔离板运动对象与前序实例，单独从 `−Y` 外侧沿 `+Y` 实测 31 点。首个超阈值位姿是名义位姿，`node-21` 与 11 个电芯相交 531.660 mm³。保留体积、配对和实例角色映射。这个结果属于 P3 的未准入候选补测，历史 P2 与在线候选各有独立采样。连续首碰、压合与焊接的工艺可行性未测。[电池初稿](raw_runs/p3_online/runs/battery-full-02/candidate.json) · [失效的最后一次回复记录](raw_runs/p3_online/runs/battery-full-02/22-schema-continuation_retry.json) · [补测入口和结果](raw_runs/p3_online/runs/battery-full-02/non_admitted_geometry/status.json)
+
+电池 Raw 把七个非装配工位都作为独立步骤，重复将 10 个电芯计为移动件，P5 未拆开。电池 STEP-Only 有一个上料独立步骤，P5 同样未按两对实例拆分。虎钳 Raw 混入终检，且将小垫圈 `node-16` 用作销。数值规则在末次可解析候选的受检范围内未标出无可追溯证据的数值条目。该范围是所列单位与字段，整体参数编造数留空以区别无法取证。电池 Raw 有两处无法匹配来源的 High 声明。各组的五字段填充、明示待定、字段溯源和证据分子分母在 JSON 逐项保存。[人工核对条目](raw_runs/p3_online/manual_review.json) · [统一评分结果](raw_runs/p3_online/online_comparison.json)
+
+本批最终验证通过 `p3_online` 复算器和跨批清单核对。每组逐次记录在 `raw_runs/p3_online/runs/`。P2 旧清单复算入口针对其提交，当前分支用以下命令校验全量 P0–P3 产物。
+
+```text
+<offline-python> -X utf8 raw_runs/p3_online/evaluate_online_comparison.py --check
+<offline-python> -X utf8 raw_runs/p3_online/verify_online.py --check
+```
+
 上例 `raw_runs/` 为本交付目录中的路径前缀。`probe_host.ps1` 接收 `-Archive`、`-CaseRoot`、`-Output`。逐采样报告在 [raw_runs/geometry](raw_runs/geometry/) 和 [raw_runs/geometry_independent](raw_runs/geometry_independent/)，独立计时、判定、首碰位姿和对象对可由 [geometry_table.csv](raw_runs/geometry_table.csv) 及汇总 JSON 重算。
 
 ## P2 模型能力诊断

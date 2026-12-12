@@ -1,0 +1,180 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_completion_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 20420,
+          "sha256": "382c8a4adfd0d028f2862054c97e846ba20ee0ce1f75f8cdffde31fdb363b830"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 625,
+        "sha256": "793423754c1c57e3930b709b00db0690409e002899235e6f4ba3ed9058c90c2f"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 71,
+        "sha256": "eb8376c4d90241cb973bf6b5896b3dc865dc6b5e36607f80724e61baa6b194d2"
+      },
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 1773,
+        "sha256": "ceaf2c0de7956c20627b1f7196aa77512002a2b5970fb17643eaf3e0724492e1"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 3016,
+          "sha256": "cf856871d1a754fc6f8e0eb9071022c1d8e4ddaa29167e999a1720cf4a06af89"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "characters": 77,
+          "sha256": "a99155f92ce8c23f1922a21bdb958d0927317b3c80bcfe79eef72ad877d57a51"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 2328,
+          "sha256": "0d5c874ef5cee3f93428f70b049fd187830df5cc06ee417f01ac514f6e4fbe9c"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 2842,
+          "sha256": "b3b16507cb8b0804141b1ad2d705929feff61e2cf80582129e627114a53132fb"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 1868,
+          "sha256": "76fdaef116d72f6714c98610298ee6bd244ff4986f05e8e8219ce125713666ab"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 2669,
+          "sha256": "7c7d633b896f6f32972f25cbbf4a509b1b26035e17320b4afc4692f0fee9a53e"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 2021,
+          "sha256": "5e49972216f1c507b40a79c402b0511ae805c1723efffaf72d44ac278c4db199"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 4555,
+          "sha256": "922ce10dc12d4bd9238b0ce250fa40c56e216659f19082cfd92676e852d24101"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 5452,
+          "sha256": "a554bab7afb92e7d2411dd4650d5e3307b602101e90abd126c28846b976f85d3"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 4797,
+          "sha256": "35e8238d20c3f59206b51a0ad85debdbaf25df6d1b604ea2fdf73846c4934034"
+        }
+      ],
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "cad_render_part_multiview"
+  ],
+  "request_body_sha256": "f9ba7c439e979c32c47f7b07bc2b8a06b2e6bfcea4eab362e3a74995776dd7d1",
+  "http_status": 200,
+  "latency_to_headers_s": 11.973645399993984,
+  "reply": {
+    "id": "0427808d-b452-4fa1-9d49-e93e001b4adb",
+    "object": "chat.completion",
+    "created": 1797051716,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"schema_version\":\"step-to-process/part-feature/v1\",\"project_id\":\"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\",\"part_id\":\"node-4\",\"part_name\":\"活动钳身\",\"geometric_class\":\"block\",\"assembly_features\":[{\"feature_type\":\"planar_surface\",\"description\":\"Large flat top/bottom faces dominate the part; the largest planar face is the main reference plane.\",\"location_hint\":\"top and bottom faces\",\"evidence\":[\"top view shows a large continuous rectangular face\",\"front_high and right_high views show flat slab-like top\",\"compactPart max_plane_area=4085.42 (mesh_heuristic)\"],\"confidence\":\"High\",\"evidence_level\":\"L2_visual_artifact\"},{\"feature_type\":\"cylindrical_surface\",\"description\":\"Several cylindrical faces are present (10 cylinder faces, radii approx 5.0/6.1/8.6/13.4 mm), consistent with a jaw-body bore and small pin/boss features.\",\"location_hint\":\"side wall and internal region\",\"evidence\":[\"compactPart cylinder_face_count=10, cylinder_radii=[5.0225,6.1458,8.5598,13.4176] (mesh_heuristic)\",\"small protrusions visible on the left side wall in top and front_high views\"],\"confidence\":\"Medium\",\"evidence_level\":\"L1_geometry_fact\"},{\"feature_type\":\"boss\",\"description\":\"Small cylindrical protrusions appear on one side wall, likely pin/boss-like locating features.\",\"location_hint\":\"left side wall\",\"evidence\":[\"top view shows three small bumps along the left edge\",\"front_high view shows a small protrusion at the left end\"],\"confidence\":\"Low\",\"evidence_level\":\"L2_visual_artifact\"},{\"feature_type\":\"step\",\"description\":\"The part is not a plain rectangular slab; the front view shows a narrower section at one end, suggesting a stepped or reduced-width region.\",\"location_hint\":\"one end of the long axis\",\"evidence\":[\"front view shows a thinner protruding segment at the left end\",\"back view shows a corresponding small protrusion at the right end\"],\"confidence\":\"Medium\",\"evidence_level\":\"L2_visual_artifact\"},{\"feature_type\":\"hole\",\"description\":\"A bore/hole is likely present given the cylindrical face set, but no hole is unambiguously visible in the rendered views; no diameter is asserted.\",\"location_hint\":\"unknown\",\"evidence\":[\"compactPart cylinder_face_count=10 with multiple radii (mesh_heuristic)\"],\"confidence\":\"Low\",\"evidence_level\":\"L4_agent_inference\"},{\"feature_type\":\"orientation_feature\",\"description\":\"Asymmetric end features (protrusion on one end, small bosses on one side wall) break the otherwise slab-like symmetry and can serve as orientation cues.\",\"location_hint\":\"one end and one side wall\",\"evidence\":[\"front vs back views show the protrusion on opposite ends\",\"top view shows bosses only on the left edge\"],\"confidence\":\"Medium\",\"evidence_level\":\"L2_visual_artifact\"}],\"candidate_surfaces\":[{\"surface_label\":\"large flat top face\",\"role\":\"candidate_support_surface\",\"geometry_type\":\"planar\",\"quality\":\"good\",\"reason\":\"Largest continuous planar region; visually flat and unobstructed, suitable as a locating/support datum candidate.\",\"risks\":[\"flatness and surface finish not verified\",\"may be a functional sliding surface\"],\"confidence\":\"Medium\",\"evidence_level\":\"L2_visual_artifact\"},{\"surface_label\":\"large flat bottom face\",\"role\":\"candidate_support_surface\",\"geometry_type\":\"planar\",\"quality\":\"good\",\"reason\":\"Opposite large planar face; plausible primary support plane.\",\"risks\":[\"flatness not verified\",\"relationship to assembly datum unknown\"],\"confidence\":\"Medium\",\"evidence_level\":\"L2_visual_artifact\"},{\"surface_label\":\"long side wall (front/back)\",\"role\":\"candidate_grasp_surface\",\"geometry_type\":\"planar\",\"quality\":\"usable\",\"reason\":\"Long straight planar side walls give a wide parallel-jaw contact area.\",\"risks\":[\"may be a sliding/guiding surface in the vise assembly\",\"edge regions near bosses reduce usable area\"],\"confidence\":\"Medium\",\"evidence_level\":\"L2_visual_artifact\"},{\"surface_label\":\"end face with reduced-width protrusion\",\"role\":\"candidate_assembly_surface\",\"geometry_type\":\"planar\",\"quality\":\"usable\",\"reason\":\"End region appears to interface with an adjacent component (screw/nut or guide), making it a plausible mating face.\",\"risks\":[\"mating counterpart not confirmed\",\"protrusion geometry unclear from renders\"],\"confidence\":\"Low\",\"evidence_level\":\"L4_agent_inference\"},{\"surface_label\":\"cylindrical bore / boss surfaces\",\"role\":\"candidate_assembly_surface\",\"geometry_type\":\"cylindrical\",\"quality\":\"unknown\",\"reason\":\"Cylindrical faces suggest a bore or pin interface used for assembly location.\",\"risks\":[\"no diameter, fit, or tolerance asserted\",\"may be a clearance or threaded interface\"],\"confidence\":\"Low\",\"evidence_level\":\"L4_agent_inference\"},{\"surface_label\":\"small side-wall bosses\",\"role\":\"avoid_if_possible\",\"geometry_type\":\"cylindrical\",\"quality\":\"poor\",\"reason\":\"Small protruding features create local contact points and are poor grasp/support regions.\",\"risks\":[\"point loading on small features\",\"possible damage to locating features\"],\"confidence\":\"Low\",\"evidence_level\":\"L4_agent_inference\"}],\"symmetry_and_orientation\":{\"symmetry_type\":\"mirror\",\"main_axis\":[0,0,1],\"has_orientation_feature\":\"yes\",\"orientation_features\":[\"reduced-width protrusion at one end only\",\"small bosses on one side wall only\",\"asymmetric end treatment between front and back views\"],\"front_back_difference\":\"yes\",\"notes\":\"The slab is broadly mirror-symmetric about the mid-plane normal to the long axis, but the end protrusion and one-sided bosses break full symmetry, so the part is directionally constrained. compactPart reports has_main_axis=true with main_axis=z (mesh_heuristic).\",\"confidence\":\"Medium\",\"evidence_level\":\"L2_visual_artifact\"},\"dimensional_heuristics\":{\"bbox_aspect\":\"64 x 90 x 36 mm; aspect ratio about 2.5:1 (longest/shortest), moderately flat slab\",\"length_to_diameter_ratio\":null,\"max_plane_area_hint\":\"max_plane_area=4085.42 (mesh units, not calibrated to mm^2)\",\"cylindrical_surface_hint\":\"10 cylinder faces, radii approx 5.02/6.15/8.56/13.42, max_cylinder_length=20\",\"face_composition_hint\":\"47 faces total: 21 plane, 10 cylinder, 16 freeform\",\"method\":\"mesh_heuristic\",\"limitations\":[\"compactPart statistics are mesh heuristics, not metrology\",\"no face ids are reported by the tool, so surfaces are described by location only\",\"freeform face count of 16 may include tessellation artifacts on fillets\"],\"evidence_level\":\"L1_geometry_fact\"},\"clamping_strategy\":{\"predicted_category\":\"end_face_grasp_side_wall_assembly\",\"recommended_gripper_or_fixture\":[\"soft_parallel_gripper\",\"v_block\",\"flat_fixture_plate_with_clamps\"],\"candidate_grasp_surfaces\":[{\"surface_label\":\"long side walls (front/back)\",\"role\":\"candidate_grasp_surface\",\"geometry_type\":\"planar\",\"quality\":\"usable\",\"reason\":\"Wide parallel planar faces allow a parallel-jaw grip across the 64 mm width.\",\"risks\":[\"possible sliding/guiding function\",\"bosses on one side reduce clean contact area\"],\"confidence\":\"Medium\",\"evidence_level\":\"L4_agent_inference\"},{\"surface_label\":\"large flat top face\",\"role\":\"candidate_support_surface\",\"geometry_type\":\"planar\",\"quality\":\"good\",\"reason\":\"Best candidate for a stable support/locating plane during handling.\",\"risks\":[\"flatness unverified\"],\"confidence\":\"Medium\",\"evidence_level\":\"L4_agent_inference\"}],\"forbidden_or_uncertain_surfaces\":[{\"surface_label\":\"cylindrical bore / boss surfaces\",\"role\":\"avoid_if_possible\",\"geometry_type\":\"cylindrical\",\"quality\":\"unknown\",\"reason\":\"Likely functional locating interfaces; contact could affect fit.\",\"risks\":[\"fit-critical surfaces\",\"no tolerance data available\"],\"confidence\":\"Low\",\"evidence_level\":\"L4_agent_inference\"},{\"surface_label\":\"small side-wall bosses\",\"role\":\"avoid_if_possible\",\"geometry_type\":\"cylindrical\",\"quality\":\"poor\",\"reason\":\"Small features risk point loading and damage.\",\"risks\":[\"damage to locating features\"],\"confidence\":\"Low\",\"evidence_level\":\"L4_agent_inference\"}],\"required_process_inputs\":[\"material and surface finish of the sliding/guiding faces\",\"tolerance and fit class of the cylindrical bore/boss interfaces\",\"part mass and required handling force\",\"whether the large flat faces are functional sliding surfaces (contact restrictions)\",\"whether the part is magnetic (for magnetic fixturing feasibility)\"],\"rationale\":\"The part is a compact, moderately flat block with two large parallel planar faces and long straight side walls, which favors a parallel-jaw grip on the side walls with support on a large flat face. The one-sided bosses and single-end protrusion mean the part is directionally constrained, so orientation should be established from the end protrusion rather than assumed symmetric. Cylindrical features are treated as likely functional interfaces and are avoided as grasp points. This is a process inference only, not a geometric fact.\",\"confidence\":\"Low\",\"evidence_level\":\"L4_agent_inference\"},\"visual_evidence_paths\":[\"[local-path]\"],\"evidence_summary\":[\"Single cad_render_part_multiview call returned 8 views (front, front_right, right, back_right, back, top, front_high, right_high) at 256x256, all with has_image=true.\",\"bbox 64 x 90 x 36 mm, 47 faces, 1482 triangles, 1 solid.\",\"compactPart: 21 plane faces, 10 cylinder faces, 16 freeform faces, max_plane_area=4085.42, max_cylinder_length=20, max_cylinder_radius=13.4176, has_main_axis=true (main_axis=z).\",\"Top and front_high views show a large flat slab-like body with small protrusions along one side wall.\",\"Front and back views show a reduced-width protrusion at opposite ends, indicating an asymmetric end feature.\",\"Geometric class 'block' chosen because the largest face is planar and the bbox is not slender (aspect about 2.5:1) and cylindrical faces are not dominant (10/47).\"],\"uncertain_information\":[\"No face ids are reported by the render tool; all surface references are location-based only.\",\"Material, magnetism, stiffness, hardness, and surface roughness are unknown.\",\"Tolerances, fits, and any thread standard for the cylindrical features are unknown and not asserted.\",\"Assembly forces, clamping forces, and torque requirements are unknown.\",\"Whether the large flat faces are functional sliding surfaces (and thus contact-restricted) is unknown.\",\"Exact hole count, hole diameters, and whether holes are through or blind cannot be confirmed from the renders.\",\"The 16 freeform faces may be fillets or tessellation artifacts; their role is unclear.\"],\"final_note\":\"Block-class part analyzed from one 8-view render plus compactPart mesh heuristics. Geometric class and surface roles are heuristic; clamping strategy is L4 agent inference and requires process inputs (material, mass, tolerance, contact restrictions) before a fixture decision. No material, tolerance, force, or torque claims are made.\",\"confidence\":\"Medium\",\"evidence_level\":\"L2_visual_artifact\"}"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13006,
+      "completion_tokens": 2529,
+      "total_tokens": 15535,
+      "prompt_tokens_details": {
+        "cached_tokens": 10368
+      },
+      "prompt_cache_hit_tokens": 10368,
+      "prompt_cache_miss_tokens": 2638
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 11.97665299999062
+}

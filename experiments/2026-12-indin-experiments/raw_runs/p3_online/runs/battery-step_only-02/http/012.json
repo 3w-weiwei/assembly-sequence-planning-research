@@ -1,0 +1,297 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 18418,
+          "sha256": "d5968df1b7b75c8be0c10788ecfc360e6399db1ba90d31b115ebd2957a2ee11d"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 3083,
+          "sha256": "d37c8add813da00d592c5ae37c6628aceb7e577f6cd01563515ce96a1f4f2903"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 16412,
+        "sha256": "0977315be25de9e654186ec6a0bb065f671d51e7c55d1ad0dd2f5e4b64217da7"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 75,
+        "sha256": "e9f6936c36fa0c6a28184a55a208ea62a4608f90f756d50d2f46cc2f8eb49bcf"
+      },
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2913,
+        "sha256": "6ba5fb109fe37e54c1737ed52416212a7d5a9710b5d0bdf3aae46cd73c8aac29"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 986,
+          "sha256": "016f343f34fba0b859bc285f3544754e05d9f0f759e266a302a26458e532a770"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 13546,
+          "sha256": "6bf7175cb4d94fcaa3ea4800c2ff808443f5e9fd94a7a56789584bbb4d9bbada"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 41721,
+          "sha256": "ce7c70fffa79429bf9a7ef05ecad057da6ef823d99b5d0bdbbd949e92ec3f5aa"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 114,
+        "sha256": "ef463094b9116e9bdd040609c4d5cd163ce593228801b3cb47a353999f6e4796"
+      },
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 10381,
+        "sha256": "4cc618db4e881877093bc4ef1fa26de347340665ca5e47297873933b44d271ad"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 5413,
+        "sha256": "d09fd07247dd8d1b07295922f8b488659ac516fdd0bbaef0cca9264446715cf9"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 5
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 122,
+        "sha256": "896bb6a38b0d2cc95581a8cdcf3e280e0aa777ede25addf2a9d61cab6f253230"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 121,
+        "sha256": "2e9f8fc19c6fb5dcccabec045a040e684ee9e16a785378fd1398a337ea08b664"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 125,
+        "sha256": "96779783b009880003db32c8d24c13f20c0ee09bd26362a25027725ee526ddfe"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 126,
+        "sha256": "7ae8586e27e515b42e71248618eba18df6fb0ff6cac4beb8265703af47258acf"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 126,
+        "sha256": "6bc39007865178699dd997f6851ec4c41de05e2fd2179e8637fd1a8b25858bae"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "task",
+    "cad_get_model_summary",
+    "cad_get_assembly_tree",
+    "cad_get_parts",
+    "cad_get_contact_pairs",
+    "cad_render_part_multiview",
+    "cad_render_contact_pair_multiview",
+    "cad_render_view",
+    "cad_render_section_view",
+    "cad_render_move_preview",
+    "evidence_gate_register_evidence",
+    "evidence_gate_open_candidate",
+    "evidence_gate_should_request_visual",
+    "evidence_gate_record_visual_attempt",
+    "evidence_gate_get_candidate_states",
+    "evidence_gate_validate_plan_json"
+  ],
+  "request_body_sha256": "3757373d3827c63e38a9b794aa1dc3fde16f5e984529e050d3ba267049fba2c1",
+  "http_status": 200,
+  "latency_to_headers_s": 3.4867473999911454,
+  "reply": {
+    "id": "955c8550-1a4a-4f0e-a7e3-b4ed3be09a81",
+    "object": "chat.completion",
+    "created": 1797053476,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_07IlRB56aQDF4Yn12EgR0048",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_open_candidate",
+                "arguments": "{\"candidate_id\": \"cand-phi1-enclosure\", \"evidence_ids_json\": \"[\\\"ev-l1-tree\\\",\\\"ev-l3-contacts\\\",\\\"ev-l2-ves-front\\\"]\", \"rationale\": \"phi_1: internal stack node-3..node-13 must precede enclosing plates node-14..node-21. Supported by L1 bbox containment (all internal parts lie inside the enclosure bbox) and L3 contact candidates; L2 front view confirms a closed -Y face plate.\"}"
+              }
+            },
+            {
+              "index": 1,
+              "id": "call_01_XolMC5UdT7sLTjgpdKRq9989",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_open_candidate",
+                "arguments": "{\"candidate_id\": \"cand-phi2-stack-order\", \"evidence_ids_json\": \"[\\\"ev-l1-tree\\\",\\\"ev-l3-contacts\\\"]\", \"rationale\": \"phi_2: consecutive cell plates node-3..node-13 form a Z-stack with 25.1 mm pitch and 0.1 mm face gaps; lower plate precedes the plate above it. L1 bbox + L3 contact only.\"}"
+              }
+            },
+            {
+              "index": 2,
+              "id": "call_02_HUbIIZPkl5PNTYDbI8pu6983",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_open_candidate",
+                "arguments": "{\"candidate_id\": \"cand-phi2-insulator\", \"evidence_ids_json\": \"[\\\"ev-l1-tree\\\",\\\"ev-l3-contacts\\\"]\", \"rationale\": \"phi_2: node-14 (z -305.9..-290.9) is the lower insulating plate under node-13; node-15 (z -15..0) is the upper insulating plate over node-3. L1 bbox adjacency + L3 opposing-face candidates 0.7814.\"}"
+              }
+            },
+            {
+              "index": 3,
+              "id": "call_03_syuv8W85Mlb9c53LXE4Z6685",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_open_candidate",
+                "arguments": "{\"candidate_id\": \"cand-phi6-base\", \"evidence_ids_json\": \"[\\\"ev-l1-tree\\\",\\\"ev-l3-contacts\\\"]\", \"rationale\": \"phi_6: node-20 (diban, y 80..92, 260x12x310) is the only part spanning the full Z length on the +Y side and is the natural base/support datum; it precedes the stack. L1 bbox + L3 contacts to node-14/15/18/19.\"}"
+              }
+            },
+            {
+              "index": 4,
+              "id": "call_04_2e6Gk8Vo9Cc1R0nvrVrZ1089",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_open_candidate",
+                "arguments": "{\"candidate_id\": \"cand-phi4-blocker\", \"evidence_ids_json\": \"[\\\"ev-l1-tree\\\",\\\"ev-l3-contacts\\\",\\\"ev-l2-ves-front\\\"]\", \"rationale\": \"phi_4: node-21 (geliban, y -90..-80, 106 faces) closes the -Y side; if the internal stack is inserted along +Y it must be installed after the stack. L1 bbox + L3 contacts + L2 front view showing a closed -Y face plate with cut-outs. Direction itself unverified.\"}"
+              }
+            },
+            {
+              "index": 5,
+              "id": "call_05_CCw86Lz7CS1pHVobrp2Q4307",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_open_candidate",
+                "arguments": "{\"candidate_id\": \"cand-phi1-endplates\", \"evidence_ids_json\": \"[\\\"ev-l1-tree\\\",\\\"ev-l3-contacts\\\"]\", \"rationale\": \"phi_1: end plates node-16 (z 0..30) and node-17 (z -335.9..-305.9) close the +Z and -Z ends and follow node-15 / node-14 respectively. L1 bbox + L3 opposing-face 0.7477.\"}"
+              }
+            },
+            {
+              "index": 6,
+              "id": "call_06_Iaov72dVjLltQp00BO957966",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_open_candidate",
+                "arguments": "{\"candidate_id\": \"cand-phi1-sideplates\", \"evidence_ids_json\": \"[\\\"ev-l1-tree\\\",\\\"ev-l3-contacts\\\"]\", \"rationale\": \"phi_1: side plates node-18 (x -135..-130) and node-19 (x 130..135) close the +/-X sides and follow the internal stack. L1 bbox + L3 contacts 0.6769 to node-14/15 and 0.724 to node-20.\"}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46960,
+      "completion_tokens": 1072,
+      "total_tokens": 48032,
+      "prompt_tokens_details": {
+        "cached_tokens": 46592
+      },
+      "prompt_cache_hit_tokens": 46592,
+      "prompt_cache_miss_tokens": 368
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 3.487000099994475
+}

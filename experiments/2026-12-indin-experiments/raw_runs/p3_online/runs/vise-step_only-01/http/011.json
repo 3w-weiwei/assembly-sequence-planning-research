@@ -1,0 +1,252 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 18418,
+          "sha256": "d5968df1b7b75c8be0c10788ecfc360e6399db1ba90d31b115ebd2957a2ee11d"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 3083,
+          "sha256": "d37c8add813da00d592c5ae37c6628aceb7e577f6cd01563515ce96a1f4f2903"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 11035,
+        "sha256": "8df80758b557d6aeb3eb4f174478a33fac791bae8cb7ec189e89f162790ee7dd"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 84,
+        "sha256": "bd16112b1eee1acf0f20509e2993c995c5dd62c0f3edb84d4e4406e1e5d4421f"
+      },
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2913,
+        "sha256": "6ba5fb109fe37e54c1737ed52416212a7d5a9710b5d0bdf3aae46cd73c8aac29"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 983,
+          "sha256": "016e8a442635ac755d4c00f42dd4443213722281f81b7b7f24edbd3dec0ae0aa"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 10129,
+          "sha256": "1e3c1d65dd09d99e3f648743cb281392c4e920bc5e83bba4e442de69ddb3cd5b"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 29244,
+          "sha256": "69f52f3f3e1a9a4c124801cdb0635c1b342d631ea902fd2ae3eb06899da131b6"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 149,
+        "sha256": "211c3beedfaac395575a66faaf552c1dbb57f017138117e6678433bffe9e1c81"
+      },
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 15076,
+        "sha256": "9c39221c8c8e69f5354880c786589278935225bd631d071f721d24e34c7172fa"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 5282,
+        "sha256": "be2b0de5d547589b9796b53835fda07d4a684bc3d87e6c6fbcc0c901db694e07"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "task",
+    "cad_get_model_summary",
+    "cad_get_assembly_tree",
+    "cad_get_parts",
+    "cad_get_contact_pairs",
+    "cad_render_part_multiview",
+    "cad_render_contact_pair_multiview",
+    "cad_render_view",
+    "cad_render_section_view",
+    "cad_render_move_preview",
+    "evidence_gate_register_evidence",
+    "evidence_gate_open_candidate",
+    "evidence_gate_should_request_visual",
+    "evidence_gate_record_visual_attempt",
+    "evidence_gate_get_candidate_states",
+    "evidence_gate_validate_plan_json"
+  ],
+  "request_body_sha256": "8d380721ad7dfa5b0a4260591a3d930056f0c397a2b9be5c8c952516f3db15e7",
+  "http_status": 200,
+  "latency_to_headers_s": 6.846466899994994,
+  "reply": {
+    "id": "6ce8a1a5-1564-4c99-9dcd-91286d961196",
+    "object": "chat.completion",
+    "created": 1797052678,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Both subagents returned. Now registering evidence and opening candidates in the EvidenceGate.",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_js8LM5JVNvoqzO5qgcs46902",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_register_evidence",
+                "arguments": "{\"evidence_id\": \"ev-L0-model\", \"source_tool\": \"cad_get_model_summary\", \"evidence_level\": \"L0_metadata_fact\", \"summary\": \"STEP model 虎钳装配体_complete.STEP, unit mm, 15 parts, 1 assembly, 1949 faces, 44954 triangles; capabilities has_triangulated_mesh=true, has_brep_faces=true, has_exact_contact_solver=false, has_exact_motion_planner=false.\", \"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\", \"confidence\": \"High\", \"method\": \"cad metadata summary\", \"limitations_json\": \"[\\\"no exact contact solver\\\",\\\"no exact motion planner\\\"]\"}"
+              }
+            },
+            {
+              "index": 1,
+              "id": "call_01_hRVQw4KsbWSaOOHUaama1978",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_register_evidence",
+                "arguments": "{\"evidence_id\": \"ev-L1-tree\", \"source_tool\": \"cad_get_assembly_tree\", \"evidence_level\": \"L1_geometry_fact\", \"summary\": \"Flat assembly: root node-1 with 15 direct part children node-2..node-16, no nested subassemblies. Per-part bbox and face counts recorded (e.g. node-2 150x146x58 z0..58; node-12 210x21.99x21.99 at z32..54; node-3 38x40x46 at z12..58; node-4 64x90x36 at z0..36).\", \"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\", \"confidence\": \"High\", \"method\": \"assembly tree traversal\", \"part_ids_json\": \"[\\\"node-2\\\",\\\"node-3\\\",\\\"node-4\\\",\\\"node-5\\\",\\\"node-6\\\",\\\"node-7\\\",\\\"node-8\\\",\\\"node-9\\\",\\\"node-10\\\",\\\"node-11\\\",\\\"node-12\\\",\\\"node-13\\\",\\\"node-14\\\",\\\"node-15\\\",\\\"node-16\\\"]\"}"
+              }
+            },
+            {
+              "index": 2,
+              "id": "call_02_UuZ8pKOOtEv2suPgzKpR6044",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_register_evidence",
+                "arguments": "{\"evidence_id\": \"ev-L3-contacts\", \"source_tool\": \"cad_get_contact_pairs\", \"evidence_level\": \"L3_heuristic_candidate\", \"summary\": \"bbox_normal_area_heuristic contact candidates (compact, min_confidence 0.3, 32 pairs). Highest: node-12::node-3 0.935, node-5::node-7 0.934, node-3::node-4 0.914, node-12::node-2 0.899, node-12::node-14 0.850, node-12::node-15 0.845, node-5::node-6 0.828, node-14::node-15 0.813, node-11::node-4 0.803, node-4::node-5 0.793, node-14::node-16 0.785, node-2::node-9 0.785, node-10::node-2 0.785, node-2::node-8 0.784, node-16::node-2 0.771, node-10::node-8 0.760, node-8::node-9 0.760, node-11::node-3 0.748, node-2::node-4 0.737, node-12::node-16 0.737, node-12::node-4 0.724, node-12::node-13 0.702, node-4::node-6 0.674, node-2::node-3 0.666, node-4::node-7 0.665, node-13::node-2 0.616, node-15::node-16 0.581, node-14::node-2 0.348.\", \"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\", \"confidence\": \"Low\", \"method\": \"bbox_normal_area_heuristic\", \"limitations_json\": \"[\\\"heuristic proximity, not a solved contact\\\",\\\"confidence is not a fact\\\",\\\"no exact contact solver available\\\"]\"}"
+              }
+            },
+            {
+              "index": 3,
+              "id": "call_03_uY5phVyYkGjqr9sjK88Q2190",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_register_evidence",
+                "arguments": "{\"evidence_id\": \"ev-L2-iso\", \"source_tool\": \"visual-evidence-selector\", \"evidence_level\": \"L2_visual_artifact\", \"summary\": \"Isometric part-colored view of whole vise (VES candidate ev-iso-01, quality_score 0.72, target_area_ratio 0.55, occlusion_ratio 0.35, state clean). Shows fixed body enclosing mechanism, long horizontal shaft exiting body with a ring/collar on it, a threaded section in the internal channel, and two opposing jaw plates. Nut and movable jaw largely hidden; four screws not individually resolvable.\", \"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\", \"artifact_path\": \"[local-path]\", \"confidence\": \"Medium\", \"method\": \"cad_render_view preset iso via VES\", \"part_ids_json\": \"[\\\"node-2\\\",\\\"node-3\\\",\\\"node-4\\\",\\\"node-5\\\",\\\"node-8\\\",\\\"node-12\\\",\\\"node-13\\\",\\\"node-14\\\",\\\"node-15\\\",\\\"node-16\\\"]\", \"limitations_json\": \"[\\\"nut node-3 and movable jaw node-4 mostly enclosed\\\",\\\"screws node-6/7/9/10 not individually identifiable\\\",\\\"part-to-color mapping inferred, no labels\\\",\\\"hard_thresholds_met=false per VES\\\"]\"}"
+              }
+            },
+            {
+              "index": 4,
+              "id": "call_04_wD3YMI1SdcfBoCebDmom4021",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_register_evidence",
+                "arguments": "{\"evidence_id\": \"ev-L2-front\", \"source_tool\": \"visual-evidence-selector\", \"evidence_level\": \"L2_visual_artifact\", \"summary\": \"Front view (VES candidate ev-front-02, quality_score 0.66, target_area_ratio 0.45, occlusion_ratio 0.40, state clean). Confirms horizontal shaft axis with a shaft stub at far left and a stepped shaft/nut stack at center-right, and two jaw plates seen edge-on facing each other across the jaw gap.\", \"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\", \"artifact_path\": \"[local-path]\", \"confidence\": \"Medium\", \"method\": \"cad_render_view front via VES\", \"part_ids_json\": \"[\\\"node-2\\\",\\\"node-3\\\",\\\"node-4\\\",\\\"node-5\\\",\\\"node-8\\\",\\\"node-12\\\"]\", \"limitations_json\": \"[\\\"plates seen edge-on, mounting faces not visible\\\",\\\"nut vs movable jaw not separable\\\",\\\"screws not visible\\\",\\\"silhouette-like projection, depth inferred\\\"]\"}"
+              }
+            },
+            {
+              "index": 5,
+              "id": "call_05_gkVjbcctJiVXuxbtfFwX5835",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_register_evidence",
+                "arguments": "{\"evidence_id\": \"ev-L1-pfa-node12\", \"source_tool\": \"part-feature-analyzer\", \"evidence_level\": \"L1_geometry_fact\", \"summary\": \"PFA node-12 (螺杆): compactPart face_count=82, plane=16, cylinder=5, freeform=61; has_main_axis=true main_axis='x'; max_cylinder_length=97, cylinder_radii=[6,7.9997,14.917]; bbox aspect 9.55:1. Geometric class 'shaft' is a heuristic. No hole/thread/keyway counters; no face ids exposed.\", \"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\", \"confidence\": \"Medium\", \"method\": \"cad_render_part_multiview compactPart statistics\", \"part_ids_json\": \"[\\\"node-12\\\"]\", \"limitations_json\": \"[\\\"mesh heuristics, not metrology\\\",\\\"no face ids exposed\\\",\\\"thread form not resolvable at 256px\\\"]\"}"
+              }
+            },
+            {
+              "index": 6,
+              "id": "call_06_VFtcJET52zE8bnfTVX216316",
+              "type": "function",
+              "function": {
+                "name": "evidence_gate_register_evidence",
+                "arguments": "{\"evidence_id\": \"ev-L2-pfa-node12\", \"source_tool\": \"part-feature-analyzer\", \"evidence_level\": \"L2_visual_artifact\", \"summary\": \"PFA node-12 8-view render set (front-1..4, back-1..4, 256x256, all has_image=true). Shows a long slender body with a small protruding tab/step at one end only (front-1 left end, back-1 right end), giving end-to-end orientation asymmetry; no visible bore or helical thread form.\", \"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\", \"artifact_path\": \"[local-path]\", \"confidence\": \"Low\", \"method\": \"cad_render_part_multiview 8 views\", \"part_ids_json\": \"[\\\"node-12\\\"]\", \"limitations_json\": \"[\\\"256px cannot resolve thread/chamfer\\\",\\\"tab geometry unresolved\\\"]\"}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 38900,
+      "completion_tokens": 2668,
+      "total_tokens": 41568,
+      "prompt_tokens_details": {
+        "cached_tokens": 33536
+      },
+      "prompt_cache_hit_tokens": 33536,
+      "prompt_cache_miss_tokens": 5364
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 6.849473499984015
+}

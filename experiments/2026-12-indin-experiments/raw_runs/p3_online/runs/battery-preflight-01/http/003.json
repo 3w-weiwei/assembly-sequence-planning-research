@@ -1,0 +1,69 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_completion_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "user",
+      "content": {
+        "characters": 96,
+        "sha256": "370f2c568ced056ffe1b9f0a7a55af40826ae1f80d33de1eea68f5d001e56b11"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 5,
+        "sha256": "73ab66a033c267e00b7429bb256f6deb2734ebc4cd4ff5b564a8c9f9b2c8a719"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "lookup_marker"
+  ],
+  "request_body_sha256": "73a93dd767bb6746b6a4f63058fe404238e773653aed7685dbaaa272b4d5b8b0",
+  "http_status": 200,
+  "latency_to_headers_s": 0.38009819999570027,
+  "reply": {
+    "id": "1695d4ff-343f-447c-9f5c-caea329609a5",
+    "object": "chat.completion",
+    "created": 1797051363,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "ALPHA"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 347,
+      "completion_tokens": 3,
+      "total_tokens": 350,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 219
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 0.3806163000117522
+}

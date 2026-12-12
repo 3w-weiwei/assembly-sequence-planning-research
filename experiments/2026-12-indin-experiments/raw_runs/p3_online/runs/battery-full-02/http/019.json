@@ -1,0 +1,392 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "tool_choice": "none",
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 17123,
+          "sha256": "a7a9c575696d0dceea9b38eb2d99c1c80b7851aad54334bf3682f526adfe701c"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 3427,
+          "sha256": "da16c50a5d9389ed9089d4425ebb885ed39a0af061ebb1d5a821b11e04d62450"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 18654,
+        "sha256": "4ac2bea536517287a18f1c233be17fa99245f0b0dbc08f1f50ddb647db893ddb"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 108,
+        "sha256": "9788cb5fdc0e9e6c4bc6b1074641ec08a3a4198a151adc56402085ee8b62dadf"
+      },
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2913,
+        "sha256": "6ba5fb109fe37e54c1737ed52416212a7d5a9710b5d0bdf3aae46cd73c8aac29"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 986,
+          "sha256": "016f343f34fba0b859bc285f3544754e05d9f0f759e266a302a26458e532a770"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 13546,
+          "sha256": "6bf7175cb4d94fcaa3ea4800c2ff808443f5e9fd94a7a56789584bbb4d9bbada"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 12032,
+          "sha256": "50967a205ec7f2a7b1ea3a2a668026c7677e4ca10e6c1cbd94ff24a0be103dec"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 3
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 9914,
+        "sha256": "db1de4b20e4487019a8744f0f62fdee6b95dec6873adb69ee8edd8d28ac638a1"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 19686,
+        "sha256": "eef02c204c79d1a8e2e63a512fd52da5da5584320fcf68a6b5dbf230b3350ecd"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 4964,
+        "sha256": "b9fe1260385711b19c0ddaba9ed83782b0e69daed5f75e6cb1f4cb0209cc73a9"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 46939,
+          "sha256": "dbadd64eee82a60f2bfd83a85ce12d22591301a31eab7a27aea7d87cdfa0e236"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 11
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 121,
+        "sha256": "1d795b9ea9c3abda9cd593765c2406fa4a81366eca55a500812db72c1d449507"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 120,
+        "sha256": "82a610b60007f464609489b347a34978176d78ca0c14c6eb9efb96f612824bdf"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 122,
+        "sha256": "46b23648b0890e7cfd6b2d5f32703c9f4bce4932b2dbdfeb108438baf32b2d01"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 123,
+        "sha256": "345684a498217d47877d6cddc9a0543c589a957f8e917d230e76809de39703a6"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 120,
+        "sha256": "63298cbeaff234e1a93f44fc12bf4418795f785a5f9c45d757175248d7a13a8f"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 124,
+        "sha256": "9b91bb7b500a8ca9eb61c0f06bf75740c60549b93db64c959944899e0b4cae8c"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 124,
+        "sha256": "5e458ae55c313aae7b861b49a8077ee40e733a4e63103b98c65df4adcd7aa86f"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 120,
+        "sha256": "71ea06d79367ec9159320d2e6ca9b099bf6ffb4b396b67c0a81b48f9a1c80024"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 121,
+        "sha256": "83e62c45045039ffb215244f07c2a75ea21d1a2c076a7c22b179e6a8de118ba6"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 125,
+        "sha256": "aa07d9edfda47017e7d17d01cc3dff33d811d2ceecef091865557fbf0394a505"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 1171,
+        "sha256": "e873cd222924c3e60e963fc710434abc30dc94085829dc5b0c6464c1a8899a31"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 123,
+        "sha256": "129049cb75676104e781d47ce665b3a483ca9d9779524fa5e5fa07bd2d478d67"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 8
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 427,
+        "sha256": "c8f275713e0f8e5556a41c2ffdce67a7f00ebd8df316d396d7703d96d4fedaf1"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 408,
+        "sha256": "da8227e08263f23160ce456720afebc1503526699e6664d05bae317cbd81f1c0"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 387,
+        "sha256": "786677bde0dec5a9319521e3741670b805eb21cc8ee46d4c9ae0352a53398a76"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 358,
+        "sha256": "efda0a492b271003785c8e8fb8e42e5e05605c4dc85c237cf9755d8d9c36513e"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 333,
+        "sha256": "40d76a9ced323cc001f960d1ceebd39d02ee48a7965a5474e2c14b8ee639c7aa"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 397,
+        "sha256": "ed55f3ccdf29f7dab7bf4e8ed6c433956b4d36dcd7989c9549c054d68fa3b28b"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 377,
+        "sha256": "71441e602fe6d058abe670844eefd91519320d725f1ab869dff3e767b18bfd5c"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 471,
+        "sha256": "92f8f3bef072bf5fde7efa025c4e880e1e38c83e9e803325cb3d8bfbdc1a5dde"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 141,
+        "sha256": "89e0bf62982d9b176d367381d8e899e085972cafb6eb496eb3942b86e443ca0c"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "task",
+    "cad_get_model_summary",
+    "cad_get_assembly_tree",
+    "cad_get_parts",
+    "cad_get_contact_pairs",
+    "cad_render_part_multiview",
+    "cad_render_contact_pair_multiview",
+    "cad_render_view",
+    "cad_render_section_view",
+    "cad_render_move_preview",
+    "evidence_gate_register_evidence",
+    "evidence_gate_open_candidate",
+    "evidence_gate_should_request_visual",
+    "evidence_gate_record_visual_attempt",
+    "evidence_gate_get_candidate_states",
+    "evidence_gate_validate_plan_json"
+  ],
+  "request_body_sha256": "5fd9b97916edaf0587c51b4c6b69c7c6be593d9b5855c729ebac54941fde829b",
+  "http_status": 200,
+  "latency_to_headers_s": 18.459311099984916,
+  "reply": {
+    "id": "a85533fd-ec32-4ae9-ad4d-1594182bbd42",
+    "object": "chat.completion",
+    "created": 1797053285,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"schema_version\": \"step-to-process/assembly-plan/v1\",\n  \"project_id\": \"3f85f5b4-84d2-4670-b598-0e143402fcb2\",\n  \"case\": \"battery\",\n  \"metadata\": {\n    \"source_file\": \"zongzhuang.STEP\",\n    \"unit\": \"mm\",\n    \"part_count\": 19,\n    \"assembly_count\": 2,\n    \"face_count\": 658,\n    \"geometry_mode\": \"triangulated-mesh\",\n    \"capabilities\": {\n      \"has_exact_contact_solver\": false,\n      \"has_exact_motion_planner\": false\n    },\n    \"tau\": \"L2_or_LKG\",\n    \"kmax_visual_rounds\": 2,\n    \"q_min\": 0.65,\n    \"visual_rounds_used\": 1,\n    \"skills_loaded\": [\n      \"/skills/apo-process-intent-planning/SKILL.md\",\n      \"thresholds-and-validation.md\",\n      \"apo-skill.md\"\n    ],\n    \"subagents_used\": [\"part-feature-analyzer (node-3)\", \"knowledge-retriever (1 call, status=partial)\", \"visual-evidence-selector (evidence_scout, 1 round)\"],\n    \"validator_status\": \"not_run_tool_budget_exhausted\",\n    \"validator_note\": \"evidence_gate_validate_plan_json was NOT executed because the tool-round budget ended. This plan is therefore NOT evidence-gated by the final validator. All High-confidence steps below are supported by L_KG traceable triples plus L1 geometry facts, which satisfies the tau rule by construction, but the executable gate has not confirmed it. This must be re-run before the plan is treated as admitted.\"\n  },\n  \"part_analyses\": [\n    {\n      \"part_id\": \"node-3\",\n      \"part_name\": \"dianxin\",\n      \"role\": \"cell (representative of 11 identical occurrences node-3..node-13)\",\n      \"geometric_class\": \"block\",\n      \"bbox_size\": {\"x\": 250, \"y\": 156, \"z\": 25},\n      \"face_count\": 30,\n      \"triangle_count\": 220,\n      \"solid_count\": 1,\n      \"assembly_features\": [\n        {\"feature_type\": \"planar_surface\", \"location_hint\": \"top flange face\", \"confidence\": \"High\", \"evidence_level\": \"L2_visual_artifact\", \"evidence_ids\": [\"E-PFA-node3\"]},\n        {\"feature_type\": \"step\", \"location_hint\": \"T-shaped stepped profile, wide thin upper flange over narrower body\", \"confidence\": \"High\", \"evidence_level\": \"L2_visual_artifact\", \"evidence_ids\": [\"E-PFA-node3\"]},\n        {\"feature_type\": \"hole\", \"location_hint\": \"central body, front-facing bore; through vs blind unknown\", \"confidence\": \"Medium\", \"evidence_level\": \"L2_visual_artifact\", \"evidence_ids\": [\"E-PFA-node3\"]},\n        {\"feature_type\": \"shaft\", \"location_hint\": \"short cylindrical stub below body\", \"confidence\": \"Medium\", \"evidence_level\": \"L2_visual_artifact\", \"evidence_ids\": [\"E-PFA-node3\"]}\n      ],\n      \"candidate_surfaces\": [\n        {\"surface_label\": \"top flange planar face\", \"role\": \"candidate_support_surface\", \"confidence\": \"Medium\", \"evidence_level\": \"L2_visual_artifact\"},\n        {\"surface_label\": \"opposed parallel side walls (flange and central body)\", \"role\": \"candidate_grasp_surface\", \"confidence\": \"Medium\", \"evidence_level\": \"L4_agent_inference\"},\n        {\"surface_label\": \"bore inner wall\", \"role\": \"avoid_if_possible\", \"confidence\": \"Low\", \"evidence_level\": \"L4_agent_inference\"}\n      ],\n      \"symmetry_and_orientation\": {\n        \"symmetry_type\": \"mirror\",\n        \"has_orientation_feature\": \"yes\",\n        \"orientation_features\": [\"top-bottom asymmetric (flange up, stub down)\", \"single bore on one side\", \"flange overhang on two opposed sides only\"],\n        \"confidence\": \"Medium\",\n        \"evidence_level\": \"L2_visual_artifact\"\n      },\n      \"clamping_strategy\": {\n        \"predicted_category\": \"end_face_grasp_side_wall_assembly\",\n        \"recommended_gripper_or_fixture\": [\"soft_parallel_gripper\", \"v_block\", \"flat_fixture_plate\"],\n        \"confidence\": \"Low\",\n        \"evidence_level\": \"L4_agent_inference\",\n        \"note\": \"Candidate strategy only; no final gripper model, force, or fixture design is asserted.\"\n      },\n      \"unknowns\": [\"material, mass, stiffness\", \"bore through/blind, diameter, thread\", \"surface finish and forbidden contact zones\", \"per-face ids not returned by the tool\"],\n      \"evidence_ids\": [\"E-PFA-node3\", \"E-L1-bbox-z\"]\n    },\n    {\n      \"part_id\": \"node-14\",\n      \"part_name\": \"jueyuanban\",\n      \"role\": \"insulation plate, bottom end of cell stack\",\n      \"bbox_size\": {\"x\": 260, \"y\": 160, \"z\": 15},\n      \"face_count\": 6,\n      \"analysis_level\": \"L1_geometry_fact_only\",\n      \"notes\": \"Thin 6-face plate at z=-305.9..-290.9, directly below cell node-13 and above end plate node-17. No PFA performed (budget); no material or insulation property asserted.\",\n      \"evidence_ids\": [\"E-L1-bbox-z\", \"E-L3-contact\"]\n    },\n    {\n      \"part_id\": \"node-15\",\n      \"part_name\": \"jueyuanban\",\n      \"role\": \"insulation plate, top end of cell stack\",\n      \"bbox_size\": {\"x\": 260, \"y\": 160, \"z\": 15},\n      \"face_count\": 6,\n      \"analysis_level\": \"L1_geometry_fact_only\",\n      \"notes\": \"Thin 6-face plate at z=-15..0, directly above cell node-3 and below end plate node-16.\",\n      \"evidence_ids\": [\"E-L1-bbox-z\", \"E-L3-contact\"]\n    },\n    {\n      \"part_id\": \"node-16\",\n      \"part_name\": \"duanban\",\n      \"role\": \"end plate, top (+Z) end\",\n      \"bbox_size\": {\"x\": 260, \"y\": 120, \"z\": 30},\n      \"face_count\": 46,\n      \"analysis_level\": \"L1_geometry_fact_only\",\n      \"notes\": \"46-face plate at z=0..30, outside insulation plate node-15. Ribbed appearance noted in the front render (E-L2-front) but not used as a functional claim.\",\n      \"evidence_ids\": [\"E-L1-bbox-z\", \"E-L3-contact\", \"E-L2-front\"]\n    },\n    {\n      \"part_id\": \"node-17\",\n      \"part_name\": \"duanban\",\n      \"role\": \"end plate, bottom (-Z) end\",\n      \"bbox_size\": {\"x\": 260, \"y\": 120, \"z\": 30},\n      \"face_count\": 46,\n      \"analysis_level\": \"L1_geometry_fact_only\",\n      \"notes\": \"46-face plate at z=-335.9..-305.9, outside insulation plate node-14.\",\n      \"evidence_ids\": [\"E-L1-bbox-z\", \"E-L3-contact\", \"E-L2-front\"]\n    },\n    {\n      \"part_id\": \"node-18\",\n      \"part_name\": \"ceban\",\n      \"role\": \"side plate, -X side\",\n      \"bbox_size\": {\"x\": 5, \"y\": 160, \"z\": 360},\n      \"face_count\": 54,\n      \"triangle_count\": 3004,\n      \"analysis_level\": \"L1_geometry_fact_only\",\n      \"notes\": \"Thin 5 mm plate at x=-135..-130 spanning the full module length z=-332.95..27.05, i.e. it overlaps both end plates in Z. High triangle count suggests non-planar detail; not interpreted.\",\n      \"evidence_ids\": [\"E-L1-bbox-z\", \"E-L3-contact\"]\n    },\n    {\n      \"part_id\": \"node-19\",\n      \"part_name\": \"ceban\",\n      \"role\": \"side plate, +X side\",\n      \"bbox_size\": {\"x\": 5, \"y\": 160, \"z\": 360},\n      \"face_count\": 54,\n      \"triangle_count\": 3004,\n      \"analysis_level\": \"L1_geometry_fact_only\",\n      \"notes\": \"Mirror of node-18 at x=130..135.\",\n      \"evidence_ids\": [\"E-L1-bbox-z\", \"E-L3-contact\"]\n    },\n    {\n      \"part_id\": \"node-20\",\n      \"part_name\": \"diban\",\n      \"role\": \"bottom plate, +Y side\",\n      \"bbox_size\": {\"x\": 260, \"y\": 12, \"z\": 310},\n      \"face_count\": 10,\n      \"analysis_level\": \"L1_geometry_fact_only\",\n      \"notes\": \"12 mm plate at y=80..92 spanning z=-307.95..2.05. Note: the part named 'diban' sits on the +Y face, not the -Z face; the -Z face is closed by end plate node-17.\",\n      \"evidence_ids\": [\"E-L1-bbox-z\", \"E-L3-contact\"]\n    },\n    {\n      \"part_id\": \"node-21\",\n      \"part_name\": \"geliban\",\n      \"role\": \"barrier / harness isolation plate, -Y side\",\n      \"bbox_size\": {\"x\": 260, \"y\": 10, \"z\": 300},\n      \"face_count\": 106,\n      \"triangle_count\": 844,\n      \"analysis_level\": \"L1_geometry_fact_only\",\n      \"notes\": \"10 mm plate at y=-90..-80 spanning z=-302.95..-2.95. 106 faces indicates internal cut-outs; not interpreted. KG Step10 names 线束隔离板 (harness isolation plate); the mapping of node-21 to that name is an L4 inference from geometry and position, not a KG triple.\",\n      \"evidence_ids\": [\"E-L1-bbox-z\", \"E-L3-contact\", \"E-LKG-seq\"]\n    }\n  ],\n  \"evidence_trace\": [\n    {\"evidence_id\": \"E-L0-model\", \"evidence_level\": \"L0_metadata_fact\", \"source_tool\": \"cad_get_model_summary\", \"summary\": \"zongzhuang.STEP, mm, 19 parts / 2 assemblies / 658 faces, triangulated mesh, no exact contact solver, no exact motion planner.\", \"confidence\": \"High\"},\n    {\"evidence_id\": \"E-L1-tree\", \"evidence_level\": \"L1_geometry_fact\", \"source_tool\": \"cad_get_assembly_tree\", \"summary\": \"Root node-1 zongzhuang; subassembly node-2 dianxinzongzhuang holds cells node-3..node-13; node-14..node-21 are direct children of the root.\", \"confidence\": \"High\"},\n    {\"evidence_id\": \"E-L1-bbox-z\", \"evidence_level\": \"L1_geometry_fact\", \"source_tool\": \"cad_get_parts\", \"summary\": \"Z ordering: node-16 (0..30) / node-15 (-15..0) / cells node-3..node-13 (-15..-290.9, 25 mm pitch) / node-14 (-305.9..-290.9) / node-17 (-335.9..-305.9); side plates node-18/19 at x=±130..135 span z=-332.95..27.05; node-20 at y=80..92; node-21 at y=-90..-80.\", \"confidence\": \"High\"},\n    {\"evidence_id\": \"E-L3-contact\", \"evidence_level\": \"L3_heuristic_candidate\", \"source_tool\": \"cad_get_contact_pairs\", \"method\": \"bbox_normal_area_heuristic\", \"summary\": \"Cell-to-cell chain 0.78-0.80; node-15::node-3 and node-13::node-14 0.78; node-15::node-16 and node-14::node-17 0.75; node-14/15::node-21 0.76; node-14/15::node-20 0.73; node-18/19::node-20 0.72; node-14/15::node-18/19 0.68; node-16/17::node-18/19 0.61; node-21::cells 0.52; node-16::node-3 and node-13::node-17 at 15 mm gap 0.41.\", \"confidence\": \"Medium\", \"limitations\": \"Heuristic proximity only; overlap_score is 0 for every pair, so face overlap is not confirmed. Not a solved contact.\"},\n    {\"evidence_id\": \"E-LKG-seq\", \"evidence_level\": \"L_KG_traceable_triple\", \"source_tool\": \"knowledge-retriever\", \"source_label\": \"锂电池模组自动化装配产线工艺流程 / 作业指导书.html\", \"source_locator\": \"document_chunk:47f908abe403db14951b64de73f773a4c73ef337 .. document_chunk:405862cc3c2d4cd19779b87761d78685e07a1dca\", \"summary\": \"HAS_STEP Step1..Step12 and PRECEDES chain t02-t12: 1 电芯上料 -> 2 电芯等离子清洗 -> 3 电芯涂胶 -> 4 电芯堆叠组装 -> 5 端板/绝缘板堆叠 -> 6 端板与侧板焊接 -> 7 焊缝清理 -> 8 模组低压绝缘检测 -> 9 底板组装 -> 10 线束隔离板组装 -> 11 模组EOL测试 -> 12 模组下线.\", \"confidence\": \"High\"},\n    {\"evidence_id\": \"E-LKG-actions\", \"evidence_level\": \"L_KG_traceable_triple\", \"source_tool\": \"knowledge-retriever\", \"source_label\": \"锂电池模组自动化装配产线工艺流程 / 作业指导书.html\", \"source_locator\": \"document_chunk:47f908abe403db14951b64de73f773a4c73ef337; document_chunk:21e3dd392ab859809ac24bf16baa7b2e39359df9; document_chunk:2b7ce06f4d375cbdf6ee221ad51e1c8feefadd08; document_chunk:5b73a9dfd8d3c14a6675e1c02c0d0f98c07d0ca6\", \"summary\": \"Step1 夹取/放置定位/输送 with 滚筒输送机 + 六轴上料机器人; Step2 清洗 with 三轴直角坐标机器人 + 等离子喷头; Step3 涂胶 with 三轴直角坐标机器人 + 涂胶系统; Step4 夹取/涂胶/堆叠 with 六轴协作机器人 + 旋转工作台, OPERATES_ON zongzhuang/dianxin#7.\", \"confidence\": \"High\"},\n    {\"evidence_id\": \"E-LKG-partmap\", \"evidence_level\": \"L_KG_traceable_triple\", \"source_tool\": \"knowledge-retriever\", \"source_label\": \"STEP component paths in KG\", \"source_locator\": \"step_component:zongzhuang/dianxin#7; .../jueyuanban; .../duanban; .../ceban; .../diban; .../geliban\", \"summary\": \"Part entities part_502623c0bc46 (dianxin), part_5ddbbb64ec03 (jueyuanban), part_9b967588a9a0 (duanban), part_0412d34f6d3f (ceban), part_ed935a49b4af (diban), part_defa90e1e06b (geliban).\", \"confidence\": \"High\"},\n    {\"evidence_id\": \"E-LKG-gap\", \"evidence_level\": \"L_KG_traceable_triple\", \"source_tool\": \"knowledge-retriever\", \"source_label\": \"knowledge-retriever status field\", \"source_locator\": \"kra-q-battery-module-3f85f5b4 status=partial\", \"summary\": \"KRA returned status=partial and was truncated after t31. No triples for Step5-Step12 actions/equipment, no JOINED_BY, no HAS_MATING, no REQUIRES_FIXTURE, no HAS_PARAMETER, no quality gates, no drawing parameters.\", \"confidence\": \"High\"},\n    {\"evidence_id\": \"E-L2-front\", \"evidence_level\": \"L2_visual_artifact\", \"source_tool\": \"visual-evidence-selector\", \"artifact_path\": \"[local-path]\", \"method\": \"cad_render_view front, distance 900\", \"summary\": \"Full enclosure framed; ribbed plates at both Z extremes; repeated internal cell features in a 2x2 pattern per level. quality_score 0.62, target_area_ratio 0.35, occlusion_ratio 0.35, hard_thresholds_met=false.\", \"confidence\": \"Low\", \"limitations\": \"Below q_min=0.65; image_path redacted as [local-path]; individual cells, insulation plates, side/bottom/barrier plates and opening direction not resolvable; viewer state could not be reset.\"},\n    {\"evidence_id\": \"E-L2-iso-fail\", \"evidence_level\": \"L2_visual_artifact\", \"source_tool\": \"visual-evidence-selector\", \"artifact_path\": \"[local-path]\", \"method\": \"cad_render_view iso, default distance 200\", \"summary\": \"Unusable: over-zoomed, no assembly context, quality_score 0.15, supports_claim=no. Recorded as a failed visual attempt.\", \"confidence\": \"Low\"},\n    {\"evidence_id\": \"E-PFA-node3\", \"evidence_level\": \"L2_visual_artifact\", \"source_tool\": \"part-feature-analyzer\", \"method\": \"cad_render_part_multiview 8 views at 256px + compactPart\", \"summary\": \"node-3 dianxin: block class, T-shaped stepped profile, central bore, lower cylindrical stub, opposed parallel side walls, dominant flat top face. compactPart 30 faces (25 plane, 0 cylinder, 5 freeform), max_plane_area 37725, has_main_axis=false.\", \"confidence\": \"Medium\", \"limitations\": \"image_path values redacted as [local-path]; no per-face ids returned; material/mass/bore/thread/fit unknown.\"}\n  ],\n  \"constraint_dag\": {\n    \"nodes\": [\n      {\"node_id\": \"N01\", \"kind\": \"part\", \"part_ids\": [\"node-3\"], \"label\": \"cell 1 (dianxin) installed first on the rotary workstation\"},\n      {\"node_id\": \"N02\", \"kind\": \"part\", \"part_ids\": [\"node-4\"], \"label\": \"cell 2\"},\n      {\"node_id\": \"N03\", \"kind\": \"part\", \"part_ids\": [\"node-5\"], \"label\": \"cell 3\"},\n      {\"node_id\": \"N04\", \"kind\": \"part\", \"part_ids\": [\"node-6\"], \"label\": \"cell 4\"},\n      {\"node_id\": \"N05\", \"kind\": \"part\", \"part_ids\": [\"node-7\"], \"label\": \"cell 5\"},\n      {\"node_id\": \"N06\", \"kind\": \"part\", \"part_ids\": [\"node-8\"], \"label\": \"cell 6\"},\n      {\"node_id\": \"N07\", \"kind\": \"part\", \"part_ids\": [\"node-9\"], \"label\": \"cell 7\"},\n      {\"node_id\": \"N08\", \"kind\": \"part\", \"part_ids\": [\"node-10\"], \"label\": \"cell 8\"},\n      {\"node_id\": \"N09\", \"kind\": \"part\", \"part_ids\": [\"node-11\"], \"label\": \"cell 9\"},\n      {\"node_id\": \"N10\", \"kind\": \"part\", \"part_ids\": [\"node-12\"], \"label\": \"cell 10\"},\n      {\"node_id\": \"N11\", \"kind\": \"part\", \"part_ids\": [\"node-13\"], \"label\": \"cell 11\"},\n      {\"node_id\": \"N12\", \"kind\": \"part\", \"part_ids\": [\"node-15\"], \"label\": \"insulation plate, top end\"},\n      {\"node_id\": \"N13\", \"kind\": \"part\", \"part_ids\": [\"node-14\"], \"label\": \"insulation plate, bottom end\"},\n      {\"node_id\": \"N14\", \"kind\": \"part\", \"part_ids\": [\"node-16\"], \"label\": \"end plate, top\"},\n      {\"node_id\": \"N15\", \"kind\": \"part\", \"part_ids\": [\"node-17\"], \"label\": \"end plate, bottom\"},\n      {\"node_id\": \"N16\", \"kind\": \"part\", \"part_ids\": [\"node-18\"], \"label\": \"side plate, -X\"},\n      {\"node_id\": \"N17\", \"kind\": \"part\", \"part_ids\": [\"node-19\"], \"label\": \"side plate, +X\"},\n      {\"node_id\": \"N18\", \"kind\": \"part\", \"part_ids\": [\"node-20\"], \"label\": \"bottom plate, +Y\"},\n      {\"node_id\": \"N19\", \"kind\": \"part\", \"part_ids\": [\"node-21\"], \"label\": \"barrier / harness isolation plate, -Y\"}\n    ],\n    \"edges\": [\n      {\"edge_id\": \"E01\", \"from\": \"N01\", \"to\": \"N02\", \"relation\": \"precedes\", \"source_rule\": \"phi_7_mating_order\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L_KG_traceable_triple\", \"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"E-LKG-seq\", \"E-LKG-actions\", \"E-L1-bbox-z\", \"E-L3-contact\"], \"candidate_id\": \"C01-cell-stack-order\", \"confidence\": \"High\", \"note\": \"KG Step4 电芯堆叠组装 OPERATES_ON dianxin; L1 25 mm pitch chain; L3 cell-to-cell contact 0.78.\"},\n      {\"edge_id\": \"E02\", \"from\": \"N02\", \"to\": \"N03\", \"relation\": \"precedes\", \"source_rule\": \"phi_7_mating_order\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L_KG_traceable_triple\", \"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"E-LKG-seq\", \"E-L1-bbox-z\", \"E-L3-contact\"], \"candidate_id\": \"C01-cell-stack-order\", \"confidence\": \"High\"},\n      {\"edge_id\": \"E03\", \"from\": \"N03\", \"to\": \"N04\", \"relation\": \"precedes\", \"source_rule\": \"phi_7_mating_order\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L_KG_traceable_triple\", \"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"E-LKG-seq\", \"E-L1-bbox-z\", \"E-L3-contact\"], \"candidate_id\": \"C01-cell-stack-order\", \"confidence\": \"High\"},\n      {\"edge_id\": \"E04\", \"from\": \"N04\", \"to\": \"N05\", \"relation\": \"precedes\", \"source_rule\": \"phi_7_mating_order\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L_KG_traceable_triple\", \"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"E-LKG-seq\", \"E-L1-bbox-z\", \"E-L3-contact\"], \"candidate_id\": \"C01-cell-stack-order\", \"confidence\": \"High\"},\n      {\"edge_id\": \"E05\", \"from\": \"N05\", \"to\": \"N06\", \"relation\": \"precedes\", \"source_rule\": \"phi_7_mating_order\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L_KG_traceable_triple\", \"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"E-LKG-seq\", \"E-L1-bbox-z\", \"E-L3-contact\"], \"candidate_id\": \"C01-cell-stack-order\", \"confidence\": \"High\"},\n      {\"edge_id\": \"E06\", \"from\": \"N06\", \"to\": \"N07\", \"relation\": \"precedes\", \"source_rule\": \"phi_7_mating_order\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L_KG_traceable_triple\", \"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"E-LKG-seq\", \"E-L1-bbox-z\", \"E-L3-contact\"], \"candidate_id\": \"C01-cell-stack-order\", \"confidence\": \"High\"},\n      {\"edge_id\": \"E07\", \"from\": \"N07\", \"to\": \"N08\", \"relation\": \"precedes\", \"source_rule\": \"phi_7_mating_order\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L_KG_traceable_triple\", \"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"E-LKG-seq\", \"E-L1-bbox-z\", \"E-L3-contact\"], \"candidate_id\": \"C01-cell-stack-order\", \"confidence\": \"High\"},\n      {\"edge_id\": \"E08\", \"from\": \"N08\", \"to\": \"N09\", \"relation\": \"precedes\", \"source_rule\": \"phi_7_mating_order\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L_KG_traceable_triple\", \"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"E-LKG-seq\", \"E-L1-bbox-z\", \"E-L3-contact\"], \"candidate_id\": \"C01-cell-stack-order\", \"confidence\": \"High\"},\n      {\"edge_id\": \"E09\", \"from\": \"N09\", \"to\": \"N10\", \"relation\": \"precedes\", \"source_rule\": \"phi_7_mating_order\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L_KG_traceable_triple\", \"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"E-LKG-seq\", \"E-L1-bbox-z\", \"E-L3-contact\"], \"candidate_id\": \"C01-cell-stack-order\", \"confidence\": \"High\"},\n      {\"edge_id\": \"E10\", \"from\": \"N10\", \"to\": \"N11\", \"relation\": \"precedes\", \"source_rule\": \"phi_7_mating_order\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L_KG_traceable_triple\", \"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"E-LKG-seq\", \"E-L1-bbox-z\", \"E-L3-contact\"], \"candidate_id\": \"C01-cell-stack-order\", \"confidence\": \"High\"},\n      {\"edge_id\": \"E11\", \"from\": \"N12\", \"to\": \"N01\", \"relation\": \"precedes\", \"source_rule\": \"phi_2_spatial_precedence\", \"constraint_strength\": \"soft\", \"evidence_levels\": [\"L1_geometry_fact\", \"L3_heuristic_candidate\", \"L_KG_traceable_triple\"], \"evidence_ids\": [\"E-L1-bbox-z\", \"E-L3-contact\", \"E-LKG-seq\"], \"candidate_id\": \"C02-insul-before-cells\", \"confidence\": \"Medium\", \"note\": \"L1 places node-15 directly under cell node-3 and L3 gives 0.78 opposing-face contact, but KG Step5 orders 端板/绝缘板堆叠 AFTER Step4 电芯堆叠组装. The two sources disagree on whether the top insulation plate is a locating base or a post-stack addition; kept soft and reported as a conflict.\"},\n      {\"edge_id\": \"E12\", \"from\": \"N11\", \"to\": \"N13\", \"relation\": \"precedes\", \"source_rule\": \"phi_7_mating_order\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L_KG_traceable_triple\", \"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"E-LKG-seq\", \"E-L1-bbox-z\", \"E-L3-contact\"], \"candidate_id\": \"C03-endplate-insul-pair\", \"confidence\": \"High\", \"note\": \"KG Step5 端板/绝缘板堆叠 follows Step4; L1 node-14 sits directly below cell node-13.\"},\n      {\"edge_id\": \"E13\", \"from\": \"N12\", \"to\": \"N14\", \"relation\": \"precedes\", \"source_rule\": \"phi_7_mating_order\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L_KG_traceable_triple\", \"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"E-LKG-seq\", \"E-L1-bbox-z\", \"E-L3-contact\"], \"candidate_id\": \"C03-endplate-insul-pair\", \"confidence\": \"High\", \"note\": \"L1 node-16 (z=0..30) is outside node-15 (z=-15..0); L3 0.75.\"},\n      {\"edge_id\": \"E14\", \"from\": \"N13\", \"to\": \"N15\", \"relation\": \"precedes\", \"source_rule\": \"phi_7_mating_order\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L_KG_traceable_triple\", \"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"E-LKG-seq\", \"E-L1-bbox-z\", \"E-L3-contact\"], \"candidate_id\": \"C03-endplate-insul-pair\", \"confidence\": \"High\", \"note\": \"L1 node-17 (z=-335.9..-305.9) is outside node-14; L3 0.75.\"},\n      {\"edge_id\": \"E15\", \"from\": \"N14\", \"to\": \"N16\", \"relation\": \"precedes\", \"source_rule\": \"phi_7_mating_order\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L_KG_traceable_triple\", \"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"E-LKG-seq\", \"E-L1-bbox-z\", \"E-L3-contact\"], \"candidate_id\": \"C04-sideplate-after-endplate\", \"confidence\": \"High\", \"note\": \"KG Step6 端板与侧板焊接: 气动推杆夹紧, 侧板吸取贴合, 焊接. L1 side plate spans z=-332.95..27.05 and abuts both end plates.\"},\n      {\"edge_id\": \"E16\", \"from\": \"N15\", \"to\": \"N16\", \"relation\": \"precedes\", \"source_rule\": \"phi_7_mating_order\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L_KG_traceable_triple\", \"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"E-LKG-seq\", \"E-L1-bbox-z\", \"E-L3-contact\"], \"candidate_id\": \"C04-sideplate-after-endplate\", \"confidence\": \"High\"},\n      {\"edge_id\": \"E17\", \"from\": \"N14\", \"to\": \"N17\", \"relation\": \"precedes\", \"source_rule\": \"phi_7_mating_order\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L_KG_traceable_triple\", \"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"E-LKG-seq\", \"E-L1-bbox-z\", \"E-L3-contact\"], \"candidate_id\": \"C04-sideplate-after-endplate\", \"confidence\": \"High\"},\n      {\"edge_id\": \"E18\", \"from\": \"N15\", \"to\": \"N17\", \"relation\": \"precedes\", \"source_rule\": \"phi_7_mating_order\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L_KG_traceable_triple\", \"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"E-LKG-seq\", \"E-L1-bbox-z\", \"E-L3-contact\"], \"candidate_id\": \"C04-sideplate-after-endplate\", \"confidence\": \"High\"},\n      {\"edge_id\": \"E19\", \"from\": \"N16\", \"to\": \"N18\", \"relation\": \"precedes\", \"source_rule\": \"phi_7_mating_order\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L_KG_traceable_triple\", \"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"E-LKG-seq\", \"E-L1-bbox-z\", \"E-L3-contact\"], \"candidate_id\": \"C05-bottomplate-after-weld\", \"confidence\": \"High\", \"note\": \"KG Step9 底板组装 follows Step8 模组低压绝缘检测, which follows Step6/7 welding and cleaning. L3 node-18::node-20 0.72.\"},\n      {\"edge_id\": \"E20\", \"from\": \"N17\", \"to\": \"N18\", \"relation\": \"precedes\", \"source_rule\": \"phi_7_mating_order\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L_KG_traceable_triple\", \"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"E-LKG-seq\", \"E-L1-bbox-z\", \"E-L3-contact\"], \"candidate_id\": \"C05-bottomplate-after-weld\", \"confidence\": \"High\"},\n      {\"edge_id\": \"E21\", \"from\": \"N18\", \"to\": \"N19\", \"relation\": \"precedes\", \"source_rule\": \"phi_7_mating_order\", \"constraint_strength\": \"hard\", \"evidence_levels\": [\"L_KG_traceable_triple\", \"L1_geometry_fact\", \"L3_heuristic_candidate\"], \"evidence_ids\": [\"E-LKG-seq\", \"E-L1-bbox-z\", \"E-L3-contact\"], \"candidate_id\": \"C06-geliban-after-bottomplate\", \"confidence\": \"High\", \"note\": \"KG Step10 线束隔离板组装 follows Step9 底板组装. Mapping node-21 to 线束隔离板 is an L"
+        },
+        "logprobs": null,
+        "finish_reason": "length"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59332,
+      "completion_tokens": 8000,
+      "total_tokens": 67332,
+      "prompt_tokens_details": {
+        "cached_tokens": 6528
+      },
+      "prompt_cache_hit_tokens": 6528,
+      "prompt_cache_miss_tokens": 52804
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 18.460217499989085
+}

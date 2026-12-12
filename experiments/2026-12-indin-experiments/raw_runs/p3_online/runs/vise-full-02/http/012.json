@@ -1,0 +1,169 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 23244,
+          "sha256": "2af74b9aca2358998a0ed7b78c5a0a111a5c65864eb591f9d9fab68cd4373900"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 1041,
+        "sha256": "ff61c8c4a1c53d48046d42dbf36ca7e8923e27e65d938ac56015a8ca1d871abe"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 82,
+        "sha256": "bf8c68370a9e7c2d1c4c14eb61a1306bfeccffec316577b1e5aadaa96b9e30b5"
+      },
+      "tool_call_count": 3
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2481,
+        "sha256": "0e31ebd86d5fc2763624fdf44c3e9d84f9f81563cdf80d60e74a230b87db4804"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 139,
+        "sha256": "7bd5be96bd477300cd03cd52c06edfe0ded8391f463450e33d20213d2d62cf26"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 4747,
+        "sha256": "bcf517da29c4473c88c7ef07aced68f035de32150ff3d9e03771ac55683e7cb4"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "kg_schema_peek",
+    "kg_health_check",
+    "kg_get_graph_statistics",
+    "kg_search_entities",
+    "kg_entity_resolve",
+    "kg_get_product_process_steps",
+    "kg_get_step_context",
+    "kg_get_drawing_context",
+    "kg_search_open_knowledge",
+    "kg_trace_part_to_process",
+    "kg_path_query"
+  ],
+  "request_body_sha256": "c96180bba015a491eac81f0a212b6cca087634308cdc1460c570a77cbe648c0a",
+  "http_status": 200,
+  "latency_to_headers_s": 1.2745374999940395,
+  "reply": {
+    "id": "2bcaa4ad-dd4a-415f-805c-aa4190dab14f",
+    "object": "chat.completion",
+    "created": 1797053124,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_PzWQXzWFj8ZXlpkFZG501529",
+              "type": "function",
+              "function": {
+                "name": "kg_get_product_process_steps",
+                "arguments": "{\"product_name\": \"vise\", \"limit\": 80}"
+              }
+            },
+            {
+              "index": 1,
+              "id": "call_01_1OFc2BlYL3M48WujCuhC4016",
+              "type": "function",
+              "function": {
+                "name": "kg_search_open_knowledge",
+                "arguments": "{\"query\": \"vise assembly sequence spindle nut block moving jaw jaw plate screw\", \"limit\": 30}"
+              }
+            },
+            {
+              "index": 2,
+              "id": "call_02_EdubWfVzT8FkuZmBWoCf0086",
+              "type": "function",
+              "function": {
+                "name": "kg_trace_part_to_process",
+                "arguments": "{\"part_name\": \"moving jaw\", \"limit\": 50}"
+              }
+            },
+            {
+              "index": 3,
+              "id": "call_03_1h1RvGlu0BPxOE0t5m2s5313",
+              "type": "function",
+              "function": {
+                "name": "kg_get_drawing_context",
+                "arguments": "{\"entity_mention\": \"vise\", \"limit\": 40}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12901,
+      "completion_tokens": 218,
+      "total_tokens": 13119,
+      "prompt_tokens_details": {
+        "cached_tokens": 10496
+      },
+      "prompt_cache_hit_tokens": 10496,
+      "prompt_cache_miss_tokens": 2405
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 1.2747524000005797
+}

@@ -1,0 +1,344 @@
+{
+  "source": {
+    "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/candidate.json",
+    "sha256": "c519ab20c2b4d19331c9bb7654367321ad81931ac8109b5af4f8212e3b38eaef",
+    "bytes": 17536
+  },
+  "mapping": [
+    {
+      "source": [
+        "sequence_steps",
+        0,
+        "base_part_ids"
+      ],
+      "geometry_reader": [
+        "sequence_steps",
+        0,
+        "interface_spec",
+        "base_part_ids"
+      ],
+      "value": []
+    },
+    {
+      "source": [
+        "sequence_steps",
+        0,
+        "moving_part_ids"
+      ],
+      "geometry_reader": [
+        "sequence_steps",
+        0,
+        "interface_spec",
+        "moving_part_ids"
+      ],
+      "value": [
+        "node-2"
+      ]
+    },
+    {
+      "source": [
+        "sequence_steps",
+        1,
+        "base_part_ids"
+      ],
+      "geometry_reader": [
+        "sequence_steps",
+        1,
+        "interface_spec",
+        "base_part_ids"
+      ],
+      "value": [
+        "node-2"
+      ]
+    },
+    {
+      "source": [
+        "sequence_steps",
+        1,
+        "moving_part_ids"
+      ],
+      "geometry_reader": [
+        "sequence_steps",
+        1,
+        "interface_spec",
+        "moving_part_ids"
+      ],
+      "value": [
+        "node-3"
+      ]
+    },
+    {
+      "source": [
+        "sequence_steps",
+        2,
+        "base_part_ids"
+      ],
+      "geometry_reader": [
+        "sequence_steps",
+        2,
+        "interface_spec",
+        "base_part_ids"
+      ],
+      "value": [
+        "node-2",
+        "node-3"
+      ]
+    },
+    {
+      "source": [
+        "sequence_steps",
+        2,
+        "moving_part_ids"
+      ],
+      "geometry_reader": [
+        "sequence_steps",
+        2,
+        "interface_spec",
+        "moving_part_ids"
+      ],
+      "value": [
+        "node-4"
+      ]
+    },
+    {
+      "source": [
+        "sequence_steps",
+        3,
+        "base_part_ids"
+      ],
+      "geometry_reader": [
+        "sequence_steps",
+        3,
+        "interface_spec",
+        "base_part_ids"
+      ],
+      "value": [
+        "node-2",
+        "node-3",
+        "node-4"
+      ]
+    },
+    {
+      "source": [
+        "sequence_steps",
+        3,
+        "moving_part_ids"
+      ],
+      "geometry_reader": [
+        "sequence_steps",
+        3,
+        "interface_spec",
+        "moving_part_ids"
+      ],
+      "value": [
+        "node-12"
+      ]
+    },
+    {
+      "source": [
+        "sequence_steps",
+        4,
+        "base_part_ids"
+      ],
+      "geometry_reader": [
+        "sequence_steps",
+        4,
+        "interface_spec",
+        "base_part_ids"
+      ],
+      "value": [
+        "node-2",
+        "node-12"
+      ]
+    },
+    {
+      "source": [
+        "sequence_steps",
+        4,
+        "moving_part_ids"
+      ],
+      "geometry_reader": [
+        "sequence_steps",
+        4,
+        "interface_spec",
+        "moving_part_ids"
+      ],
+      "value": [
+        "node-14",
+        "node-16"
+      ]
+    },
+    {
+      "source": [
+        "sequence_steps",
+        5,
+        "base_part_ids"
+      ],
+      "geometry_reader": [
+        "sequence_steps",
+        5,
+        "interface_spec",
+        "base_part_ids"
+      ],
+      "value": [
+        "node-2",
+        "node-12",
+        "node-14",
+        "node-16"
+      ]
+    },
+    {
+      "source": [
+        "sequence_steps",
+        5,
+        "moving_part_ids"
+      ],
+      "geometry_reader": [
+        "sequence_steps",
+        5,
+        "interface_spec",
+        "moving_part_ids"
+      ],
+      "value": [
+        "node-15"
+      ]
+    },
+    {
+      "source": [
+        "sequence_steps",
+        6,
+        "base_part_ids"
+      ],
+      "geometry_reader": [
+        "sequence_steps",
+        6,
+        "interface_spec",
+        "base_part_ids"
+      ],
+      "value": [
+        "node-2",
+        "node-12"
+      ]
+    },
+    {
+      "source": [
+        "sequence_steps",
+        6,
+        "moving_part_ids"
+      ],
+      "geometry_reader": [
+        "sequence_steps",
+        6,
+        "interface_spec",
+        "moving_part_ids"
+      ],
+      "value": [
+        "node-13"
+      ]
+    },
+    {
+      "source": [
+        "sequence_steps",
+        7,
+        "base_part_ids"
+      ],
+      "geometry_reader": [
+        "sequence_steps",
+        7,
+        "interface_spec",
+        "base_part_ids"
+      ],
+      "value": [
+        "node-2",
+        "node-4"
+      ]
+    },
+    {
+      "source": [
+        "sequence_steps",
+        7,
+        "moving_part_ids"
+      ],
+      "geometry_reader": [
+        "sequence_steps",
+        7,
+        "interface_spec",
+        "moving_part_ids"
+      ],
+      "value": [
+        "node-5",
+        "node-8"
+      ]
+    },
+    {
+      "source": [
+        "sequence_steps",
+        8,
+        "base_part_ids"
+      ],
+      "geometry_reader": [
+        "sequence_steps",
+        8,
+        "interface_spec",
+        "base_part_ids"
+      ],
+      "value": [
+        "node-5",
+        "node-8"
+      ]
+    },
+    {
+      "source": [
+        "sequence_steps",
+        8,
+        "moving_part_ids"
+      ],
+      "geometry_reader": [
+        "sequence_steps",
+        8,
+        "interface_spec",
+        "moving_part_ids"
+      ],
+      "value": [
+        "node-6",
+        "node-7",
+        "node-9",
+        "node-10"
+      ]
+    },
+    {
+      "source": [
+        "sequence_steps",
+        9,
+        "base_part_ids"
+      ],
+      "geometry_reader": [
+        "sequence_steps",
+        9,
+        "interface_spec",
+        "base_part_ids"
+      ],
+      "value": [
+        "node-4",
+        "node-3"
+      ]
+    },
+    {
+      "source": [
+        "sequence_steps",
+        9,
+        "moving_part_ids"
+      ],
+      "geometry_reader": [
+        "sequence_steps",
+        9,
+        "interface_spec",
+        "moving_part_ids"
+      ],
+      "value": [
+        "node-11"
+      ]
+    }
+  ],
+  "note": "Moves only existing, explicit instance-role arrays to the geometry reader. No model or scoring field is changed."
+}

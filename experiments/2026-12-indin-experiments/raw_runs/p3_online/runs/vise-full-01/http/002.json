@@ -1,0 +1,156 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_completion_tokens": 8000,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "system",
+      "content": [
+        {
+          "type": "text",
+          "characters": 17123,
+          "sha256": "a7a9c575696d0dceea9b38eb2d99c1c80b7851aad54334bf3682f526adfe701c"
+        },
+        {
+          "type": "text",
+          "characters": 1076,
+          "sha256": "21904a42379d2280208c331fb3a8c9d2a95e036d73c4b5d8d7805e62ea872fd8"
+        },
+        {
+          "type": "text",
+          "characters": 2870,
+          "sha256": "f634f651368b5ed2c0479a348ce7e833209d30ebc68f78b1119290799d2b3635"
+        },
+        {
+          "type": "text",
+          "characters": 1168,
+          "sha256": "10e508059a70d58473977e6064965ae7da24e33811e31b686771ee7bb532ca42"
+        },
+        {
+          "type": "text",
+          "characters": 3427,
+          "sha256": "da16c50a5d9389ed9089d4425ebb885ed39a0af061ebb1d5a821b11e04d62450"
+        }
+      ],
+      "tool_call_count": 0
+    },
+    {
+      "role": "user",
+      "content": {
+        "characters": 14315,
+        "sha256": "229f19cb6e8fbc997a1b03ffe6d9df629f048748b7b0035ec26586f73fb17eb7"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "characters": 65,
+        "sha256": "e8b7b93bed1422a0d67631455acb0b0ec98191dc7ceac59ca6c0320be54addea"
+      },
+      "tool_call_count": 2
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 2913,
+        "sha256": "6ba5fb109fe37e54c1737ed52416212a7d5a9710b5d0bdf3aae46cd73c8aac29"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "tool",
+      "content": [
+        {
+          "type": "text",
+          "characters": 983,
+          "sha256": "016e8a442635ac755d4c00f42dd4443213722281f81b7b7f24edbd3dec0ae0aa"
+        }
+      ],
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "write_todos",
+    "ls",
+    "read_file",
+    "write_file",
+    "edit_file",
+    "glob",
+    "grep",
+    "task",
+    "cad_get_model_summary",
+    "cad_get_assembly_tree",
+    "cad_get_parts",
+    "cad_get_contact_pairs",
+    "cad_render_part_multiview",
+    "cad_render_contact_pair_multiview",
+    "cad_render_view",
+    "cad_render_section_view",
+    "cad_render_move_preview",
+    "evidence_gate_register_evidence",
+    "evidence_gate_open_candidate",
+    "evidence_gate_should_request_visual",
+    "evidence_gate_record_visual_attempt",
+    "evidence_gate_get_candidate_states",
+    "evidence_gate_validate_plan_json"
+  ],
+  "request_body_sha256": "7013644025c10c283b5fbc3de2a5bfc1f2ed3f504422d93bc5876ba3a159fff0",
+  "http_status": 200,
+  "latency_to_headers_s": 1.2020966999989469,
+  "reply": {
+    "id": "081b4108-9ffa-4775-939a-5e5577ca097d",
+    "object": "chat.completion",
+    "created": 1797051671,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_MgjobsHPs93rvvYNpKT31546",
+              "type": "function",
+              "function": {
+                "name": "cad_get_assembly_tree",
+                "arguments": "{\"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\"}"
+              }
+            },
+            {
+              "index": 1,
+              "id": "call_01_7BisTSKr9GQULpNXWBuX3799",
+              "type": "function",
+              "function": {
+                "name": "cad_get_contact_pairs",
+                "arguments": "{\"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\", \"compact\": true, \"max_pairs\": 40}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 21577,
+      "completion_tokens": 156,
+      "total_tokens": 21733,
+      "prompt_tokens_details": {
+        "cached_tokens": 20352
+      },
+      "prompt_cache_hit_tokens": 20352,
+      "prompt_cache_miss_tokens": 1225
+    },
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "wall_s": 1.202916300011566
+}

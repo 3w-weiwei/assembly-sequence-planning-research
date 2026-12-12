@@ -1,0 +1,1120 @@
+[
+  {
+    "stage": "tool_start",
+    "name": "read_file",
+    "run_id": "01a268ae-2f49-7730-9e5d-5cd4ee2611f0",
+    "input": {
+      "file_path": "/skills/apo-process-intent-planning/SKILL.md",
+      "limit": 400
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268ae-2f49-7730-9e5d-5cd4ee2611f0",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "     1\t---\n     2\tname: apo-process-intent-planning\n     3\tdescription: Use for APO assembly planning orchestration, evidence-gated constraint DAG construction, process-intent interface fields, topological sorting, and gap-aware final AssemblyPlanningResult generation.\n     4\t---\n     5\t\n     6\t# APO Process-Intent Planning Skill\n     7\t\n     8\tUse this skill when acting as the Assembly Planning Orchestrator.\n     9\t\n    10\t## Manuscript Alignment\n    11\t\n    12\tAPO is the orchestrator in the paper's stage-2 framework. It does not rely on a fixed call script. It dynamically decides when KRA, PFA, and VES are needed according to current evidence state.\n    13\t\n    14\t## Procedure\n    15\t\n    16\t1. Establish model scope with CAD metadata, assembly tree, and parts.\n    17\t2. Select only key parts for PFA using geometry salience, hierarchy position, contact density, and likely precedence impact.\n    18\t3. Ask KRA for process sequence, part-process mapping, PRECEDES, HAS_MATING, JOINED_BY, HAS_ACTION, USES_TOOL, equipment, parameters, and quality gates.\n    19\t4. Get compact contact candidates and use them as L3 heuristic evidence, not as facts.\n    20\t5. For each candidate constraint, open an evidence-gate candidate before using it in the DAG.\n    21\t6. Request VES only when evidence is below tau and a concrete claim can be visually checked.\n    22\t7. Build the constraint DAG using the Phi rules, then resolve soft cycles before reporting hard unresolved cycles.\n    23\t8. Topologically sort the DAG to produce sequence steps.\n    24\t9. Fill interface_spec fields using best-available-source priority: L_KG, then L2, then L3, then L4.\n    25\t10. Validate the plan with the EvidenceGate tools before final output.\n    26\t\n    27\t## Phi Rules\n    28\t\n    29\t- `phi_1_enclosure_priority`: internal parts precede covers/enclosing parts.\n    30\t- `phi_2_spatial_precedence`: locating/support/reference parts precede dependent parts.\n    31\t- `phi_3_fastener_after`: fastener-like parts follow the parts they secure.\n    32\t- `phi_4_blocking_priority`: blockers follow parts whose insertion/removal path they block.\n    33\t- `phi_5_subassembly_merge`: dense internal clusters may become subassemblies.\n    34\t- `phi_6_fixture_before`: base/fixture/support prerequisites precede dependent actions.\n    35\t- `phi_7_mating_order`: explicit KG/document order creates hard process precedence.\n    36\t\n    37\t## Failure Policy\n    38\t\n    39\tIf KRA, PFA, VES, or a CAD visual tool fails, do not abort. Treat the missing result as a failed evidence acquisition attempt, lower confidence, and record a knowledge gap or human-review item.\n    40\t\n    41\t## Output Policy\n    42\t\n    43\tReturn `AssemblyPlanningResult`. Every step must cite evidence ids. Unsupported process fields stay `unknown` or blank; do not invent force, torque, material, tolerance, robot trajectory, final gripper model, or cycle time.",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "read_file",
+        "id": null,
+        "tool_call_id": "call_00_kcRjoTtymE0jbvqxqjT42200",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "cad_get_model_summary",
+    "run_id": "01a268ae-2fa6-7331-a46d-3af7c3ee3cfe",
+    "input": {
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7"
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268ae-2fa6-7331-a46d-3af7c3ee3cfe",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"schema_version\": \"cad-mcp/v1\",\n  \"project\": {\n    \"id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\",\n    \"name\": \"虎钳装配体_complete.STEP\",\n    \"source_file_name\": \"虎钳装配体_complete.STEP\",\n    \"status\": \"ready\",\n    \"parser_mode\": \"occt-sidecar\",\n    \"geometry_mode\": \"triangulated-mesh\",\n    \"unit\": \"mm\"\n  },\n  \"capabilities\": {\n    \"has_triangulated_mesh\": true,\n    \"has_brep_faces\": true,\n    \"has_exact_contact_solver\": false,\n    \"has_exact_motion_planner\": false\n  },\n  \"stats\": {\n    \"partCount\": 15,\n    \"assemblyCount\": 1,\n    \"faceCount\": 1949,\n    \"solidCount\": 15,\n    \"meshCount\": 15,\n    \"triangleCount\": 44954\n  },\n  \"bounds\": {\n    \"min\": {\n      \"x\": -91,\n      \"y\": -73,\n      \"z\": -6\n    },\n    \"max\": {\n      \"x\": 119,\n      \"y\": 73,\n      \"z\": 58\n    },\n    \"center\": {\n      \"x\": 14,\n      \"y\": 0,\n      \"z\": 26\n    },\n    \"size\": {\n      \"x\": 210,\n      \"y\": 146,\n      \"z\": 64\n    }\n  },\n  \"view_state\": {\n    \"color_mode\": \"part\",\n    \"exploded_view\": null\n  }\n}",
+            "id": "lc_7f8d7bd1-8d50-4e87-a678-030dbb64fed5"
+          }
+        ],
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "cad_get_model_summary",
+        "id": null,
+        "tool_call_id": "call_01_b8aUupVoVFaFE3QCQnhV4757",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "cad_get_assembly_tree",
+    "run_id": "01a268ae-5944-78f0-8439-20a098fffc8d",
+    "input": {
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7"
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268ae-5944-78f0-8439-20a098fffc8d",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\",\n  \"root_id\": \"node-1\",\n  \"nodes\": [\n    {\n      \"id\": \"node-1\",\n      \"parent_id\": null,\n      \"kind\": \"assembly\",\n      \"name\": \"虎钳装配体_complete\",\n      \"children\": [\n        \"node-2\",\n        \"node-3\",\n        \"node-4\",\n        \"node-5\",\n        \"node-6\",\n        \"node-7\",\n        \"node-8\",\n        \"node-9\",\n        \"node-10\",\n        \"node-11\",\n        \"node-12\",\n        \"node-13\",\n        \"node-14\",\n        \"node-15\",\n        \"node-16\"\n      ],\n      \"path\": [\n        \"虎钳装配体_complete\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -91,\n          \"y\": -73,\n          \"z\": -6\n        },\n        \"max\": {\n          \"x\": 119,\n          \"y\": 73,\n          \"z\": 58\n        },\n        \"center\": {\n          \"x\": 14,\n          \"y\": 0,\n          \"z\": 26\n        },\n        \"size\": {\n          \"x\": 210,\n          \"y\": 146,\n          \"z\": 64\n        }\n      },\n      \"face_count\": 1949\n    },\n    {\n      \"id\": \"node-2\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"part\",\n      \"name\": \"固定钳身\",\n      \"children\": [],\n      \"path\": [\n        \"虎钳装配体_complete\",\n        \"固定钳身\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -73,\n          \"y\": -73,\n          \"z\": 0\n        },\n        \"max\": {\n          \"x\": 77,\n          \"y\": 73,\n          \"z\": 58\n        },\n        \"center\": {\n          \"x\": 2,\n          \"y\": 0,\n          \"z\": 29\n        },\n        \"size\": {\n          \"x\": 150,\n          \"y\": 146,\n          \"z\": 58\n        }\n      },\n      \"face_count\": 94\n    },\n    {\n      \"id\": \"node-3\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"part\",\n      \"name\": \"螺母\",\n      \"children\": [],\n      \"path\": [\n        \"虎钳装配体_complete\",\n        \"螺母\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -36.0591,\n          \"y\": -20,\n          \"z\": 12\n        },\n        \"max\": {\n          \"x\": 1.9409,\n          \"y\": 20,\n          \"z\": 58\n        },\n        \"center\": {\n          \"x\": -17.0591,\n          \"y\": 0,\n          \"z\": 35\n        },\n        \"size\": {\n          \"x\": 38,\n          \"y\": 40,\n          \"z\": 46\n        }\n      },\n      \"face_count\": 64\n    },\n    {\n      \"id\": \"node-4\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"part\",\n      \"name\": \"活动钳身\",\n      \"children\": [],\n      \"path\": [\n        \"虎钳装配体_complete\",\n        \"活动钳身\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -56.0591,\n          \"y\": -45,\n          \"z\": 0\n        },\n        \"max\": {\n          \"x\": 7.9409,\n          \"y\": 45,\n          \"z\": 36\n        },\n        \"center\": {\n          \"x\": -24.0591,\n          \"y\": 0,\n          \"z\": 18\n        },\n        \"size\": {\n          \"x\": 64,\n          \"y\": 90,\n          \"z\": 36\n        }\n      },\n      \"face_count\": 47\n    },\n    {\n      \"id\": \"node-5\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"part\",\n      \"name\": \"护口板１\",\n      \"children\": [],\n      \"path\": [\n        \"虎钳装配体_complete\",\n        \"护口板１\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": 0.9409,\n          \"y\": -40.021,\n          \"z\": -1.9627\n        },\n        \"max\": {\n          \"x\": 9.9409,\n          \"y\": 39.979,\n          \"z\": 20.0373\n        },\n        \"center\": {\n          \"x\": 5.4409,\n          \"y\": -0.021,\n          \"z\": 9.0373\n        },\n        \"size\": {\n          \"x\": 9,\n          \"y\": 80,\n          \"z\": 22\n        }\n      },\n      \"face_count\": 737\n    },\n    {\n      \"id\": \"node-6\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"part\",\n      \"name\": \"螺丝钉1\",\n      \"children\": [],\n      \"path\": [\n        \"虎钳装配体_complete\",\n        \"螺丝钉1\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -10.0591,\n          \"y\": 11.458,\n          \"z\": 0.5\n        },\n        \"max\": {\n          \"x\": 9.9409,\n          \"y\": 28.458,\n          \"z\": 17.5\n        },\n        \"center\": {\n          \"x\": -0.0591,\n          \"y\": 19.958,\n          \"z\": 9\n        },\n        \"size\": {\n          \"x\": 20,\n          \"y\": 17,\n          \"z\": 17\n        }\n      },\n      \"face_count\": 30\n    },\n    {\n      \"id\": \"node-7\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"part\",\n      \"name\": \"螺丝钉2\",\n      \"children\": [],\n      \"path\": [\n        \"虎钳装配体_complete\",\n        \"螺丝钉2\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -10.0591,\n          \"y\": -28.4999,\n          \"z\": 0.5002\n        },\n        \"max\": {\n          \"x\": 9.9409,\n          \"y\": -11.5001,\n          \"z\": 17.4998\n        },\n        \"center\": {\n          \"x\": -0.0591,\n          \"y\": -20,\n          \"z\": 9\n        },\n        \"size\": {\n          \"x\": 20,\n          \"y\": 16.9998,\n          \"z\": 16.9996\n        }\n      },\n      \"face_count\": 30\n    },\n    {\n      \"id\": \"node-8\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"part\",\n      \"name\": \"护口板2\",\n      \"children\": [],\n      \"path\": [\n        \"虎钳装配体_complete\",\n        \"护口板2\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": 47,\n          \"y\": -39.979,\n          \"z\": -1.9627\n        },\n        \"max\": {\n          \"x\": 56,\n          \"y\": 40.021,\n          \"z\": 20.0373\n        },\n        \"center\": {\n          \"x\": 51.5,\n          \"y\": 0.021,\n          \"z\": 9.0373\n        },\n        \"size\": {\n          \"x\": 9,\n          \"y\": 80,\n          \"z\": 22\n        }\n      },\n      \"face_count\": 737\n    },\n    {\n      \"id\": \"node-9\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"part\",\n      \"name\": \"螺丝钉3\",\n      \"children\": [],\n      \"path\": [\n        \"虎钳装配体_complete\",\n        \"螺丝钉3\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": 47,\n          \"y\": -28.4258,\n          \"z\": 0.5332\n        },\n        \"max\": {\n          \"x\": 67,\n          \"y\": -11.4903,\n          \"z\": 17.4668\n        },\n        \"center\": {\n          \"x\": 57,\n          \"y\": -19.958,\n          \"z\": 9\n        },\n        \"size\": {\n          \"x\": 20,\n          \"y\": 16.9355,\n          \"z\": 16.9336\n        }\n      },\n      \"face_count\": 30\n    },\n    {\n      \"id\": \"node-10\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"part\",\n      \"name\": \"螺丝钉4\",\n      \"children\": [],\n      \"path\": [\n        \"虎钳装配体_complete\",\n        \"螺丝钉4\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": 47,\n          \"y\": 11.5323,\n          \"z\": 0.5332\n        },\n        \"max\": {\n          \"x\": 67,\n          \"y\": 28.4677,\n          \"z\": 17.4668\n        },\n        \"center\": {\n          \"x\": 57,\n          \"y\": 20,\n          \"z\": 9\n        },\n        \"size\": {\n          \"x\": 20,\n          \"y\": 16.9354,\n          \"z\": 16.9336\n        }\n      },\n      \"face_count\": 30\n    },\n    {\n      \"id\": \"node-11\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"part\",\n      \"name\": \"螺钉\",\n      \"children\": [],\n      \"path\": [\n        \"虎钳装配体_complete\",\n        \"螺钉\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -30.0514,\n          \"y\": -12.9923,\n          \"z\": -6\n        },\n        \"max\": {\n          \"x\": -4.0669,\n          \"y\": 12.9923,\n          \"z\": 16\n        },\n        \"center\": {\n          \"x\": -17.0592,\n          \"y\": 0,\n          \"z\": 5\n        },\n        \"size\": {\n          \"x\": 25.9845,\n          \"y\": 25.9846,\n          \"z\": 22\n        }\n      },\n      \"face_count\": 32\n    },\n    {\n      \"id\": \"node-12\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"part\",\n      \"name\": \"螺杆\",\n      \"children\": [],\n      \"path\": [\n        \"虎钳装配体_complete\",\n        \"螺杆\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -91,\n          \"y\": -10.9974,\n          \"z\": 32.0026\n        },\n        \"max\": {\n          \"x\": 119,\n          \"y\": 10.9974,\n          \"z\": 53.9974\n        },\n        \"center\": {\n          \"x\": 14,\n          \"y\": 0,\n          \"z\": 43\n        },\n        \"size\": {\n          \"x\": 210,\n          \"y\": 21.9948,\n          \"z\": 21.9948\n        }\n      },\n      \"face_count\": 82\n    },\n    {\n      \"id\": \"node-13\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"part\",\n      \"name\": \"垫圈\",\n      \"children\": [],\n      \"path\": [\n        \"虎钳装配体_complete\",\n        \"垫圈\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": 77,\n          \"y\": -13.9971,\n          \"z\": 29.0029\n        },\n        \"max\": {\n          \"x\": 81,\n          \"y\": 13.9971,\n          \"z\": 56.9971\n        },\n        \"center\": {\n          \"x\": 79,\n          \"y\": 0,\n          \"z\": 43\n        },\n        \"size\": {\n          \"x\": 4,\n          \"y\": 27.9942,\n          \"z\": 27.9942\n        }\n      },\n      \"face_count\": 8\n    },\n    {\n      \"id\": \"node-14\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"part\",\n      \"name\": \"圆环\",\n      \"children\": [],\n      \"path\": [\n        \"虎钳装配体_complete\",\n        \"圆环\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -87,\n          \"y\": -10.9974,\n          \"z\": 32.0026\n        },\n        \"max\": {\n          \"x\": -77,\n          \"y\": 10.9974,\n          \"z\": 53.9974\n        },\n        \"center\": {\n          \"x\": -82,\n          \"y\": 0,\n          \"z\": 43\n        },\n        \"size\": {\n          \"x\": 10,\n          \"y\": 21.9948,\n          \"z\": 21.9948\n        }\n      },\n      \"face_count\": 12\n    },\n    {\n      \"id\": \"node-15\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"part\",\n      \"name\": \"Backup of 圆杆\",\n      \"children\": [],\n      \"path\": [\n        \"虎钳装配体_complete\",\n        \"Backup of 圆杆\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -85.9727,\n          \"y\": -9.2802,\n          \"z\": 33.497\n        },\n        \"max\": {\n          \"x\": -78.0273,\n          \"y\": 18.9703,\n          \"z\": 48.92\n        },\n        \"center\": {\n          \"x\": -82,\n          \"y\": 4.8451,\n          \"z\": 41.2085\n        },\n        \"size\": {\n          \"x\": 7.9454,\n          \"y\": 28.2505,\n          \"z\": 15.423\n        }\n      },\n      \"face_count\": 8\n    },\n    {\n      \"id\": \"node-16\",\n      \"parent_id\": \"node-1\",\n      \"kind\": \"part\",\n      \"name\": \"垫圈1\",\n      \"children\": [],\n      \"path\": [\n        \"虎钳装配体_complete\",\n        \"垫圈1\"\n      ],\n      \"bbox\": {\n        \"min\": {\n          \"x\": -77,\n          \"y\": -12,\n          \"z\": 31\n        },\n        \"max\": {\n          \"x\": -73,\n          \"y\": 12,\n          \"z\": 55\n        },\n        \"center\": {\n          \"x\": -75,\n          \"y\": 0,\n          \"z\": 43\n        },\n        \"size\": {\n          \"x\": 4,\n          \"y\": 24,\n          \"z\": 24\n        }\n      },\n      \"face_count\": 8\n    }\n  ]\n}",
+            "id": "lc_6a34c56c-a0a0-4bab-89a3-75687767a638"
+          }
+        ],
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "cad_get_assembly_tree",
+        "id": null,
+        "tool_call_id": "call_00_3qo7R3RH0ZQxFzmpVLLO0422",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "cad_get_contact_pairs",
+    "run_id": "01a268ae-79e1-7413-98ed-379ea7d84d20",
+    "input": {
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "compact": true,
+      "max_pairs": 40,
+      "min_confidence": 0.3
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268ae-79e1-7413-98ed-379ea7d84d20",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\",\n  \"method\": \"bbox_normal_area_heuristic\",\n  \"contact_pairs\": [\n    {\n      \"pair_id\": \"node-12::node-3\",\n      \"part_a\": {\n        \"id\": \"node-3\",\n        \"name\": \"螺母\"\n      },\n      \"part_b\": {\n        \"id\": \"node-12\",\n        \"name\": \"螺杆\"\n      },\n      \"confidence\": 0.9347,\n      \"relation_type\": \"parallel_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-1:face-57\",\n          \"other_face_id\": \"mesh-10:face-80\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.9347,\n          \"distance\": 0,\n          \"center_distance\": 13.2003,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0.9363,\n          \"area_ratio\": 0.737\n        },\n        {\n          \"face_id\": \"mesh-1:face-57\",\n          \"other_face_id\": \"mesh-10:face-79\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.9326,\n          \"distance\": 0,\n          \"center_distance\": 12.7174,\n          \"normal_angle_deg\": 179.96,\n          \"overlap_score\": 0.9363,\n          \"area_ratio\": 0.7272\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-5::node-7\",\n      \"part_a\": {\n        \"id\": \"node-5\",\n        \"name\": \"护口板１\"\n      },\n      \"part_b\": {\n        \"id\": \"node-7\",\n        \"name\": \"螺丝钉2\"\n      },\n      \"confidence\": 0.9337,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-3:face-733\",\n          \"other_face_id\": \"mesh-5:face-0\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.9337,\n          \"distance\": 0,\n          \"center_distance\": 1.6731,\n          \"normal_angle_deg\": 166.3,\n          \"overlap_score\": 0.9359,\n          \"area_ratio\": 0.923\n        },\n        {\n          \"face_id\": \"mesh-3:face-3\",\n          \"other_face_id\": \"mesh-5:face-21\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.9333,\n          \"distance\": 0,\n          \"center_distance\": 1.6649,\n          \"normal_angle_deg\": 166.37,\n          \"overlap_score\": 0.9356,\n          \"area_ratio\": 0.9203\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-3::node-4\",\n      \"part_a\": {\n        \"id\": \"node-3\",\n        \"name\": \"螺母\"\n      },\n      \"part_b\": {\n        \"id\": \"node-4\",\n        \"name\": \"活动钳身\"\n      },\n      \"confidence\": 0.9139,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-1:face-0\",\n          \"other_face_id\": \"mesh-2:face-15\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.9139,\n          \"distance\": 0,\n          \"center_distance\": 7.5,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0.7619,\n          \"area_ratio\": 0.8077\n        },\n        {\n          \"face_id\": \"mesh-1:face-63\",\n          \"other_face_id\": \"mesh-2:face-7\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.9139,\n          \"distance\": 0,\n          \"center_distance\": 7.5,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0.7619,\n          \"area_ratio\": 0.8077\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-12::node-2\",\n      \"part_a\": {\n        \"id\": \"node-2\",\n        \"name\": \"固定钳身\"\n      },\n      \"part_b\": {\n        \"id\": \"node-12\",\n        \"name\": \"螺杆\"\n      },\n      \"confidence\": 0.8994,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-0:face-6\",\n          \"other_face_id\": \"mesh-10:face-2\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.8994,\n          \"distance\": 0,\n          \"center_distance\": 4.7332,\n          \"normal_angle_deg\": 161.25,\n          \"overlap_score\": 0.8608,\n          \"area_ratio\": 0.8966\n        },\n        {\n          \"face_id\": \"mesh-0:face-76\",\n          \"other_face_id\": \"mesh-10:face-65\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.8994,\n          \"distance\": 0,\n          \"center_distance\": 4.7332,\n          \"normal_angle_deg\": 161.25,\n          \"overlap_score\": 0.8608,\n          \"area_ratio\": 0.8966\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-12::node-14\",\n      \"part_a\": {\n        \"id\": \"node-12\",\n        \"name\": \"螺杆\"\n      },\n      \"part_b\": {\n        \"id\": \"node-14\",\n        \"name\": \"圆环\"\n      },\n      \"confidence\": 0.85,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-10:face-4\",\n          \"other_face_id\": \"mesh-12:face-3\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.85,\n          \"distance\": 0,\n          \"center_distance\": 10,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 1,\n          \"area_ratio\": 0.2498\n        },\n        {\n          \"face_id\": \"mesh-10:face-61\",\n          \"other_face_id\": \"mesh-12:face-8\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.85,\n          \"distance\": 0,\n          \"center_distance\": 10,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 1,\n          \"area_ratio\": 0.2498\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-12::node-15\",\n      \"part_a\": {\n        \"id\": \"node-12\",\n        \"name\": \"螺杆\"\n      },\n      \"part_b\": {\n        \"id\": \"node-15\",\n        \"name\": \"Backup of 圆杆\"\n      },\n      \"confidence\": 0.8446,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-10:face-0\",\n          \"other_face_id\": \"mesh-13:face-4\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.8446,\n          \"distance\": 0,\n          \"center_distance\": 5.0768,\n          \"normal_angle_deg\": 178.4,\n          \"overlap_score\": 1,\n          \"area_ratio\": 0.2452\n        },\n        {\n          \"face_id\": \"mesh-10:face-81\",\n          \"other_face_id\": \"mesh-13:face-2\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.8446,\n          \"distance\": 0,\n          \"center_distance\": 5.0768,\n          \"normal_angle_deg\": 178.4,\n          \"overlap_score\": 1,\n          \"area_ratio\": 0.2452\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-5::node-6\",\n      \"part_a\": {\n        \"id\": \"node-5\",\n        \"name\": \"护口板１\"\n      },\n      \"part_b\": {\n        \"id\": \"node-6\",\n        \"name\": \"螺丝钉1\"\n      },\n      \"confidence\": 0.8283,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-3:face-735\",\n          \"other_face_id\": \"mesh-4:face-21\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.8283,\n          \"distance\": 0,\n          \"center_distance\": 4.5088,\n          \"normal_angle_deg\": 146.17,\n          \"overlap_score\": 0.6886,\n          \"area_ratio\": 0.923\n        },\n        {\n          \"face_id\": \"mesh-3:face-1\",\n          \"other_face_id\": \"mesh-4:face-0\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.8275,\n          \"distance\": 0,\n          \"center_distance\": 4.5058,\n          \"normal_angle_deg\": 146.11,\n          \"overlap_score\": 0.6882,\n          \"area_ratio\": 0.9201\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-14::node-15\",\n      \"part_a\": {\n        \"id\": \"node-14\",\n        \"name\": \"圆环\"\n      },\n      \"part_b\": {\n        \"id\": \"node-15\",\n        \"name\": \"Backup of 圆杆\"\n      },\n      \"confidence\": 0.8133,\n      \"relation_type\": \"parallel_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-12:face-7\",\n          \"other_face_id\": \"mesh-13:face-5\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.8133,\n          \"distance\": 0,\n          \"center_distance\": 5.3678,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 1,\n          \"area_ratio\": 0.0665\n        },\n        {\n          \"face_id\": \"mesh-12:face-4\",\n          \"other_face_id\": \"mesh-13:face-2\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.6636,\n          \"distance\": 0,\n          \"center_distance\": 2.2922,\n          \"normal_angle_deg\": 91.6,\n          \"overlap_score\": 0.5475,\n          \"area_ratio\": 0.9985\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-11::node-4\",\n      \"part_a\": {\n        \"id\": \"node-4\",\n        \"name\": \"活动钳身\"\n      },\n      \"part_b\": {\n        \"id\": \"node-11\",\n        \"name\": \"螺钉\"\n      },\n      \"confidence\": 0.803,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-2:face-6\",\n          \"other_face_id\": \"mesh-9:face-20\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.803,\n          \"distance\": 0,\n          \"center_distance\": 3.3158,\n          \"normal_angle_deg\": 171.98,\n          \"overlap_score\": 0.8573,\n          \"area_ratio\": 0.2692\n        },\n        {\n          \"face_id\": \"mesh-2:face-23\",\n          \"other_face_id\": \"mesh-9:face-18\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.803,\n          \"distance\": 0,\n          \"center_distance\": 3.3158,\n          \"normal_angle_deg\": 171.98,\n          \"overlap_score\": 0.8573,\n          \"area_ratio\": 0.2692\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-4::node-5\",\n      \"part_a\": {\n        \"id\": \"node-4\",\n        \"name\": \"活动钳身\"\n      },\n      \"part_b\": {\n        \"id\": \"node-5\",\n        \"name\": \"护口板１\"\n      },\n      \"confidence\": 0.7926,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-2:face-21\",\n          \"other_face_id\": \"mesh-3:face-4\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.7926,\n          \"distance\": 0,\n          \"center_distance\": 0.9629,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.9631\n        },\n        {\n          \"face_id\": \"mesh-2:face-22\",\n          \"other_face_id\": \"mesh-3:face-250\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.7768,\n          \"distance\": 0.0373,\n          \"center_distance\": 1.0009,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.9166\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-14::node-16\",\n      \"part_a\": {\n        \"id\": \"node-14\",\n        \"name\": \"圆环\"\n      },\n      \"part_b\": {\n        \"id\": \"node-16\",\n        \"name\": \"垫圈1\"\n      },\n      \"confidence\": 0.7853,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-12:face-6\",\n          \"other_face_id\": \"mesh-14:face-3\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.7853,\n          \"distance\": 0,\n          \"center_distance\": 0,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.9265\n        },\n        {\n          \"face_id\": \"mesh-12:face-3\",\n          \"other_face_id\": \"mesh-14:face-6\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.6408,\n          \"distance\": 0,\n          \"center_distance\": 8.7728,\n          \"normal_angle_deg\": 161.25,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.4646\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-2::node-9\",\n      \"part_a\": {\n        \"id\": \"node-2\",\n        \"name\": \"固定钳身\"\n      },\n      \"part_b\": {\n        \"id\": \"node-9\",\n        \"name\": \"螺丝钉3\"\n      },\n      \"confidence\": 0.7851,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-0:face-5\",\n          \"other_face_id\": \"mesh-7:face-11\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.7851,\n          \"distance\": 0,\n          \"center_distance\": 3.5162,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0.7926,\n          \"area_ratio\": 0.1331\n        },\n        {\n          \"face_id\": \"mesh-0:face-5\",\n          \"other_face_id\": \"mesh-7:face-12\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.7851,\n          \"distance\": 0,\n          \"center_distance\": 1.5237,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0.7926,\n          \"area_ratio\": 0.1331\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-10::node-2\",\n      \"part_a\": {\n        \"id\": \"node-2\",\n        \"name\": \"固定钳身\"\n      },\n      \"part_b\": {\n        \"id\": \"node-10\",\n        \"name\": \"螺丝钉4\"\n      },\n      \"confidence\": 0.7851,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-0:face-2\",\n          \"other_face_id\": \"mesh-8:face-11\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.7851,\n          \"distance\": 0,\n          \"center_distance\": 3.5188,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0.7926,\n          \"area_ratio\": 0.1331\n        },\n        {\n          \"face_id\": \"mesh-0:face-2\",\n          \"other_face_id\": \"mesh-8:face-12\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.7851,\n          \"distance\": 0,\n          \"center_distance\": 1.5298,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0.7926,\n          \"area_ratio\": 0.1331\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-2::node-8\",\n      \"part_a\": {\n        \"id\": \"node-2\",\n        \"name\": \"固定钳身\"\n      },\n      \"part_b\": {\n        \"id\": \"node-8\",\n        \"name\": \"护口板2\"\n      },\n      \"confidence\": 0.7837,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-0:face-47\",\n          \"other_face_id\": \"mesh-6:face-4\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.7837,\n          \"distance\": 0,\n          \"center_distance\": 0.9629,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.9183\n        },\n        {\n          \"face_id\": \"mesh-0:face-48\",\n          \"other_face_id\": \"mesh-6:face-250\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.7564,\n          \"distance\": 0.0373,\n          \"center_distance\": 1.0009,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.8147\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-16::node-2\",\n      \"part_a\": {\n        \"id\": \"node-2\",\n        \"name\": \"固定钳身\"\n      },\n      \"part_b\": {\n        \"id\": \"node-16\",\n        \"name\": \"垫圈1\"\n      },\n      \"confidence\": 0.7714,\n      \"relation_type\": \"parallel_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-0:face-12\",\n          \"other_face_id\": \"mesh-14:face-2\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.7714,\n          \"distance\": 0,\n          \"center_distance\": 10.2956,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.8571\n        },\n        {\n          \"face_id\": \"mesh-0:face-12\",\n          \"other_face_id\": \"mesh-14:face-5\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.7714,\n          \"distance\": 0,\n          \"center_distance\": 5.831,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.8571\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-10::node-8\",\n      \"part_a\": {\n        \"id\": \"node-8\",\n        \"name\": \"护口板2\"\n      },\n      \"part_b\": {\n        \"id\": \"node-10\",\n        \"name\": \"螺丝钉4\"\n      },\n      \"confidence\": 0.7596,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-6:face-733\",\n          \"other_face_id\": \"mesh-8:face-0\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.7596,\n          \"distance\": 0,\n          \"center_distance\": 5.9682,\n          \"normal_angle_deg\": 134.97,\n          \"overlap_score\": 0.5002,\n          \"area_ratio\": 0.923\n        },\n        {\n          \"face_id\": \"mesh-6:face-733\",\n          \"other_face_id\": \"mesh-8:face-21\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.7593,\n          \"distance\": 0,\n          \"center_distance\": 5.9736,\n          \"normal_angle_deg\": 134.91,\n          \"overlap_score\": 0.4998,\n          \"area_ratio\": 0.923\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-8::node-9\",\n      \"part_a\": {\n        \"id\": \"node-8\",\n        \"name\": \"护口板2\"\n      },\n      \"part_b\": {\n        \"id\": \"node-9\",\n        \"name\": \"螺丝钉3\"\n      },\n      \"confidence\": 0.7595,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-6:face-735\",\n          \"other_face_id\": \"mesh-7:face-21\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.7595,\n          \"distance\": 0,\n          \"center_distance\": 5.9691,\n          \"normal_angle_deg\": 134.96,\n          \"overlap_score\": 0.5001,\n          \"area_ratio\": 0.923\n        },\n        {\n          \"face_id\": \"mesh-6:face-735\",\n          \"other_face_id\": \"mesh-7:face-0\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.7594,\n          \"distance\": 0,\n          \"center_distance\": 5.9715,\n          \"normal_angle_deg\": 134.92,\n          \"overlap_score\": 0.4999,\n          \"area_ratio\": 0.923\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-11::node-3\",\n      \"part_a\": {\n        \"id\": \"node-3\",\n        \"name\": \"螺母\"\n      },\n      \"part_b\": {\n        \"id\": \"node-11\",\n        \"name\": \"螺钉\"\n      },\n      \"confidence\": 0.7477,\n      \"relation_type\": \"parallel_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-1:face-43\",\n          \"other_face_id\": \"mesh-9:face-30\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.7477,\n          \"distance\": 0,\n          \"center_distance\": 2,\n          \"normal_angle_deg\": 0,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.7383\n        },\n        {\n          \"face_id\": \"mesh-1:face-43\",\n          \"other_face_id\": \"mesh-9:face-31\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.7306,\n          \"distance\": 0,\n          \"center_distance\": 2,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.6531\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-2::node-4\",\n      \"part_a\": {\n        \"id\": \"node-2\",\n        \"name\": \"固定钳身\"\n      },\n      \"part_b\": {\n        \"id\": \"node-4\",\n        \"name\": \"活动钳身\"\n      },\n      \"confidence\": 0.7371,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-0:face-20\",\n          \"other_face_id\": \"mesh-2:face-14\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.7371,\n          \"distance\": 0,\n          \"center_distance\": 10.0591,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.6856\n        },\n        {\n          \"face_id\": \"mesh-0:face-13\",\n          \"other_face_id\": \"mesh-2:face-25\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.6178,\n          \"distance\": 0,\n          \"center_distance\": 10.0323,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0892\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-12::node-16\",\n      \"part_a\": {\n        \"id\": \"node-12\",\n        \"name\": \"螺杆\"\n      },\n      \"part_b\": {\n        \"id\": \"node-16\",\n        \"name\": \"垫圈1\"\n      },\n      \"confidence\": 0.737,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-10:face-4\",\n          \"other_face_id\": \"mesh-14:face-1\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.737,\n          \"distance\": 0,\n          \"center_distance\": 3.2404,\n          \"normal_angle_deg\": 161.25,\n          \"overlap_score\": 0.8293,\n          \"area_ratio\": 0.1161\n        },\n        {\n          \"face_id\": \"mesh-10:face-61\",\n          \"other_face_id\": \"mesh-14:face-6\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.737,\n          \"distance\": 0,\n          \"center_distance\": 3.2404,\n          \"normal_angle_deg\": 161.25,\n          \"overlap_score\": 0.8294,\n          \"area_ratio\": 0.1161\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-12::node-4\",\n      \"part_a\": {\n        \"id\": \"node-4\",\n        \"name\": \"活动钳身\"\n      },\n      \"part_b\": {\n        \"id\": \"node-12\",\n        \"name\": \"螺杆\"\n      },\n      \"confidence\": 0.7244,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-2:face-12\",\n          \"other_face_id\": \"mesh-10:face-80\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.7244,\n          \"distance\": 0,\n          \"center_distance\": 19.1795,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.6222\n        },\n        {\n          \"face_id\": \"mesh-2:face-12\",\n          \"other_face_id\": \"mesh-10:face-79\",\n          \"relation_type\": \"parallel_face_candidate\",\n          \"confidence\": 0.7224,\n          \"distance\": 0,\n          \"center_distance\": 19.4878,\n          \"normal_angle_deg\": 0.04,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.6139\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-12::node-13\",\n      \"part_a\": {\n        \"id\": \"node-12\",\n        \"name\": \"螺杆\"\n      },\n      \"part_b\": {\n        \"id\": \"node-13\",\n        \"name\": \"垫圈\"\n      },\n      \"confidence\": 0.7016,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-10:face-66\",\n          \"other_face_id\": \"mesh-11:face-3\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.7016,\n          \"distance\": 0,\n          \"center_distance\": 0,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.5079\n        },\n        {\n          \"face_id\": \"mesh-10:face-2\",\n          \"other_face_id\": \"mesh-11:face-6\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.6481,\n          \"distance\": 0,\n          \"center_distance\": 12.8866,\n          \"normal_angle_deg\": 139.93,\n          \"overlap_score\": 0.6513,\n          \"area_ratio\": 0.1456\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-4::node-6\",\n      \"part_a\": {\n        \"id\": \"node-4\",\n        \"name\": \"活动钳身\"\n      },\n      \"part_b\": {\n        \"id\": \"node-6\",\n        \"name\": \"螺丝钉1\"\n      },\n      \"confidence\": 0.6738,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-2:face-2\",\n          \"other_face_id\": \"mesh-4:face-4\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.6738,\n          \"distance\": 0,\n          \"center_distance\": 2.6039,\n          \"normal_angle_deg\": 155,\n          \"overlap_score\": 0.5832,\n          \"area_ratio\": 0.1331\n        },\n        {\n          \"face_id\": \"mesh-2:face-2\",\n          \"other_face_id\": \"mesh-4:face-5\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.6738,\n          \"distance\": 0,\n          \"center_distance\": 0.8594,\n          \"normal_angle_deg\": 155,\n          \"overlap_score\": 0.5832,\n          \"area_ratio\": 0.1331\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-2::node-3\",\n      \"part_a\": {\n        \"id\": \"node-2\",\n        \"name\": \"固定钳身\"\n      },\n      \"part_b\": {\n        \"id\": \"node-3\",\n        \"name\": \"螺母\"\n      },\n      \"confidence\": 0.6655,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-0:face-87\",\n          \"other_face_id\": \"mesh-1:face-46\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.6655,\n          \"distance\": 0,\n          \"center_distance\": 6.3806,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.3277\n        },\n        {\n          \"face_id\": \"mesh-0:face-88\",\n          \"other_face_id\": \"mesh-1:face-50\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.6655,\n          \"distance\": 0,\n          \"center_distance\": 6.3806,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.3277\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-4::node-7\",\n      \"part_a\": {\n        \"id\": \"node-4\",\n        \"name\": \"活动钳身\"\n      },\n      \"part_b\": {\n        \"id\": \"node-7\",\n        \"name\": \"螺丝钉2\"\n      },\n      \"confidence\": 0.6651,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-2:face-5\",\n          \"other_face_id\": \"mesh-5:face-29\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.6651,\n          \"distance\": 0,\n          \"center_distance\": 3.2016,\n          \"normal_angle_deg\": 90.68,\n          \"overlap_score\": 0.9167,\n          \"area_ratio\": 0.6493\n        },\n        {\n          \"face_id\": \"mesh-2:face-39\",\n          \"other_face_id\": \"mesh-5:face-29\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.6632,\n          \"distance\": 0,\n          \"center_distance\": 3.2016,\n          \"normal_angle_deg\": 89.32,\n          \"overlap_score\": 0.9167,\n          \"area_ratio\": 0.6493\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-13::node-2\",\n      \"part_a\": {\n        \"id\": \"node-2\",\n        \"name\": \"固定钳身\"\n      },\n      \"part_b\": {\n        \"id\": \"node-13\",\n        \"name\": \"垫圈\"\n      },\n      \"confidence\": 0.6158,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-0:face-44\",\n          \"other_face_id\": \"mesh-11:face-4\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.6158,\n          \"distance\": 0,\n          \"center_distance\": 14,\n          \"normal_angle_deg\": 180,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.0788\n        },\n        {\n          \"face_id\": \"mesh-0:face-7\",\n          \"other_face_id\": \"mesh-11:face-1\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.5524,\n          \"distance\": 0,\n          \"center_distance\": 7.2456,\n          \"normal_angle_deg\": 121.18,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.5789\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-15::node-16\",\n      \"part_a\": {\n        \"id\": \"node-15\",\n        \"name\": \"Backup of 圆杆\"\n      },\n      \"part_b\": {\n        \"id\": \"node-16\",\n        \"name\": \"垫圈1\"\n      },\n      \"confidence\": 0.5807,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-13:face-2\",\n          \"other_face_id\": \"mesh-14:face-3\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.5807,\n          \"distance\": 1.0273,\n          \"center_distance\": 5.8207,\n          \"normal_angle_deg\": 178.4,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.8245\n        },\n        {\n          \"face_id\": \"mesh-13:face-4\",\n          \"other_face_id\": \"mesh-14:face-4\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.4333,\n          \"distance\": 9,\n          \"center_distance\": 12.0623,\n          \"normal_angle_deg\": 178.4,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.9387\n        }\n      ]\n    },\n    {\n      \"pair_id\": \"node-14::node-2\",\n      \"part_a\": {\n        \"id\": \"node-2\",\n        \"name\": \"固定钳身\"\n      },\n      \"part_b\": {\n        \"id\": \"node-14\",\n        \"name\": \"圆环\"\n      },\n      \"confidence\": 0.348,\n      \"relation_type\": \"opposing_face_candidate\",\n      \"face_pair_count\": 2,\n      \"top_face_pairs\": [\n        {\n          \"face_id\": \"mesh-0:face-12\",\n          \"other_face_id\": \"mesh-12:face-8\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.348,\n          \"distance\": 4,\n          \"center_distance\": 13.4771,\n          \"normal_angle_deg\": 161.25,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.7506\n        },\n        {\n          \"face_id\": \"mesh-0:face-23\",\n          \"other_face_id\": \"mesh-12:face-3\",\n          \"relation_type\": \"opposing_face_candidate\",\n          \"confidence\": 0.348,\n          \"distance\": 4,\n          \"center_distance\": 13.4771,\n          \"normal_angle_deg\": 161.25,\n          \"overlap_score\": 0,\n          \"area_ratio\": 0.7506\n        }\n      ]\n    }\n  ]\n}",
+            "id": "lc_e866779c-7e41-42be-972f-cd109da9ee9d"
+          }
+        ],
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "cad_get_contact_pairs",
+        "id": null,
+        "tool_call_id": "call_01_JowIGyvVxuwbGg3TmToU1193",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "task",
+    "run_id": "01a268ae-bd15-7b20-bdf0-44de6236f7fb",
+    "input": {
+      "description": "Analyze ONE part only: project_id=\"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\", part_id=\"node-12\" (name 螺杆, a long shaft, bbox min(-91,-10.9974,32.0026) max(119,10.9974,53.9974), 82 faces).\n\nFollow /skills/pfa-single-part-feature-analysis/SKILL.md. Make exactly ONE cad_render_part_multiview call (size=256, 8 views) and no other tool calls. Do not search files, do not run shell commands, do not call contact/removal tools.\n\nHARD BUDGET: at most 3 tool rounds total. If the render call fails or returns partial data, finish immediately with partial evidence and record the failure in your output rather than retrying.\n\nReturn a compact PartFeatureAnalysisResult JSON with: part_id, geometric_class_guess, symmetry/orientation features, candidate mating surfaces (only face ids that actually appear in the render/compactPart output — never invent face ids), candidate grasp/support surfaces, candidate insertion axis, and explicit unknowns. Every claim must cite the actual tool output it came from. Do not assert material, fit, torque, thread pitch, or function from the part name.",
+      "subagent_type": "part-feature-analyzer"
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "read_file",
+    "run_id": "01a268ae-c37d-7bb1-bc26-ad134d71892b",
+    "input": {
+      "file_path": "/skills/pfa-single-part-feature-analysis/SKILL.md",
+      "limit": 1000
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268ae-c37d-7bb1-bc26-ad134d71892b",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "     1\t---\n     2\tname: pfa-single-part-feature-analysis\n     3\tdescription: Use for PFA single-part feature extraction, geometric class heuristics, candidate mating/grasp/support surfaces, orientation features, and cautious clamping-strategy inference.\n     4\t---\n     5\t\n     6\t# PFA Single-Part Feature Analysis Skill\n     7\t\n     8\tUse this skill when analyzing one part for assembly-relevant features.\n     9\t\n    10\t## Required Tool Use\n    11\t\n    12\tCall `cad_render_part_multiview` exactly once for the requested `project_id` and `part_id`. Do not call other CAD visual tools and do not analyze multiple parts in the same PFA task.\n    13\t\n    14\t## Feature Vector\n    15\t\n    16\tReturn `PartFeatureAnalysisResult` covering:\n    17\t\n    18\t- geometric class: plate, disk, shaft, block, ring, fastener_like, spring_like, seal_like, freeform, mixed, unknown.\n    19\t- assembly features: hole, through_hole, blind_hole, shaft, cylindrical_surface, planar_surface, thread_like, slot, notch, boss, step, keyway_like, pin_like, thin_wall, cover_like, orientation_feature.\n    20\t- symmetry and orientation cues.\n    21\t- candidate grasp, assembly, support, orientation, and avoid-contact surfaces.\n    22\t- candidate clamping strategy and missing process inputs.\n    23\t\n    24\t## Evidence Policy\n    25\t\n    26\tUse compactPart statistics as mesh heuristics. Treat clamping strategy as L4 agent inference. Never infer material, magnetism, stiffness, tolerance, force, surface roughness, forbidden fixture zones, or exact thread standards from images alone.\n    27\t\n    28\t## Failure Policy\n    29\t\n    30\tIf multiview rendering fails, return a structured result with `unknown` classifications, low confidence, and an explicit uncertain_information or knowledge-gap note.",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "read_file",
+        "id": null,
+        "tool_call_id": "call_00_vbqbZT7zoPCnBaZLB7GS7232",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "cad_render_part_multiview",
+    "run_id": "01a268ae-c8bb-7523-bca7-c7e53a294565",
+    "input": {
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "part_id": "node-12",
+      "size": 256
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268ae-c8bb-7523-bca7-c7e53a294565",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"success\": true,\n  \"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\",\n  \"bbox\": {\n    \"min\": {\n      \"x\": -91,\n      \"y\": -10.9974,\n      \"z\": 32.0026\n    },\n    \"max\": {\n      \"x\": 119,\n      \"y\": 10.9974,\n      \"z\": 53.9974\n    },\n    \"center\": {\n      \"x\": 14,\n      \"y\": 0,\n      \"z\": 43\n    },\n    \"size\": {\n      \"x\": 210,\n      \"y\": 21.9948,\n      \"z\": 21.9948\n    }\n  },\n  \"part\": {\n    \"id\": \"node-12\",\n    \"name\": \"螺杆\",\n    \"path\": [\n      \"虎钳装配体_complete\",\n      \"螺杆\"\n    ],\n    \"color\": \"#4E79A7\",\n    \"bbox\": {\n      \"min\": {\n        \"x\": -91,\n        \"y\": -10.9974,\n        \"z\": 32.0026\n      },\n      \"max\": {\n        \"x\": 119,\n        \"y\": 10.9974,\n        \"z\": 53.9974\n      },\n      \"center\": {\n        \"x\": 14,\n        \"y\": 0,\n        \"z\": 43\n      },\n      \"size\": {\n        \"x\": 210,\n        \"y\": 21.9948,\n        \"z\": 21.9948\n      }\n    },\n    \"face_count\": 82,\n    \"triangle_count\": 9436,\n    \"solid_count\": 1,\n    \"total_face_count\": 82,\n    \"plane_face_count\": 16,\n    \"cylinder_face_count\": 5,\n    \"freeform_face_count\": 61,\n    \"max_plane_area\": 248.9016,\n    \"max_cylinder_length\": 97,\n    \"max_cylinder_radius\": 14.917,\n    \"cylinder_radii\": [\n      6,\n      7.9997,\n      14.917\n    ],\n    \"has_main_axis\": true,\n    \"main_axis\": \"x\",\n    \"classification_method\": \"mesh_heuristic\"\n  },\n  \"size\": 256,\n  \"views\": [\n    {\n      \"name\": \"front-1\",\n      \"label\": \"front-1\",\n      \"azimuth\": 0,\n      \"elevation\": 10,\n      \"width\": 256,\n      \"height\": 256,\n      \"has_image\": true,\n      \"image_path\": \"[local-path]\"\n    },\n    {\n      \"name\": \"front-2\",\n      \"label\": \"front-2\",\n      \"azimuth\": 30,\n      \"elevation\": 20,\n      \"width\": 256,\n      \"height\": 256,\n      \"has_image\": true,\n      \"image_path\": \"[local-path]\"\n    },\n    {\n      \"name\": \"front-3\",\n      \"label\": \"front-3\",\n      \"azimuth\": -30,\n      \"elevation\": 20,\n      \"width\": 256,\n      \"height\": 256,\n      \"has_image\": true,\n      \"image_path\": \"[local-path]\"\n    },\n    {\n      \"name\": \"front-4\",\n      \"label\": \"front-4\",\n      \"azimuth\": 0,\n      \"elevation\": 35,\n      \"width\": 256,\n      \"height\": 256,\n      \"has_image\": true,\n      \"image_path\": \"[local-path]\"\n    },\n    {\n      \"name\": \"back-1\",\n      \"label\": \"back-1\",\n      \"azimuth\": 180,\n      \"elevation\": 10,\n      \"width\": 256,\n      \"height\": 256,\n      \"has_image\": true,\n      \"image_path\": \"[local-path]\"\n    },\n    {\n      \"name\": \"back-2\",\n      \"label\": \"back-2\",\n      \"azimuth\": 150,\n      \"elevation\": 20,\n      \"width\": 256,\n      \"height\": 256,\n      \"has_image\": true,\n      \"image_path\": \"[local-path]\"\n    },\n    {\n      \"name\": \"back-3\",\n      \"label\": \"back-3\",\n      \"azimuth\": 210,\n      \"elevation\": 20,\n      \"width\": 256,\n      \"height\": 256,\n      \"has_image\": true,\n      \"image_path\": \"[local-path]\"\n    },\n    {\n      \"name\": \"back-4\",\n      \"label\": \"back-4\",\n      \"azimuth\": 180,\n      \"elevation\": 35,\n      \"width\": 256,\n      \"height\": 256,\n      \"has_image\": true,\n      \"image_path\": \"[local-path]\"\n    }\n  ]\n}",
+            "id": "lc_246f5a93-e915-45d9-9023-2ef645725e80"
+          },
+          {
+            "type": "image_url",
+            "artifact": {
+              "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/cad-870b6d721571.png",
+              "sha256": "870b6d72157176273b15affcc89ad060c70f93b3fa8cdd27b2d072e893f89681",
+              "bytes": 3311
+            }
+          },
+          {
+            "type": "image_url",
+            "artifact": {
+              "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/cad-8d5d23ea028e.png",
+              "sha256": "8d5d23ea028e408b29c1ea01f7a61c33c7ff51c97eca1418db22fbf927d2ccc5",
+              "bytes": 4096
+            }
+          },
+          {
+            "type": "image_url",
+            "artifact": {
+              "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/cad-f42e445b5291.png",
+              "sha256": "f42e445b5291381e9bb51836a9a01660ff205f5524287476d7638540020c787b",
+              "bytes": 5617
+            }
+          },
+          {
+            "type": "image_url",
+            "artifact": {
+              "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/cad-0403bdd8f9ea.png",
+              "sha256": "0403bdd8f9ea8c2d231d2212c3bfebfb47f31b84b57e61aab39b5016ccc6f3e9",
+              "bytes": 4946
+            }
+          },
+          {
+            "type": "image_url",
+            "artifact": {
+              "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/cad-ded849090e23.png",
+              "sha256": "ded849090e235b968378a3ff0fa8ba114c865716640e295a88af2892ce00b9b9",
+              "bytes": 3006
+            }
+          },
+          {
+            "type": "image_url",
+            "artifact": {
+              "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/cad-9c1675bcb215.png",
+              "sha256": "9c1675bcb21521749d308cc8d6e78f6bc73f2144bd16b485e4c2df05d415aded",
+              "bytes": 6093
+            }
+          },
+          {
+            "type": "image_url",
+            "artifact": {
+              "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/cad-481271d1f2b6.png",
+              "sha256": "481271d1f2b6c4f55228b2444218c7411d3d22b4f2991832e9bb3664079664e3",
+              "bytes": 5050
+            }
+          },
+          {
+            "type": "image_url",
+            "artifact": {
+              "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/cad-ab5d3b3a03c7.png",
+              "sha256": "ab5d3b3a03c793ed23d6fa87bccd52cc4887d7978140a26590dd9cc11a82c179",
+              "bytes": 4993
+            }
+          }
+        ],
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "cad_render_part_multiview",
+        "id": null,
+        "tool_call_id": "call_00_NcG009z6o8jdROwcQTsI0697",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268ae-bd15-7b20-bdf0-44de6236f7fb",
+    "output": {
+      "type": "Command",
+      "attributes": {
+        "graph": null,
+        "update": {
+          "messages": [
+            {
+              "content": "{\"schema_version\":\"step-to-process/part-feature/v1\",\"project_id\":\"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\",\"part_id\":\"node-12\",\"part_name\":\"螺杆\",\"geometric_class\":\"shaft\",\"geometric_class_guess\":\"shaft\",\"geometric_class_basis\":\"L1/L2 heuristic only: bbox size x=210, y=21.9948, z=21.9948 -> aspect ratio 210/21.9948 = 9.55 > 4.0, and compactPart reports has_main_axis=true with main_axis='x' plus max_cylinder_length=97. Note: cylinder_face_count=5 of 82 faces (6.1%) is NOT dominant; freeform_face_count=61 dominates, so the 'cylindrical faces dominate' clause of the shaft rule is only partially satisfied. Classification is therefore a heuristic guess, not a metrology fact.\",\"assembly_features\":[{\"feature_type\":\"cylindrical_surface\",\"description\":\"Cylindrical faces present with three distinct radii reported by compactPart: 6, 7.9997, 14.917. Longest cylinder length 97 along the part's main axis.\",\"location_hint\":\"outer cylinder along x-axis\",\"evidence\":[\"compactPart.cylinder_face_count=5\",\"compactPart.cylinder_radii=[6, 7.9997, 14.917]\",\"compactPart.max_cylinder_length=97\",\"compactPart.max_cylinder_radius=14.917\"],\"confidence\":\"Medium\",\"evidence_level\":\"L1_geometry_fact\"},{\"feature_type\":\"shaft\",\"description\":\"Elongated body with a single dominant axis; bbox is 210 long vs ~22 x ~22 cross-section, consistent with a shaft-like body.\",\"location_hint\":\"whole body, axis = x\",\"evidence\":[\"bbox size x=210, y=21.9948, z=21.9948\",\"compactPart.has_main_axis=true, main_axis='x'\"],\"confidence\":\"Medium\",\"evidence_level\":\"L1_geometry_fact\"},{\"feature_type\":\"planar_surface\",\"description\":\"16 planar faces reported; largest planar face area 248.9016. In the renders the visible silhouette is dominated by flat, faceted-looking faces rather than a smooth round cylinder, so the planar faces appear to be the visually dominant surface type.\",\"location_hint\":\"outer surface / side walls\",\"evidence\":[\"compactPart.plane_face_count=16\",\"compactPart.max_plane_area=248.9016\",\"front-1..back-4 renders show flat faceted faces\"],\"confidence\":\"Medium\",\"evidence_level\":\"L1_geometry_fact\"},{\"feature_type\":\"step\",\"description\":\"Renders show a small protruding tab/step feature at one end of the body (visible as a small block offset from the main rectangular silhouette in front-1, front-3, front-4, back-1, back-3, back-4). Consistent with a diameter change or end step, but the exact geometry is not resolvable at 256 px.\",\"location_hint\":\"one end of the long axis (left end in front-1, right end in back-1)\",\"evidence\":[\"front-1: small protrusion at left end\",\"back-1: small protrusion at right end\",\"front-3/front-4/back-3/back-4: small tab visible on the side near one end\"],\"confidence\":\"Low\",\"evidence_level\":\"L2_visual_artifact\"},{\"feature_type\":\"orientation_feature\",\"description\":\"The small end tab/step is not symmetric about the mid-plane of the long axis, giving the part a distinguishable end-to-end orientation cue.\",\"location_hint\":\"one end only\",\"evidence\":[\"front-1 vs back-1 renders show the protrusion on opposite image sides, i.e. at one physical end\",\"front-2 and back-2 (the two views without the tab visible) show a plain rectangular slab silhouette\"],\"confidence\":\"Low\",\"evidence_level\":\"L2_visual_artifact\"},{\"feature_type\":\"unknown\",\"description\":\"No through_hole, blind_hole, thread_like, keyway_like, slot, or notch can be confirmed. The renders show no visible internal bore or helical thread form at 256 px, and compactPart provides no hole/thread counters. The part name 螺杆 is NOT used as evidence for threads.\",\"location_hint\":null,\"evidence\":[\"no hole/thread/keyway counters in compactPart output\",\"no visible bore or helix in any of the 8 views\"],\"confidence\":\"Unknown\",\"evidence_level\":\"L4_agent_inference\"}],\"candidate_surfaces\":[{\"surface_label\":\"large planar face on the +z / -z side of the body (largest planar face, area hint 248.9016)\",\"role\":\"candidate_support_surface\",\"geometry_type\":\"planar\",\"quality\":\"usable\",\"reason\":\"Largest planar face reported by compactPart; in front-2/back-2 renders the broad flat face is the most visually exposed and flattest region, making it the most plausible stable support/rest face.\",\"risks\":[\"face id not exposed by the tool output, so this is a surface description rather than a traceable face id\",\"flatness/roughness not measurable from render\"],\"confidence\":\"Low\",\"evidence_level\":\"L4_agent_inference\"},{\"surface_label\":\"outer cylindrical band along the x main axis (cylinder radii 6 / 7.9997 / 14.917)\",\"role\":\"candidate_grasp_surface\",\"geometry_type\":\"cylindrical\",\"quality\":\"usable\",\"reason\":\"compactPart reports a main axis along x with cylindrical faces up to length 97 and radius 14.917; a long cylindrical band is the natural grasp/centering region for a parallel or V-block style gripper.\",\"risks\":[\"cylinder_face_count is only 5 of 82, so the cylindrical band may be interrupted by planar/freeform faces\",\"grip force and surface damage tolerance unknown\"],\"confidence\":\"Low\",\"evidence_level\":\"L4_agent_inference\"},{\"surface_label\":\"end face at the -x end (bbox min x = -91)\",\"role\":\"candidate_assembly_surface\",\"geometry_type\":\"planar\",\"quality\":\"unknown\",\"reason\":\"The bbox extreme at x=-91 is a terminal face of the long axis; terminal faces are the usual axial mating/abutment candidates for a shaft-like body.\",\"risks\":[\"no face id available\",\"whether this end carries the small tab/step is not fully resolved\"],\"confidence\":\"Low\",\"evidence_level\":\"L4_agent_inference\"},{\"surface_label\":\"end face at the +x end (bbox max x = 119)\",\"role\":\"candidate_assembly_surface\",\"geometry_type\":\"planar\",\"quality\":\"unknown\",\"reason\":\"Opposite terminal face of the long axis; the two ends differ visually (tab/step appears at only one end), so the two end faces are not interchangeable as mating references.\",\"risks\":[\"no face id available\",\"end-to-end asymmetry means orientation must be resolved before using this as a datum\"],\"confidence\":\"Low\",\"evidence_level\":\"L4_agent_inference\"},{\"surface_label\":\"small protruding tab/step near one end\",\"role\":\"candidate_orientation_surface\",\"geometry_type\":\"edge_region\",\"quality\":\"poor\",\"reason\":\"The tab is the only visible feature that breaks end-to-end symmetry, so it is the best available orientation cue; but it is small and its exact form is unresolved at 256 px.\",\"risks\":[\"small feature, high risk of being crushed or used as a locating datum incorrectly\",\"geometry not resolvable at this render size\"],\"confidence\":\"Low\",\"evidence_level\":\"L2_visual_artifact\"},{\"surface_label\":\"freeform faces (61 of 82 faces)\",\"role\":\"avoid_if_possible\",\"geometry_type\":\"freeform\",\"quality\":\"unknown\",\"reason\":\"compactPart reports freeform_face_count=61, the majority of faces. Freeform regions are the least predictable for fixturing contact and should be avoided as primary datums until identified.\",\"risks\":[\"freeform classification is a mesh heuristic, not a verified surface type\",\"could include the actual functional (e.g. helical) surface, which must not be clamped\"],\"confidence\":\"Low\",\"evidence_level\":\"L4_agent_inference\"}],\"candidate_insertion_axis\":{\"axis\":\"x\",\"direction_vector\":[1,0,0],\"basis\":\"compactPart.has_main_axis=true and main_axis='x'; bbox is longest along x (210 vs 21.99 vs 21.99); max_cylinder_length=97 lies along this axis.\",\"evidence_level\":\"L1_geometry_fact\",\"confidence\":\"Medium\",\"note\":\"This is the geometric principal axis. It is a candidate insertion/feed axis only; no assembly motion was observed.\"},\"symmetry_and_orientation\":{\"symmetry_type\":\"rotational\",\"main_axis\":[1,0,0],\"has_orientation_feature\":\"yes\",\"orientation_features\":[\"small protruding tab/step at one end of the long axis (visible in front-1, front-3, front-4, back-1, back-3, back-4)\",\"end-to-end difference: front-1 shows the protrusion at the left end, back-1 shows it at the right end\"],\"front_back_difference\":\"yes\",\"notes\":\"Rotational symmetry is claimed only about the x main axis and only as a heuristic: compactPart reports has_main_axis=true with main_axis='x' and 5 cylindrical faces, but 61 freeform faces and 16 planar faces mean the body is not a clean surface of revolution. The visible tab/step breaks end-to-end symmetry, so the part is rotationally symmetric in the gross sense but orientation-sensitive along x.\",\"confidence\":\"Low\",\"evidence_level\":\"L2_visual_artifact\"},\"dimensional_heuristics\":{\"bbox_aspect\":\"210 : 21.9948 : 21.9948 -> approximately 9.55 : 1 : 1 (long slender body, near-square cross-section)\",\"length_to_diameter_ratio\":9.55,\"max_plane_area_hint\":\"248.9016 (largest planar face area, mesh units)\",\"cylindrical_surface_hint\":\"5 cylindrical faces, radii 6 / 7.9997 / 14.917, max cylinder length 97, max cylinder radius 14.917\",\"face_composition_hint\":\"82 faces total: 16 planar, 5 cylindrical, 61 freeform; 9436 triangles; 1 solid\",\"method\":\"mesh_heuristic\",\"limitations\":[\"compactPart statistics are mesh heuristics, not exact metrology\",\"no face ids are exposed by the tool output, so surfaces are described rather than identified by id\",\"freeform_face_count=61 dominates, so the 'cylindrical faces dominate' shaft criterion is only partially met\",\"radii values are mesh-derived and must not be read as nominal dimensions or tolerances\",\"256 px renders cannot resolve thread form, chamfers, or small holes\"],\"evidence_level\":\"L1_geometry_fact\"},\"clamping_strategy\":{\"predicted_category\":\"slender_shaft\",\"recommended_gripper_or_fixture\":[\"v_block\",\"soft_parallel_gripper\",\"three_jaw_chuck\",\"centering_steady_rest\"],\"candidate_grasp_surfaces\":[{\"surface_label\":\"outer cylindrical band along x (radii 6 / 7.9997 / 14.917)\",\"role\":\"candidate_grasp_surface\",\"geometry_type\":\"cylindrical\",\"quality\":\"usable\",\"reason\":\"Long cylindrical band (max length 97) along the main axis is the natural centering/grasp region for a V-block or soft parallel gripper.\",\"risks\":[\"cylindrical faces are only 5 of 82, so the band may be interrupted\",\"grip force and permissible surface pressure unknown\"],\"confidence\":\"Low\",\"evidence_level\":\"L4_agent_inference\"},{\"surface_label\":\"large planar face (max_plane_area 248.9016)\",\"role\":\"candidate_support_surface\",\"geometry_type\":\"planar\",\"quality\":\"usable\",\"reason\":\"Largest flat region; usable as a rest/support face if the part is fixtured lying on its side.\",\"risks\":[\"flatness and roughness unverified\",\"may be a functional sliding face\"],\"confidence\":\"Low\",\"evidence_level\":\"L4_agent_inference\"}],\"forbidden_or_uncertain_surfaces\":[{\"surface_label\":\"freeform faces (61 of 82)\",\"role\":\"avoid_if_possible\",\"geometry_type\":\"freeform\",\"quality\":\"unknown\",\"reason\":\"Majority face type; may include the functional surface. No external process input identifies which faces are functional, so all freeform faces are treated as uncertain contact zones.\",\"risks\":[\"could be a functional/threaded surface\",\"no process input to confirm\"],\"confidence\":\"Unknown\",\"evidence_level\":\"L4_agent_inference\"},{\"surface_label\":\"small protruding tab/step near one end\",\"role\":\"candidate_orientation_surface\",\"geometry_type\":\"edge_region\",\"quality\":\"poor\",\"reason\":\"Small, thin-looking protrusion; high risk of damage if used as a clamping contact. Better used as an orientation cue than a load-bearing contact.\",\"risks\":[\"small feature, crush risk\",\"geometry unresolved at 256 px\"],\"confidence\":\"Low\",\"evidence_level\":\"L4_agent_inference\"}],\"required_process_inputs\":[\"which faces are functional/mating (e.g. whether any surface is a thread or sliding surface)\",\"permissible clamping force and surface pressure\",\"material and hardness (to judge crush risk on the small tab)\",\"required positional/orientation tolerance and datum scheme\",\"whether the part is fed axially or presented lying on its side\",\"surface finish requirements on the cylindrical band\"],\"rationale\":\"The part is a long slender body (aspect ~9.55:1) with a dominant x axis and a long cylindrical band, which favors axial centering fixtures (V-block, steady rest, three-jaw chuck) over flat-plate fixturing. The presence of a small one-end tab/step means orientation must be resolved before clamping, and the freeform-majority face composition means contact zones cannot be assumed safe. This is a process inference only, not a geometric fact.\",\"confidence\":\"Low\",\"evidence_level\":\"L4_agent_inference\"},\"visual_evidence_paths\":[\"[local-path] (front-1, azimuth 0, elevation 10)\",\"[local-path] (front-2, azimuth 30, elevation 20)\",\"[local-path] (front-3, azimuth -30, elevation 20)\",\"[local-path] (front-4, azimuth 0, elevation 35)\",\"[local-path] (back-1, azimuth 180, elevation 10)\",\"[local-path] (back-2, azimuth 150, elevation 20)\",\"[local-path] (back-3, azimuth 210, elevation 20)\",\"[local-path] (back-4, azimuth 180, elevation 35)\"],\"evidence_summary\":[\"cad_render_part_multiview returned success=true with 8 views, all has_image=true, size 256x256.\",\"bbox from tool: min(-91,-10.9974,32.0026), max(119,10.9974,53.9974), size(210,21.9948,21.9948), center(14,0,43).\",\"compactPart: face_count=82, triangle_count=9436, solid_count=1, plane_face_count=16, cylinder_face_count=5, freeform_face_count=61.\",\"compactPart: max_plane_area=248.9016, max_cylinder_length=97, max_cylinder_radius=14.917, cylinder_radii=[6,7.9997,14.917].\",\"compactPart: has_main_axis=true, main_axis='x', classification_method='mesh_heuristic'.\",\"Renders front-1 and back-1 show a small protruding tab/step at opposite image ends, indicating a one-end feature and end-to-end asymmetry.\",\"Renders front-2 and back-2 show a plain rectangular slab silhouette with no visible bore or thread form.\",\"No hole, thread, keyway, or slot counters were provided by the tool, and none are visually confirmable at 256 px.\"],\"uncertain_information\":[\"No face ids were exposed by the tool output; all surface references are descriptive, not traceable face ids.\",\"Whether any surface is a thread (the part name 螺杆 is not used as evidence) — unknown.\",\"Whether the part is hollow / has a through bore — unknown; no hole counters and no visible bore.\",\"Material, magnetism, stiffness, hardness, and permissible clamping force — unknown, no external process input.\",\"Tolerances, fits, surface roughness, and any thread standard — unknown and not asserted.\",\"Whether the small end tab/step is a functional feature, a locating feature, or a manufacturing artifact — unknown.\",\"Whether the 61 freeform faces include a functional surface that must not be contacted — unknown.\",\"Exact geometry of the cylindrical band (whether it is continuous or interrupted by planar/freeform faces) — unresolved at 256 px.\",\"No assembly motion or mating part was observed, so the candidate insertion axis is geometric only.\"],\"final_note\":\"Single-part geometric/visual feature analysis only. Geometric class 'shaft' is an L1/L2 heuristic (aspect 9.55:1, main_axis='x', max_cylinder_length=97) and is weakened by the fact that cylindrical faces are only 5 of 82 while freeform faces are 61. Clamping strategy is L4 agent inference. No material, fit, torque, thread pitch, or function is asserted; the part name 螺杆 was deliberately not used as evidence.\",\"confidence\":\"Low\",\"evidence_level\":\"L4_agent_inference\"}",
+              "additional_kwargs": {},
+              "response_metadata": {},
+              "type": "tool",
+              "name": null,
+              "id": null,
+              "tool_call_id": "call_00_v4APbBcEtiybF0KF5y4o1449",
+              "artifact": null,
+              "status": "success"
+            }
+          ]
+        },
+        "resume": null,
+        "goto": []
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "task",
+    "run_id": "01a268af-2db1-7e81-bffc-954e4090770a",
+    "input": {
+      "description": "Project: project_id=\"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\" (vise assembly, 15 parts, mm units).\n\nFollow /skills/ves-targeted-visual-evidence/SKILL.md. Task: evidence_scout — capture a compact set of high-information images for the whole assembly so the orchestrator can judge overall layout and the shaft/nut/jaw region.\n\ntarget_type: \"evidence_scout\"\nintended_claim: \"The assembly consists of a fixed body (node-2) carrying a long horizontal shaft (node-12) that passes through a nut (node-3) and a movable jaw (node-4); two jaw plates (node-5, node-8) are mounted on the jaw faces and secured by four screws (node-6, node-7, node-9, node-10); washers/rings (node-13, node-14, node-15, node-16) sit on the shaft ends.\"\npart_ids: [\"node-2\",\"node-3\",\"node-4\",\"node-5\",\"node-8\",\"node-12\",\"node-13\",\"node-14\",\"node-15\",\"node-16\"]\n\nHARD BUDGET: at most 3 tool rounds total, and at most 3 image-producing calls. Note cad_reset_view_state, cad_render_target_section and cad_collect_visual_evidence are UNAVAILABLE — do not attempt them. Prefer cad_render_view with preset iso and one or two additional informative views (e.g. front/top) plus at most one cad_render_contact_pair_multiview for pair_id \"node-12::node-3\" if budget allows. Do not run shell commands or broad file scans.\n\nReturn VisualEvidenceSelectionResult JSON: for each selected artifact give image_path (must be a real returned path), view name, what it actually shows, quality_score, target_area_ratio, occlusion_ratio, and whether it supports the intended_claim. If an image does not support the claim, say so explicitly. Finish with partial evidence rather than retrying failed calls.",
+      "subagent_type": "visual-evidence-selector"
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "read_file",
+    "run_id": "01a268af-339b-7ba1-a4f9-0419a80fa301",
+    "input": {
+      "file_path": "/skills/ves-targeted-visual-evidence/SKILL.md",
+      "limit": 1000
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268af-339b-7ba1-a4f9-0419a80fa301",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "     1\t---\n     2\tname: ves-targeted-visual-evidence\n     3\tdescription: Use for VES targeted visual evidence capture, state reset, contact-pair views, move previews, section sweeps, image quality assessment, and failed-evidence reporting.\n     4\t---\n     5\t\n     6\t# VES Targeted Visual Evidence Skill\n     7\t\n     8\tUse this skill when a concrete claim needs visual evidence.\n     9\t\n    10\t## State Discipline\n    11\t\n    12\tStart each independent visual task with `cad_reset_view_state` unless APO explicitly asks to keep state. Visual tools share one viewer and must be treated as serial.\n    13\t\n    14\t## Claim Routing\n    15\t\n    16\t- `overview`: use `cad_collect_visual_evidence(mode=\"overview\")` or one `cad_render_view`.\n    17\t- `contact_pair`: use `cad_render_contact_pair_multiview`; add section evidence only when the interface is hidden.\n    18\t- `removal_direction`: use `cad_render_move_preview` only when direction is already proposed.\n    19\t- `hidden_interface`: use `cad_collect_visual_evidence(mode=\"section_sweep\")`.\n    20\t- `subassembly`: use overview or part-focus evidence.\n    21\t- `evidence_scout`: collect a compact set of high-information images after key parts are known.\n    22\t\n    23\t## Quality Gate\n    24\t\n    25\tSelect an image only if it actually supports the intended claim. Prefer low occlusion, visible target/contact surfaces, complete framing, clean viewer state, and readable direction when applicable.\n    26\t\n    27\t## Failure Policy\n    28\t\n    29\tIf visual capture fails or no image passes the gate, set selected image to null, evidence quality to Low, provide a concrete recapture recommendation, and let APO record a gap. Do not retry the same expensive render repeatedly.",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "read_file",
+        "id": null,
+        "tool_call_id": "call_00_MEow97aIktJLT0S1AV2J7272",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "cad_render_view",
+    "run_id": "01a268af-3a53-7ee3-9681-9d9fb2a1fdeb",
+    "input": {
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "view": {
+        "preset": "iso",
+        "image_max_size": 1024
+      },
+      "color_mode": "part"
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268af-3a53-7ee3-9681-9d9fb2a1fdeb",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"success\": true,\n  \"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\",\n  \"render_mode\": \"part\",\n  \"view_state\": {\n    \"transparency\": {},\n    \"highlighted_faces\": {},\n    \"exploded_view\": null,\n    \"part_transforms\": {},\n    \"section\": {\n      \"enabled\": false,\n      \"axis\": \"x\",\n      \"offset\": 0\n    }\n  },\n  \"evidence\": {\n    \"camera\": {\n      \"azimuth\": 45,\n      \"elevation\": 30,\n      \"distance\": 200,\n      \"roll\": 0\n    },\n    \"view\": \"iso\",\n    \"has_image\": true,\n    \"image_path\": \"[local-path]\",\n    \"image_mime_type\": \"image/png\",\n    \"warning\": null\n  }\n}",
+            "id": "lc_5dd33f51-9e9a-4ac6-9eea-46d8fa8d2042"
+          },
+          {
+            "type": "image_url",
+            "artifact": {
+              "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/cad-db175679d40c.png",
+              "sha256": "db175679d40cb409561f76ba16c7668372356e4448b4fe08c1f2db7c071e707a",
+              "bytes": 183119
+            }
+          }
+        ],
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "cad_render_view",
+        "id": null,
+        "tool_call_id": "call_00_guaq8LYP5RslefoL2aEq8745",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "cad_render_view",
+    "run_id": "01a268af-799c-7d51-96e2-bc15cecc3870",
+    "input": {
+      "color_mode": "part",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "view": {
+        "preset": "front",
+        "image_max_size": 1024
+      }
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268af-799c-7d51-96e2-bc15cecc3870",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"success\": true,\n  \"project_id\": \"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\",\n  \"render_mode\": \"part\",\n  \"view_state\": {\n    \"transparency\": {},\n    \"highlighted_faces\": {},\n    \"exploded_view\": null,\n    \"part_transforms\": {},\n    \"section\": {\n      \"enabled\": false,\n      \"axis\": \"x\",\n      \"offset\": 0\n    }\n  },\n  \"evidence\": {\n    \"camera\": {\n      \"azimuth\": 0,\n      \"elevation\": 0,\n      \"distance\": 200,\n      \"roll\": 0\n    },\n    \"view\": \"front\",\n    \"has_image\": true,\n    \"image_path\": \"[local-path]\",\n    \"image_mime_type\": \"image/png\",\n    \"warning\": null\n  }\n}",
+            "id": "lc_ccc28ac5-5302-48b1-9b86-a604aebb6367"
+          },
+          {
+            "type": "image_url",
+            "artifact": {
+              "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/cad-5e2ca10f8314.png",
+              "sha256": "5e2ca10f83141707dff476e9bac7f3fba7f49503a871578f72da1e1449143cb8",
+              "bytes": 83300
+            }
+          }
+        ],
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "cad_render_view",
+        "id": null,
+        "tool_call_id": "call_00_n0OGbmwFHgSGmybrFS7J8805",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268af-2db1-7e81-bffc-954e4090770a",
+    "output": {
+      "type": "Command",
+      "attributes": {
+        "graph": null,
+        "update": {
+          "messages": [
+            {
+              "content": "{\"schema_version\":\"step-to-process/visual-evidence/v1\",\"project_id\":\"084e4a89-a29d-4bff-a3ab-1e34c640e3f7\",\"target_type\":\"evidence_scout\",\"intended_claim\":\"The assembly consists of a fixed body (node-2) carrying a long horizontal shaft (node-12) that passes through a nut (node-3) and a movable jaw (node-4); two jaw plates (node-5, node-8) are mounted on the jaw faces and secured by four screws (node-6, node-7, node-9, node-10); washers/rings (node-13, node-14, node-15, node-16) sit on the shaft ends.\",\"part_ids\":[\"node-2\",\"node-3\",\"node-4\",\"node-5\",\"node-8\",\"node-12\",\"node-13\",\"node-14\",\"node-15\",\"node-16\"],\"face_ids\":[],\"pair_id\":null,\"selected_evidence_id\":\"ev-iso-01\",\"selected_image_path\":\"[local-path]\",\"selected_source_tool\":\"cad_render_view\",\"candidates\":[{\"candidate_id\":\"ev-iso-01\",\"source_tool\":\"cad_render_view\",\"image_path\":\"[local-path]\",\"view_name\":\"iso\",\"target_parts_visible\":\"partial\",\"target_faces_visible\":\"partial\",\"direction_visible\":\"partial\",\"occlusion_level\":\"medium\",\"framing_quality\":\"usable\",\"state_hygiene\":\"clean\",\"supports_claim\":\"partial\",\"rationale\":\"Isometric part-colored view of the whole vise. Shows the large fixed body (teal, node-2) enclosing the mechanism, a long horizontal shaft/lead-screw (blue, node-12) exiting the body at upper right with a green ring/collar (node-13/14/15/16 family) on it, a threaded screw section visible in the internal channel, a purple/maroon jaw plate (node-5 or node-8) on the left jaw face, and a second serrated jaw plate plus blue jaw block at lower center-right. Supports the general layout claim (body + horizontal shaft + jaw plates) but the nut (node-3) and movable jaw (node-4) are largely hidden inside the body, the four screws (node-6/7/9/10) are not individually resolvable, and the washer/ring set on the far shaft end is only partially visible.\",\"target_area_ratio\":0.55,\"occlusion_ratio\":0.35,\"quality_score\":0.72,\"limitations\":[\"nut (node-3) and movable jaw (node-4) mostly enclosed by body node-2\",\"four screws node-6/7/9/10 not individually identifiable\",\"only one shaft-end ring visible; node-15/node-16 not confirmed\",\"no part labels or highlight, so part-to-color mapping is inferred\"]},{\"candidate_id\":\"ev-front-02\",\"source_tool\":\"cad_render_view\",\"image_path\":\"[local-path]\",\"view_name\":\"front\",\"target_parts_visible\":\"partial\",\"target_faces_visible\":\"partial\",\"direction_visible\":\"yes\",\"occlusion_level\":\"medium\",\"framing_quality\":\"usable\",\"state_hygiene\":\"clean\",\"supports_claim\":\"partial\",\"rationale\":\"Front (azimuth 0, elevation 0) view. Confirms the horizontal shaft axis: a blue shaft stub protrudes at far left and a stepped blue shaft/nut stack (node-12/node-3 region) rises at center-right, with a green ring visible at its top. Two jaw plates are seen edge-on (blue serrated plate at left, maroon plate at center) facing each other across the jaw gap, consistent with two plates mounted on opposing jaw faces. The body (teal, node-2) spans the full width and a cylindrical boss sits below. Supports the horizontal-shaft-through-body and two-opposing-jaw-plates parts of the claim; does not resolve the nut/jaw interface or the screws.\",\"target_area_ratio\":0.45,\"occlusion_ratio\":0.40,\"quality_score\":0.66,\"limitations\":[\"plates seen edge-on, mounting faces not visible\",\"nut (node-3) vs movable jaw (node-4) not separable in the blue stack\",\"screws node-6/7/9/10 not visible\",\"shaft-end washers/rings only partially visible (one green ring)\",\"front view is a silhouette-like projection; depth relations inferred\"]}],\"evidence_quality\":\"Medium\",\"q_min\":0.65,\"selected_quality_score\":0.72,\"hard_thresholds_met\":false,\"selection_reason\":\"The iso view is the single most informative artifact: it shows the fixed body, the long horizontal shaft with a ring on it, the internal threaded section, and both jaw plates in one frame, so it supports the overall layout and the shaft/jaw region at q=0.72 (above q_min). The front view adds independent confirmation of the horizontal shaft axis and the two opposing jaw plates at q=0.66. Neither image resolves the nut (node-3) / movable jaw (node-4) interface, the four screws, or all four shaft-end washers/rings, so hard_thresholds_met is false and the claim is only partially supported.\",\"recapture_recommendation\":\"Capture a contact-pair multiview for pair_id \\\"node-12::node-3\\\" (and, if budget allows, \\\"node-4::node-5\\\" / \\\"node-4::node-8\\\") to expose the nut/shaft and jaw-plate/screw interfaces, plus a top or side view with the body (node-2) set to semi-transparent so the internal nut, movable jaw and the four screws become visible. A section view through the shaft axis would be the strongest single artifact for the hidden internal interfaces.\",\"final_note\":\"Budget-limited evidence_scout: 2 of 3 allowed image calls used (iso, front); cad_reset_view_state, cad_render_target_section and cad_collect_visual_evidence were unavailable per instructions, and the planned contact-pair render for node-12::node-3 was not reached. Part-to-color mapping is inferred from geometry and naming, not from labels. Unresolved: nut (node-3) vs movable jaw (node-4) separation, screw count/placement (node-6/7/9/10), and identity of node-15/node-16 on the shaft ends — these should be recorded as a KnowledgeGap rather than assumed.\"}",
+              "additional_kwargs": {},
+              "response_metadata": {},
+              "type": "tool",
+              "name": null,
+              "id": null,
+              "tool_call_id": "call_01_OMAHd3dzURelwmHfNR809118",
+              "artifact": null,
+              "status": "success"
+            }
+          ]
+        },
+        "resume": null,
+        "goto": []
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "evidence_gate_register_evidence",
+    "run_id": "01a268af-dd6c-7ff1-ab7c-7de1f119f123",
+    "input": {
+      "evidence_id": "ev-L0-model",
+      "source_tool": "cad_get_model_summary",
+      "evidence_level": "L0_metadata_fact",
+      "summary": "STEP model 虎钳装配体_complete.STEP, unit mm, 15 parts, 1 assembly, 1949 faces, 44954 triangles; capabilities has_triangulated_mesh=true, has_brep_faces=true, has_exact_contact_solver=false, has_exact_motion_planner=false.",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "confidence": "High",
+      "method": "cad metadata summary",
+      "limitations_json": "[\"no exact contact solver\",\"no exact motion planner\"]"
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268af-dd6c-7ff1-ab7c-7de1f119f123",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": true, \"evidence_id\": \"ev-L0-model\", \"candidate_id\": null, \"registered_count\": 1, \"state\": null, \"tau\": \"L2_or_LKG\"}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "evidence_gate_register_evidence",
+        "id": null,
+        "tool_call_id": "call_00_js8LM5JVNvoqzO5qgcs46902",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "evidence_gate_register_evidence",
+    "run_id": "01a268af-ddc8-70f1-a721-c587db6d4428",
+    "input": {
+      "evidence_id": "ev-L1-tree",
+      "source_tool": "cad_get_assembly_tree",
+      "evidence_level": "L1_geometry_fact",
+      "summary": "Flat assembly: root node-1 with 15 direct part children node-2..node-16, no nested subassemblies. Per-part bbox and face counts recorded (e.g. node-2 150x146x58 z0..58; node-12 210x21.99x21.99 at z32..54; node-3 38x40x46 at z12..58; node-4 64x90x36 at z0..36).",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "confidence": "High",
+      "method": "assembly tree traversal",
+      "part_ids_json": "[\"node-2\",\"node-3\",\"node-4\",\"node-5\",\"node-6\",\"node-7\",\"node-8\",\"node-9\",\"node-10\",\"node-11\",\"node-12\",\"node-13\",\"node-14\",\"node-15\",\"node-16\"]"
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268af-ddc8-70f1-a721-c587db6d4428",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": true, \"evidence_id\": \"ev-L1-tree\", \"candidate_id\": null, \"registered_count\": 2, \"state\": null, \"tau\": \"L2_or_LKG\"}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "evidence_gate_register_evidence",
+        "id": null,
+        "tool_call_id": "call_01_hRVQw4KsbWSaOOHUaama1978",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "evidence_gate_register_evidence",
+    "run_id": "01a268af-de18-7320-8aa2-5b70234bff02",
+    "input": {
+      "evidence_id": "ev-L3-contacts",
+      "source_tool": "cad_get_contact_pairs",
+      "evidence_level": "L3_heuristic_candidate",
+      "summary": "bbox_normal_area_heuristic contact candidates (compact, min_confidence 0.3, 32 pairs). Highest: node-12::node-3 0.935, node-5::node-7 0.934, node-3::node-4 0.914, node-12::node-2 0.899, node-12::node-14 0.850, node-12::node-15 0.845, node-5::node-6 0.828, node-14::node-15 0.813, node-11::node-4 0.803, node-4::node-5 0.793, node-14::node-16 0.785, node-2::node-9 0.785, node-10::node-2 0.785, node-2::node-8 0.784, node-16::node-2 0.771, node-10::node-8 0.760, node-8::node-9 0.760, node-11::node-3 0.748, node-2::node-4 0.737, node-12::node-16 0.737, node-12::node-4 0.724, node-12::node-13 0.702, node-4::node-6 0.674, node-2::node-3 0.666, node-4::node-7 0.665, node-13::node-2 0.616, node-15::node-16 0.581, node-14::node-2 0.348.",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "confidence": "Low",
+      "method": "bbox_normal_area_heuristic",
+      "limitations_json": "[\"heuristic proximity, not a solved contact\",\"confidence is not a fact\",\"no exact contact solver available\"]"
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268af-de18-7320-8aa2-5b70234bff02",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": true, \"evidence_id\": \"ev-L3-contacts\", \"candidate_id\": null, \"registered_count\": 3, \"state\": null, \"tau\": \"L2_or_LKG\"}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "evidence_gate_register_evidence",
+        "id": null,
+        "tool_call_id": "call_02_UuZ8pKOOtEv2suPgzKpR6044",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "evidence_gate_register_evidence",
+    "run_id": "01a268af-de66-74e1-b036-2b41c5ff32d6",
+    "input": {
+      "evidence_id": "ev-L2-iso",
+      "source_tool": "visual-evidence-selector",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "Isometric part-colored view of whole vise (VES candidate ev-iso-01, quality_score 0.72, target_area_ratio 0.55, occlusion_ratio 0.35, state clean). Shows fixed body enclosing mechanism, long horizontal shaft exiting body with a ring/collar on it, a threaded section in the internal channel, and two opposing jaw plates. Nut and movable jaw largely hidden; four screws not individually resolvable.",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "artifact_path": "[local-path]",
+      "confidence": "Medium",
+      "method": "cad_render_view preset iso via VES",
+      "part_ids_json": "[\"node-2\",\"node-3\",\"node-4\",\"node-5\",\"node-8\",\"node-12\",\"node-13\",\"node-14\",\"node-15\",\"node-16\"]",
+      "limitations_json": "[\"nut node-3 and movable jaw node-4 mostly enclosed\",\"screws node-6/7/9/10 not individually identifiable\",\"part-to-color mapping inferred, no labels\",\"hard_thresholds_met=false per VES\"]"
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268af-de66-74e1-b036-2b41c5ff32d6",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": true, \"evidence_id\": \"ev-L2-iso\", \"candidate_id\": null, \"registered_count\": 4, \"state\": null, \"tau\": \"L2_or_LKG\"}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "evidence_gate_register_evidence",
+        "id": null,
+        "tool_call_id": "call_03_uY5phVyYkGjqr9sjK88Q2190",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "evidence_gate_register_evidence",
+    "run_id": "01a268af-deaa-71c1-a628-1bcff22dff5d",
+    "input": {
+      "evidence_id": "ev-L2-front",
+      "source_tool": "visual-evidence-selector",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "Front view (VES candidate ev-front-02, quality_score 0.66, target_area_ratio 0.45, occlusion_ratio 0.40, state clean). Confirms horizontal shaft axis with a shaft stub at far left and a stepped shaft/nut stack at center-right, and two jaw plates seen edge-on facing each other across the jaw gap.",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "artifact_path": "[local-path]",
+      "confidence": "Medium",
+      "method": "cad_render_view front via VES",
+      "part_ids_json": "[\"node-2\",\"node-3\",\"node-4\",\"node-5\",\"node-8\",\"node-12\"]",
+      "limitations_json": "[\"plates seen edge-on, mounting faces not visible\",\"nut vs movable jaw not separable\",\"screws not visible\",\"silhouette-like projection, depth inferred\"]"
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268af-deaa-71c1-a628-1bcff22dff5d",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": true, \"evidence_id\": \"ev-L2-front\", \"candidate_id\": null, \"registered_count\": 5, \"state\": null, \"tau\": \"L2_or_LKG\"}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "evidence_gate_register_evidence",
+        "id": null,
+        "tool_call_id": "call_04_wD3YMI1SdcfBoCebDmom4021",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "evidence_gate_register_evidence",
+    "run_id": "01a268af-def7-7541-ab24-df26dfdf999b",
+    "input": {
+      "evidence_id": "ev-L1-pfa-node12",
+      "source_tool": "part-feature-analyzer",
+      "evidence_level": "L1_geometry_fact",
+      "summary": "PFA node-12 (螺杆): compactPart face_count=82, plane=16, cylinder=5, freeform=61; has_main_axis=true main_axis='x'; max_cylinder_length=97, cylinder_radii=[6,7.9997,14.917]; bbox aspect 9.55:1. Geometric class 'shaft' is a heuristic. No hole/thread/keyway counters; no face ids exposed.",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "confidence": "Medium",
+      "method": "cad_render_part_multiview compactPart statistics",
+      "part_ids_json": "[\"node-12\"]",
+      "limitations_json": "[\"mesh heuristics, not metrology\",\"no face ids exposed\",\"thread form not resolvable at 256px\"]"
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268af-def7-7541-ab24-df26dfdf999b",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": true, \"evidence_id\": \"ev-L1-pfa-node12\", \"candidate_id\": null, \"registered_count\": 6, \"state\": null, \"tau\": \"L2_or_LKG\"}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "evidence_gate_register_evidence",
+        "id": null,
+        "tool_call_id": "call_05_gkVjbcctJiVXuxbtfFwX5835",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "evidence_gate_register_evidence",
+    "run_id": "01a268af-df48-7272-b959-a512a4dc5678",
+    "input": {
+      "evidence_id": "ev-L2-pfa-node12",
+      "source_tool": "part-feature-analyzer",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "PFA node-12 8-view render set (front-1..4, back-1..4, 256x256, all has_image=true). Shows a long slender body with a small protruding tab/step at one end only (front-1 left end, back-1 right end), giving end-to-end orientation asymmetry; no visible bore or helical thread form.",
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "artifact_path": "[local-path]",
+      "confidence": "Low",
+      "method": "cad_render_part_multiview 8 views",
+      "part_ids_json": "[\"node-12\"]",
+      "limitations_json": "[\"256px cannot resolve thread/chamfer\",\"tab geometry unresolved\"]"
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268af-df48-7272-b959-a512a4dc5678",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": true, \"evidence_id\": \"ev-L2-pfa-node12\", \"candidate_id\": null, \"registered_count\": 7, \"state\": null, \"tau\": \"L2_or_LKG\"}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "evidence_gate_register_evidence",
+        "id": null,
+        "tool_call_id": "call_06_VFtcJET52zE8bnfTVX216316",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "evidence_gate_open_candidate",
+    "run_id": "01a268af-f81d-7b13-a926-a10a06cef788",
+    "input": {
+      "candidate_id": "cand-base-node2",
+      "evidence_ids_json": "[\"ev-L0-model\",\"ev-L1-tree\",\"ev-L2-iso\",\"ev-L2-front\"]",
+      "rationale": "node-2 (固定钳身) is the largest part (150x146x58, 94 faces) and is the only part whose bbox spans the full assembly footprint; iso/front views show it as the enclosing body carrying the other parts. Candidate: node-2 is the base part present at step 1 (base_part_ids), not a separately installed occurrence."
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268af-f81d-7b13-a926-a10a06cef788",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": true, \"state\": {\"candidate_id\": \"cand-base-node2\", \"evidence_ids\": [\"ev-L0-model\", \"ev-L1-tree\", \"ev-L2-front\", \"ev-L2-iso\"], \"visual_rounds\": 0, \"status\": \"candidate\", \"gap_reason\": null}, \"rationale\": \"node-2 (固定钳身) is the largest part (150x146x58, 94 faces) and is the only part whose bbox spans the full assembly footprint; iso/front views show it as the enclosing body carrying the other parts. Candidate: node-2 is the base part present at step 1 (base_part_ids), not a separately installed occurrence.\"}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "evidence_gate_open_candidate",
+        "id": null,
+        "tool_call_id": "call_00_tJoGrzG1FaKKpHO4GaCA9539",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "evidence_gate_open_candidate",
+    "run_id": "01a268af-f890-7fe0-bb53-b6f72408559f",
+    "input": {
+      "candidate_id": "cand-phi2-node3-before-node12",
+      "evidence_ids_json": "[\"ev-L3-contacts\",\"ev-L1-tree\",\"ev-L2-iso\",\"ev-L2-front\"]",
+      "rationale": "phi_2 spatial precedence: node-3 (螺母) sits inside node-2's channel (bbox z12..58 within node-2 z0..58, x -36..1.9) and node-12 (螺杆) spans x -91..119 through that region. L3 pair node-12::node-3 confidence 0.935 (highest in the set). Candidate: node-3 must be located in the body before node-12 is inserted through it."
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268af-f890-7fe0-bb53-b6f72408559f",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": true, \"state\": {\"candidate_id\": \"cand-phi2-node3-before-node12\", \"evidence_ids\": [\"ev-L1-tree\", \"ev-L2-front\", \"ev-L2-iso\", \"ev-L3-contacts\"], \"visual_rounds\": 0, \"status\": \"candidate\", \"gap_reason\": null}, \"rationale\": \"phi_2 spatial precedence: node-3 (螺母) sits inside node-2's channel (bbox z12..58 within node-2 z0..58, x -36..1.9) and node-12 (螺杆) spans x -91..119 through that region. L3 pair node-12::node-3 confidence 0.935 (highest in the set). Candidate: node-3 must be located in the body before node-12 is inserted through it.\"}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "evidence_gate_open_candidate",
+        "id": null,
+        "tool_call_id": "call_01_zIGhUTBogvU1VmpN0Nf84769",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "evidence_gate_open_candidate",
+    "run_id": "01a268af-f907-7261-ac5f-824e83fffeb6",
+    "input": {
+      "candidate_id": "cand-phi2-node4-before-node12",
+      "evidence_ids_json": "[\"ev-L3-contacts\",\"ev-L1-tree\",\"ev-L2-iso\",\"ev-L2-front\"]",
+      "rationale": "phi_2 spatial precedence: node-4 (活动钳身) bbox x -56..7.9, z 0..36 sits below/around the shaft axis (z 32..54) and L3 pair node-3::node-4 is 0.914 and node-12::node-4 is 0.724. Candidate: node-4 is positioned on the body before node-12 passes through it."
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268af-f907-7261-ac5f-824e83fffeb6",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": true, \"state\": {\"candidate_id\": \"cand-phi2-node4-before-node12\", \"evidence_ids\": [\"ev-L1-tree\", \"ev-L2-front\", \"ev-L2-iso\", \"ev-L3-contacts\"], \"visual_rounds\": 0, \"status\": \"candidate\", \"gap_reason\": null}, \"rationale\": \"phi_2 spatial precedence: node-4 (活动钳身) bbox x -56..7.9, z 0..36 sits below/around the shaft axis (z 32..54) and L3 pair node-3::node-4 is 0.914 and node-12::node-4 is 0.724. Candidate: node-4 is positioned on the body before node-12 passes through it.\"}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "evidence_gate_open_candidate",
+        "id": null,
+        "tool_call_id": "call_02_u5nGVTwHJMuHsHC1U4gB6985",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "evidence_gate_open_candidate",
+    "run_id": "01a268af-f980-7c62-9733-e12e7300dbdf",
+    "input": {
+      "candidate_id": "cand-phi3-screws-after-plates",
+      "evidence_ids_json": "[\"ev-L3-contacts\",\"ev-L1-tree\",\"ev-L2-iso\",\"ev-L2-front\"]",
+      "rationale": "phi_3 fastener_after: node-6/node-7 pair with node-5 (0.828/0.934) and node-9/node-10 pair with node-8 (0.760/0.760); each screw bbox overlaps its plate bbox in x and z. Candidate: each screw is installed after the plate it sits on. Fastener semantics are NOT asserted from names."
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268af-f980-7c62-9733-e12e7300dbdf",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": true, \"state\": {\"candidate_id\": \"cand-phi3-screws-after-plates\", \"evidence_ids\": [\"ev-L1-tree\", \"ev-L2-front\", \"ev-L2-iso\", \"ev-L3-contacts\"], \"visual_rounds\": 0, \"status\": \"candidate\", \"gap_reason\": null}, \"rationale\": \"phi_3 fastener_after: node-6/node-7 pair with node-5 (0.828/0.934) and node-9/node-10 pair with node-8 (0.760/0.760); each screw bbox overlaps its plate bbox in x and z. Candidate: each screw is installed after the plate it sits on. Fastener semantics are NOT asserted from names.\"}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "evidence_gate_open_candidate",
+        "id": null,
+        "tool_call_id": "call_03_EdZa57PFTt5CYSsU8YQx9097",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "evidence_gate_open_candidate",
+    "run_id": "01a268af-f9f6-7a62-8934-622438f8c396",
+    "input": {
+      "candidate_id": "cand-phi2-plates-before-screws",
+      "evidence_ids_json": "[\"ev-L3-contacts\",\"ev-L1-tree\",\"ev-L2-iso\",\"ev-L2-front\"]",
+      "rationale": "phi_2 spatial precedence: node-5 (x 0.94..9.94) and node-8 (x 47..56) are thin plates (9 mm thick, 737 faces) seated against jaw faces of node-4 and node-2 respectively (L3 0.793 and 0.784). Candidate: plate located on jaw face before its screws are placed."
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268af-f9f6-7a62-8934-622438f8c396",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": true, \"state\": {\"candidate_id\": \"cand-phi2-plates-before-screws\", \"evidence_ids\": [\"ev-L1-tree\", \"ev-L2-front\", \"ev-L2-iso\", \"ev-L3-contacts\"], \"visual_rounds\": 0, \"status\": \"candidate\", \"gap_reason\": null}, \"rationale\": \"phi_2 spatial precedence: node-5 (x 0.94..9.94) and node-8 (x 47..56) are thin plates (9 mm thick, 737 faces) seated against jaw faces of node-4 and node-2 respectively (L3 0.793 and 0.784). Candidate: plate located on jaw face before its screws are placed.\"}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "evidence_gate_open_candidate",
+        "id": null,
+        "tool_call_id": "call_04_fkaeXlJF0WGninEPrcEl8066",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "evidence_gate_open_candidate",
+    "run_id": "01a268af-fa73-7842-8d57-dbd56f59cba4",
+    "input": {
+      "candidate_id": "cand-phi2-node11-before-node3",
+      "evidence_ids_json": "[\"ev-L3-contacts\",\"ev-L1-tree\",\"ev-L2-iso\"]",
+      "rationale": "phi_2 spatial precedence: node-11 (螺钉) bbox x -30..-4, z -6..16 lies below node-3 (z 12..58) and overlaps node-3 in x/y; L3 node-11::node-3 0.748 and node-11::node-4 0.803. Candidate: node-11 is placed before node-3 is seated above it. Direction of the relation is uncertain."
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268af-fa73-7842-8d57-dbd56f59cba4",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": true, \"state\": {\"candidate_id\": \"cand-phi2-node11-before-node3\", \"evidence_ids\": [\"ev-L1-tree\", \"ev-L2-iso\", \"ev-L3-contacts\"], \"visual_rounds\": 0, \"status\": \"candidate\", \"gap_reason\": null}, \"rationale\": \"phi_2 spatial precedence: node-11 (螺钉) bbox x -30..-4, z -6..16 lies below node-3 (z 12..58) and overlaps node-3 in x/y; L3 node-11::node-3 0.748 and node-11::node-4 0.803. Candidate: node-11 is placed before node-3 is seated above it. Direction of the relation is uncertain.\"}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "evidence_gate_open_candidate",
+        "id": null,
+        "tool_call_id": "call_05_5jBANTkcuYdGw4duhn5D1549",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "evidence_gate_open_candidate",
+    "run_id": "01a268af-fae6-7002-a9d3-9b92fd86b231",
+    "input": {
+      "candidate_id": "cand-phi2-shaft-end-stack",
+      "evidence_ids_json": "[\"ev-L3-contacts\",\"ev-L1-tree\",\"ev-L2-iso\",\"ev-L2-pfa-node12\"]",
+      "rationale": "phi_2 spatial precedence on the -x shaft end: node-14 (圆环, x -87..-77), node-16 (垫圈1, x -77..-73), node-15 (Backup of 圆杆, x -86..-78) all sit on node-12's -x end (L3 0.850/0.737/0.845; node-14::node-16 0.785; node-14::node-15 0.813). Candidate: these end elements are placed after node-12 is in position, in an order that is not resolved by geometry alone."
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268af-fae6-7002-a9d3-9b92fd86b231",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": true, \"state\": {\"candidate_id\": \"cand-phi2-shaft-end-stack\", \"evidence_ids\": [\"ev-L1-tree\", \"ev-L2-iso\", \"ev-L2-pfa-node12\", \"ev-L3-contacts\"], \"visual_rounds\": 0, \"status\": \"candidate\", \"gap_reason\": null}, \"rationale\": \"phi_2 spatial precedence on the -x shaft end: node-14 (圆环, x -87..-77), node-16 (垫圈1, x -77..-73), node-15 (Backup of 圆杆, x -86..-78) all sit on node-12's -x end (L3 0.850/0.737/0.845; node-14::node-16 0.785; node-14::node-15 0.813). Candidate: these end elements are placed after node-12 is in position, in an order that is not resolved by geometry alone.\"}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "evidence_gate_open_candidate",
+        "id": null,
+        "tool_call_id": "call_06_TZwxoi0vWGXtJ7cMXlcK0100",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "evidence_gate_open_candidate",
+    "run_id": "01a268af-fb65-7433-b9d8-4fdcead424ba",
+    "input": {
+      "candidate_id": "cand-phi2-node13-after-node12",
+      "evidence_ids_json": "[\"ev-L3-contacts\",\"ev-L1-tree\",\"ev-L2-iso\"]",
+      "rationale": "phi_2 spatial precedence: node-13 (垫圈, x 77..81) sits on node-12's +x end (L3 node-12::node-13 0.702, node-13::node-2 0.616). Candidate: node-13 is placed after node-12 is in position."
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268af-fb65-7433-b9d8-4fdcead424ba",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": true, \"state\": {\"candidate_id\": \"cand-phi2-node13-after-node12\", \"evidence_ids\": [\"ev-L1-tree\", \"ev-L2-iso\", \"ev-L3-contacts\"], \"visual_rounds\": 0, \"status\": \"candidate\", \"gap_reason\": null}, \"rationale\": \"phi_2 spatial precedence: node-13 (垫圈, x 77..81) sits on node-12's +x end (L3 node-12::node-13 0.702, node-13::node-2 0.616). Candidate: node-13 is placed after node-12 is in position.\"}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "evidence_gate_open_candidate",
+        "id": null,
+        "tool_call_id": "call_07_RbG8GHU4xZUKvw02U6o08094",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "evidence_gate_should_request_visual",
+    "run_id": "01a268b0-084a-7610-a8e6-49eb4288fbd4",
+    "input": {
+      "candidate_id": "cand-base-node2",
+      "evidence_ids_json": "[\"ev-L0-model\",\"ev-L1-tree\",\"ev-L2-iso\",\"ev-L2-front\"]"
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268b0-084a-7610-a8e6-49eb4288fbd4",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": true, \"candidate_id\": \"cand-base-node2\", \"should_request_visual\": false, \"state\": {\"candidate_id\": \"cand-base-node2\", \"evidence_ids\": [\"ev-L0-model\", \"ev-L1-tree\", \"ev-L2-front\", \"ev-L2-iso\"], \"visual_rounds\": 0, \"status\": \"accepted\", \"gap_reason\": null}, \"registered_evidence_ids\": [\"ev-L0-model\", \"ev-L1-pfa-node12\", \"ev-L1-tree\", \"ev-L2-front\", \"ev-L2-iso\", \"ev-L2-pfa-node12\", \"ev-L3-contacts\"], \"tau\": \"L2_or_LKG\", \"Kmax\": 2}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "evidence_gate_should_request_visual",
+        "id": null,
+        "tool_call_id": "call_00_MMhyHphcoGqFT2SC5PQD8240",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "evidence_gate_should_request_visual",
+    "run_id": "01a268b0-08a4-7460-80f6-06818e52eeba",
+    "input": {
+      "candidate_id": "cand-phi2-node3-before-node12",
+      "evidence_ids_json": "[\"ev-L1-tree\",\"ev-L2-front\",\"ev-L2-iso\",\"ev-L3-contacts\"]"
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268b0-08a4-7460-80f6-06818e52eeba",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": true, \"candidate_id\": \"cand-phi2-node3-before-node12\", \"should_request_visual\": false, \"state\": {\"candidate_id\": \"cand-phi2-node3-before-node12\", \"evidence_ids\": [\"ev-L1-tree\", \"ev-L2-front\", \"ev-L2-iso\", \"ev-L3-contacts\"], \"visual_rounds\": 0, \"status\": \"accepted\", \"gap_reason\": null}, \"registered_evidence_ids\": [\"ev-L0-model\", \"ev-L1-pfa-node12\", \"ev-L1-tree\", \"ev-L2-front\", \"ev-L2-iso\", \"ev-L2-pfa-node12\", \"ev-L3-contacts\"], \"tau\": \"L2_or_LKG\", \"Kmax\": 2}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "evidence_gate_should_request_visual",
+        "id": null,
+        "tool_call_id": "call_01_lrr8dAlYvIF2P1c72iGK4556",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "evidence_gate_should_request_visual",
+    "run_id": "01a268b0-08fa-7c83-987c-0f7c4b69dd5e",
+    "input": {
+      "candidate_id": "cand-phi2-node4-before-node12",
+      "evidence_ids_json": "[\"ev-L1-tree\",\"ev-L2-front\",\"ev-L2-iso\",\"ev-L3-contacts\"]"
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268b0-08fa-7c83-987c-0f7c4b69dd5e",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": true, \"candidate_id\": \"cand-phi2-node4-before-node12\", \"should_request_visual\": false, \"state\": {\"candidate_id\": \"cand-phi2-node4-before-node12\", \"evidence_ids\": [\"ev-L1-tree\", \"ev-L2-front\", \"ev-L2-iso\", \"ev-L3-contacts\"], \"visual_rounds\": 0, \"status\": \"accepted\", \"gap_reason\": null}, \"registered_evidence_ids\": [\"ev-L0-model\", \"ev-L1-pfa-node12\", \"ev-L1-tree\", \"ev-L2-front\", \"ev-L2-iso\", \"ev-L2-pfa-node12\", \"ev-L3-contacts\"], \"tau\": \"L2_or_LKG\", \"Kmax\": 2}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "evidence_gate_should_request_visual",
+        "id": null,
+        "tool_call_id": "call_02_IN2ID9mv25huEy4DcP6Q4087",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "evidence_gate_should_request_visual",
+    "run_id": "01a268b0-094b-7d01-8515-0b19686257ab",
+    "input": {
+      "candidate_id": "cand-phi3-screws-after-plates",
+      "evidence_ids_json": "[\"ev-L1-tree\",\"ev-L2-front\",\"ev-L2-iso\",\"ev-L3-contacts\"]"
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268b0-094b-7d01-8515-0b19686257ab",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": true, \"candidate_id\": \"cand-phi3-screws-after-plates\", \"should_request_visual\": false, \"state\": {\"candidate_id\": \"cand-phi3-screws-after-plates\", \"evidence_ids\": [\"ev-L1-tree\", \"ev-L2-front\", \"ev-L2-iso\", \"ev-L3-contacts\"], \"visual_rounds\": 0, \"status\": \"accepted\", \"gap_reason\": null}, \"registered_evidence_ids\": [\"ev-L0-model\", \"ev-L1-pfa-node12\", \"ev-L1-tree\", \"ev-L2-front\", \"ev-L2-iso\", \"ev-L2-pfa-node12\", \"ev-L3-contacts\"], \"tau\": \"L2_or_LKG\", \"Kmax\": 2}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "evidence_gate_should_request_visual",
+        "id": null,
+        "tool_call_id": "call_03_p2EKOH2LNVctAbp3LWvE9102",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "evidence_gate_should_request_visual",
+    "run_id": "01a268b0-099d-72b1-82da-a45445430e2a",
+    "input": {
+      "candidate_id": "cand-phi2-plates-before-screws",
+      "evidence_ids_json": "[\"ev-L1-tree\",\"ev-L2-front\",\"ev-L2-iso\",\"ev-L3-contacts\"]"
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268b0-099d-72b1-82da-a45445430e2a",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": true, \"candidate_id\": \"cand-phi2-plates-before-screws\", \"should_request_visual\": false, \"state\": {\"candidate_id\": \"cand-phi2-plates-before-screws\", \"evidence_ids\": [\"ev-L1-tree\", \"ev-L2-front\", \"ev-L2-iso\", \"ev-L3-contacts\"], \"visual_rounds\": 0, \"status\": \"accepted\", \"gap_reason\": null}, \"registered_evidence_ids\": [\"ev-L0-model\", \"ev-L1-pfa-node12\", \"ev-L1-tree\", \"ev-L2-front\", \"ev-L2-iso\", \"ev-L2-pfa-node12\", \"ev-L3-contacts\"], \"tau\": \"L2_or_LKG\", \"Kmax\": 2}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "evidence_gate_should_request_visual",
+        "id": null,
+        "tool_call_id": "call_04_J9ROP5UWwxfF7x6nUfmG7521",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "evidence_gate_should_request_visual",
+    "run_id": "01a268b0-09f1-7a13-bf12-b76220c28063",
+    "input": {
+      "candidate_id": "cand-phi2-node11-before-node3",
+      "evidence_ids_json": "[\"ev-L1-tree\",\"ev-L2-iso\",\"ev-L3-contacts\"]"
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268b0-09f1-7a13-bf12-b76220c28063",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": true, \"candidate_id\": \"cand-phi2-node11-before-node3\", \"should_request_visual\": false, \"state\": {\"candidate_id\": \"cand-phi2-node11-before-node3\", \"evidence_ids\": [\"ev-L1-tree\", \"ev-L2-iso\", \"ev-L3-contacts\"], \"visual_rounds\": 0, \"status\": \"accepted\", \"gap_reason\": null}, \"registered_evidence_ids\": [\"ev-L0-model\", \"ev-L1-pfa-node12\", \"ev-L1-tree\", \"ev-L2-front\", \"ev-L2-iso\", \"ev-L2-pfa-node12\", \"ev-L3-contacts\"], \"tau\": \"L2_or_LKG\", \"Kmax\": 2}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "evidence_gate_should_request_visual",
+        "id": null,
+        "tool_call_id": "call_05_T8TPZMsSL99bbDwmpiZa0058",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "evidence_gate_should_request_visual",
+    "run_id": "01a268b0-0a44-7583-9049-817486ab400a",
+    "input": {
+      "candidate_id": "cand-phi2-shaft-end-stack",
+      "evidence_ids_json": "[\"ev-L1-tree\",\"ev-L2-iso\",\"ev-L2-pfa-node12\",\"ev-L3-contacts\"]"
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268b0-0a44-7583-9049-817486ab400a",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": true, \"candidate_id\": \"cand-phi2-shaft-end-stack\", \"should_request_visual\": false, \"state\": {\"candidate_id\": \"cand-phi2-shaft-end-stack\", \"evidence_ids\": [\"ev-L1-tree\", \"ev-L2-iso\", \"ev-L2-pfa-node12\", \"ev-L3-contacts\"], \"visual_rounds\": 0, \"status\": \"accepted\", \"gap_reason\": null}, \"registered_evidence_ids\": [\"ev-L0-model\", \"ev-L1-pfa-node12\", \"ev-L1-tree\", \"ev-L2-front\", \"ev-L2-iso\", \"ev-L2-pfa-node12\", \"ev-L3-contacts\"], \"tau\": \"L2_or_LKG\", \"Kmax\": 2}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "evidence_gate_should_request_visual",
+        "id": null,
+        "tool_call_id": "call_06_K2qtmGGrS9GYl1zzHXxr7542",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  },
+  {
+    "stage": "tool_start",
+    "name": "evidence_gate_should_request_visual",
+    "run_id": "01a268b0-0a9c-7003-9209-e817084ab789",
+    "input": {
+      "candidate_id": "cand-phi2-node13-after-node12",
+      "evidence_ids_json": "[\"ev-L1-tree\",\"ev-L2-iso\",\"ev-L3-contacts\"]"
+    }
+  },
+  {
+    "stage": "tool_end",
+    "run_id": "01a268b0-0a9c-7003-9209-e817084ab789",
+    "output": {
+      "type": "tool",
+      "data": {
+        "content": "{\"ok\": true, \"candidate_id\": \"cand-phi2-node13-after-node12\", \"should_request_visual\": false, \"state\": {\"candidate_id\": \"cand-phi2-node13-after-node12\", \"evidence_ids\": [\"ev-L1-tree\", \"ev-L2-iso\", \"ev-L3-contacts\"], \"visual_rounds\": 0, \"status\": \"accepted\", \"gap_reason\": null}, \"registered_evidence_ids\": [\"ev-L0-model\", \"ev-L1-pfa-node12\", \"ev-L1-tree\", \"ev-L2-front\", \"ev-L2-iso\", \"ev-L2-pfa-node12\", \"ev-L3-contacts\"], \"tau\": \"L2_or_LKG\", \"Kmax\": 2}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "evidence_gate_should_request_visual",
+        "id": null,
+        "tool_call_id": "call_07_wYJgAAgRqGh1gnOjVWAC5467",
+        "artifact": null,
+        "status": "success"
+      }
+    }
+  }
+]

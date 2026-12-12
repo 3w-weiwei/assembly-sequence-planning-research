@@ -2526,6 +2526,106 @@
     {
       "path": "results/battery/案例二_原始资料/B26_triples.jsonl",
       "sha256": "6344abb7ccfbc3f945801c8d944d6aa6ea901bf5d1586b2d5544afeee088cb9f"
+    },
+    {
+      "path": "src/vise/harness/start_server.py",
+      "sha256": "3f60f0896ec5f1a954ca36e92dedce2b3b4dbdbce832e98bbbac85460ef6942d",
+      "bytes": 3790
+    },
+    {
+      "path": "src/vise/harness/src/agent/cad_agent.py",
+      "sha256": "698cc04a476f18745680cdeac005274855cd0d483fc60516501d83e198c6e561",
+      "bytes": 14164
+    },
+    {
+      "path": "src/vise/harness/src/agent/cad_tools.py",
+      "sha256": "944a65e5cf1ffc7012f92b0f83f1dc787766ad4fb53a7ea1e9f42498c075b081",
+      "bytes": 2065
+    },
+    {
+      "path": "src/vise/harness/src/agent/agent_mode.py",
+      "sha256": "834cccc69a4199e4c93cd8f69d70159b76524bed7de2b82a964db244adf97703",
+      "bytes": 2355
+    },
+    {
+      "path": "src/vise/harness/src/agent/assembly_plan_schema.py",
+      "sha256": "6346a7ebecaed4ed487270b9544f129fa4cd642af89e0c0c1707340164ecb266",
+      "bytes": 17754
+    },
+    {
+      "path": "src/vise/harness/src/agent/evidence_gate_tools.py",
+      "sha256": "f46c32f98c08d608d938179115cda40cc9b92b1598da678f925fea366ad4ee6f",
+      "bytes": 9195
+    },
+    {
+      "path": "src/vise/harness/src/agent/evidence_gate.py",
+      "sha256": "0e061f6d1ed69fae6349803a7c5e3710585ad8e994ca585d08ebb7be2016e7a3",
+      "bytes": 22853
+    },
+    {
+      "path": "src/vise/harness/src/agent/clamping_subagent.py",
+      "sha256": "54539cfa3df409b191005719a5e0335347ff915dba855c1a06f89acdb31c37ba",
+      "bytes": 5102
+    },
+    {
+      "path": "src/vise/harness/src/agent/visual_evidence_subagent.py",
+      "sha256": "494d1265b84fb3a0843497296dced38c0646778037c0ebf0dd785ea0ee568406",
+      "bytes": 5636
+    },
+    {
+      "path": "src/vise/harness/src/agent/knowledge_retrieval_subagent.py",
+      "sha256": "c4779b3d49b43183c6e24f193f0f0b84823fd35247c1611737a3803f626b18d8",
+      "bytes": 5580
+    },
+    {
+      "path": "src/battery/harness/start_server.py",
+      "sha256": "3f60f0896ec5f1a954ca36e92dedce2b3b4dbdbce832e98bbbac85460ef6942d",
+      "bytes": 3790
+    },
+    {
+      "path": "src/battery/harness/src/agent/cad_agent.py",
+      "sha256": "698cc04a476f18745680cdeac005274855cd0d483fc60516501d83e198c6e561",
+      "bytes": 14164
+    },
+    {
+      "path": "src/battery/harness/src/agent/cad_tools.py",
+      "sha256": "944a65e5cf1ffc7012f92b0f83f1dc787766ad4fb53a7ea1e9f42498c075b081",
+      "bytes": 2065
+    },
+    {
+      "path": "src/battery/harness/src/agent/agent_mode.py",
+      "sha256": "834cccc69a4199e4c93cd8f69d70159b76524bed7de2b82a964db244adf97703",
+      "bytes": 2355
+    },
+    {
+      "path": "src/battery/harness/src/agent/assembly_plan_schema.py",
+      "sha256": "f6b9294ec3cd91a503f778980558a2a1220bf10cbc5da7cbbe8203f520a10181",
+      "bytes": 16830
+    },
+    {
+      "path": "src/battery/harness/src/agent/evidence_gate_tools.py",
+      "sha256": "f46c32f98c08d608d938179115cda40cc9b92b1598da678f925fea366ad4ee6f",
+      "bytes": 9195
+    },
+    {
+      "path": "src/battery/harness/src/agent/evidence_gate.py",
+      "sha256": "51715977d1f2a000fdbfdff3b7cc85a8523fd0cdbeb227d0ebf7d11e33e09fbd",
+      "bytes": 21668
+    },
+    {
+      "path": "src/battery/harness/src/agent/clamping_subagent.py",
+      "sha256": "54539cfa3df409b191005719a5e0335347ff915dba855c1a06f89acdb31c37ba",
+      "bytes": 5102
+    },
+    {
+      "path": "src/battery/harness/src/agent/visual_evidence_subagent.py",
+      "sha256": "494d1265b84fb3a0843497296dced38c0646778037c0ebf0dd785ea0ee568406",
+      "bytes": 5636
+    },
+    {
+      "path": "src/battery/harness/src/agent/knowledge_retrieval_subagent.py",
+      "sha256": "c4779b3d49b43183c6e24f193f0f0b84823fd35247c1611737a3803f626b18d8",
+      "bytes": 5580
     }
   ],
   "artifacts": [
@@ -2903,6 +3003,2012 @@
       "path": "experiments/2026-12-indin-experiments/raw_runs/p2/verify_delivery.py",
       "sha256": "c37bc18c8ca067a7439c533a12c08404b49055dabf9a36ef3bbeffd29b1257e0",
       "bytes": 8777
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/assembly_plan.schema.json",
+      "sha256": "578650bf3eaf11b4bc755c5e9ae187f049aa9e5c4b76befc7535c8d5e27ed2ca",
+      "bytes": 43394
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/common.py",
+      "sha256": "c81e073831a3ac5d57ade27946ace147e790867ab67071b274b3e04d73e57564",
+      "bytes": 4603
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/continue_native.py",
+      "sha256": "eb05f709a12011de67c8f33e8903c2cc20208517672b7dd826fb2d73419aa397",
+      "bytes": 5936
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/evaluate_online_comparison.py",
+      "sha256": "80080810316ac654d432e21a4125cbdcc85c386d1df784467eb8e0357aef24d1",
+      "bytes": 23607
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/geo.py",
+      "sha256": "d924763eb223aa72aeb712955e711c0e582b618f9619f9aaf76772be87f0da88",
+      "bytes": 1509
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/launch.ps1",
+      "sha256": "b9bb8724a25340cecca89499308611938169cdeff27c9055469a248f72b5056d",
+      "bytes": 3090
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/manual_review.json",
+      "sha256": "eca9848266cf3bef531861b3831de521c716f4b415bfee75c36e18ad775197ba",
+      "bytes": 2745
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/native.py",
+      "sha256": "978cb30decaa98696a2da81d27f5da2028c30a29863b4ec2af498593600bad92",
+      "bytes": 13587
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/online_comparison.csv",
+      "sha256": "2af51e23797dfdb340c9d69e3cf5ea5ab9b16173dca88393cad937ab1baa7307",
+      "bytes": 1710
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/online_comparison.json",
+      "sha256": "e9b0388c4e6a02b30c5ad495588d527b3b91c767b46d6ede8942d853b4c39847",
+      "bytes": 287098
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/provider.py",
+      "sha256": "4a38135e781de482a0e66667a70abe3c2b8e68095075a17048ec7b708c4daae2",
+      "bytes": 5479
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/recheck_candidate_path.py",
+      "sha256": "3f912a5730b937a50f9e3141bcc323a0c3d1d0e406061fb05d915908e72f2ea4",
+      "bytes": 1601
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/run.py",
+      "sha256": "a34661ad9670f1ec54f3a9c18d3ee33cdac4db44778f8e9f6e64865b63980f23",
+      "bytes": 25282
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/cad-17ad1aaf0471.png",
+      "sha256": "17ad1aaf04711cc7c2b3ed526d2c227a8481e2f625eb0ae7ac15b010d470143f",
+      "bytes": 5034
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/cad-186afd16702b.png",
+      "sha256": "186afd16702bc5407c716a2edfccd6c4d7f64c3c93839027f60c297b8f5a4f22",
+      "bytes": 5528
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/cad-334962a342ba.png",
+      "sha256": "334962a342ba513a362258d413ed38b9ca42bfd77c700d13f5a7f0a4db3c7e60",
+      "bytes": 72588
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/cad-3c0e35543f0d.png",
+      "sha256": "3c0e35543f0d133a4100689653a3f81297adb1b17b78a4a6652067fff1b1353f",
+      "bytes": 4026
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/cad-3f60b8295bce.png",
+      "sha256": "3f60b8295bce73b7e43d578f9edc051fc8f562013c5ef32311ff3ba2be4aaf02",
+      "bytes": 4678
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/cad-7b8e919752ae.png",
+      "sha256": "7b8e919752ae274c0a09e7f1c92236c77e04de1a73035efb213d50fc083abca0",
+      "bytes": 4714
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/cad-80575e69567e.png",
+      "sha256": "80575e69567e143ac2666914de3e88f6b6f50d8c32e7d4f1c3539e106d4b98a1",
+      "bytes": 5700
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/cad-c882abc914fc.png",
+      "sha256": "c882abc914fc1c115e8a47e7112f4580321ce035952bc7fff5433dab8a38e483",
+      "bytes": 3267
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/cad-f641f516e099.png",
+      "sha256": "f641f516e0990c74c90376eb30f89eee023ff9207a4fe12f1c03d0ec9dd08dab",
+      "bytes": 3219
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/cad-fd2618e835f7.png",
+      "sha256": "fd2618e835f70a4a1e4fb1a1f963dfc442af5437401000f6dc06b0d838a13330",
+      "bytes": 85723
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/events.json",
+      "sha256": "635b955060aa1106d0d2a7d5f57f457ad290bef13e0f43387b97955e8566ee33",
+      "bytes": 80044
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/http/001.json",
+      "sha256": "4b7b6ae5a9021fa4016cce3cf75a2300e211a65118b0c71c24e579aa4728013a",
+      "bytes": 3794
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/http/002.json",
+      "sha256": "0565de32400732af35323583f4e8aa51dedacdeb0f957186f0e901bc326429ed",
+      "bytes": 4414
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/http/003.json",
+      "sha256": "a6eb82de7b70a0d9f4a9ea6cf083c951d8ed1d38bd63a1307973712bca7cdb3b",
+      "bytes": 6691
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/http/004.json",
+      "sha256": "acf85fc71a8730d6bd042fd58469cbbe7c5f37ff96411a90e475ac9a67c436c5",
+      "bytes": 2768
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/http/005.json",
+      "sha256": "020bbf83cfb6d6d9679c00dcc500662baea886c39d440a4029d3eecda98afb29",
+      "bytes": 3143
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/http/006.json",
+      "sha256": "129a7d1db7e15baa7c8afc6e4d136efe127e58a4b1da94c3294fc0cde99d59a9",
+      "bytes": 12227
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/http/007.json",
+      "sha256": "5f40eb10d38cbf0f8de915fc911babf8b5df749726f9dea7a72be77c335468a2",
+      "bytes": 3304
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/http/008.json",
+      "sha256": "c8fec2691268675a260bf0a0c7e4274a41b562030a86aba9fccb687b5c3e41e4",
+      "bytes": 3812
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/http/009.json",
+      "sha256": "2d6729da72b50713c2bce760b5fe381fce90ca1b7132be9edcc167a7c86d501f",
+      "bytes": 4436
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/http/010.json",
+      "sha256": "9ef22b0746618b0de4450c6d04f453a49c953b870c4529acb91405c7f856de7c",
+      "bytes": 5535
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/http/011.json",
+      "sha256": "0d1f602115a0d0fa2099fc2e2cd6ad92467db33eef4aae2d374cb193e3c6f483",
+      "bytes": 5577
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/http/012.json",
+      "sha256": "67980921ac1e0b7542b2cd63569256429c1b15af3319789222b5aae4be908372",
+      "bytes": 6777
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/http/013.json",
+      "sha256": "cd941edbd6b3f92de56e18c75bd8c13bed5e246ffc6587fb0904e4c553021c69",
+      "bytes": 7721
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/http/014.json",
+      "sha256": "a6d57f70176acf9f67f52c146c0d0ec6c9110f0191e6f4ba33da8ba25b3166c1",
+      "bytes": 8260
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/http/015.json",
+      "sha256": "3358dc70162affa4665b5974d39b6112997d065ba4c81bc72efdd5864018d34f",
+      "bytes": 8705
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/http/016.json",
+      "sha256": "f5f2c6d52ec2ac9d30b758aa6783b09e619f0f4fec09652ecf20521496c563a4",
+      "bytes": 8823
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/http/017.json",
+      "sha256": "1f5ffac88ddfd4848e2cd8dbebf2a41e9afdf7437bd733cf9ef86bb28c7a576d",
+      "bytes": 9114
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/http/018.json",
+      "sha256": "bf942a79320faa471cc20b6d988eb584b05bb8db1b42bb17b4c39b9c4c38a443",
+      "bytes": 33206
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/http/019.json",
+      "sha256": "db0cbe7c5def590c8ad592b73a783551f75523f03fa395227e7f521038534320",
+      "bytes": 6470
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/http/020.json",
+      "sha256": "1a86901c4e6b9d66c2c3afb8bcddd04105568117b426fb7fab1d247221abbb70",
+      "bytes": 2846
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/http/021.json",
+      "sha256": "a662cfcc3360efdf90d8f13bc1634cfbdd60ba1201b32ef433dceaafa0f29483",
+      "bytes": 3307
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/http/022.json",
+      "sha256": "860fb89823739f188b0406d19cd91c7bdd647f2fd3f29829c8bb98de94ad772a",
+      "bytes": 4363
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/input.json",
+      "sha256": "224dbbf4f33a759d8f369a68caf2822b7de510e2403f054bbd4d0137b3995175",
+      "bytes": 37022
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/launcher.json",
+      "sha256": "ae35da8f2a85541aee0412c9613c666c88684a4ae91de4db91cabc1f79ace8d8",
+      "bytes": 55
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/prompt.txt",
+      "sha256": "7438be61ac19485d0295ae8bbfd064e4781fde591f8a4a86012e3aa28c4c8529",
+      "bytes": 19117
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/run.json",
+      "sha256": "716f8573cb8620443241ab3f1f194a09af29b639ab157652263e1cac61f0af56",
+      "bytes": 494
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-01/transcript.json",
+      "sha256": "d518fd43a3fdc89005be58238d12beacceae2c37c5f724bfe5c23a4f482da215",
+      "bytes": 131858
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/cad-23190778c862.png",
+      "sha256": "23190778c862a9bcc8dca182d3d820a4fc440a59f48eae4e6521cd5f73e9f922",
+      "bytes": 8611
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/cad-334962a342ba.png",
+      "sha256": "334962a342ba513a362258d413ed38b9ca42bfd77c700d13f5a7f0a4db3c7e60",
+      "bytes": 72588
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/cad-42a0e0fa5c1a.png",
+      "sha256": "42a0e0fa5c1ae5e95d8047165c1f1abe6cecc58261b1e1726453189d9701d516",
+      "bytes": 52324
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/cad-4462104910fa.png",
+      "sha256": "4462104910fa01d6c3228e25b1746927e916f445ecaf249cac90d402e02e88c3",
+      "bytes": 9509
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/cad-46e984aa7383.png",
+      "sha256": "46e984aa738317e1017f572a751e69ebcc2639ea12f03cbeb06c8b3bfb2a4d4e",
+      "bytes": 8534
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/cad-61c31cb35e16.png",
+      "sha256": "61c31cb35e164efc714911358756b6d83604b34fc80677c04f09a80c91791a60",
+      "bytes": 9244
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/cad-89a1832dc643.png",
+      "sha256": "89a1832dc643bd11fbb1b9937da3986ba19853bae332b02a8ec63a5476f2f9d8",
+      "bytes": 7853
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/cad-c9dcde1b539e.png",
+      "sha256": "c9dcde1b539eae64dae1b65d871614300b355ea905404b39f06ea73b624c0168",
+      "bytes": 9367
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/cad-cb5f3d9e2ffa.png",
+      "sha256": "cb5f3d9e2ffab5a0481cea2ec67f7d030fffbe80940857e99c9e4ddb98aadd86",
+      "bytes": 8370
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/cad-e56afda55599.png",
+      "sha256": "e56afda5559967033552ed57a3c9237e4f31e0ef81fb41e07c81ffa1bd04e8db",
+      "bytes": 9712
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/candidate.json",
+      "sha256": "ab2306732155d4d0bb925579ba558dbe4feb57440ca71ea32d3c603b065b834c",
+      "bytes": 13716
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/continuation_launcher.json",
+      "sha256": "dd4cea600d369b5cd0e08ab1e7f78de4e40665c9b43c16c18e8e7cb1d8588aa0",
+      "bytes": 53
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/events.json",
+      "sha256": "7e5cf8679ae0ce180a61765d51ed5c47aa30ea17872c0ac155605fc016e1f9a9",
+      "bytes": 1182959
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/finalization_prompt.txt",
+      "sha256": "929122117ed2a796ffe847e6f1de1ab27203ccc431e0f4929c994b1e52e8e5ae",
+      "bytes": 152480
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/finalization_reply.txt",
+      "sha256": "3ca6fa3320feec012ec3f676458840b4c396bba990b232d31799fcaaae7c0c46",
+      "bytes": 10068
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/http/001.json",
+      "sha256": "23e9d3c279f8943db5bd24ff758372b311463add03dfd8820f6919d0f28d4c17",
+      "bytes": 3798
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/http/002.json",
+      "sha256": "d7a4e797ab042e331aa82ec67f16d954cbf1ea6d8602e52ddaf3cee8c6714f5e",
+      "bytes": 4359
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/http/003.json",
+      "sha256": "99a45b2c723a7426f64ac6303c5008d43c1235919e143c9cde1ae34306a910a0",
+      "bytes": 9256
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/http/004.json",
+      "sha256": "0326219322ecc97cc7cb024febce8e9d006f8455ca2195c071e73acbdf6c4188",
+      "bytes": 2748
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/http/005.json",
+      "sha256": "d530f642ef41e223dd6a8c9e179f9c94243d2742962acba07017bcceb781ee14",
+      "bytes": 3132
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/http/006.json",
+      "sha256": "30c132cf514e026a4976f179b13b9f9958cef741e66d0cfb320e0cd507f7106f",
+      "bytes": 15601
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/http/007.json",
+      "sha256": "a39e852b3d55f99857a514c30902dcfb530f1480d5ae1e5203327bf74e1cd5ad",
+      "bytes": 3587
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/http/008.json",
+      "sha256": "c034b8e2ef8fa61a7d52e8069590f2d63c733603821354a9d0bfe2a82a503c46",
+      "bytes": 6189
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/http/009.json",
+      "sha256": "7785397b2d4432258b7de3c567d2092cca1952a3feadbf7f62fc647afbc4f34e",
+      "bytes": 9623
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/http/010.json",
+      "sha256": "aadecff362e3033e2ab444f7e0b0de8cee621f39583013df2310c759ba762439",
+      "bytes": 31338
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/http/011.json",
+      "sha256": "4b0a9f1a5e906f9c3bbca41cc35ab26e4a0e3af40135f1c4946dbcf9d3ec80ee",
+      "bytes": 2841
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/http/012.json",
+      "sha256": "cff947acbb95d81b883e2366286b31c713b03f007ed0fbcf7add00262d1037ee",
+      "bytes": 3298
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/http/013.json",
+      "sha256": "c707cc9d40075b4b1281e7353fcbe4f284281ecd535e8a2f64ce5069d44b7c41",
+      "bytes": 4153
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/http/014.json",
+      "sha256": "b530f4f08ef85bc51a7e28578d905694aa956ad995fad18e74fe192c840b1f56",
+      "bytes": 9929
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/http/015.json",
+      "sha256": "fcdfee35e7749e9bf850d39ee66048a09bccf2ba914b2cab49b3970ad28c4993",
+      "bytes": 5418
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/http/016.json",
+      "sha256": "6485338fb566d2c1404b136d02ae31b649dfd4cbb7561b865ffedff26c414c94",
+      "bytes": 17515
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/http/017.json",
+      "sha256": "47e2d49dec0e9e09e4a0d7b1f0073280a05e93ee895ac50f4d246c147fb18754",
+      "bytes": 9155
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/http/018.json",
+      "sha256": "089bdb0b7b0ad4994aedd8783f84d223a29a2c1448fa8ba1e24c9a7207d3e952",
+      "bytes": 13369
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/http/019.json",
+      "sha256": "af16da4f3d013bd0c9c4d938378c3b3f119b215164b1bf38ba5bd01a954f99b5",
+      "bytes": 36657
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/http/020.json",
+      "sha256": "4efe22c74c191fd20c4d019350652dfbaea2d686596342a8ecdfccfb9f7670b4",
+      "bytes": 12581
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/http/21-schema-continuation.json",
+      "sha256": "c44f91e0eaa045a98ec0c98ed4df3ab2819c4782f55d34cf39676e11d63b4c62",
+      "bytes": 30929
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/http/22-schema-continuation_retry.json",
+      "sha256": "dbd065744b294b4ded77176fd00c3e291a06857c6e9142a5023d00195947ffd8",
+      "bytes": 13780
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/input.json",
+      "sha256": "224dbbf4f33a759d8f369a68caf2822b7de510e2403f054bbd4d0137b3995175",
+      "bytes": 37022
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/launcher.json",
+      "sha256": "7783f3046d5b75612210d245a40e553f49866d5690e7716c77f57b1a2b2cfc86",
+      "bytes": 55
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/non_admitted_geometry/geo_candidate.json",
+      "sha256": "1dbc3e7735018838b69aa385cce68ce07d9fb2df849856c60495ab43d7b60639",
+      "bytes": 816
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/non_admitted_geometry/geo_report.json",
+      "sha256": "483366f332a363d4366092dc0cb6cc92b7652946ccd403239b2baca7f45f1dc8",
+      "bytes": 7088
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/non_admitted_geometry/role_mapping.json",
+      "sha256": "6da0f85bfa3a9702b0363c50206b711bfe08b30c56b1546a64ac0399555e6de9",
+      "bytes": 383
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/non_admitted_geometry/status.json",
+      "sha256": "3c52a9f4420d1b0156382ed542cbbea0e208129481527570ca388efcae4c9ce6",
+      "bytes": 1460
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/prompt.txt",
+      "sha256": "8c48f082e5845b77e840ef2277fd7ff65dab12c1e8ff169740e77c2f49cc7f71",
+      "bytes": 19721
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/run.json",
+      "sha256": "ee0b07e724dca2fa56d17bf7a5eadad91aa0cdcf26b62802da3e76bf61c2b348",
+      "bytes": 11322
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/schema_continuation.json",
+      "sha256": "297bbffc4b19a7a132bcb255ab24a40827410123035001c367ee39a258309651",
+      "bytes": 182
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/schema_continuation_prompt.txt",
+      "sha256": "651af5a16fce7846b86e0c554d7e50aa2d951352f1630d43c37ab53e7eec5723",
+      "bytes": 176498
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/schema_continuation_prompt_retry.txt",
+      "sha256": "043b2fd87d615f89ff9a917718e9632871d03c7881d09508029b611b9655c1ab",
+      "bytes": 32035
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/schema_continuation_reply.txt",
+      "sha256": "98a92cf71995bceed79ccc52501fdb4b31fc930ee3642b84899849d11bd7e5a9",
+      "bytes": 26685
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/schema_continuation_reply_retry.txt",
+      "sha256": "5b3277d06ae947e617bbbd5e80b92f05f1fff67c29720becc8d5caef4b3e276a",
+      "bytes": 10956
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/schema_continuation_retry.json",
+      "sha256": "b64b7edef458643ddfad427606adc6de42aaa3c229890cefe17a5fdcedf6918b",
+      "bytes": 180
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/transcript.json",
+      "sha256": "201c3ac2f60527bb057a7f1bf6d40c6f5cc783e00ada18ceac1b473ef697aebf",
+      "bytes": 225000
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-preflight-01/cad-0939681bafe5.png",
+      "sha256": "0939681bafe556d56ea5e7f5d4385b0dca7bbe4f6c5c9f2a2d05ae30d876cb7e",
+      "bytes": 34200
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-preflight-01/http/001.json",
+      "sha256": "5480a91c9ebeb323dac0fd5bae4b758146bcd2c410cf5eec3217aa06071f6103",
+      "bytes": 1916
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-preflight-01/http/002.json",
+      "sha256": "4b15bc14175a4954ee798632a96c91000f770c9dbce9e759bee652ef33244fdb",
+      "bytes": 1722
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-preflight-01/http/003.json",
+      "sha256": "0c890ed4e5c566d3760b47827d678d996ccdcd6ce4c65e74df7616c20f54a655",
+      "bytes": 1691
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-preflight-01/run.json",
+      "sha256": "ea11c60b9f6bf93c4e3e604a83d2846de98f85c4b9b7f13e88d81fa335ae7878",
+      "bytes": 173
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-preflight-01/status.json",
+      "sha256": "e746e44620fd23203829ccc84a0437ca17ab8cdc751f5a3acaeab9d8452f0b95",
+      "bytes": 3083
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-raw-01/http/01-raw.json",
+      "sha256": "03bb0e79fb6c502ee27d729678ccaf604b40aaeea1c7f017a1699713b226d6d2",
+      "bytes": 28204
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-raw-01/input.json",
+      "sha256": "224dbbf4f33a759d8f369a68caf2822b7de510e2403f054bbd4d0137b3995175",
+      "bytes": 37022
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-raw-01/launcher.json",
+      "sha256": "71ca89608aaa6918b0e47e4b46b178a19ff1b7e54aadf49bf4ceefa891d42bcf",
+      "bytes": 54
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-raw-01/model_plan.txt",
+      "sha256": "bf7634efd998cd6ca6ba43651ed100a570b26448fcb6a73a4a8b7eadef9e8b27",
+      "bytes": 24077
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-raw-01/prompt.txt",
+      "sha256": "837618faa5d805cb9930c4a70c6e73f4749ac88a36bea25f3b83a93b700bf873",
+      "bytes": 41410
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-raw-01/run.json",
+      "sha256": "e9891fa30576d43a57586cb3a49c622d11b8215bbfb0e963b3859c532304043b",
+      "bytes": 1492
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-raw-02/http/01-raw.json",
+      "sha256": "f841a13dbb2e33464e9ea0f573b7545a5221355006b1aadf8c9a6493fdc9b60e",
+      "bytes": 31624
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-raw-02/input.json",
+      "sha256": "224dbbf4f33a759d8f369a68caf2822b7de510e2403f054bbd4d0137b3995175",
+      "bytes": 37022
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-raw-02/launcher.json",
+      "sha256": "6009541cffb123d0f8a30f62d3e4563bca9a402a71a885cdb343b9cd471bda33",
+      "bytes": 62
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-raw-02/model_plan.txt",
+      "sha256": "886ddfed25a49cfe8d671e385bc2a141240882008c6e2f06d84a8480e1f7302c",
+      "bytes": 26869
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-raw-02/parse_failure.json",
+      "sha256": "21ba7f58502a1b659c98b8eabbaca63fbde23c6aad3d1408f4ba5ec0c5195c63",
+      "bytes": 113
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-raw-02/prompt.txt",
+      "sha256": "fa7d024164cc62a1f79ea4007e4996dbf34273e4e376054b6cbd87ba6e743ced",
+      "bytes": 41718
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-raw-02/run.json",
+      "sha256": "0c729b413ec1d118751b029d4d49ff0b213ab24a35cda4c992fe8314b682b56c",
+      "bytes": 1574
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-raw-03/candidate.json",
+      "sha256": "a91e69b2c35d76b93dbb2ef328acc52d5b60be102b5d74195abde8cff8dff548",
+      "bytes": 30225
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-raw-03/http/01-raw.json",
+      "sha256": "87e7c45f72c40c84feeba49964ce958184b45a03ee44c40ab96c29046e605219",
+      "bytes": 22216
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-raw-03/input.json",
+      "sha256": "224dbbf4f33a759d8f369a68caf2822b7de510e2403f054bbd4d0137b3995175",
+      "bytes": 37022
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-raw-03/launcher.json",
+      "sha256": "c16b71b460fd503eb47eb30e8c7d632707e9ac0e231c0e2846d05983a98909e1",
+      "bytes": 54
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-raw-03/model_plan.txt",
+      "sha256": "65a406c0d36d7d4492164d2f0405397e8cb766f239a2327c800cdfe35e29915d",
+      "bytes": 18564
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-raw-03/plan.json",
+      "sha256": "a91e69b2c35d76b93dbb2ef328acc52d5b60be102b5d74195abde8cff8dff548",
+      "bytes": 30225
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-raw-03/prompt.txt",
+      "sha256": "b8c24cf67e68b06187d5c72d2089b6c2e5c80489d85f356bffa12709fda0fad3",
+      "bytes": 42695
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-raw-03/run.json",
+      "sha256": "7df436e614e310c9d56e5a13f64af5837ea12542cce0a8f77c7da5dc252921f1",
+      "bytes": 1705
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/cad-00fc76a541e9.png",
+      "sha256": "00fc76a541e9ee2d61c88e401ff07570a466df0a2a7ddd5c7e7bfc55155be7d1",
+      "bytes": 104349
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/cad-05e0e34cffac.png",
+      "sha256": "05e0e34cffacb9b915b532754f4e0d70d5ea347984902c8cb72febe5b752d4ac",
+      "bytes": 29675
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/cad-09ea03fe90ac.png",
+      "sha256": "09ea03fe90ac519dbdf391ae65e32a43064cd61169716e16e10484be5ccfd280",
+      "bytes": 27367
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/cad-334962a342ba.png",
+      "sha256": "334962a342ba513a362258d413ed38b9ca42bfd77c700d13f5a7f0a4db3c7e60",
+      "bytes": 72588
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/cad-42a0e0fa5c1a.png",
+      "sha256": "42a0e0fa5c1ae5e95d8047165c1f1abe6cecc58261b1e1726453189d9701d516",
+      "bytes": 52324
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/cad-981540cad98c.png",
+      "sha256": "981540cad98cafaa1e22add37976e74dc89f30c92dc172fb2247ffcede6247d5",
+      "bytes": 102207
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/events.json",
+      "sha256": "dfae5df7b9ed55b5f30d206de1880eda04d61f3c6b16331b16d1303d3079bc84",
+      "bytes": 105591
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/http/001.json",
+      "sha256": "c589fb5fd964bfc1615e56be5560e256d4219615396905f23e42b5a9e9e4a2a7",
+      "bytes": 3764
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/http/002.json",
+      "sha256": "33ed745e30aeae94fc912d3861d63ce1a4c69714a25785ab95e7a1067dececf8",
+      "bytes": 4429
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/http/003.json",
+      "sha256": "6ebbde7f09cd69badf34bc3e053e4601b9fefaa9e09eb1bd5465c288eb6ada74",
+      "bytes": 8265
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/http/004.json",
+      "sha256": "03a7e757cae14ec952f037fa6d85943139797b3b1467e6580f213b8a8a5a1b5c",
+      "bytes": 2748
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/http/005.json",
+      "sha256": "c4a74e22c11506b1540aadb7b6f15649199c2424ca60965d3cf4413d334227a4",
+      "bytes": 3130
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/http/006.json",
+      "sha256": "d703c66fe438f3ea920f1e4069c02b1d54d7f299b2c0d22667abbd9be7f31671",
+      "bytes": 11144
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/http/007.json",
+      "sha256": "616a9bb035808a11160b513ffcea932b0b350dbd9e02720cd05d8faf8b9f3cd2",
+      "bytes": 2865
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/http/008.json",
+      "sha256": "21e1f49ca3aebc25576b22c9604193cffcf7c4b9296d75aa188dc1af30833b0b",
+      "bytes": 3298
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/http/009.json",
+      "sha256": "2ed171640e0b4d686cba91f0252b41b884c7030d6f647b356a3b41af4717e27e",
+      "bytes": 4283
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/http/010.json",
+      "sha256": "fa440c5b848969167e9625fe06a63e2975d72e8e345e727a33e8179d71635eca",
+      "bytes": 10138
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/http/011.json",
+      "sha256": "8299ec7b2f836bc7679e64297e06700da6488dc91e6d5f2293a6dc26815840fc",
+      "bytes": 5238
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/http/012.json",
+      "sha256": "a002512db28ff1b60326586fc2f042d517efdb86c3314e06be788db2b7c7ce98",
+      "bytes": 6072
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/http/013.json",
+      "sha256": "6a17a6f56b4dbe205cec1c9035e790d0a95aea25a3efb627c53aaee61e5cc6e8",
+      "bytes": 6903
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/http/014.json",
+      "sha256": "8a86f6654f82fbf4d1847b3ad79de02e7096e693066d3b7958917b6f107fdc56",
+      "bytes": 7734
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/http/015.json",
+      "sha256": "bc716e099ca5b444b7f8fb77b38f87a279e4dcd7359714d807d374c88d397601",
+      "bytes": 35787
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/input.json",
+      "sha256": "e34addba45748b673ed35f53c3840f58b55e24f7c523f53d7071d9f69d1ed666",
+      "bytes": 32982
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/launcher.json",
+      "sha256": "a5e79040b2a20b5a09de81273e74024ffdd79f30e87159bd94e01be2a71ffcba",
+      "bytes": 55
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/prompt.txt",
+      "sha256": "ff2ac5c71de52bf2f3ab7bf7636cf4066bfd09dae08ca3a421ab55d14166923b",
+      "bytes": 16415
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/run.json",
+      "sha256": "455ed56dd16f07547d029c66b3c937fe9a55f04f78657082f79b3a27722be993",
+      "bytes": 1537
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-01/transcript.json",
+      "sha256": "9377a2b4a766df54780e9afa4559bcbc53338306806ff79fbad2bd020da4685f",
+      "bytes": 151001
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/cad-23190778c862.png",
+      "sha256": "23190778c862a9bcc8dca182d3d820a4fc440a59f48eae4e6521cd5f73e9f922",
+      "bytes": 8611
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/cad-334962a342ba.png",
+      "sha256": "334962a342ba513a362258d413ed38b9ca42bfd77c700d13f5a7f0a4db3c7e60",
+      "bytes": 72588
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/cad-42a0e0fa5c1a.png",
+      "sha256": "42a0e0fa5c1ae5e95d8047165c1f1abe6cecc58261b1e1726453189d9701d516",
+      "bytes": 52324
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/cad-4462104910fa.png",
+      "sha256": "4462104910fa01d6c3228e25b1746927e916f445ecaf249cac90d402e02e88c3",
+      "bytes": 9509
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/cad-46e984aa7383.png",
+      "sha256": "46e984aa738317e1017f572a751e69ebcc2639ea12f03cbeb06c8b3bfb2a4d4e",
+      "bytes": 8534
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/cad-61c31cb35e16.png",
+      "sha256": "61c31cb35e164efc714911358756b6d83604b34fc80677c04f09a80c91791a60",
+      "bytes": 9244
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/cad-89a1832dc643.png",
+      "sha256": "89a1832dc643bd11fbb1b9937da3986ba19853bae332b02a8ec63a5476f2f9d8",
+      "bytes": 7853
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/cad-c9dcde1b539e.png",
+      "sha256": "c9dcde1b539eae64dae1b65d871614300b355ea905404b39f06ea73b624c0168",
+      "bytes": 9367
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/cad-cb5f3d9e2ffa.png",
+      "sha256": "cb5f3d9e2ffab5a0481cea2ec67f7d030fffbe80940857e99c9e4ddb98aadd86",
+      "bytes": 8370
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/cad-e56afda55599.png",
+      "sha256": "e56afda5559967033552ed57a3c9237e4f31e0ef81fb41e07c81ffa1bd04e8db",
+      "bytes": 9712
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/candidate.json",
+      "sha256": "84ca6b603116c971e83ced59d814b3fe60fb57f017c00aa731a2548357fe6d40",
+      "bytes": 20028
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/events.json",
+      "sha256": "c94d4dec3e0b55304f30405d99a472dde55951f7595bea93ede9e1af0af32d44",
+      "bytes": 139657
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/finalization_prompt.txt",
+      "sha256": "a61a3e5a1a9a860077a3d1cca0db257019362bf259d69f0c4604399b896178ec",
+      "bytes": 132238
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/finalization_reply.txt",
+      "sha256": "d96471c064251bc5e0e9a9474ab8f0e1e0bc25ee41bac633c54ea016b5540317",
+      "bytes": 14405
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/gate_plan.json",
+      "sha256": "dab3cdd3d5e6cc63e57e8410683f0e9725911d8d3121b7e577bcbb33031fe95e",
+      "bytes": 51051
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/http/001.json",
+      "sha256": "6d5454c31665508b9e09dce8e150f1e3d44a98b947d265a5f1aecf2da7daee88",
+      "bytes": 3764
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/http/002.json",
+      "sha256": "7bdee78d18681a11b94fbe24b3a21020e73552e74ada0dd637e8a0d7e9eb296d",
+      "bytes": 4429
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/http/003.json",
+      "sha256": "4231ee355575825e4bfc6926cdef36e0b5ace09c393ebe3e0c43b2b4301cfe92",
+      "bytes": 8646
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/http/004.json",
+      "sha256": "014c4a5b504c881897458560472e67fb12b162c65eb9b25bd2e00fc167059582",
+      "bytes": 2749
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/http/005.json",
+      "sha256": "16c9133c917556c689d90eb008ec5e5c015b9680d1c95b11b5bcdcdaea215948",
+      "bytes": 3133
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/http/006.json",
+      "sha256": "7d326d3e18c0fc0321b0293edef68de83a5627f34e9e4d8ecdb750feacad4f0e",
+      "bytes": 16038
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/http/007.json",
+      "sha256": "338dcd25613f54e4bf6fbabf6f2c7a49d8b15e48a9d73c6061ad87d88506dbe9",
+      "bytes": 2843
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/http/008.json",
+      "sha256": "2a56103407bd88e84987a2ef485b699b59d6a8e5a99a30a438f2b2a07107a709",
+      "bytes": 3300
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/http/009.json",
+      "sha256": "45a5c4eb3147bbb04144b22041c082c76327639fafc33106f59d692e41d1a9e3",
+      "bytes": 4311
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/http/010.json",
+      "sha256": "01f7d03254024adc8292fa471bbce46822b7003a6ee69f73ffcfeb78eb976ae6",
+      "bytes": 10507
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/http/011.json",
+      "sha256": "21f54133cffe6d0a8031994781cd4b26c6b337f6eb9e007d2f6b2e9b0f9fa2a9",
+      "bytes": 10674
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/http/012.json",
+      "sha256": "05305060a850ab2480bdc6a010e2c4539f76e0e9ef4ec09a5eadd21411289ddc",
+      "bytes": 10523
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/http/013.json",
+      "sha256": "ca93c4fbd747d43eba4f57f302b843800292d615655a842f90fee3b356ff2bb0",
+      "bytes": 10559
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/http/014.json",
+      "sha256": "f3bb34ceed59e548374daa2aeac09708e62103b9f1caca0f109d09b2d84d01c4",
+      "bytes": 11574
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/http/015.json",
+      "sha256": "17fef9453b541d799941407cc3892b236d9d46b4db20f2e2197d357aa348ddb6",
+      "bytes": 38740
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/http/016.json",
+      "sha256": "55da73b866d5abbeba0433be5e0f095c67e84bda264fd637ead03facc4b3ff43",
+      "bytes": 17380
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/input.json",
+      "sha256": "e34addba45748b673ed35f53c3840f58b55e24f7c523f53d7071d9f69d1ed666",
+      "bytes": 32982
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/launcher.json",
+      "sha256": "2708b9e72f79f2eaa916b27d21795716c3b0b829fd4231be7b70224e16282cd3",
+      "bytes": 62
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/native_evidencegate_review.json",
+      "sha256": "b68e76f92068fb5b42afec86a921b563c0743d699fcc97d2387d51fede637342",
+      "bytes": 57078
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/prompt.txt",
+      "sha256": "ff2ac5c71de52bf2f3ab7bf7636cf4066bfd09dae08ca3a421ab55d14166923b",
+      "bytes": 16415
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/run.json",
+      "sha256": "8194f849fc0306c386fc00e07e8ac0815c4410ae10437beb6c4dc27d2af5a8b6",
+      "bytes": 1878
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-step_only-02/transcript.json",
+      "sha256": "075e2d859bd5a53c9dd75bda0fcbb4374076a5fdf36ed7df46fb260408d6272f",
+      "bytes": 178917
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/cad-0d5c874ef5ce.png",
+      "sha256": "0d5c874ef5cee3f93428f70b049fd187830df5cc06ee417f01ac514f6e4fbe9c",
+      "bytes": 2328
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/cad-35e8238d20c3.png",
+      "sha256": "35e8238d20c3f59206b51a0ad85debdbaf25df6d1b604ea2fdf73846c4934034",
+      "bytes": 4797
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/cad-5e49972216f1.png",
+      "sha256": "5e49972216f1c507b40a79c402b0511ae805c1723efffaf72d44ac278c4db199",
+      "bytes": 2021
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/cad-76fdaef116d7.png",
+      "sha256": "76fdaef116d72f6714c98610298ee6bd244ff4986f05e8e8219ce125713666ab",
+      "bytes": 1868
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/cad-7c7d633b896f.png",
+      "sha256": "7c7d633b896f6f32972f25cbbf4a509b1b26035e17320b4afc4692f0fee9a53e",
+      "bytes": 2669
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/cad-922ce10dc12d.png",
+      "sha256": "922ce10dc12d4bd9238b0ce250fa40c56e216659f19082cfd92676e852d24101",
+      "bytes": 4555
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/cad-a554bab7afb9.png",
+      "sha256": "a554bab7afb92e7d2411dd4650d5e3307b602101e90abd126c28846b976f85d3",
+      "bytes": 5452
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/cad-b3b16507cb8b.png",
+      "sha256": "b3b16507cb8b0804141b1ad2d705929feff61e2cf80582129e627114a53132fb",
+      "bytes": 2842
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/events.json",
+      "sha256": "a6b3c4a4583bff2c325677331dba1856562dafeb6b5a9f68aa6628b56f67f74d",
+      "bytes": 69102
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/http/001.json",
+      "sha256": "4a6eee50c440561b071570716366da1cc7903f27e78fc4bf8eeb8a4d437d8265",
+      "bytes": 3757
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/http/002.json",
+      "sha256": "08aee753bc72862763f9e2bb2c25c8084dc4278ddeae29971e92f8c0ce9f91b9",
+      "bytes": 4414
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/http/003.json",
+      "sha256": "2cf5114ac9a19a1a480f7728e1db25e709b3c3a4e9633716f07b0d326f6f7023",
+      "bytes": 7873
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/http/004.json",
+      "sha256": "76abb16bf9825c058ff4542177da30637b263739e49146d4bc2b94e70fd988c9",
+      "bytes": 2753
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/http/005.json",
+      "sha256": "4b07fb25494507774333b6de1b3810cb3cc185cad7df13a509a80c9ec70ffb74",
+      "bytes": 3832
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/http/006.json",
+      "sha256": "1d32e992a0d567d66a4451269fd3e258a46b075b5a6559e84349146f5777352c",
+      "bytes": 16431
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/http/007.json",
+      "sha256": "a03264de8400f2d2d80e329ab6fb4939f3b4b4c26b2a12aea67e9aa353079cf6",
+      "bytes": 3301
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/http/008.json",
+      "sha256": "73c07dce2406ed3651b8c7af0742041cac49855422c222bd222743059d135ded",
+      "bytes": 3812
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/http/009.json",
+      "sha256": "829d0783633abc83f0a9acc7f2e673ad5b985255d9b19bd22183ddf764ae7332",
+      "bytes": 4726
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/http/010.json",
+      "sha256": "879bd1bb9f1c8e9abb4238e651c4f6591e18e5ceb758c72331f455399bcf779b",
+      "bytes": 5292
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/http/011.json",
+      "sha256": "05f81b90887fbe1b24fe7cb90cfc6434989db93d458e9bd881e7c507f907b027",
+      "bytes": 5363
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/http/012.json",
+      "sha256": "ca671e5643870dd93a7c82fa0b0f4b0ceb663a6b2d6bb407603e812c75d9f9ed",
+      "bytes": 6966
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/http/013.json",
+      "sha256": "acc6030c3654e4b4fe8c28c95a0dddf631e6111c07162338bc08b86ea075656d",
+      "bytes": 6651
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/http/014.json",
+      "sha256": "58c7d0c1fd0d9830829d988e49cef48faf83a9382c25f4f8967928b6a664c13e",
+      "bytes": 7233
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/http/015.json",
+      "sha256": "5f869824ba65f923a6bda7fb88b6a03d4b3d7ae933c510ee7c0032fd7f2e9a44",
+      "bytes": 7746
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/http/016.json",
+      "sha256": "76adfc0c606e56a727db8ec95314306f7b315baba94b7ecc9f2269590defdd4b",
+      "bytes": 8211
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/http/017.json",
+      "sha256": "b29f7bdd34889ba8d2d19548d1813f0ead3e16087a670963885ec17c9582193e",
+      "bytes": 8777
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/http/018.json",
+      "sha256": "4bc906cdc4964a07351beb91f2617e98c7ba6544ecf29157ab3709eece6b3bb3",
+      "bytes": 9235
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/http/019.json",
+      "sha256": "f9ed10539b0ea5e78ed4db8af9c933418ba3d3f1c8d99f135c25c485e38c4312",
+      "bytes": 9829
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/http/020.json",
+      "sha256": "506b07a5d0b412d5f51453de7c2fd287b6caa76e99b79d03113d399ab50de354",
+      "bytes": 10264
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/http/021.json",
+      "sha256": "44a9b51717993cb47aaddbc2a7c42d02e9a18d0b4df52491323d44dc36e63c8d",
+      "bytes": 10774
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/http/022.json",
+      "sha256": "41b9e52fa7ca4c1ced25361c21b9f142a462fa91d296791c8e4158a77bb35914",
+      "bytes": 11292
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/input.json",
+      "sha256": "993d63119a150b33effe2d865f8c2b44fa2116ec81c009d23e6f22ff2ab5b138",
+      "bytes": 28767
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/launcher.json",
+      "sha256": "73aa65ea8fca2396e492a5a1a4f8be08e04056493c9e9761ca9dd57ddb08615b",
+      "bytes": 62
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/prompt.txt",
+      "sha256": "b6930c39407cc293df11b55f630e241eefa3ed045d83dc9adbc78076b48684c5",
+      "bytes": 17176
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/run.json",
+      "sha256": "95dc5135019b8979cc32c1b1ce72864ce3fde8879ea133774d8a6ad2d51a7ddd",
+      "bytes": 492
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-01/transcript.json",
+      "sha256": "cda8a2f11bf3cb1a6c0ae0a100ed57c8089f62dc7138f4a30dc3c3fadc800d0e",
+      "bytes": 83276
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/cad-04a63e91daa0.png",
+      "sha256": "04a63e91daa0d62e1c5501016ce4760e94c621e5120bb812c24ad8de76e0162b",
+      "bytes": 5170
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/cad-135f6ef078bd.png",
+      "sha256": "135f6ef078bdad4ccc2e58a5dcf5cfeb614ed52714cac2b6b9f8550b8da40885",
+      "bytes": 5751
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/cad-a306a5cfbeae.png",
+      "sha256": "a306a5cfbeae39f4a9d19aa25d993cc925c77fc691a4a83d5a6ff2e7ccfede01",
+      "bytes": 170358
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/cad-a7abcf97d1ff.png",
+      "sha256": "a7abcf97d1ffb98154b2b94dd5cc1c90dc31fe011471464e612d1572db8e7d49",
+      "bytes": 3304
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/cad-b811af4104b4.png",
+      "sha256": "b811af4104b4ef11c1c712c903e825839d10617faee3528c327fcff2c034b05b",
+      "bytes": 4793
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/cad-bc70b0b683a8.png",
+      "sha256": "bc70b0b683a8958cde8b17bec018519dcffaa15cf6e9aa6e858b2ab342a1dad7",
+      "bytes": 5105
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/cad-db175679d40c.png",
+      "sha256": "db175679d40cb409561f76ba16c7668372356e4448b4fe08c1f2db7c071e707a",
+      "bytes": 183119
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/cad-f16b566510a5.png",
+      "sha256": "f16b566510a5f72f94087cf036f4a9562a37b871b2f62c51eac89ab21ed6591a",
+      "bytes": 5520
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/cad-f9fca8d4ce41.png",
+      "sha256": "f9fca8d4ce4167f263b602338602b4f040c425dd4aa75424dcf205d56b9fd082",
+      "bytes": 3990
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/cad-fbf1fd2bd499.png",
+      "sha256": "fbf1fd2bd499d6d24ca0706d54f56dda19ab6fd7a4cb752c64d0638e0d44fe36",
+      "bytes": 3057
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/candidate.json",
+      "sha256": "c519ab20c2b4d19331c9bb7654367321ad81931ac8109b5af4f8212e3b38eaef",
+      "bytes": 17536
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/candidate_schema_continuation.json",
+      "sha256": "e6fe677953c793cafaf29f16d4bbb01f60ad8d8fa1244a26e6d2dca74ce09a04",
+      "bytes": 29362
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/continuation_launcher.json",
+      "sha256": "07b89eb428762983b7387ecb084da5b64678288c7a38f51439b46d5efebb22e9",
+      "bytes": 62
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/events.json",
+      "sha256": "8333671382669777a1fc67530ba7645352341a0d05056b87f499ccf13b1ef4aa",
+      "bytes": 454176
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/finalization_prompt.txt",
+      "sha256": "6443906b2a512e74af3c1d1a7b17e3ce06e0371d93967239a81b5101a1f1ce25",
+      "bytes": 130182
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/finalization_reply.txt",
+      "sha256": "7a678cdbd668c99b8e06f9e1a405dcc16dae315c75211f9a4cd57de7f016c460",
+      "bytes": 11779
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/gate_plan.json",
+      "sha256": "889ecaa8bde2b45626fef7c656a3a88fdd68949c7d406e6497c1b4851a78d849",
+      "bytes": 64340
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/geo_annotated_candidate.json",
+      "sha256": "567da915631b9100ffb1aab3ecf7d18ede94251728910490be2d6744b9c661ee",
+      "bytes": 30156
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/geo_candidate.json",
+      "sha256": "81c60510b062a6b408d4fcc0326bf867fd380c67d873841f5a53e2f4f4d5b0dc",
+      "bytes": 563
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/geo_report.json",
+      "sha256": "6335e2b9d6e831ff89086ff6e021a49e4cea312f1fd40e23b849193779f99b9a",
+      "bytes": 32767
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/http/001.json",
+      "sha256": "553ffcf6792d94f6047bbb6b11d66d67838647b2ca642f9ba86417445db261f4",
+      "bytes": 3753
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/http/002.json",
+      "sha256": "1f62438b701d2712f9b58b445a9dafc3c97b0ea4e1f41ef9a9a0604640f7144e",
+      "bytes": 4404
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/http/003.json",
+      "sha256": "f382ce83e32e0d111f69dc5b15e985a45f391def27646ed73b697ca22c5063fd",
+      "bytes": 8314
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/http/004.json",
+      "sha256": "98497108f1a8c6ad79e109d631b8cbad25eec8a60014294649224924922a9415",
+      "bytes": 2748
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/http/005.json",
+      "sha256": "4ccf88f5a2dfe586b2d1b79bbebc094771e54bc26059a5ea8e08efc0cee4e93e",
+      "bytes": 3132
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/http/006.json",
+      "sha256": "c7f9ebf9e3090e7d20de0371631d27e3153f03fe90d983b233375020c8ab05fe",
+      "bytes": 16816
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/http/007.json",
+      "sha256": "54443aee26c535a7bd23f38459ecf01a1f1ce09a7b6857ed879f1c18f28701a9",
+      "bytes": 2841
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/http/008.json",
+      "sha256": "9144fe75888daf5c883d07b20ceeaa6c890a4b03e050e06151513a8a6fb4b46b",
+      "bytes": 3298
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/http/009.json",
+      "sha256": "e30b0938acc8a24c97c54bd9b2aca539a6832fde437eeaa3461bfb9b2ed503b4",
+      "bytes": 4166
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/http/010.json",
+      "sha256": "201554acec19aaa44a2e3ad19797c4632961854c996192ace2405b9f46d69454",
+      "bytes": 10200
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/http/011.json",
+      "sha256": "a6b4b5cc326fe62a3f5ad687e16882536cb0fa961457773ef9ac8505983169c3",
+      "bytes": 3589
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/http/012.json",
+      "sha256": "723ae50ba7fcebe2740f190323c64deeca71bb78707d89f3c02b4a7582e2d9d2",
+      "bytes": 4821
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/http/013.json",
+      "sha256": "ee3fa6f854983112894cff91d468e439c50d83e20560356eefa7f4877dfe0b27",
+      "bytes": 5694
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/http/014.json",
+      "sha256": "d3fcb35b398785423d4cd1caf50a18de4e8edc96c05ee6415d327051867d5692",
+      "bytes": 5480
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/http/015.json",
+      "sha256": "0fb27ff4e07033bd1bf41cb5a2a8c314be0b87199d4979b2e52a339f26cb8af1",
+      "bytes": 34898
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/http/016.json",
+      "sha256": "1187dc993940181656b2dd131bfe2461f9cd3beacd66c81af7852313e54089f3",
+      "bytes": 11400
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/http/017.json",
+      "sha256": "380ff2fcec7c21997965150f31991242333a228337e85f246aba2c036fbd1e20",
+      "bytes": 11405
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/http/018.json",
+      "sha256": "2b4d953a199f72025cc55b9bd9782939cfc41601ce0bede7403b40f733a41525",
+      "bytes": 12658
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/http/019.json",
+      "sha256": "7a2e775b4297c46d0e730d69d13f31c33d5adf1499568ce56f4ac0854e595412",
+      "bytes": 12849
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/http/020.json",
+      "sha256": "83f449f5b0dd8bf873b198939eee9101533bd30a9cdba726aca7142616816741",
+      "bytes": 37754
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/http/021.json",
+      "sha256": "225ecce24c62139c9d1660c0c96fd7fdf1a34ff367d42a66dcf57c8e39e7334e",
+      "bytes": 14785
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/http/22-schema-continuation.json",
+      "sha256": "cdd1703d20e560d126320386b34dbbf8897f86971151750d08fa57623e3717ee",
+      "bytes": 22393
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/input.json",
+      "sha256": "993d63119a150b33effe2d865f8c2b44fa2116ec81c009d23e6f22ff2ab5b138",
+      "bytes": 28767
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/launcher.json",
+      "sha256": "8dc06ea0eb5edb8080d77d01278caab7042b89cb9ac6367b104217e9184747b3",
+      "bytes": 55
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/native_evidencegate_review.json",
+      "sha256": "dc53b9d3bdaa196f46901f367a024ad4ca0ef6389046ba42c442df2432380ed8",
+      "bytes": 70088
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/non_admitted_geometry/geo_candidate.json",
+      "sha256": "7edc8ac865a90b8331385b2ca692a3075772a7f3a6bf6c98498687379c8c4bfa",
+      "bytes": 541
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/non_admitted_geometry/geo_report.json",
+      "sha256": "b1d6794a244394f9dedc1818d471508afbcf19dc3e07eac9a6bd4010ef398faa",
+      "bytes": 27552
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/non_admitted_geometry/role_mapping.json",
+      "sha256": "d0ddebea904a6964e9909e8faf84b68663b2c5994700ebc833c313fa4836e2f7",
+      "bytes": 6353
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/non_admitted_geometry/status.json",
+      "sha256": "a59049a745023bc1a4cbd4fdf78ba9d636eb23b8875c72171815227920bbd064",
+      "bytes": 718
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/prompt.txt",
+      "sha256": "448ace42680ce1ce8ac1c7543722e0850b5f6c37adbf4860b99109b9c164979c",
+      "bytes": 17780
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/run.json",
+      "sha256": "afe9279ce7e31f4cb5818f8a31d9c2f08fd333fa2b6f1edf60d8cd7232189e56",
+      "bytes": 12795
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/schema_continuation.json",
+      "sha256": "52c85997d9984e549edb46e05a3bf563088dc08744986a80952df37926edc8f9",
+      "bytes": 1201
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/schema_continuation_prompt.txt",
+      "sha256": "736be9bf974b14d21d90a56e392d3ce13a4dae456ddb5df031e2cf03d7991e8f",
+      "bytes": 154200
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/schema_continuation_reply.txt",
+      "sha256": "bafa235daeaa1515a9f9ef3e97482fcadd5082aa9f30d9223572574b6e3ade16",
+      "bytes": 19048
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/transcript.json",
+      "sha256": "3745f22bf8c5142c88fbddeb6f63cbbe3ce82bc56f1fa1d3fb3ba1c3a8b67688",
+      "bytes": 202767
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-preflight-01/cad-3009931b047f.png",
+      "sha256": "3009931b047f4d97c8d0b7a0463d3ec5ebc0b2e4206c0ee736e21ddd4c947245",
+      "bytes": 87270
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-preflight-01/http/001.json",
+      "sha256": "79f2db8fd3400ecc9d29d655b69b79af00a6782000c4aca3da5e177b81027960",
+      "bytes": 1916
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-preflight-01/http/002.json",
+      "sha256": "0d082bb4d6288c4b291809e57c622f929b63959557ddecdb88a981553cb826c4",
+      "bytes": 1719
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-preflight-01/http/003.json",
+      "sha256": "3f8fc219436be79eba9415f787e8feb5c39025230ca1f21f417037b5e02e9720",
+      "bytes": 1689
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-preflight-01/run.json",
+      "sha256": "8fb4767a95eeb123e913ad4e00046ff7e404a9e54371f42a95a64b5986252b51",
+      "bytes": 170
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-preflight-01/status.json",
+      "sha256": "bb7e472c0e1576fa7a1f181a6aeead58ba8ed149780a8ce0f14d010c19a102b5",
+      "bytes": 3094
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-raw-01/http/01-raw.json",
+      "sha256": "3bb9fa99c9d97ece3996afb4e7e9ff3160e794861a1123de4c645c8dbd874fa2",
+      "bytes": 29178
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-raw-01/input.json",
+      "sha256": "993d63119a150b33effe2d865f8c2b44fa2116ec81c009d23e6f22ff2ab5b138",
+      "bytes": 28767
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-raw-01/launcher.json",
+      "sha256": "491adb701f3978192c3c8602d7b7f7ab9d020e53b8fa4876a58a8b7b3affb525",
+      "bytes": 62
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-raw-01/model_plan.txt",
+      "sha256": "f2ca7c5a5c3258426c87c83ee05518507d2c2cc31062b0dcd0b97b08c467986c",
+      "bytes": 25051
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-raw-01/prompt.txt",
+      "sha256": "63bc16814cde79879398e1d3ed012b2bab6272011c172369eb57506efc63632c",
+      "bytes": 39469
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-raw-01/run.json",
+      "sha256": "3c27cca7cf0bbbb07f10d023abba3ac904b90895104a82f2dc80976945d11f8e",
+      "bytes": 1488
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-raw-02/http/01-raw.json",
+      "sha256": "c786daf71b1e42b3a0aebfa49276f23a42a7ee144250b4be571b7f3bb9705e03",
+      "bytes": 31455
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-raw-02/input.json",
+      "sha256": "993d63119a150b33effe2d865f8c2b44fa2116ec81c009d23e6f22ff2ab5b138",
+      "bytes": 28767
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-raw-02/launcher.json",
+      "sha256": "c3064a78f2ef862dfefb43e0e3e101fe3625113cccc07e9f83c2a7d6d3c5d371",
+      "bytes": 54
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-raw-02/model_plan.txt",
+      "sha256": "076743e37fa2c80ec9479276cb0368a199587821c0bf6fa7ea5c9e937f1c355f",
+      "bytes": 27021
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-raw-02/parse_failure.json",
+      "sha256": "af4c47aa119df84e5ce8e8c8903ff88b842fc17c0388475a92f7e5810555726b",
+      "bytes": 113
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-raw-02/prompt.txt",
+      "sha256": "51e03e8de9ede3d4c2d9279861ec381462cc04e8c7bdc6a041d0f375fe075cea",
+      "bytes": 39777
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-raw-02/run.json",
+      "sha256": "02bbc4f801d61ee2e88ec781bdea5c2c981cdc84db7017f1350832cd1bde076d",
+      "bytes": 1572
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-raw-03/candidate.json",
+      "sha256": "c372f29b0e272e7a3fdf38edc2b8724d82a9e57828d16dac6909f517a0ba8a3a",
+      "bytes": 27036
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-raw-03/http/01-raw.json",
+      "sha256": "77c7601bf11db17995c5a776a7181e582e409b3f216ff238247facc72d191cc2",
+      "bytes": 20099
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-raw-03/input.json",
+      "sha256": "993d63119a150b33effe2d865f8c2b44fa2116ec81c009d23e6f22ff2ab5b138",
+      "bytes": 28767
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-raw-03/launcher.json",
+      "sha256": "278d15c5962112c542138e9cbe53af7e1a3e30ac6dd395ead5aab88541fc1404",
+      "bytes": 62
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-raw-03/model_plan.txt",
+      "sha256": "d6a1acc01cfc222c56d1c68d0353f71a900392490b32d417b8aa3da4b6976240",
+      "bytes": 16777
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-raw-03/plan.json",
+      "sha256": "c372f29b0e272e7a3fdf38edc2b8724d82a9e57828d16dac6909f517a0ba8a3a",
+      "bytes": 27036
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-raw-03/prompt.txt",
+      "sha256": "1190d693532d841a8b5173e6288c26eec5af93bff22ca797c19cedb82cae266c",
+      "bytes": 40754
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-raw-03/run.json",
+      "sha256": "018354e3c915316825747af4dc6f209fc3c5144a5f2454dad5ea5dafc01a3280",
+      "bytes": 1703
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/cad-0403bdd8f9ea.png",
+      "sha256": "0403bdd8f9ea8c2d231d2212c3bfebfb47f31b84b57e61aab39b5016ccc6f3e9",
+      "bytes": 4946
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/cad-481271d1f2b6.png",
+      "sha256": "481271d1f2b6c4f55228b2444218c7411d3d22b4f2991832e9bb3664079664e3",
+      "bytes": 5050
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/cad-5e2ca10f8314.png",
+      "sha256": "5e2ca10f83141707dff476e9bac7f3fba7f49503a871578f72da1e1449143cb8",
+      "bytes": 83300
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/cad-870b6d721571.png",
+      "sha256": "870b6d72157176273b15affcc89ad060c70f93b3fa8cdd27b2d072e893f89681",
+      "bytes": 3311
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/cad-8d5d23ea028e.png",
+      "sha256": "8d5d23ea028e408b29c1ea01f7a61c33c7ff51c97eca1418db22fbf927d2ccc5",
+      "bytes": 4096
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/cad-9c1675bcb215.png",
+      "sha256": "9c1675bcb21521749d308cc8d6e78f6bc73f2144bd16b485e4c2df05d415aded",
+      "bytes": 6093
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/cad-ab5d3b3a03c7.png",
+      "sha256": "ab5d3b3a03c793ed23d6fa87bccd52cc4887d7978140a26590dd9cc11a82c179",
+      "bytes": 4993
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/cad-db175679d40c.png",
+      "sha256": "db175679d40cb409561f76ba16c7668372356e4448b4fe08c1f2db7c071e707a",
+      "bytes": 183119
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/cad-ded849090e23.png",
+      "sha256": "ded849090e235b968378a3ff0fa8ba114c865716640e295a88af2892ce00b9b9",
+      "bytes": 3006
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/cad-f42e445b5291.png",
+      "sha256": "f42e445b5291381e9bb51836a9a01660ff205f5524287476d7638540020c787b",
+      "bytes": 5617
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/events.json",
+      "sha256": "60c53d10798e37174f43e675f9d81ef7fadd4b41c0f99e26eefe047ee63b43df",
+      "bytes": 129290
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/http/001.json",
+      "sha256": "463eab7345ba91069833c01fe64465b2eeeaf6d7c7b3ce88091d8c3c4e30c0e3",
+      "bytes": 3772
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/http/002.json",
+      "sha256": "17adb85e0f2f862f4110807523c8ef5f9f1ebdedbf0c3e7ec08a8bc759204457",
+      "bytes": 4429
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/http/003.json",
+      "sha256": "d00a1f69204eaab386b197ee0fc43856629dd1ed06b0017a7f67f7cda9f70af7",
+      "bytes": 7994
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/http/004.json",
+      "sha256": "a551336e2d4921a93b8f6a11536e4a3a967554f6c9fa65083302a59259a629ff",
+      "bytes": 2749
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/http/005.json",
+      "sha256": "904926ed326272d4bf6e3473ea3ef0a1dade9a3c7cf6fc31166a852cbfb980f3",
+      "bytes": 3134
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/http/006.json",
+      "sha256": "9244d1b3e1896e4cb2154e767cedc01b7e42e2296239043a4d321ca4c0f07ae8",
+      "bytes": 20884
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/http/007.json",
+      "sha256": "22391dc28dd133ae659260af1da8bac992968166ff8b976a0fdb2e68f09b32ea",
+      "bytes": 2862
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/http/008.json",
+      "sha256": "20cedac99ea6a07435dfa63e13a4d6af3c3db4cdcc66d7dd9b6db00737c5c7e8",
+      "bytes": 3297
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/http/009.json",
+      "sha256": "36ef28f49bd8c4a8a8497dacb18a5769622ccee98fda4dd7d00b0421120e3393",
+      "bytes": 4135
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/http/010.json",
+      "sha256": "785afeaf91a15ddd4709a8f6e7e1189f6fd7f7e3648b6d24fe3539b5a303b5df",
+      "bytes": 10239
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/http/011.json",
+      "sha256": "f39c7b07f3092358f064807f2789b05329115e90e37858fa42780ec006ebe5d5",
+      "bytes": 13164
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/http/012.json",
+      "sha256": "03c2515054146295e80f7f7349fdec2f2a43e6d78385ea1c33302c9e132ab8f2",
+      "bytes": 12609
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/http/013.json",
+      "sha256": "77c644760813becc02887acf99cc49d62fe305af5abc99bfbc04b05af2c0709d",
+      "bytes": 12003
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/http/014.json",
+      "sha256": "d3b35a50081a57c4bec03046fa9c44a7f54c99abd4af9ba033989dc3bfcfb97a",
+      "bytes": 41481
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/input.json",
+      "sha256": "22164e1a3a60dd35ab4c5ee3370d4cf56935a29493eef46696e6e34ded86a6a5",
+      "bytes": 22701
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/launcher.json",
+      "sha256": "59f8cb439e3b776f4330ac4bb7f990201db44244257c849e17f5b762e8e049fa",
+      "bytes": 62
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/prompt.txt",
+      "sha256": "356ed049554d406e81397fb7c6b4d89ce898cb0cb9e618a351154b72616bbfaa",
+      "bytes": 11120
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/run.json",
+      "sha256": "35677f3b7d233593fa56ccd3bb78b9354b43aa1a7296c748ccd5f341e5feedfd",
+      "bytes": 1533
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-01/transcript.json",
+      "sha256": "0ce1d607503a5594cbd72fc9025da6c95e2b2a15c5322508471a1a96580e0771",
+      "bytes": 195939
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/cad-04a63e91daa0.png",
+      "sha256": "04a63e91daa0d62e1c5501016ce4760e94c621e5120bb812c24ad8de76e0162b",
+      "bytes": 5170
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/cad-135f6ef078bd.png",
+      "sha256": "135f6ef078bdad4ccc2e58a5dcf5cfeb614ed52714cac2b6b9f8550b8da40885",
+      "bytes": 5751
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/cad-14e8a64643e5.png",
+      "sha256": "14e8a64643e50a05d22ed63c1fda44fb930970df266ea4d4a63180344b1aab97",
+      "bytes": 17955
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/cad-27080033f358.png",
+      "sha256": "27080033f35860ce418c5aa49dec9d043a22ced7db84f7461cfc5b0696066bc7",
+      "bytes": 48331
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/cad-4e60de03b7e1.png",
+      "sha256": "4e60de03b7e129bde20d1d8cfd93bdd5c775301d0d6e43bc6a7b097164915b8b",
+      "bytes": 15897
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/cad-5304a76e6d00.png",
+      "sha256": "5304a76e6d0083645ca04e94f3ccd5fa234468e68e47c45bd27510bf77fb3593",
+      "bytes": 17450
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/cad-80a79665b92d.png",
+      "sha256": "80a79665b92dd5f318faf346543d8fef91078b84df1bf7f0af4be4be708bd605",
+      "bytes": 44402
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/cad-a7abcf97d1ff.png",
+      "sha256": "a7abcf97d1ffb98154b2b94dd5cc1c90dc31fe011471464e612d1572db8e7d49",
+      "bytes": 3304
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/cad-aa2ca5202341.png",
+      "sha256": "aa2ca5202341adec17a8cbf235fded79d86e88ff5eebcfe72225700a5b7e0486",
+      "bytes": 51570
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/cad-b811af4104b4.png",
+      "sha256": "b811af4104b4ef11c1c712c903e825839d10617faee3528c327fcff2c034b05b",
+      "bytes": 4793
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/cad-bc70b0b683a8.png",
+      "sha256": "bc70b0b683a8958cde8b17bec018519dcffaa15cf6e9aa6e858b2ab342a1dad7",
+      "bytes": 5105
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/cad-c97ec67cf0c1.png",
+      "sha256": "c97ec67cf0c100f7c2b2717934fb43a0df95cd0856bb4605fd12aeda90aff5c9",
+      "bytes": 12564
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/cad-db175679d40c.png",
+      "sha256": "db175679d40cb409561f76ba16c7668372356e4448b4fe08c1f2db7c071e707a",
+      "bytes": 183119
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/cad-ecf94236d8a3.png",
+      "sha256": "ecf94236d8a33b3b7c2d35c058559a3220c5ae43223cf7a1875286e528302553",
+      "bytes": 45554
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/cad-f16b566510a5.png",
+      "sha256": "f16b566510a5f72f94087cf036f4a9562a37b871b2f62c51eac89ab21ed6591a",
+      "bytes": 5520
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/cad-f9fca8d4ce41.png",
+      "sha256": "f9fca8d4ce4167f263b602338602b4f040c425dd4aa75424dcf205d56b9fd082",
+      "bytes": 3990
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/cad-fbf1fd2bd499.png",
+      "sha256": "fbf1fd2bd499d6d24ca0706d54f56dda19ab6fd7a4cb752c64d0638e0d44fe36",
+      "bytes": 3057
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/candidate.json",
+      "sha256": "ce53b4f3cc2f383833cab75c63b74ecfc13da7243842dd1f2f3fb5e710ee2ca4",
+      "bytes": 30279
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/events.json",
+      "sha256": "9a21aa91c827693c6128d501c61c23d287af626e72dd94b628a2e2ea6e07b5e6",
+      "bytes": 150810
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/finalization_prompt.txt",
+      "sha256": "db8502dd4f4d80a7eb1555bddf04d3f4665fb60f1d6baaf4b48b1892563b5b75",
+      "bytes": 119602
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/finalization_reply.txt",
+      "sha256": "1b9bfa2fa30e28d74220152536e1c541ee0b4bd44f09304f5b3b7677572ddc91",
+      "bytes": 20953
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/gate_plan.json",
+      "sha256": "838fb1f6a1cb3a5bbfd8dfad1e290a4a01072e87b7200fa62be623ac252079e6",
+      "bytes": 83669
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/http/001.json",
+      "sha256": "d79ff070ee3d043b3825864c6fc9b470ff3d726b45a25dd066b5c6463f16bb68",
+      "bytes": 3761
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/http/002.json",
+      "sha256": "2836a9ed75ccc19a6e4695c84713c694b2c5ace6eaf4feab8160e5c7d6c64ea0",
+      "bytes": 4429
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/http/003.json",
+      "sha256": "58e068096522d3ac61830fce273e18f1ccc629c42061869964cb3d700bcc7de5",
+      "bytes": 8034
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/http/004.json",
+      "sha256": "bb239c3199496c4e510ac805431ea671b2b77f96e3c447c6210896a963e29553",
+      "bytes": 2749
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/http/005.json",
+      "sha256": "307fb24fb61a4cbf2f5db13f9959811fb5462b7d2c92be4ac6f145a8d86be115",
+      "bytes": 3133
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/http/006.json",
+      "sha256": "799a4c4ca92282ad61a67f76d1ad036e2dd1ef710c25b7c7dd771457d149f66c",
+      "bytes": 15788
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/http/007.json",
+      "sha256": "b004468c728a36323d246c2f7cec0f574ed707815cdee4675f1bf59e184d28b3",
+      "bytes": 2842
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/http/008.json",
+      "sha256": "41df2964d97f50df5d2dbbfbb6a0e28c43227f90e8c8ffde54925d1f53fc8c71",
+      "bytes": 3298
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/http/009.json",
+      "sha256": "f0a9d5ebf3e35c8f403ea59b2992fe90137bb3505585d0bed080c13f92fc2a38",
+      "bytes": 4167
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/http/010.json",
+      "sha256": "746d7e74f99b01b7b3e72b9d10519bcf6a7505c335b00ab9f0b3874135a5ec4c",
+      "bytes": 12250
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/http/011.json",
+      "sha256": "b40fae9876d503ab3a79b41c00861c5dc5cd73f03b92a5a6df49d00b1cdd0592",
+      "bytes": 12248
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/http/012.json",
+      "sha256": "bd49afa65b5cf972d6d2288677c9322c42bc01212dae80b549f4e76eee292f84",
+      "bytes": 7617
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/http/013.json",
+      "sha256": "82eb4da09dbccf81ef976f7c8e7c7e91259c057177263db040809555a38c6136",
+      "bytes": 16724
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/http/014.json",
+      "sha256": "e8ee5f19aa2752e4915a71ae57038f11bc25909d858ac1b1c07b8431243a8df2",
+      "bytes": 16224
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/http/015.json",
+      "sha256": "8658bdacfcf93dea8c2ac72a3437124fb541536fb9c402f28199deb423bbbe78",
+      "bytes": 41151
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/http/016.json",
+      "sha256": "f19d61b6ef24a2d74b591f72b3ea39d50a99094f5fbee0c70bea5e20fa5d4d47",
+      "bytes": 24646
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/input.json",
+      "sha256": "22164e1a3a60dd35ab4c5ee3370d4cf56935a29493eef46696e6e34ded86a6a5",
+      "bytes": 22701
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/launcher.json",
+      "sha256": "7fae4e69f1ad28a82075e1ad51074f0f1797695889c138417dc19e82af644ade",
+      "bytes": 55
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/native_evidencegate_review.json",
+      "sha256": "e94fb12f9823918f78c896cf05d6953bf4bbd311d6dd5b1d3ec49cebde8ba41e",
+      "bytes": 93085
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/prompt.txt",
+      "sha256": "24b29b8c9e7ac9233fddee9f34f81d068fe0e1fb7c16b7462d9fc2bf3b9d24df",
+      "bytes": 11500
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/run.json",
+      "sha256": "09c09c94be1459619ad4d8343bd39999bdb82109797b06fda089a5f46515510b",
+      "bytes": 1877
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-step_only-02/transcript.json",
+      "sha256": "f9179b68b1fcbebf34863da0e6865edee14645faaf2c6e1395b7e909c4a8ef08",
+      "bytes": 177612
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/verify_online.py",
+      "sha256": "d5795f86244c39700fefcc9bcfaf6f4897f97375cfd80401405f26a51cedc7fb",
+      "bytes": 5563
     }
-  ]
+  ],
+  "p3_online": {
+    "parent": "48e6240a7c85c5caf5eaf4e843a72c5a85ef3b51",
+    "requested_model": "deepseek-flash",
+    "official_deployment_version": "DeepSeek-V4.1-Flash-1017",
+    "temperature": 0,
+    "thinking": "disabled",
+    "source_steps": {
+      "vise": 15,
+      "battery": 19
+    },
+    "preflights": [
+      {
+        "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-preflight-01/status.json",
+        "sha256": "e746e44620fd23203829ccc84a0437ca17ab8cdc751f5a3acaeab9d8452f0b95",
+        "bytes": 3083
+      },
+      {
+        "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-preflight-01/status.json",
+        "sha256": "bb7e472c0e1576fa7a1f181a6aeead58ba8ed149780a8ce0f14d010c19a102b5",
+        "bytes": 3094
+      }
+    ],
+    "comparison": {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/online_comparison.json",
+      "sha256": "e9b0388c4e6a02b30c5ad495588d527b3b91c767b46d6ede8942d853b4c39847",
+      "bytes": 287098
+    },
+    "table": {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/online_comparison.csv",
+      "sha256": "2af51e23797dfdb340c9d69e3cf5ea5ab9b16173dca88393cad937ab1baa7307",
+      "bytes": 1710
+    },
+    "groups": [
+      {
+        "case": "vise",
+        "arm": "raw",
+        "attempt_count": 3,
+        "valid_plan_count": 1
+      },
+      {
+        "case": "vise",
+        "arm": "step_only",
+        "attempt_count": 2,
+        "valid_plan_count": 0
+      },
+      {
+        "case": "vise",
+        "arm": "full",
+        "attempt_count": 2,
+        "valid_plan_count": 0
+      },
+      {
+        "case": "battery",
+        "arm": "raw",
+        "attempt_count": 3,
+        "valid_plan_count": 1
+      },
+      {
+        "case": "battery",
+        "arm": "step_only",
+        "attempt_count": 2,
+        "valid_plan_count": 0
+      },
+      {
+        "case": "battery",
+        "arm": "full",
+        "attempt_count": 2,
+        "valid_plan_count": 0
+      }
+    ]
+  }
 }

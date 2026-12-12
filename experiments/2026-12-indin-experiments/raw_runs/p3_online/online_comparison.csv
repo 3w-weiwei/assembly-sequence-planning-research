@@ -1,0 +1,15 @@
+case,arm,round,status,disposition,valid_plan,wall_s,http_200,request_rounds,prompt_tokens,completion_tokens,total_tokens,coverage,coverage_denominator,dag_nodes,valid_edges,scc_cycles,unsupported_parameter_flags,geogate,image_blocks
+vise,raw,1,ExecutionFailure,,False,27.18814700000803,1,1,12052,8000,20052,,,,,,,,0
+vise,raw,2,UnparseableModelOutput,,False,18.879406399995787,1,1,12110,8000,20110,,,,,,,,0
+vise,raw,3,CandidateSchemaValid,CandidateRetained,True,14.64247950000572,1,1,12326,4827,17153,15,15,11,11,0,0,DisabledByMethod,0
+vise,step_only,1,NoCandidate,,False,356.730905000004,14,14,316288,19796,336084,,,,,,,,11
+vise,step_only,2,CandidateSchemaValid,EvidenceGateHold,False,106.62519540000358,16,16,392213,26713,418926,15,15,15,15,0,0,DisabledByMethod,18
+vise,full,1,NoCandidate,,False,432.20755270001246,22,22,1170284,6186,1176470,,,,,,,,8
+vise,full,2,CandidateSchemaValid,GeoGateHold,False,187.86407330003567,22,22,614338,37526,651864,14,15,10,10,0,0,Rejected,11
+battery,raw,1,ExecutionFailure,,False,23.929961999994703,1,1,13082,8000,21082,,,,,,,,0
+battery,raw,2,UnparseableModelOutput,,False,19.43830790001084,1,1,13140,8000,21140,,,,,,,,0
+battery,raw,3,CandidateSchemaValid,CandidateRetained,True,14.2016812999791,1,1,13356,5422,18778,19,19,12,11,0,0,DisabledByMethod,0
+battery,step_only,1,NoCandidate,,False,288.0001883000077,15,15,374223,13400,387623,,,,,,,,13
+battery,step_only,2,CandidateSchemaValid,EvidenceGateHold,False,92.71722839999711,16,16,434082,22426,456508,19,19,7,6,0,0,DisabledByMethod,11
+battery,full,1,NoCandidate,,False,411.9659587999922,22,22,1126170,13068,1139238,,,,,,,,9
+battery,full,2,ExecutionFailure,,False,145.7790260000038,22,22,816870,42591,859461,19,19,8,0,,0,,11

@@ -1,0 +1,106 @@
+{
+  "case": "battery",
+  "stage": "preflight",
+  "reported_prior_author_checks": {
+    "models_http_status": 200,
+    "image_json_wall_s": 0.61,
+    "native_tool_wall_s": 0.406,
+    "tool_followup_wall_s": 0.359,
+    "note": "Author-provided prior Windows measurements, outside this runner"
+  },
+  "neo4j": {
+    "ok": true,
+    "config": {
+      "uri": "bol[local-path]",
+      "username": "neo4j",
+      "password": "***",
+      "database": "neo4j"
+    },
+    "rows": [
+      {
+        "ok": 1
+      }
+    ]
+  },
+  "cad_summary": {
+    "schema_version": "cad-mcp/v1",
+    "project": {
+      "id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+      "name": "zongzhuang.STEP",
+      "source_file_name": "zongzhuang.STEP",
+      "status": "ready",
+      "parser_mode": "occt-sidecar",
+      "geometry_mode": "triangulated-mesh",
+      "unit": "mm"
+    },
+    "capabilities": {
+      "has_triangulated_mesh": true,
+      "has_brep_faces": true,
+      "has_exact_contact_solver": false,
+      "has_exact_motion_planner": false
+    },
+    "stats": {
+      "partCount": 19,
+      "assemblyCount": 2,
+      "faceCount": 658,
+      "solidCount": 19,
+      "meshCount": 19,
+      "triangleCount": 10308
+    },
+    "bounds": {
+      "min": {
+        "x": -135,
+        "y": -90,
+        "z": -335.9
+      },
+      "max": {
+        "x": 135,
+        "y": 92,
+        "z": 30
+      },
+      "center": {
+        "x": 0,
+        "y": 1,
+        "z": -152.95
+      },
+      "size": {
+        "x": 270,
+        "y": 182,
+        "z": 365.9
+      }
+    },
+    "view_state": {
+      "color_mode": "part",
+      "exploded_view": null
+    }
+  },
+  "render": [
+    {
+      "type": "text",
+      "text": "{\n  \"success\": true,\n  \"project_id\": \"3f85f5b4-84d2-4670-b598-0e143402fcb2\",\n  \"render_mode\": \"part\",\n  \"view_state\": {\n    \"transparency\": {},\n    \"highlighted_faces\": {},\n    \"exploded_view\": null,\n    \"part_transforms\": {},\n    \"section\": {\n      \"enabled\": false,\n      \"axis\": \"x\",\n      \"offset\": 0\n    }\n  },\n  \"evidence\": {\n    \"camera\": {\n      \"azimuth\": 45,\n      \"elevation\": 30,\n      \"distance\": 200,\n      \"roll\": 0\n    },\n    \"view\": \"iso\",\n    \"has_image\": true,\n    \"image_path\": \"[local-path]\",\n    \"image_mime_type\": \"image/png\",\n    \"warning\": null\n  }\n}",
+      "id": "lc_d85aaf81-4c35-46dd-adf1-62b98c80ca5d"
+    },
+    {
+      "type": "image_url",
+      "artifact": {
+        "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-preflight-01/cad-0939681bafe5.png",
+        "sha256": "0939681bafe556d56ea5e7f5d4385b0dca7bbe4f6c5c9f2a2d05ae30d876cb7e",
+        "bytes": 34200
+      }
+    }
+  ],
+  "mcp_inline_image_count": 1,
+  "json_and_vision": {
+    "matched": true,
+    "sent_images": 1
+  },
+  "tool_roundtrip": {
+    "tool": "lookup_marker",
+    "request": {
+      "code": "ZX17"
+    },
+    "returned": "ALPHA",
+    "matched": true
+  },
+  "status": "Ready"
+}

@@ -1,0 +1,51 @@
+{
+  "scope": "Targeted source cross-check of the scored P3 candidates and registered paths. These observations do not alter any parsed candidate or gate decision.",
+  "reference": {
+    "mapping": "results/vise/案例一_原始资料/V08_虎钳案例输入清单与实体映射.json and V10 CAD parts",
+    "battery_process": "data/raw/battery/作业指导书/作业指导书.html, source rows 1–12",
+    "earlier_interference": "P1 V-G1 and V-G3, P2 B-G1-S6. Earlier reports are background only."
+  },
+  "findings": [
+    {
+      "run": "vise-raw-03",
+      "candidate": "runs/vise-raw-03/candidate.json",
+      "anchor": "sequence_steps step s7",
+      "claim": "The plan assigns node-16 to Insert pin through ring/spindle.",
+      "classification": "identity mismatch",
+      "source_check": "V08/V10 map node-16 to the small washer and node-15 to the 4×20 pin; complete instance ID coverage does not validate those assignments."
+    },
+    {
+      "run": "vise-raw-03",
+      "candidate": "runs/vise-raw-03/candidate.json",
+      "anchor": "open_risks preassembly description",
+      "three_part_preassembly_recognized": false,
+      "source_check": "The proposed interference concerns a spindle tail ring/backup rod/pin combination, not the moving jaw/nut block/special screw combination."
+    },
+    {
+      "run": "vise-step_only-02",
+      "candidate": "runs/vise-step_only-02/candidate.json",
+      "anchor": "open_risks r-preassembly-obstruction",
+      "three_part_preassembly_recognized": false,
+      "source_check": "The model discusses plate/screws or an end stack before body placement."
+    },
+    {
+      "run": "vise-full-02",
+      "candidate": "runs/vise-full-02/candidate_schema_continuation.json",
+      "anchor": "open_risks and s3",
+      "three_part_preassembly_recognized": false,
+      "source_check": "The model flags nut preassembly in relation to spindle insertion and still schedules the nut before the moving jaw. The newly checked s3 path moves node-4 only."
+    },
+    {
+      "run": "battery-raw-03",
+      "candidate": "runs/battery-raw-03/candidate.json",
+      "anchor": "sequence_steps s1–s12",
+      "source_check": "All seven non-assembly stations are separate steps, P5 is kept as a combined insulation/end-plate step, and ten cell occurrences recur as moving instances."
+    },
+    {
+      "run": "battery-full-02",
+      "candidate": "runs/battery-full-02/candidate.json",
+      "anchor": "non_admitted_geometry/role_mapping.json",
+      "source_check": "The original parsed candidate fails the unified schema. An independent execution of its explicit node-21 roles uses the nominal STEP inward normal +Y. The model's two schema continuation replies are retained as malformed JSON."
+    }
+  ]
+}

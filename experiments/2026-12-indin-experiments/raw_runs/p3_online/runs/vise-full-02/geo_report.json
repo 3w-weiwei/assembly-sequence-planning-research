@@ -1,0 +1,1501 @@
+{
+  "candidate_id": "p3-vise-s3",
+  "label": "p3-vise-s3",
+  "static_part_ids": [
+    "node-2",
+    "node-3"
+  ],
+  "moving_part_ids": [
+    "node-4"
+  ],
+  "sampling": {
+    "start_offset_axis": [
+      -0.0,
+      -0.0,
+      1.0
+    ],
+    "assembly_direction": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "travel_mm": 160,
+    "step_mm": 1,
+    "threshold_mm3": 1e-06
+  },
+  "status": "Rejected",
+  "samples": [
+    {
+      "offset_mm": 160.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 159.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 158.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 157.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 156.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 155.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 154.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 153.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 152.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 151.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 150.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 149.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 148.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 147.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 146.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 145.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 144.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 143.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 142.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 141.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 140.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 139.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 138.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 137.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 136.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 135.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 134.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 133.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 132.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 131.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 130.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 129.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 128.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 127.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 126.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 125.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 124.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 123.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 122.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 121.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 120.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 119.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 118.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 117.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 116.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 115.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 114.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 113.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 112.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 111.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 110.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 109.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 108.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 107.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 106.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 105.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 104.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 103.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 102.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 101.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 100.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 99.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 98.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 97.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 96.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 95.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 94.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 93.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 92.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 91.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 90.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 89.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 88.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 87.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 86.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 85.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 84.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 83.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 82.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 81.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 80.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 79.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 78.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 77.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 76.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 75.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 74.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 73.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 72.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 71.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 70.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 69.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 68.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 67.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 66.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 65.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 64.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 63.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 62.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 61.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 60.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 59.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 58.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 57.0,
+      "total_interference_volume_mm3": 1501.4616731949534,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 56.0,
+      "total_interference_volume_mm3": 3031.5752147020257,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 55.0,
+      "total_interference_volume_mm3": 4873.517503424875,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 54.0,
+      "total_interference_volume_mm3": 6717.035676958495,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 53.0,
+      "total_interference_volume_mm3": 8560.540011041074,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 52.0,
+      "total_interference_volume_mm3": 10331.213304968154,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 51.0,
+      "total_interference_volume_mm3": 12009.217671688706,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 50.0,
+      "total_interference_volume_mm3": 13705.125158788056,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 49.0,
+      "total_interference_volume_mm3": 15325.24811492073,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 48.0,
+      "total_interference_volume_mm3": 16890.42275247091,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 47.0,
+      "total_interference_volume_mm3": 19222.40826910254,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 46.0,
+      "total_interference_volume_mm3": 21570.97718015555,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 45.0,
+      "total_interference_volume_mm3": 23910.80230826091,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 44.0,
+      "total_interference_volume_mm3": 26249.647525982044,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 43.0,
+      "total_interference_volume_mm3": 28423.86600096458,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 42.0,
+      "total_interference_volume_mm3": 30574.174228930664,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 41.0,
+      "total_interference_volume_mm3": 32744.963339546637,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 40.0,
+      "total_interference_volume_mm3": 35322.011166876066,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 39.0,
+      "total_interference_volume_mm3": 37938.63690044853,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 38.0,
+      "total_interference_volume_mm3": 40641.78131275678,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 37.0,
+      "total_interference_volume_mm3": 30320.15966639071,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 36.0,
+      "total_interference_volume_mm3": 47002.698476988735,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 35.0,
+      "total_interference_volume_mm3": 50244.42727309936,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 34.0,
+      "total_interference_volume_mm3": 53506.97488274416,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 33.0,
+      "total_interference_volume_mm3": 56770.04367409634,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 32.0,
+      "total_interference_volume_mm3": 59671.59828319961,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 31.0,
+      "total_interference_volume_mm3": 62579.49314503737,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 30.0,
+      "total_interference_volume_mm3": 65599.92923891619,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 29.0,
+      "total_interference_volume_mm3": 65268.18376040945,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 28.0,
+      "total_interference_volume_mm3": 65224.04902146479,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 27.0,
+      "total_interference_volume_mm3": 64051.906264672725,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 26.0,
+      "total_interference_volume_mm3": 62881.318268810544,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 25.0,
+      "total_interference_volume_mm3": 61711.315987205926,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 24.0,
+      "total_interference_volume_mm3": 60590.081460432826,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 23.0,
+      "total_interference_volume_mm3": 59453.761757010056,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 22.0,
+      "total_interference_volume_mm3": 57934.38250993961,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 21.0,
+      "total_interference_volume_mm3": 56345.4150737677,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 20.0,
+      "total_interference_volume_mm3": 54853.117661696255,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 19.0,
+      "total_interference_volume_mm3": 53404.61202128152,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 18.0,
+      "total_interference_volume_mm3": 51972.09126087511,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 17.0,
+      "total_interference_volume_mm3": 49386.185475672064,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 16.0,
+      "total_interference_volume_mm3": 46770.877554911836,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 15.0,
+      "total_interference_volume_mm3": 44172.92164338034,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 14.0,
+      "total_interference_volume_mm3": 41458.36457535837,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 13.0,
+      "total_interference_volume_mm3": 38648.35918063675,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 12.0,
+      "total_interference_volume_mm3": 35695.51218581664,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 11.0,
+      "total_interference_volume_mm3": 32703.548091923374,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 10.0,
+      "total_interference_volume_mm3": 29650.751284213693,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 9.0,
+      "total_interference_volume_mm3": 23818.922418108767,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 8.0,
+      "total_interference_volume_mm3": 23330.449669866717,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 7.0,
+      "total_interference_volume_mm3": 19992.02261622276,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 6.0,
+      "total_interference_volume_mm3": 16653.5955625789,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ],
+        [
+          "node-3",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 5.0,
+      "total_interference_volume_mm3": 13315.168508935025,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 4.0,
+      "total_interference_volume_mm3": 10650.582189932184,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 3.0,
+      "total_interference_volume_mm3": 7985.995870929347,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 2.0,
+      "total_interference_volume_mm3": 5321.409551926506,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 1.0,
+      "total_interference_volume_mm3": 2656.823232923664,
+      "interfering_pairs": [
+        [
+          "node-2",
+          "node-4"
+        ]
+      ],
+      "status": "Rejected"
+    },
+    {
+      "offset_mm": 0.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    }
+  ],
+  "max_interference_volume_mm3": 65599.92923891619,
+  "first_interference_offset_mm": 57.0,
+  "interfering_pairs": [
+    [
+      "node-2",
+      "node-4"
+    ],
+    [
+      "node-3",
+      "node-4"
+    ]
+  ],
+  "sample_count": 161,
+  "limitations": [
+    "Result is limited to the recorded discrete translation path and sampling interval."
+  ],
+  "step_sha256": "B34293B60F71B9A9109D7FD783D3DC783DC6D238570A29592BBB96F81FE28879",
+  "candidate_sha256": "81C60510B062A6B408D4FCC0326BF867FD380C67D873841F5A53E2F4F4D5B0DC",
+  "wall_s": 42.17278449999867,
+  "absolute_minimum_gap_mm": null,
+  "gap_reason": "Online gate sampled common volume only; no separate extrema pass"
+}

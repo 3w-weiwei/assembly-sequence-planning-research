@@ -1,0 +1,9 @@
+{
+  "source": {
+    "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/battery-full-02/candidate.json",
+    "sha256": "ab2306732155d4d0bb925579ba558dbe4feb57440ca71ea32d3c603b065b834c",
+    "bytes": 13716
+  },
+  "mapping": [],
+  "note": "Moves only existing, explicit instance-role arrays to the geometry reader. No model or scoring field is changed."
+}
