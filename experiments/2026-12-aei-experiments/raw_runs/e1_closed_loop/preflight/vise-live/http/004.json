@@ -1,0 +1,66 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 1400,
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "characters": 145,
+          "sha256": "a956cff5e22824618bb1cff8a33a24e28851d078c0497d12c8ecef0142ba8e4f"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 85776,
+          "sha256": "23c608c5e9f3f50d5d0206745a72f5c65ec8154c7488c9c146f5d2a415f6df2e"
+        }
+      ],
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [],
+  "request_body_sha256": "1b1c345e2bac1930d1cb0d4b61e9fb51b9f8f2ac0550a8e0150a9c2d618b47d1",
+  "http_status": 200,
+  "latency_to_headers_s": 0.8241608000244014,
+  "reply": {
+    "id": "acda5b94-a302-4d5d-9acd-95ab28c20eeb",
+    "object": "chat.completion",
+    "created": 1797521217,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"category\": \"mechanical_vise\", \"cue\": \"threaded screw with a jaw and mounting holes\"}"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 282,
+      "completion_tokens": 23,
+      "total_tokens": 305,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 282
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "wall_s": 0.824238300032448
+}

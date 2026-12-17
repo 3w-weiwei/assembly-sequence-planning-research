@@ -1,0 +1,833 @@
+{
+  "baseline": "70e5a8c00537308028f475a0569caf6c6d125467",
+  "branch": "exp/2026-12-aei-experiments",
+  "delivery": "stage_stopped_before_online_expansion",
+  "e1": {
+    "states_by_condition": [
+      {
+        "case": "vise",
+        "arm": "B1",
+        "planned_n": 3,
+        "actual_n": 0,
+        "runs": [],
+        "states": {},
+        "schema_arrivals": 0,
+        "evidence_arrivals": 0,
+        "geometry_arrivals": 0,
+        "feedback_updates": 0,
+        "coverage_observations": [],
+        "wall_s_range": null,
+        "wall_s_mean": null,
+        "wall_s_sample_variance": null
+      },
+      {
+        "case": "vise",
+        "arm": "B2",
+        "planned_n": 3,
+        "actual_n": 0,
+        "runs": [],
+        "states": {},
+        "schema_arrivals": 0,
+        "evidence_arrivals": 0,
+        "geometry_arrivals": 0,
+        "feedback_updates": 0,
+        "coverage_observations": [],
+        "wall_s_range": null,
+        "wall_s_mean": null,
+        "wall_s_sample_variance": null
+      },
+      {
+        "case": "vise",
+        "arm": "M3",
+        "planned_n": 3,
+        "actual_n": 1,
+        "runs": [
+          {
+            "case": "vise",
+            "arm": "M3",
+            "repeat": 1,
+            "time_utc": "2026-12-17T15:55:03.867860+00:00",
+            "iterations": [],
+            "status": "Blocked",
+            "schema_arrivals": 0,
+            "geometry_arrivals": 0,
+            "feedback_updates": 0,
+            "protocol_sources": [
+              {
+                "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/protocol.json",
+                "sha256": "879c95edd9d5d25f484f400f548a28667c89740ea59934916d7e62b1897340ea",
+                "bytes": 945
+              },
+              {
+                "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/prompt.json",
+                "sha256": "ae28ab5859f4a479b926536ac69d97b08f30767557a652415cb3425f91e817d5",
+                "bytes": 3064
+              },
+              {
+                "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/batch.py",
+                "sha256": "baa0eb50ea9e398e4ac244376a72c87d49c9afc42ca21225d61fe9ce5e18fff0",
+                "bytes": 9012
+              },
+              {
+                "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/assets.py",
+                "sha256": "3cab909819e0e3c7b266d4cc38ee6f1542c095be5ff0243ad102d9fee4bb268a",
+                "bytes": 7589
+              },
+              {
+                "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/transport.py",
+                "sha256": "f99116a3219df6024e79ec045cc79d38ed75e27f863d6a591ddc202bc4fc8ac2",
+                "bytes": 6365
+              },
+              {
+                "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/gates.py",
+                "sha256": "9fb349e48ba11b7ef322ff156ca5dc01a6324ae3d9c55f52940ffaf0f6f04b3a",
+                "bytes": 8065
+              },
+              {
+                "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/geometry_engine.py",
+                "sha256": "413f54dbf46d30320c5d3d4b23e7d733c9c5f2e2ae2dd9dba3b19532b751b024",
+                "bytes": 3687
+              },
+              {
+                "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/run_online.ps1",
+                "sha256": "fc3b22f63aaae73c76ba6ec9a79e7350b02b6132974d9a7e56d229ca8d972a6c",
+                "bytes": 1297
+              }
+            ],
+            "schema": {
+              "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/assembly_plan.schema.json",
+              "sha256": "578650bf3eaf11b4bc755c5e9ae187f049aa9e5c4b76befc7535c8d5e27ed2ca",
+              "bytes": 43394
+            },
+            "input_manifest": {
+              "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/manifest.json",
+              "sha256": "9c57f61911cd81f5f830260ddee8b7c0df3be9b01dac0a77c8acd2a2d53752ea",
+              "bytes": 2365
+            },
+            "models": {
+              "status": 200,
+              "wall_s": 0.34399999998277053,
+              "models": [
+                {
+                  "id": "deepseek-flash",
+                  "name": "DeepSeek-V4.1-Flash",
+                  "input_modalities": [
+                    "text",
+                    "image"
+                  ],
+                  "output_modalities": [
+                    "text"
+                  ]
+                },
+                {
+                  "id": "deepseek-v4-pro",
+                  "name": "DeepSeek-V4-Pro",
+                  "input_modalities": [
+                    "text"
+                  ],
+                  "output_modalities": [
+                    "text"
+                  ]
+                }
+              ]
+            },
+            "reason": "No complete schema-valid candidate in allocated recovery",
+            "usage": {
+              "input": 149913,
+              "output": 31468,
+              "cache_hit": 53760,
+              "cache_miss": 96153
+            },
+            "uncertain_budget_reservations": {
+              "input": 0,
+              "output": 0
+            },
+            "http_attempts": 5,
+            "planning_http_attempts": 4,
+            "max_wall_s": 900,
+            "wall_s": 85.65600000001723
+          }
+        ],
+        "states": {
+          "Blocked": 1
+        },
+        "schema_arrivals": 0,
+        "evidence_arrivals": 0,
+        "geometry_arrivals": 0,
+        "feedback_updates": 0,
+        "coverage_observations": [],
+        "wall_s_range": [
+          85.65600000001723,
+          85.65600000001723
+        ],
+        "wall_s_mean": 85.65600000001723,
+        "wall_s_sample_variance": null
+      },
+      {
+        "case": "battery",
+        "arm": "B1",
+        "planned_n": 3,
+        "actual_n": 0,
+        "runs": [],
+        "states": {},
+        "schema_arrivals": 0,
+        "evidence_arrivals": 0,
+        "geometry_arrivals": 0,
+        "feedback_updates": 0,
+        "coverage_observations": [],
+        "wall_s_range": null,
+        "wall_s_mean": null,
+        "wall_s_sample_variance": null
+      },
+      {
+        "case": "battery",
+        "arm": "B2",
+        "planned_n": 3,
+        "actual_n": 0,
+        "runs": [],
+        "states": {},
+        "schema_arrivals": 0,
+        "evidence_arrivals": 0,
+        "geometry_arrivals": 0,
+        "feedback_updates": 0,
+        "coverage_observations": [],
+        "wall_s_range": null,
+        "wall_s_mean": null,
+        "wall_s_sample_variance": null
+      },
+      {
+        "case": "battery",
+        "arm": "M3",
+        "planned_n": 3,
+        "actual_n": 1,
+        "runs": [
+          {
+            "case": "battery",
+            "arm": "M3",
+            "repeat": 1,
+            "time_utc": "2026-12-17T15:56:41.948341+00:00",
+            "iterations": [],
+            "status": "Blocked",
+            "schema_arrivals": 0,
+            "geometry_arrivals": 0,
+            "feedback_updates": 0,
+            "protocol_sources": [
+              {
+                "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/protocol.json",
+                "sha256": "879c95edd9d5d25f484f400f548a28667c89740ea59934916d7e62b1897340ea",
+                "bytes": 945
+              },
+              {
+                "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/prompt.json",
+                "sha256": "ae28ab5859f4a479b926536ac69d97b08f30767557a652415cb3425f91e817d5",
+                "bytes": 3064
+              },
+              {
+                "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/batch.py",
+                "sha256": "baa0eb50ea9e398e4ac244376a72c87d49c9afc42ca21225d61fe9ce5e18fff0",
+                "bytes": 9012
+              },
+              {
+                "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/assets.py",
+                "sha256": "3cab909819e0e3c7b266d4cc38ee6f1542c095be5ff0243ad102d9fee4bb268a",
+                "bytes": 7589
+              },
+              {
+                "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/transport.py",
+                "sha256": "f99116a3219df6024e79ec045cc79d38ed75e27f863d6a591ddc202bc4fc8ac2",
+                "bytes": 6365
+              },
+              {
+                "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/gates.py",
+                "sha256": "9fb349e48ba11b7ef322ff156ca5dc01a6324ae3d9c55f52940ffaf0f6f04b3a",
+                "bytes": 8065
+              },
+              {
+                "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/geometry_engine.py",
+                "sha256": "413f54dbf46d30320c5d3d4b23e7d733c9c5f2e2ae2dd9dba3b19532b751b024",
+                "bytes": 3687
+              },
+              {
+                "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/run_online.ps1",
+                "sha256": "fc3b22f63aaae73c76ba6ec9a79e7350b02b6132974d9a7e56d229ca8d972a6c",
+                "bytes": 1297
+              }
+            ],
+            "schema": {
+              "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/assembly_plan.schema.json",
+              "sha256": "578650bf3eaf11b4bc755c5e9ae187f049aa9e5c4b76befc7535c8d5e27ed2ca",
+              "bytes": 43394
+            },
+            "input_manifest": {
+              "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/manifest.json",
+              "sha256": "310b8588cbe9e90dab0e39e090e23da3108b78f5dabfa5818c3919d721cfbdcd",
+              "bytes": 2398
+            },
+            "models": {
+              "status": 200,
+              "wall_s": 0.20300000003771856,
+              "models": [
+                {
+                  "id": "deepseek-flash",
+                  "name": "DeepSeek-V4.1-Flash",
+                  "input_modalities": [
+                    "text",
+                    "image"
+                  ],
+                  "output_modalities": [
+                    "text"
+                  ]
+                },
+                {
+                  "id": "deepseek-v4-pro",
+                  "name": "DeepSeek-V4-Pro",
+                  "input_modalities": [
+                    "text"
+                  ],
+                  "output_modalities": [
+                    "text"
+                  ]
+                }
+              ]
+            },
+            "reason": "No complete schema-valid candidate in allocated recovery",
+            "usage": {
+              "input": 165301,
+              "output": 30772,
+              "cache_hit": 58624,
+              "cache_miss": 106677
+            },
+            "uncertain_budget_reservations": {
+              "input": 0,
+              "output": 0
+            },
+            "http_attempts": 5,
+            "planning_http_attempts": 4,
+            "max_wall_s": 900,
+            "wall_s": 74.75
+          }
+        ],
+        "states": {
+          "Blocked": 1
+        },
+        "schema_arrivals": 0,
+        "evidence_arrivals": 0,
+        "geometry_arrivals": 0,
+        "feedback_updates": 0,
+        "coverage_observations": [],
+        "wall_s_range": [
+          74.75,
+          74.75
+        ],
+        "wall_s_mean": 74.75,
+        "wall_s_sample_variance": null
+      }
+    ],
+    "usage": {
+      "input": 315214,
+      "output": 62240,
+      "cache_hit": 112384,
+      "cache_miss": 202830
+    },
+    "offpeak_peak_usd": [
+      0.068105652,
+      0.136211304
+    ],
+    "successive_request_counts": {
+      "http_200": 10,
+      "length_truncations": 4,
+      "complete_subagent_responses": 6
+    }
+  },
+  "e2": {
+    "status": "not_executed",
+    "paired_modes_measured": 0
+  },
+  "e3": {
+    "status": "paths_frozen_not_executed",
+    "path_ids": [
+      "V-G1",
+      "V-G3",
+      "V-G4a",
+      "B-G1-S5",
+      "B-G1-S6"
+    ]
+  },
+  "e4": {
+    "status": "executed",
+    "fixed_reference_items": 70,
+    "cad_pair_counts": {
+      "vise": 33,
+      "battery": 46
+    },
+    "references_by_case": {
+      "vise": 16,
+      "battery": 5
+    },
+    "candidate_crosswalk_unknowns": 38,
+    "projected_battery_edges": 5,
+    "blind_items": 95
+  },
+  "artifacts": [
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/.gitignore",
+      "bytes": 10,
+      "sha256": "983b1cb766ef271e9da59ded7ec0e097a2d65342f90865b1bcd2114fa34c5394"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/assets.py",
+      "bytes": 7589,
+      "sha256": "3cab909819e0e3c7b266d4cc38ee6f1542c095be5ff0243ad102d9fee4bb268a"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/batch.py",
+      "bytes": 9012,
+      "sha256": "baa0eb50ea9e398e4ac244376a72c87d49c9afc42ca21225d61fe9ce5e18fff0"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/cad-iso.png",
+      "bytes": 43071,
+      "sha256": "8883bc13136cfcb27432682d5ed2e49e00e38b0f5ce7766ac590b21d817cede8"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/cad.json",
+      "bytes": 68333,
+      "sha256": "536048769d1b184fefabe30bd912034b386990c661102f1fd1e4deefff6ff6ec"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/graph_read_only.json",
+      "bytes": 2700,
+      "sha256": "6676e14741d628138cd94d9c444202b1f656dffc4fa914c50488cf9f1addd0c6"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/kg_projection.json",
+      "bytes": 125083,
+      "sha256": "1cb85f70a46cca7a390563a25b29ed1779fab5e924bcfea313c186db11d52459"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/manifest.json",
+      "bytes": 2398,
+      "sha256": "310b8588cbe9e90dab0e39e090e23da3108b78f5dabfa5818c3919d721cfbdcd"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/source_drawings.json",
+      "bytes": 2387,
+      "sha256": "050cd48f25cf2e677f05b5c81db48ee9116fc066afe1cf630c29beaabb64b0c5"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/source_text.json",
+      "bytes": 16402,
+      "sha256": "8a4b630abaac7faabfc967247025d229d6dd516f353420e6dd53da81c8a8dbff"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/cad-iso.png",
+      "bytes": 32519,
+      "sha256": "bf2ce6688d17502d0732a6b5ca30ddbec9b75cc7324c670a8f6be6b3c2f5f18a"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/cad.json",
+      "bytes": 51295,
+      "sha256": "82162b3a1a69e9b85e9f9b83955f17ab7802a6065780095ea5cd258fc98b9a7b"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/graph_read_only.json",
+      "bytes": 2687,
+      "sha256": "6be24dcbedb31fd51d5ebecc9d57b1c5143a39b997bf33bed8147d6fdc295afb"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/kg_projection.json",
+      "bytes": 77172,
+      "sha256": "57a36d742b883124c36680820dca469a1eed3e7dd64edefaf6c3a28c696f7ddc"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/manifest.json",
+      "bytes": 2365,
+      "sha256": "9c57f61911cd81f5f830260ddee8b7c0df3be9b01dac0a77c8acd2a2d53752ea"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/source_drawings.json",
+      "bytes": 1644,
+      "sha256": "069f098cbe51e776a3f5505346eb5a289d927c74a5d02bc2c1a250ab9edd1973"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/source_text.json",
+      "bytes": 54119,
+      "sha256": "8aa0a1d824984df29ed87706c749093378d05e76b2f3d56a702de4b29e360c48"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/gates.py",
+      "bytes": 8065,
+      "sha256": "9fb349e48ba11b7ef322ff156ca5dc01a6324ae3d9c55f52940ffaf0f6f04b3a"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/geometry_engine.py",
+      "bytes": 3687,
+      "sha256": "413f54dbf46d30320c5d3d4b23e7d733c9c5f2e2ae2dd9dba3b19532b751b024"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/pilot_lock.json",
+      "bytes": 2461,
+      "sha256": "dda242f4e7442bc6276693a2b413c3f58b652db73a12c3598ffaca1fd04b971b"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/.gitignore",
+      "bytes": 10,
+      "sha256": "983b1cb766ef271e9da59ded7ec0e097a2d65342f90865b1bcd2114fa34c5394"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/battery-graph/status.json",
+      "bytes": 2649,
+      "sha256": "628a3091ece678583fc6c79d33c5292d0e0f4a709380618344e167b435887fca"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/battery-graph-final/status.json",
+      "bytes": 3224,
+      "sha256": "320f7270ea91d2afbf78feaab9f8d86215e96f25a673e50ef2838002f56a8bbb"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/battery-live/cad-c416999b03c6.png",
+      "bytes": 33393,
+      "sha256": "c416999b03c6128d3bb4daf6daa8b2ea7304bcec2da164936d200efb4e2c61c0"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/battery-live/http/001.json",
+      "bytes": 3156,
+      "sha256": "9ddd6093387472e1e495c3cec832cfd4da39a4e07c6d75870d45a346ed7dfebd"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/battery-live/http/002.json",
+      "bytes": 1713,
+      "sha256": "cb3224590364f1999d9d859ca4871ea148fa99910d510e554f5bd51aad10f6c6"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/battery-live/http/003.json",
+      "bytes": 1681,
+      "sha256": "95c06a33bd3cce786852f6b7783009d4794735f4fbebf4106ae4f60735076ee1"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/battery-live/http/004.json",
+      "bytes": 1790,
+      "sha256": "7c909cd40c8bed61f677658deecfd193564879f3b04ab473e364febf8876a145"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/battery-live/status.json",
+      "bytes": 2412,
+      "sha256": "638df80bcf2cf6a98d35edec51c5e2ad2a373b240c75be6c1d3d6e14f6ea1873"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/battery-refit/cad-8883bc13136c.png",
+      "bytes": 43071,
+      "sha256": "8883bc13136cfcb27432682d5ed2e49e00e38b0f5ce7766ac590b21d817cede8"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/battery-refit/http/001.json",
+      "bytes": 1811,
+      "sha256": "584bda1eb6fa4db9669f601cefeb95ea1d7a45f3927f62c77120085923d990aa"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/battery-refit/status.json",
+      "bytes": 4595,
+      "sha256": "66f3879b49df5c4e46f525ed308384cf35a9c7ef9c348e2387796a8a1563ca45"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/freeze_inputs.py",
+      "bytes": 4979,
+      "sha256": "c2f292697323b0d83c7767c507f90988f50e11c7200b0c0f22b86fce053534b0"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/host.json",
+      "bytes": 734,
+      "sha256": "898017533ea8fb5c86631f8b33623b3a7be5ed9598510c0bfddfb62af0063a59"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/input_manifest.json",
+      "bytes": 20200,
+      "sha256": "08dfe559b783dfc741def503987dfc37dba78b7ac6786c0ef0272565508b5849"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/launch.ps1",
+      "bytes": 1305,
+      "sha256": "b8641cfb0cc0d0506222a0bdc00dd9b54bf2cbdd03714e369c394b89d54f83a2"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/occ.json",
+      "bytes": 644,
+      "sha256": "5ba2e1e6ae7644c8700c3f38db1b2f9ea1ca8bea48186b8c3aee11b22e992061"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/occ_probe.py",
+      "bytes": 1326,
+      "sha256": "258002e0131a7e4d6a49f8a2833b350f5d18bafa238691726e3795f5fcf59089"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/PREFLIGHT.md",
+      "bytes": 11512,
+      "sha256": "41b8331ba4a2c87c1878fcc21a8dc13b1c16c7ad021059a287015b2cbdfc0457"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/probe.py",
+      "bytes": 10333,
+      "sha256": "c4fefd7a948b1af8bacf84a1400f6ca7968abeca921c3b7a3a5882c9b5e315d4"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/stage_viewer.ps1",
+      "bytes": 1978,
+      "sha256": "0ed72da997de20df79cdafa1d31cc9041f4f979e17a9f49307900ca6776ebd0d"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/start_graph.ps1",
+      "bytes": 2090,
+      "sha256": "016d1db11905f0ec832351732c17877d91099acfcc7cc14b660bb23376d52506"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/vise-graph/status.json",
+      "bytes": 2631,
+      "sha256": "1b2a3e942d6ec6309b9b5c680cd1c04008428c75764afaca89a123b803c01773"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/vise-graph-final/status.json",
+      "bytes": 3209,
+      "sha256": "f37997678edb2bffd9fd3d33da35e6881829ab96ad6d92175466f5fb1df157ed"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/vise-live/cad-23c608c5e9f3.png",
+      "bytes": 85776,
+      "sha256": "23c608c5e9f3f50d5d0206745a72f5c65ec8154c7488c9c146f5d2a415f6df2e"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/vise-live/http/001.json",
+      "bytes": 3247,
+      "sha256": "1348587348053dc57871a890fe79319061f867b988ff22d6937f799430bd295b"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/vise-live/http/002.json",
+      "bytes": 1708,
+      "sha256": "80b319a24f4f7f8d71b7c1063ae490ad66ece7959c1461f6b716c20e247e15c9"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/vise-live/http/003.json",
+      "bytes": 1682,
+      "sha256": "39281ef22b69bd9156ce0ade0b4456f754c0d20b97ad362bec69b05ab1a5b862"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/vise-live/http/004.json",
+      "bytes": 1769,
+      "sha256": "a510179bb704772ba74cf61c4fcab04fa1418a028538ef588159d8735c06ef34"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/vise-live/status.json",
+      "bytes": 2384,
+      "sha256": "4be781977a1e23c7d22e32940ea107fc8ab79735a6588226e7e470a525892ede"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/prompt.json",
+      "bytes": 3064,
+      "sha256": "ae28ab5859f4a479b926536ac69d97b08f30767557a652415cb3425f91e817d5"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/protocol.json",
+      "bytes": 945,
+      "sha256": "879c95edd9d5d25f484f400f548a28667c89740ea59934916d7e62b1897340ea"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/run_online.ps1",
+      "bytes": 1297,
+      "sha256": "fc3b22f63aaae73c76ba6ec9a79e7350b02b6132974d9a7e56d229ca8d972a6c"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/battery-m3-01/agent_kra.json",
+      "bytes": 12910,
+      "sha256": "8687e558e01c8401ae9218925f66567c1d81c1568610f6eb032f0d43307c7ebf"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/battery-m3-01/agent_pfa.json",
+      "bytes": 5464,
+      "sha256": "bce998a9a6dcc6dcc4192add6af0cdaf3035e5bbb18b9f6326eaa3301dd79c23"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/battery-m3-01/agent_ves.json",
+      "bytes": 9827,
+      "sha256": "5e6de16e9b7117031a02ded3970bd2a1e3d682417f51aebffaca4d99c9beec34"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/battery-m3-01/candidate-00/candidate_response_0.json",
+      "bytes": 42020,
+      "sha256": "07c51cd7edfc8878625170c1d3dfc91becf5b037f24ab6c3347128486d80e994"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/battery-m3-01/candidate-00/candidate_response_1.json",
+      "bytes": 40863,
+      "sha256": "b4ac358e553b858dd22d678ab066f93440c5c77992ddac8278087c0b503fc136"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/battery-m3-01/candidate-00/schema_failure_0.json",
+      "bytes": 74,
+      "sha256": "666a3fec8e6fe1f35cb71a2dafebedd7e8a2dd053f2c5c59284f2574a073aca6"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/battery-m3-01/candidate-00/schema_failure_1.json",
+      "bytes": 74,
+      "sha256": "666a3fec8e6fe1f35cb71a2dafebedd7e8a2dd053f2c5c59284f2574a073aca6"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/battery-m3-01/http/001.json",
+      "bytes": 118632,
+      "sha256": "bcf6993e1b01a24e25c8eebc79fe70c9104e8ba77bc928e4a09da5dcd355f260"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/battery-m3-01/http/002.json",
+      "bytes": 48230,
+      "sha256": "998baa1a3feaab50f674e844903bd7f14bf9d347b594158f5d402e1cffefb6a5"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/battery-m3-01/http/003.json",
+      "bytes": 16903,
+      "sha256": "cf6cc4b3ab22bca679eae9b26cb8ffc7f86d9e446edfe767a329b9f26dc55e8b"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/battery-m3-01/http/004.json",
+      "bytes": 243080,
+      "sha256": "a03f7c501d33c29067cb356e5456e4049edf10ba756e66376b9953876b9f532b"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/battery-m3-01/http/005.json",
+      "bytes": 246100,
+      "sha256": "0a9563a1e2a471728a048fbe9e72e31c53c00ed869341d1c061a0409eb93e0c8"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/battery-m3-01/model_catalog.json",
+      "bytes": 480,
+      "sha256": "04b984562a146284de4928f648f154fa1fbbc47d631f17d71b4c670bc0219d93"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/battery-m3-01/observation_tool_events.json",
+      "bytes": 3558,
+      "sha256": "5af628dd2f306ba9c2e91ec6b5859d02728caf48898b78a6cebd5ec7758f44e2"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/battery-m3-01/result.json",
+      "bytes": 3322,
+      "sha256": "59adbbc312583aa3ee50216ae2f72363885706134f09f462dc7f36e9c385f5a6"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/vise-m3-01/agent_kra.json",
+      "bytes": 11314,
+      "sha256": "b28aef885d01029f9817bf6812a3537b9853c3c6a2a74e87cd6cd07a038eea96"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/vise-m3-01/agent_pfa.json",
+      "bytes": 9849,
+      "sha256": "701d8f8fd9b5885282e86362ce0db4c8a5e61f5d0bba68e66e0e34bf6d6d4aa3"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/vise-m3-01/agent_ves.json",
+      "bytes": 9163,
+      "sha256": "d8e7c4096c0d34ad2c4d77848b5ef50b520d41b2ca60302bac6fd8fe1dcebc4d"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/vise-m3-01/candidate-00/candidate_response_0.json",
+      "bytes": 42476,
+      "sha256": "28bbbdad0990e70d99eaf00bb3f566f218d8a3ad20b6c3610f171b22c3494ba2"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/vise-m3-01/candidate-00/candidate_response_1.json",
+      "bytes": 43910,
+      "sha256": "6ff84d2e745be893882cf0ed037b3cacb526854670c4b6c36a49814bf9cc1e3e"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/vise-m3-01/candidate-00/schema_failure_0.json",
+      "bytes": 74,
+      "sha256": "666a3fec8e6fe1f35cb71a2dafebedd7e8a2dd053f2c5c59284f2574a073aca6"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/vise-m3-01/candidate-00/schema_failure_1.json",
+      "bytes": 74,
+      "sha256": "666a3fec8e6fe1f35cb71a2dafebedd7e8a2dd053f2c5c59284f2574a073aca6"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/vise-m3-01/http/001.json",
+      "bytes": 123522,
+      "sha256": "af31483fda22266a5228cb26fb8b893d8e7d128642bff4a1f1fc7200da209f46"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/vise-m3-01/http/002.json",
+      "bytes": 42375,
+      "sha256": "7fd9e20539b645b57ff34a5e3accaffbbf9d993011523be01571579f00c1a1f3"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/vise-m3-01/http/003.json",
+      "bytes": 14318,
+      "sha256": "60356381912da5d864b4100125d4b1535f4d765241b83710f3687e7f8e262617"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/vise-m3-01/http/004.json",
+      "bytes": 241213,
+      "sha256": "def65b2eef3afd5c361b2989c791241221299330f214d96a54f97cbcab13daa9"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/vise-m3-01/http/005.json",
+      "bytes": 246858,
+      "sha256": "470641e1244e8943dc65d60808a5f9d137aba77027b56f24e8fa57abadaca16b"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/vise-m3-01/model_catalog.json",
+      "bytes": 480,
+      "sha256": "d9d176c94459c212fb8cd13639fc2ab1d1fcd79fb324c7a307919f64755af39b"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/vise-m3-01/observation_tool_events.json",
+      "bytes": 2692,
+      "sha256": "8d5c4908cf7532c1eaa23473a611947b8f733b5b6aff6cad9ad1440e8718add1"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/runs/vise-m3-01/result.json",
+      "bytes": 3327,
+      "sha256": "cd43d62fc6af5511e2fb484e11a46206dd0adc2b65c542c77ae02a7285c57915"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/transport.py",
+      "bytes": 6365,
+      "sha256": "f99116a3219df6024e79ec045cc79d38ed75e27f863d6a591ddc202bc4fc8ac2"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/STATUS.md",
+      "bytes": 552,
+      "sha256": "5fb19ca61fff1e3a30d3427776283d9ab83e67190d7a26f1ee9970f7fd131ea4"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e3_geo_sensitivity/paths.json",
+      "bytes": 39750,
+      "sha256": "b50868673f469692d93208bb3ae74da05be8bbcc6bbc1c76ab347050ee5ded21"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e3_geo_sensitivity/run_sensitivity.py",
+      "bytes": 7605,
+      "sha256": "009b1ec87ae63ce8785b2e182d5d880caea6a70dfe77416cc3132f74cd69a7ae"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e4_audit_and_blind_pack/audit.py",
+      "bytes": 9034,
+      "sha256": "0d250a37569bde0d885c2b64a9eaeb623debd3186b44fb6f1baf7454df42ddc9"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e4_audit_and_blind_pack/blind_review_95_items.csv",
+      "bytes": 44492,
+      "sha256": "05b9f4218816bf3c688799ccd9815d20842fceccd2640334ee6414fe7eef2167"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e4_audit_and_blind_pack/provenance_audit.json",
+      "bytes": 448172,
+      "sha256": "bf87197abb9f9d0dabb3b0bb0513fe6d03c4162e5aae2309d3b7adc14315352d"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/SUMMARY.md",
+      "bytes": 7038,
+      "sha256": "55de5d0ca9a084351213ba8e8101039a72e991e6e92b35890e29c603006b7f12"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/verify_delivery.py",
+      "bytes": 8232,
+      "sha256": "4313cce056aeb1f069461ce48187f5b99d9df1f873c9d1c3664f44c81925f8fe"
+    }
+  ]
+}

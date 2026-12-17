@@ -1,0 +1,23 @@
+{
+  "python": "3.12.9",
+  "pythonocc": "7.9.0",
+  "occt_packages": [
+    "occt-7.9.0-all_h5eb6187_204.json"
+  ],
+  "cases": {
+    "vise": {
+      "step": "data/raw/vise/虎钳装配体_complete.STEP",
+      "sha256": "b34293b60f71b9a9109d7fd783d3dc783dc6d238570a29592bbb96f81fe28879",
+      "occurrences": 15,
+      "null_shapes": 0,
+      "wall_s": 2.524218700011261
+    },
+    "battery": {
+      "step": "data/raw/battery/zongzhuang.STEP",
+      "sha256": "131ec2b6b905e78949f0533cc6f819cfed259f00d5feadc583ac1684a7f5cc8e",
+      "occurrences": 19,
+      "null_shapes": 0,
+      "wall_s": 0.199067700013984
+    }
+  }
+}

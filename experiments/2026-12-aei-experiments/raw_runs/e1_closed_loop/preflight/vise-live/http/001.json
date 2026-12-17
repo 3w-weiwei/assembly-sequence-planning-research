@@ -1,0 +1,57 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 1400,
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "user",
+      "content": {
+        "characters": 25009,
+        "sha256": "190e8c6e34b5b387b7251783251fde432c0949d1f652b6871ebb64cc7aceabc7"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [],
+  "request_body_sha256": "561068164326c60ebbc6668a229d6da1455f0cb65df1926d7d1a60214b296f57",
+  "http_status": 200,
+  "latency_to_headers_s": 1.6774073999840766,
+  "reply": {
+    "id": "fd00a17d-5d7d-44a6-a1e3-6c37bff0c0c2",
+    "object": "chat.completion",
+    "created": 1797521208,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"schema_version\":\"step-to-process/assembly-plan/v1\",\"project_id\":\"aei-fixture\",\"part_analyses\":[{\"part_id\":\"P0\",\"basic_features\":[\"base\"],\"confidence\":\"High\"},{\"part_id\":\"P1\",\"basic_features\":[\"pin\"],\"confidence\":\"High\"}],\"evidence_trace\":[],\"constraint_dag\":{\"nodes\":[{\"node_id\":\"S0\",\"label\":\"Place base P0\",\"parts\":[\"P0\"],\"assembly_type\":\"base_placement\",\"interface_spec\":{\"process_primitive\":\"loading\",\"base_part_ids\":[],\"moving_part_ids\":[\"P0\"],\"confidence\":\"High\"}},{\"node_id\":\"S1\",\"label\":\"Insert pin P1 into P0\",\"parts\":[\"P0\",\"P1\"],\"assembly_type\":\"insertion\",\"interface_spec\":{\"process_primitive\":\"pin_insertion\",\"base_part_ids\":[\"P0\"],\"moving_part_ids\":[\"P1\"],\"confidence\":\"High\"}}],\"edges\":[{\"edge_id\":\"E0\",\"source\":\"S0\",\"target\":\"S1\",\"dependency_type\":\"process_precedence\",\"rationale\":\"Base P0 must be placed before pin P1 is inserted into it.\",\"constraint_strength\":\"hard\",\"is_hard_constraint\":true,\"confidence\":\"High\"}],\"unresolved_cycles\":[]},\"sequence_steps\":[{\"step_id\":\"S0\",\"label\":\"Place base P0\",\"parts\":[\"P0\"],\"assembly_type\":\"base_placement\",\"process_primitive\":\"loading\",\"operation\":\"Place base P0\",\"interface_spec\":{\"process_primitive\":\"loading\",\"base_part_ids\":[],\"moving_part_ids\":[\"P0\"],\"confidence\":\"High\"},\"confidence\":\"High\"},{\"step_id\":\"S1\",\"label\":\"Insert pin P1 into P0\",\"parts\":[\"P0\",\"P1\"],\"assembly_type\":\"insertion\",\"process_primitive\":\"pin_insertion\",\"operation\":\"Insert pin P1 into P0\",\"interface_spec\":{\"process_primitive\":\"pin_insertion\",\"base_part_ids\":[\"P0\"],\"moving_part_ids\":[\"P1\"],\"confidence\":\"High\"},\"prerequisites\":[\"S0\"],\"confidence\":\"High\"}]}"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 7282,
+      "completion_tokens": 464,
+      "total_tokens": 7746,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 7282
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "wall_s": 1.6775090000010096
+}

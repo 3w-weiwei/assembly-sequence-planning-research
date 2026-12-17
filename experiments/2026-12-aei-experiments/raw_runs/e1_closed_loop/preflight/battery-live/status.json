@@ -1,0 +1,88 @@
+{
+  "repo": "<repo>",
+  "case": "battery",
+  "kind": "fresh preflight",
+  "time_utc": "2026-12-17T15:27:18.143232+00:00",
+  "packages": {
+    "langchain-openai": "1.1.16",
+    "langgraph": "1.1.10",
+    "neo4j": "6.1.0",
+    "pydantic": "2.12.5"
+  },
+  "models": {
+    "status": 200,
+    "wall_s": 0.18863920000148937,
+    "catalog": {
+      "id": "deepseek-flash",
+      "name": "DeepSeek-V4.1-Flash",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ]
+    }
+  },
+  "structured": {
+    "ok": true,
+    "fixture": "aei-fixture",
+    "native_schema": "step-to-process/assembly-plan/v1"
+  },
+  "tool_roundtrip": {
+    "ok": true,
+    "name": "lookup_marker",
+    "fixture_return": "COBALT-4"
+  },
+  "cad": {
+    "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+    "tool": "cad_render_view",
+    "case_cache": {
+      "source.step": {
+        "sha256": "131ec2b6b905e78949f0533cc6f819cfed259f00d5feadc583ac1684a7f5cc8e",
+        "bytes": 631674
+      },
+      "manifest.json": {
+        "sha256": "169736453639ebe840900f6387c6908ab7d53badff854ead1630c74fc288c5ee",
+        "bytes": 1065
+      },
+      "assembly.json": {
+        "sha256": "a8e15b7cf7b5be597fb581769709d22319e5c58c4e231d77b80145e6430cc49a",
+        "bytes": 3705958
+      },
+      "thumbnail.svg": {
+        "sha256": "26bd04477245f3c121d63aa59693b1b25282a2ad92ba3515be943546e2fb038a",
+        "bytes": 2278
+      }
+    },
+    "view": "iso",
+    "parts": 19,
+    "wall_s": 7.51134839997394,
+    "png": {
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/battery-live/cad-c416999b03c6.png",
+        "sha256": "c416999b03c6128d3bb4daf6daa8b2ea7304bcec2da164936d200efb4e2c61c0",
+        "bytes": 33393
+      },
+      "sha256": "c416999b03c6128d3bb4daf6daa8b2ea7304bcec2da164936d200efb4e2c61c0",
+      "width": 640,
+      "height": 513,
+      "bytes": 33393
+    }
+  },
+  "vision": {
+    "ok": false,
+    "expected": "rectangular_module",
+    "response": {
+      "category": "other",
+      "cue": "flat colored polygonal panels arranged around a large circular teal surface"
+    }
+  },
+  "graph": {
+    "port": 7687,
+    "access": "READ",
+    "queries": {},
+    "error_type": "ServiceUnavailable",
+    "wall_s": 2.0464262000168674
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "case": "battery",
+  "step": {
+    "path": "data/raw/battery/zongzhuang.STEP",
+    "sha256": "131ec2b6b905e78949f0533cc6f819cfed259f00d5feadc583ac1684a7f5cc8e",
+    "bytes": 631674
+  },
+  "preflight_input_manifest": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/input_manifest.json",
+    "sha256": "08dfe559b783dfc741def503987dfc37dba78b7ac6786c0ef0272565508b5849",
+    "bytes": 20200
+  },
+  "source_count": {
+    "作业指导书.html": 82,
+    "工艺文档.pdf": 3
+  },
+  "entrypoints": [
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/assets.py",
+      "sha256": "3cab909819e0e3c7b266d4cc38ee6f1542c095be5ff0243ad102d9fee4bb268a",
+      "bytes": 7589
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/probe.py",
+      "sha256": "c4fefd7a948b1af8bacf84a1400f6ca7968abeca921c3b7a3a5882c9b5e315d4",
+      "bytes": 10333
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/cad-iso.png",
+      "sha256": "8883bc13136cfcb27432682d5ed2e49e00e38b0f5ce7766ac590b21d817cede8",
+      "bytes": 43071
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/cad.json",
+      "sha256": "536048769d1b184fefabe30bd912034b386990c661102f1fd1e4deefff6ff6ec",
+      "bytes": 68333
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/graph_read_only.json",
+      "sha256": "6676e14741d628138cd94d9c444202b1f656dffc4fa914c50488cf9f1addd0c6",
+      "bytes": 2700
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/kg_projection.json",
+      "sha256": "1cb85f70a46cca7a390563a25b29ed1779fab5e924bcfea313c186db11d52459",
+      "bytes": 125083
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/source_drawings.json",
+      "sha256": "050cd48f25cf2e677f05b5c81db48ee9116fc066afe1cf630c29beaabb64b0c5",
+      "bytes": 2387
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/source_text.json",
+      "sha256": "8a4b630abaac7faabfc967247025d229d6dd516f353420e6dd53da81c8a8dbff",
+      "bytes": 16402
+    }
+  ]
+}

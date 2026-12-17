@@ -1,0 +1,66 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 1400,
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "characters": 145,
+          "sha256": "a956cff5e22824618bb1cff8a33a24e28851d078c0497d12c8ecef0142ba8e4f"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 33393,
+          "sha256": "c416999b03c6128d3bb4daf6daa8b2ea7304bcec2da164936d200efb4e2c61c0"
+        }
+      ],
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [],
+  "request_body_sha256": "2a5fc8f200d7f3bcd44b2a793a44317b26b1660bcaea73f247367ef54430d31f",
+  "http_status": 200,
+  "latency_to_headers_s": 0.627774299995508,
+  "reply": {
+    "id": "4f2bc3ec-8762-4490-81a0-c89e46ddfa8f",
+    "object": "chat.completion",
+    "created": 1797521250,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"category\": \"other\", \"cue\": \"flat colored polygonal panels arranged around a large circular teal surface\"}"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 282,
+      "completion_tokens": 24,
+      "total_tokens": 306,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 282
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "wall_s": 0.6278691000188701
+}

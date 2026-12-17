@@ -1,0 +1,67 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 256,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "user",
+      "content": {
+        "characters": 74,
+        "sha256": "6145424fa2abb01b5f259e95cdfaad71b50dc29caba2126eac0d2c5e020e0071"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "lookup_marker"
+  ],
+  "request_body_sha256": "c872bb9353610c87c6e5394af46015f62564a39aa00c9a8094b937b8f5a4e738",
+  "http_status": 200,
+  "latency_to_headers_s": 0.43061460001626983,
+  "reply": {
+    "id": "caf23be4-d84c-4375-9907-25ad352192ff",
+    "object": "chat.completion",
+    "created": 1797521241,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "index": 0,
+              "id": "call_00_6JkdbetlxW8VeZtSBau05805",
+              "type": "function",
+              "function": {
+                "name": "lookup_marker",
+                "arguments": "{\"code\": \"AEI17\"}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 288,
+      "completion_tokens": 41,
+      "total_tokens": 329,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 160
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "wall_s": 0.43069339997600764
+}

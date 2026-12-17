@@ -1,0 +1,66 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 1400,
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "characters": 145,
+          "sha256": "a956cff5e22824618bb1cff8a33a24e28851d078c0497d12c8ecef0142ba8e4f"
+        },
+        {
+          "type": "image_url",
+          "mime": "data:image/png;base64",
+          "bytes": 43071,
+          "sha256": "8883bc13136cfcb27432682d5ed2e49e00e38b0f5ce7766ac590b21d817cede8"
+        }
+      ],
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [],
+  "request_body_sha256": "a5706fbf346b89a9af1173eff37c830f5ff025333556cee3aa7609ec129b754c",
+  "http_status": 200,
+  "latency_to_headers_s": 1.9721126000513323,
+  "reply": {
+    "id": "7893fd7d-2f3e-48b3-b938-054e7b880f36",
+    "object": "chat.completion",
+    "created": 1797521385,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"category\": \"rectangular_module\", \"cue\": \"flat rectangular green face with a grid of square cutouts and orange corner markers\"}"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 282,
+      "completion_tokens": 28,
+      "total_tokens": 310,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 282
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "wall_s": 1.972277800028678
+}

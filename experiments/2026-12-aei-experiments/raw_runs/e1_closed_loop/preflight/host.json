@@ -1,0 +1,22 @@
+{
+    "repo":  "\u003crepo\u003e",
+    "os_version":  "10.0.26300",
+    "cpu":  {
+                "Name":  "AMD Ryzen 9 8945HX with Radeon Graphics        ",
+                "NumberOfCores":  16,
+                "NumberOfLogicalProcessors":  32
+            },
+    "ram_bytes":  16425455616,
+    "gpu":  [
+                "AMD Radeon(TM) 610M",
+                "NVIDIA GeForce RTX 5060 Laptop GPU"
+            ],
+    "powershell":  "5.1.26100.10248",
+    "git":  "git version 2.51.1.windows.1",
+    "node":  "v24.10.0",
+    "electron":  "30.5.1",
+    "occ_kernel_dll":  "7.9.0",
+    "python_offline":  "Python 3.12.14",
+    "python_harness":  "Python 3.12.12",
+    "java":  "21.0.8 (Neo4j Desktop bundled Zulu)"
+}

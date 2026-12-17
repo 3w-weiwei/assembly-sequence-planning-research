@@ -1,0 +1,3658 @@
+{
+  "source": {
+    "path": "data/processed/vise/neo4j/graph.json",
+    "sha256": "16075f3b9ccc5ec4b0548d0675ca46fedb0e04e6636bf09e1b0db335f2d62fd5",
+    "bytes": 3469489
+  },
+  "exported_at_utc": "2026-10-11T05:26:54.668704+00:00",
+  "full_size": [
+    2136,
+    2249
+  ],
+  "nodes": [
+    {
+      "id": "kg-1",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "虎钳装配体_complete/螺母"
+      }
+    },
+    {
+      "id": "kg-2",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "虎钳装配体_complete/活动钳身"
+      }
+    },
+    {
+      "id": "kg-3",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "虎钳装配体_complete/护口板１"
+      }
+    },
+    {
+      "id": "kg-4",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "虎钳装配体_complete/螺丝钉1"
+      }
+    },
+    {
+      "id": "kg-5",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "虎钳装配体_complete/螺丝钉2"
+      }
+    },
+    {
+      "id": "kg-6",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "虎钳装配体_complete/护口板2"
+      }
+    },
+    {
+      "id": "kg-7",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "虎钳装配体_complete/螺丝钉3"
+      }
+    },
+    {
+      "id": "kg-8",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "虎钳装配体_complete/螺丝钉4"
+      }
+    },
+    {
+      "id": "kg-9",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "虎钳装配体_complete/螺钉"
+      }
+    },
+    {
+      "id": "kg-10",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "虎钳装配体_complete/螺杆"
+      }
+    },
+    {
+      "id": "kg-11",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "虎钳装配体_complete/垫圈"
+      }
+    },
+    {
+      "id": "kg-12",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "虎钳装配体_complete/圆环"
+      }
+    },
+    {
+      "id": "kg-13",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "虎钳装配体_complete/Backup of 圆杆"
+      }
+    },
+    {
+      "id": "kg-14",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "虎钳装配体_complete/垫圈1"
+      }
+    },
+    {
+      "id": "kg-15",
+      "labels": [
+        "Assembly"
+      ],
+      "properties": {
+        "name": "机用虎钳"
+      }
+    },
+    {
+      "id": "kg-16",
+      "labels": [
+        "Image"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "kg-17",
+      "labels": [
+        "Parameter"
+      ],
+      "properties": {
+        "name": "钳口板紧固螺纹孔",
+        "unit": "mm",
+        "value": "2×M8-6H，深14"
+      }
+    },
+    {
+      "id": "kg-18",
+      "labels": [
+        "Image"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "kg-19",
+      "labels": [
+        "Parameter"
+      ],
+      "properties": {
+        "name": "钳口板紧固螺纹孔",
+        "unit": "mm",
+        "value": "2×M8-6H，深14"
+      }
+    },
+    {
+      "id": "kg-20",
+      "labels": [
+        "Image"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "kg-21",
+      "labels": [
+        "Parameter"
+      ],
+      "properties": {
+        "name": "沉孔组",
+        "unit": "mm",
+        "value": "2×(φ9/φ17, 90°)，孔距40"
+      }
+    },
+    {
+      "id": "kg-22",
+      "labels": [
+        "Parameter"
+      ],
+      "properties": {
+        "name": "外螺纹",
+        "unit": "",
+        "value": "M10×1-5g6g"
+      }
+    },
+    {
+      "id": "kg-23",
+      "labels": [
+        "Parameter"
+      ],
+      "properties": {
+        "name": "小垫圈尺寸",
+        "unit": "mm",
+        "value": "φ24/φ13×4"
+      }
+    },
+    {
+      "id": "kg-24",
+      "labels": [
+        "Parameter"
+      ],
+      "properties": {
+        "name": "配作销孔",
+        "unit": "mm",
+        "value": "φ4"
+      }
+    },
+    {
+      "id": "kg-25",
+      "labels": [
+        "Parameter"
+      ],
+      "properties": {
+        "name": "大垫圈图纸尺寸",
+        "unit": "mm",
+        "value": "φ30/φ19×4"
+      }
+    },
+    {
+      "id": "kg-26",
+      "labels": [
+        "JointType"
+      ],
+      "properties": {
+        "name": "sliding_guide_pair",
+        "description": "固定钳座与活动钳身的导向移动副"
+      }
+    },
+    {
+      "id": "kg-27",
+      "labels": [
+        "JointType"
+      ],
+      "properties": {
+        "name": "threaded_transmission_pair",
+        "description": "螺杆与螺母块构成螺纹传动副"
+      }
+    },
+    {
+      "id": "kg-28",
+      "labels": [
+        "JointType"
+      ],
+      "properties": {
+        "name": "screw_fastened_joint",
+        "description": "钳口板通过两枚内六角螺钉固定"
+      }
+    },
+    {
+      "id": "kg-29",
+      "labels": [
+        "JointType"
+      ],
+      "properties": {
+        "name": "cross_pin_joint",
+        "description": "圆环通过销4×20与螺杆端部连接"
+      }
+    },
+    {
+      "id": "kg-30",
+      "labels": [
+        "Doc"
+      ],
+      "properties": {
+        "title": ""
+      }
+    },
+    {
+      "id": "kg-31",
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "name": "零件装配图技术要求",
+        "description": "零件装配图技术要求",
+        "step_no": 0
+      }
+    },
+    {
+      "id": "kg-32",
+      "labels": [
+        "Chunk"
+      ],
+      "properties": {
+        "text": "2.零件装配图技术要求 1、基本要求 1.1 必须按照设计、工艺要求及本规定和有关标准进行装配。 1.2 装配环境必须清洁。高精度产品的装配环境温度、湿度、防尘量、照明防震等必须符合 有关规定。 1.3 所有零部件（包括外购、外协件）必须具有检验合格证方能进行装配。 1.4 零件在装配前必须清理和清洗干净，不得有毛刺、飞边、氧化皮、锈蚀、切屑、砂粒、 灰尘和油污等，并应符合相应清洁度要求。 1.5 装配过程中零件不得磕碰、划伤和锈蚀。 1.6 油漆未干的零件不得进行装配。 1.7 相对运动的零件，装配时接触面间应加润滑油（脂）。 1.8 各零、部件装配后相对位置应准确。 1.9 装配时原则上不允许踩机操作，特殊部位必须上机操作时应采取特 第 27 页 共 31 页"
+      }
+    },
+    {
+      "id": "kg-33",
+      "labels": [
+        "Action"
+      ],
+      "properties": {
+        "name": "装配"
+      }
+    },
+    {
+      "id": "kg-34",
+      "labels": [
+        "Action"
+      ],
+      "properties": {
+        "name": "清理和清洗"
+      }
+    },
+    {
+      "id": "kg-35",
+      "labels": [
+        "Action"
+      ],
+      "properties": {
+        "name": "踩机操作"
+      }
+    },
+    {
+      "id": "kg-36",
+      "labels": [
+        "Action"
+      ],
+      "properties": {
+        "name": "上机操作"
+      }
+    },
+    {
+      "id": "kg-37",
+      "labels": [
+        "Action"
+      ],
+      "properties": {
+        "name": "盖住被踩部位"
+      }
+    },
+    {
+      "id": "kg-38",
+      "labels": [
+        "Chunk"
+      ],
+      "properties": {
+        "text": "殊措施，应用防护罩盖住被踩部位，操作者须穿平底步鞋以防止破坏漆膜，电瓶及非金属等 强度较低部位严禁踩踏。 2、联接方法的要求 2.1 螺钉、螺栓联接 2.1.1 螺钉、螺栓和螺母紧固时严禁打击或使用不合适的旋具与板手，紧固后螺钉槽、螺母、 螺钉及螺栓头部不得损伤。 2.1.2 有规定拧紧力矩要求的紧固件，应采用力矩扳手按规定拧紧力矩紧固。未规定拧紧力矩 的螺栓，其拧紧力矩可参考附录一的规定 。 2.1.3 同一零件用多个螺钉或螺栓紧固时，各螺钉（螺栓）需顺时针、交错、对称逐步拧紧， 如有定位销，应从靠近定位销的螺钉或螺栓开始。 2.1.4 用双螺母时，应先装薄螺母后装厚螺母。 2.1.5 螺钉、螺栓和螺母拧紧后，螺钉、螺栓一般应露出螺母1-2 个螺距。 2.1.6 螺钉、螺栓和螺母拧紧后，其支承面应与被紧固零件贴合。 附录一：普通螺栓扭紧力矩 螺栓公称直径/mm螺栓 强度 6 8 10 12 14 16 18 20 22 24 27 30 36 42 48 级 扭紧力矩/N.m 118~ 167~ 225~ 294~ 441~ 529~ 882~ 1372~ 2058~ 4.6 4~5 10~12 20~25 35~44 54~69 88~108 147 206 284 370 519 666 1078 1666 2450 108~ 147~ 206~ 284~ 370~ 539~ 666~ 1098~ 1705~ 2334~ 5.6 5~7 12~15 25~31 44~54 69~88 137 186 265 343 441 686 833 1372 2736 2548 127~ 176~ 245~ 343~ 441~ 637~ 784~ 1323~ 1960~ 3087~ 6.6 6~8 14~18 29~39 49~64 83~98 157 216 314 431 539 784 980 1677 2548 3822 121~ 189~ 260~ 369~ 502~ 638~ 933~ 1267~ 2214~ 3540~ 5311~ 8.8 9~12 22~29 44~58 76~102 162 252 347 492 669 850 1244 1689 2952 4721 7081 108~ 176~ 274~ 372~ 529~ 725~ 921~ 1372~ 1666~ 2744~ 4263~ 6468~ 10.9 13~14 29~35 64~76 127 206 323 441 637 862 1098 1617 1960 3283 5096 7742 128~ 204~ 319~ 489~ 622~ 847~ 1096~ 1574~ 2138~ 3736~ 5974~ 8962~ 12.9 15~20 37~50 74~88 171 273 425 565 830 1129 1435 2099 2850 4981 7966 11949 第 28 页 共 31 页"
+      }
+    },
+    {
+      "id": "kg-39",
+      "labels": [
+        "Action"
+      ],
+      "properties": {
+        "name": "紧固"
+      }
+    },
+    {
+      "id": "kg-40",
+      "labels": [
+        "Action"
+      ],
+      "properties": {
+        "name": "螺纹紧固"
+      }
+    },
+    {
+      "id": "kg-41",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "所有零部件（包括外购、外协件）"
+      }
+    },
+    {
+      "id": "kg-42",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "零件"
+      }
+    },
+    {
+      "id": "kg-43",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "油漆未干的零件"
+      }
+    },
+    {
+      "id": "kg-44",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "相对运动的零件"
+      }
+    },
+    {
+      "id": "kg-45",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "润滑油（脂）"
+      }
+    },
+    {
+      "id": "kg-46",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "平底步鞋"
+      }
+    },
+    {
+      "id": "kg-47",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "漆膜"
+      }
+    },
+    {
+      "id": "kg-48",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "电瓶"
+      }
+    },
+    {
+      "id": "kg-49",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "螺钉"
+      }
+    },
+    {
+      "id": "kg-50",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "螺栓"
+      }
+    },
+    {
+      "id": "kg-51",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "螺母"
+      }
+    },
+    {
+      "id": "kg-52",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "定位销"
+      }
+    },
+    {
+      "id": "kg-53",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "双螺母"
+      }
+    },
+    {
+      "id": "kg-54",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "薄螺母"
+      }
+    },
+    {
+      "id": "kg-55",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "厚螺母"
+      }
+    },
+    {
+      "id": "kg-56",
+      "labels": [
+        "Equipment"
+      ],
+      "properties": {
+        "name": "防护罩"
+      }
+    },
+    {
+      "id": "kg-57",
+      "labels": [
+        "Equipment"
+      ],
+      "properties": {
+        "name": "旋具"
+      }
+    },
+    {
+      "id": "kg-58",
+      "labels": [
+        "Equipment"
+      ],
+      "properties": {
+        "name": "板手"
+      }
+    },
+    {
+      "id": "kg-59",
+      "labels": [
+        "Equipment"
+      ],
+      "properties": {
+        "name": "力矩扳手"
+      }
+    },
+    {
+      "id": "kg-60",
+      "labels": [
+        "Chunk"
+      ],
+      "properties": {
+        "text": "3 总装配图与分解图： 第 29 页 共 31 页"
+      }
+    },
+    {
+      "id": "kg-61",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "装配"
+      }
+    },
+    {
+      "id": "kg-62",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "设计、工艺要求及本规定和有关标准"
+      }
+    },
+    {
+      "id": "kg-63",
+      "labels": [
+        "OpenClaim"
+      ],
+      "properties": {
+        "source_id": "622db4164d4511316c413abbe5d9e9e4",
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "id": "kg-64",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "高精度产品的装配环境"
+      }
+    },
+    {
+      "id": "kg-65",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "有关规定"
+      }
+    },
+    {
+      "id": "kg-66",
+      "labels": [
+        "OpenClaim"
+      ],
+      "properties": {
+        "source_id": "622db4164d4511316c413abbe5d9e9e4",
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "id": "kg-67",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "所有零部件（包括外购、外协件）"
+      }
+    },
+    {
+      "id": "kg-68",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "检验合格证"
+      }
+    },
+    {
+      "id": "kg-69",
+      "labels": [
+        "OpenClaim"
+      ],
+      "properties": {
+        "source_id": "622db4164d4511316c413abbe5d9e9e4",
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "id": "kg-70",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "零件"
+      }
+    },
+    {
+      "id": "kg-71",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "清理和清洗"
+      }
+    },
+    {
+      "id": "kg-72",
+      "labels": [
+        "OpenClaim"
+      ],
+      "properties": {
+        "source_id": "622db4164d4511316c413abbe5d9e9e4",
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "id": "kg-73",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "相应清洁度要求"
+      }
+    },
+    {
+      "id": "kg-74",
+      "labels": [
+        "OpenClaim"
+      ],
+      "properties": {
+        "source_id": "622db4164d4511316c413abbe5d9e9e4",
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "id": "kg-75",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "磕碰、划伤和锈蚀"
+      }
+    },
+    {
+      "id": "kg-76",
+      "labels": [
+        "OpenClaim"
+      ],
+      "properties": {
+        "source_id": "622db4164d4511316c413abbe5d9e9e4",
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "id": "kg-77",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "油漆未干的零件"
+      }
+    },
+    {
+      "id": "kg-78",
+      "labels": [
+        "OpenClaim"
+      ],
+      "properties": {
+        "source_id": "622db4164d4511316c413abbe5d9e9e4",
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "id": "kg-79",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "相对运动的零件"
+      }
+    },
+    {
+      "id": "kg-80",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "润滑油（脂）"
+      }
+    },
+    {
+      "id": "kg-81",
+      "labels": [
+        "OpenClaim"
+      ],
+      "properties": {
+        "source_id": "622db4164d4511316c413abbe5d9e9e4",
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "id": "kg-82",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "各零、部件"
+      }
+    },
+    {
+      "id": "kg-83",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "相对位置"
+      }
+    },
+    {
+      "id": "kg-84",
+      "labels": [
+        "OpenClaim"
+      ],
+      "properties": {
+        "source_id": "622db4164d4511316c413abbe5d9e9e4",
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "id": "kg-85",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "装配时"
+      }
+    },
+    {
+      "id": "kg-86",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "踩机操作"
+      }
+    },
+    {
+      "id": "kg-87",
+      "labels": [
+        "OpenClaim"
+      ],
+      "properties": {
+        "source_id": "622db4164d4511316c413abbe5d9e9e4",
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "id": "kg-88",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "特殊部位上机操作"
+      }
+    },
+    {
+      "id": "kg-89",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "特（措施）"
+      }
+    },
+    {
+      "id": "kg-90",
+      "labels": [
+        "OpenClaim"
+      ],
+      "properties": {
+        "source_id": "622db4164d4511316c413abbe5d9e9e4",
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "id": "kg-91",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "被踩部位"
+      }
+    },
+    {
+      "id": "kg-92",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "防护罩"
+      }
+    },
+    {
+      "id": "kg-93",
+      "labels": [
+        "OpenClaim"
+      ],
+      "properties": {
+        "source_id": "4a32ebd671b6c508a083c234c8120436",
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "id": "kg-94",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "操作者"
+      }
+    },
+    {
+      "id": "kg-95",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "平底步鞋"
+      }
+    },
+    {
+      "id": "kg-96",
+      "labels": [
+        "OpenClaim"
+      ],
+      "properties": {
+        "source_id": "4a32ebd671b6c508a083c234c8120436",
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "id": "kg-97",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "螺钉、螺栓和螺母紧固"
+      }
+    },
+    {
+      "id": "kg-98",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "打击或不合适的旋具与板手"
+      }
+    },
+    {
+      "id": "kg-99",
+      "labels": [
+        "OpenClaim"
+      ],
+      "properties": {
+        "source_id": "4a32ebd671b6c508a083c234c8120436",
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "id": "kg-100",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "有规定拧紧力矩要求的紧固件"
+      }
+    },
+    {
+      "id": "kg-101",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "力矩扳手"
+      }
+    },
+    {
+      "id": "kg-102",
+      "labels": [
+        "OpenClaim"
+      ],
+      "properties": {
+        "source_id": "4a32ebd671b6c508a083c234c8120436",
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "id": "kg-103",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "未规定拧紧力矩的螺栓"
+      }
+    },
+    {
+      "id": "kg-104",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "附录一的规定"
+      }
+    },
+    {
+      "id": "kg-105",
+      "labels": [
+        "OpenClaim"
+      ],
+      "properties": {
+        "source_id": "4a32ebd671b6c508a083c234c8120436",
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "id": "kg-106",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "同一零件用多个螺钉或螺栓紧固时"
+      }
+    },
+    {
+      "id": "kg-107",
+      "labels": [
+        "OpenEntity"
+      ],
+      "properties": {
+        "name": "顺时针、交错、对称逐步拧紧"
+      }
+    },
+    {
+      "id": "kg-108",
+      "labels": [
+        "OpenClaim"
+      ],
+      "properties": {
+        "source_id": "4a32ebd671b6c508a083c234c8120436",
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "id": "kg-109",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "固定钳座"
+      }
+    },
+    {
+      "id": "kg-110",
+      "labels": [
+        "StepComponent"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "kg-111",
+      "labels": [
+        "Image"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "kg-112",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "螺母块"
+      }
+    },
+    {
+      "id": "kg-113",
+      "labels": [
+        "StepComponent"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "kg-114",
+      "labels": [
+        "Image"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "kg-115",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "活动钳身"
+      }
+    },
+    {
+      "id": "kg-116",
+      "labels": [
+        "StepComponent"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "kg-117",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "钳口板"
+      }
+    },
+    {
+      "id": "kg-118",
+      "labels": [
+        "StepComponent"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "kg-119",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "内六角螺钉"
+      }
+    },
+    {
+      "id": "kg-120",
+      "labels": [
+        "StepComponent"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "kg-121",
+      "labels": [
+        "StepComponent"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "kg-122",
+      "labels": [
+        "StepComponent"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "kg-123",
+      "labels": [
+        "StepComponent"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "kg-124",
+      "labels": [
+        "StepComponent"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "kg-125",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "专用螺钉"
+      }
+    },
+    {
+      "id": "kg-126",
+      "labels": [
+        "StepComponent"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "kg-127",
+      "labels": [
+        "Image"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "kg-128",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "螺杆"
+      }
+    },
+    {
+      "id": "kg-129",
+      "labels": [
+        "StepComponent"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "kg-130",
+      "labels": [
+        "Image"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "kg-131",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "大垫圈"
+      }
+    },
+    {
+      "id": "kg-132",
+      "labels": [
+        "StepComponent"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "kg-133",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "圆环"
+      }
+    },
+    {
+      "id": "kg-134",
+      "labels": [
+        "StepComponent"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "kg-135",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "销4×20"
+      }
+    },
+    {
+      "id": "kg-136",
+      "labels": [
+        "StepComponent"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "kg-137",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "小垫圈"
+      }
+    },
+    {
+      "id": "kg-138",
+      "labels": [
+        "StepComponent"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "kg-139",
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "name": "虎钳装配体_complete",
+        "unit": "mm"
+      }
+    },
+    {
+      "id": "kg-140",
+      "labels": [
+        "Assembly"
+      ],
+      "properties": {
+        "name": "虎钳装配体_complete"
+      }
+    },
+    {
+      "id": "kg-141",
+      "labels": [
+        "StepFile"
+      ],
+      "properties": {
+        "unit": "mm"
+      }
+    },
+    {
+      "id": "kg-142",
+      "labels": [
+        "Part"
+      ],
+      "properties": {
+        "name": "虎钳装配体_complete/固定钳身"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "src": "kg-1",
+      "dst": "kg-113",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/螺母"
+      }
+    },
+    {
+      "src": "kg-1",
+      "dst": "kg-141",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-1",
+      "dst": "kg-113",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/螺母"
+      }
+    },
+    {
+      "src": "kg-1",
+      "dst": "kg-2",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-1",
+      "dst": "kg-9",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-2",
+      "dst": "kg-116",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/活动钳身"
+      }
+    },
+    {
+      "src": "kg-2",
+      "dst": "kg-141",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-2",
+      "dst": "kg-116",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/活动钳身"
+      }
+    },
+    {
+      "src": "kg-2",
+      "dst": "kg-3",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-2",
+      "dst": "kg-4",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-2",
+      "dst": "kg-5",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-2",
+      "dst": "kg-6",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-2",
+      "dst": "kg-7",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-2",
+      "dst": "kg-8",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-2",
+      "dst": "kg-9",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-3",
+      "dst": "kg-118",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/护口板１"
+      }
+    },
+    {
+      "src": "kg-3",
+      "dst": "kg-141",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-3",
+      "dst": "kg-118",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/护口板１"
+      }
+    },
+    {
+      "src": "kg-3",
+      "dst": "kg-4",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-3",
+      "dst": "kg-5",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-3",
+      "dst": "kg-6",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-3",
+      "dst": "kg-7",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-3",
+      "dst": "kg-8",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-4",
+      "dst": "kg-120",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/螺丝钉1"
+      }
+    },
+    {
+      "src": "kg-4",
+      "dst": "kg-141",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-4",
+      "dst": "kg-120",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/螺丝钉1"
+      }
+    },
+    {
+      "src": "kg-4",
+      "dst": "kg-5",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coplanar planar faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-4",
+      "dst": "kg-6",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-4",
+      "dst": "kg-8",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-5",
+      "dst": "kg-121",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/螺丝钉2"
+      }
+    },
+    {
+      "src": "kg-5",
+      "dst": "kg-141",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-5",
+      "dst": "kg-121",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/螺丝钉2"
+      }
+    },
+    {
+      "src": "kg-5",
+      "dst": "kg-6",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-5",
+      "dst": "kg-7",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-6",
+      "dst": "kg-122",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/护口板2"
+      }
+    },
+    {
+      "src": "kg-6",
+      "dst": "kg-141",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-6",
+      "dst": "kg-122",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/护口板2"
+      }
+    },
+    {
+      "src": "kg-6",
+      "dst": "kg-7",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-6",
+      "dst": "kg-8",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-7",
+      "dst": "kg-123",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/螺丝钉3"
+      }
+    },
+    {
+      "src": "kg-7",
+      "dst": "kg-141",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-7",
+      "dst": "kg-123",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/螺丝钉3"
+      }
+    },
+    {
+      "src": "kg-7",
+      "dst": "kg-8",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coplanar planar faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-8",
+      "dst": "kg-124",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/螺丝钉4"
+      }
+    },
+    {
+      "src": "kg-8",
+      "dst": "kg-124",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/螺丝钉4"
+      }
+    },
+    {
+      "src": "kg-9",
+      "dst": "kg-126",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/螺钉"
+      }
+    },
+    {
+      "src": "kg-9",
+      "dst": "kg-126",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/螺钉"
+      }
+    },
+    {
+      "src": "kg-10",
+      "dst": "kg-129",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/螺杆"
+      }
+    },
+    {
+      "src": "kg-10",
+      "dst": "kg-141",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-10",
+      "dst": "kg-129",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/螺杆"
+      }
+    },
+    {
+      "src": "kg-10",
+      "dst": "kg-11",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-10",
+      "dst": "kg-12",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-10",
+      "dst": "kg-14",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-11",
+      "dst": "kg-132",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/垫圈"
+      }
+    },
+    {
+      "src": "kg-11",
+      "dst": "kg-132",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/垫圈"
+      }
+    },
+    {
+      "src": "kg-12",
+      "dst": "kg-134",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/圆环"
+      }
+    },
+    {
+      "src": "kg-12",
+      "dst": "kg-141",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-12",
+      "dst": "kg-134",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/圆环"
+      }
+    },
+    {
+      "src": "kg-12",
+      "dst": "kg-14",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-13",
+      "dst": "kg-136",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/Backup of 圆杆"
+      }
+    },
+    {
+      "src": "kg-13",
+      "dst": "kg-136",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/Backup of 圆杆"
+      }
+    },
+    {
+      "src": "kg-14",
+      "dst": "kg-138",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/垫圈1"
+      }
+    },
+    {
+      "src": "kg-14",
+      "dst": "kg-138",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/垫圈1"
+      }
+    },
+    {
+      "src": "kg-15",
+      "dst": "kg-111",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "BOM item 10"
+      }
+    },
+    {
+      "src": "kg-15",
+      "dst": "kg-127",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "item 11"
+      }
+    },
+    {
+      "src": "kg-15",
+      "dst": "kg-109",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "BOM item 1"
+      }
+    },
+    {
+      "src": "kg-15",
+      "dst": "kg-112",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "BOM item 9"
+      }
+    },
+    {
+      "src": "kg-15",
+      "dst": "kg-115",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "BOM item 4"
+      }
+    },
+    {
+      "src": "kg-15",
+      "dst": "kg-117",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "BOM item 2"
+      }
+    },
+    {
+      "src": "kg-15",
+      "dst": "kg-119",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "BOM item 10"
+      }
+    },
+    {
+      "src": "kg-15",
+      "dst": "kg-125",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "BOM item 3"
+      }
+    },
+    {
+      "src": "kg-15",
+      "dst": "kg-128",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "BOM item 8"
+      }
+    },
+    {
+      "src": "kg-15",
+      "dst": "kg-131",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "item 11"
+      }
+    },
+    {
+      "src": "kg-15",
+      "dst": "kg-133",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "item 6"
+      }
+    },
+    {
+      "src": "kg-15",
+      "dst": "kg-135",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "BOM item 7"
+      }
+    },
+    {
+      "src": "kg-15",
+      "dst": "kg-137",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "item 5"
+      }
+    },
+    {
+      "src": "kg-30",
+      "dst": "kg-32",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-30",
+      "dst": "kg-30",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-30",
+      "dst": "kg-32",
+      "type": "CONTAINS",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-30",
+      "dst": "kg-38",
+      "type": "CONTAINS",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-30",
+      "dst": "kg-60",
+      "type": "CONTAINS",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-30",
+      "dst": "kg-31",
+      "type": "HAS_STEP",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-32",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-38",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-56",
+      "type": "USES_TOOL",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-57",
+      "type": "USES_TOOL",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-58",
+      "type": "USES_TOOL",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-59",
+      "type": "USES_TOOL",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-33",
+      "type": "HAS_ACTION",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-34",
+      "type": "HAS_ACTION",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-35",
+      "type": "HAS_ACTION",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-36",
+      "type": "HAS_ACTION",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-37",
+      "type": "HAS_ACTION",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-39",
+      "type": "HAS_ACTION",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-40",
+      "type": "HAS_ACTION",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-41",
+      "type": "OPERATES_ON",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-42",
+      "type": "OPERATES_ON",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-43",
+      "type": "OPERATES_ON",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-44",
+      "type": "OPERATES_ON",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-45",
+      "type": "OPERATES_ON",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-46",
+      "type": "OPERATES_ON",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-47",
+      "type": "OPERATES_ON",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-48",
+      "type": "OPERATES_ON",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-49",
+      "type": "OPERATES_ON",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-50",
+      "type": "OPERATES_ON",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-51",
+      "type": "OPERATES_ON",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-52",
+      "type": "OPERATES_ON",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-53",
+      "type": "OPERATES_ON",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-54",
+      "type": "OPERATES_ON",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-31",
+      "dst": "kg-55",
+      "type": "OPERATES_ON",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-61",
+      "dst": "kg-62",
+      "type": "RELATED_TO",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-61",
+      "dst": "kg-63",
+      "type": "HAS_OPEN_CLAIM",
+      "props": {}
+    },
+    {
+      "src": "kg-63",
+      "dst": "kg-32",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-63",
+      "dst": "kg-62",
+      "type": "CLAIM_TARGET",
+      "props": {}
+    },
+    {
+      "src": "kg-64",
+      "dst": "kg-65",
+      "type": "RELATED_TO",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-64",
+      "dst": "kg-66",
+      "type": "HAS_OPEN_CLAIM",
+      "props": {}
+    },
+    {
+      "src": "kg-66",
+      "dst": "kg-32",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-66",
+      "dst": "kg-65",
+      "type": "CLAIM_TARGET",
+      "props": {}
+    },
+    {
+      "src": "kg-67",
+      "dst": "kg-68",
+      "type": "RELATED_TO",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-67",
+      "dst": "kg-69",
+      "type": "HAS_OPEN_CLAIM",
+      "props": {}
+    },
+    {
+      "src": "kg-69",
+      "dst": "kg-32",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-69",
+      "dst": "kg-68",
+      "type": "CLAIM_TARGET",
+      "props": {}
+    },
+    {
+      "src": "kg-70",
+      "dst": "kg-71",
+      "type": "RELATED_TO",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-70",
+      "dst": "kg-73",
+      "type": "RELATED_TO",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-70",
+      "dst": "kg-75",
+      "type": "RELATED_TO",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-70",
+      "dst": "kg-72",
+      "type": "HAS_OPEN_CLAIM",
+      "props": {}
+    },
+    {
+      "src": "kg-70",
+      "dst": "kg-74",
+      "type": "HAS_OPEN_CLAIM",
+      "props": {}
+    },
+    {
+      "src": "kg-70",
+      "dst": "kg-76",
+      "type": "HAS_OPEN_CLAIM",
+      "props": {}
+    },
+    {
+      "src": "kg-72",
+      "dst": "kg-32",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-72",
+      "dst": "kg-71",
+      "type": "CLAIM_TARGET",
+      "props": {}
+    },
+    {
+      "src": "kg-74",
+      "dst": "kg-32",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-74",
+      "dst": "kg-73",
+      "type": "CLAIM_TARGET",
+      "props": {}
+    },
+    {
+      "src": "kg-76",
+      "dst": "kg-32",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-76",
+      "dst": "kg-75",
+      "type": "CLAIM_TARGET",
+      "props": {}
+    },
+    {
+      "src": "kg-77",
+      "dst": "kg-61",
+      "type": "RELATED_TO",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-77",
+      "dst": "kg-78",
+      "type": "HAS_OPEN_CLAIM",
+      "props": {}
+    },
+    {
+      "src": "kg-78",
+      "dst": "kg-32",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-78",
+      "dst": "kg-61",
+      "type": "CLAIM_TARGET",
+      "props": {}
+    },
+    {
+      "src": "kg-79",
+      "dst": "kg-80",
+      "type": "RELATED_TO",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-79",
+      "dst": "kg-81",
+      "type": "HAS_OPEN_CLAIM",
+      "props": {}
+    },
+    {
+      "src": "kg-81",
+      "dst": "kg-32",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-81",
+      "dst": "kg-80",
+      "type": "CLAIM_TARGET",
+      "props": {}
+    },
+    {
+      "src": "kg-82",
+      "dst": "kg-83",
+      "type": "RELATED_TO",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-82",
+      "dst": "kg-84",
+      "type": "HAS_OPEN_CLAIM",
+      "props": {}
+    },
+    {
+      "src": "kg-84",
+      "dst": "kg-32",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-84",
+      "dst": "kg-83",
+      "type": "CLAIM_TARGET",
+      "props": {}
+    },
+    {
+      "src": "kg-85",
+      "dst": "kg-86",
+      "type": "RELATED_TO",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-85",
+      "dst": "kg-87",
+      "type": "HAS_OPEN_CLAIM",
+      "props": {}
+    },
+    {
+      "src": "kg-87",
+      "dst": "kg-32",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-87",
+      "dst": "kg-86",
+      "type": "CLAIM_TARGET",
+      "props": {}
+    },
+    {
+      "src": "kg-88",
+      "dst": "kg-89",
+      "type": "RELATED_TO",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-88",
+      "dst": "kg-90",
+      "type": "HAS_OPEN_CLAIM",
+      "props": {}
+    },
+    {
+      "src": "kg-90",
+      "dst": "kg-32",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-90",
+      "dst": "kg-89",
+      "type": "CLAIM_TARGET",
+      "props": {}
+    },
+    {
+      "src": "kg-91",
+      "dst": "kg-92",
+      "type": "RELATED_TO",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-91",
+      "dst": "kg-93",
+      "type": "HAS_OPEN_CLAIM",
+      "props": {}
+    },
+    {
+      "src": "kg-93",
+      "dst": "kg-38",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-93",
+      "dst": "kg-92",
+      "type": "CLAIM_TARGET",
+      "props": {}
+    },
+    {
+      "src": "kg-94",
+      "dst": "kg-95",
+      "type": "RELATED_TO",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-94",
+      "dst": "kg-96",
+      "type": "HAS_OPEN_CLAIM",
+      "props": {}
+    },
+    {
+      "src": "kg-96",
+      "dst": "kg-38",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-96",
+      "dst": "kg-95",
+      "type": "CLAIM_TARGET",
+      "props": {}
+    },
+    {
+      "src": "kg-97",
+      "dst": "kg-98",
+      "type": "RELATED_TO",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-97",
+      "dst": "kg-99",
+      "type": "HAS_OPEN_CLAIM",
+      "props": {}
+    },
+    {
+      "src": "kg-99",
+      "dst": "kg-38",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-99",
+      "dst": "kg-98",
+      "type": "CLAIM_TARGET",
+      "props": {}
+    },
+    {
+      "src": "kg-100",
+      "dst": "kg-101",
+      "type": "RELATED_TO",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-100",
+      "dst": "kg-102",
+      "type": "HAS_OPEN_CLAIM",
+      "props": {}
+    },
+    {
+      "src": "kg-102",
+      "dst": "kg-38",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-102",
+      "dst": "kg-101",
+      "type": "CLAIM_TARGET",
+      "props": {}
+    },
+    {
+      "src": "kg-103",
+      "dst": "kg-104",
+      "type": "RELATED_TO",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-103",
+      "dst": "kg-105",
+      "type": "HAS_OPEN_CLAIM",
+      "props": {}
+    },
+    {
+      "src": "kg-105",
+      "dst": "kg-38",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-105",
+      "dst": "kg-104",
+      "type": "CLAIM_TARGET",
+      "props": {}
+    },
+    {
+      "src": "kg-106",
+      "dst": "kg-107",
+      "type": "RELATED_TO",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-106",
+      "dst": "kg-108",
+      "type": "HAS_OPEN_CLAIM",
+      "props": {}
+    },
+    {
+      "src": "kg-108",
+      "dst": "kg-38",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-108",
+      "dst": "kg-107",
+      "type": "CLAIM_TARGET",
+      "props": {}
+    },
+    {
+      "src": "kg-109",
+      "dst": "kg-18",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "A-A view upper holes"
+      }
+    },
+    {
+      "src": "kg-109",
+      "dst": "kg-111",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "main and top views"
+      }
+    },
+    {
+      "src": "kg-109",
+      "dst": "kg-110",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "BOM item 1 and STEP occurrence 0:1:1:1:1"
+      }
+    },
+    {
+      "src": "kg-109",
+      "dst": "kg-115",
+      "type": "HAS_MATING",
+      "props": {
+        "sigma_locator": "main and A-A views, items 1 and 4"
+      }
+    },
+    {
+      "src": "kg-109",
+      "dst": "kg-117",
+      "type": "HAS_MATING",
+      "props": {
+        "sigma_locator": "items 1 and 2"
+      }
+    },
+    {
+      "src": "kg-109",
+      "dst": "kg-128",
+      "type": "HAS_MATING",
+      "props": {
+        "sigma_locator": "main section, φ18H8/f7"
+      }
+    },
+    {
+      "src": "kg-109",
+      "dst": "kg-131",
+      "type": "HAS_MATING",
+      "props": {
+        "sigma_locator": "right end item 11"
+      }
+    },
+    {
+      "src": "kg-109",
+      "dst": "kg-137",
+      "type": "HAS_MATING",
+      "props": {
+        "sigma_locator": "left end item 5"
+      }
+    },
+    {
+      "src": "kg-109",
+      "dst": "kg-26",
+      "type": "JOINED_BY",
+      "props": {
+        "sigma_locator": "main and top views"
+      }
+    },
+    {
+      "src": "kg-109",
+      "dst": "kg-17",
+      "type": "HAS_PARAMETER",
+      "props": {
+        "sigma_locator": "A-A view upper holes"
+      }
+    },
+    {
+      "src": "kg-112",
+      "dst": "kg-111",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "main section, items 8 and 9"
+      }
+    },
+    {
+      "src": "kg-112",
+      "dst": "kg-114",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "BOM item 9 and STEP occurrence 0:1:1:1:2"
+      }
+    },
+    {
+      "src": "kg-112",
+      "dst": "kg-127",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "item 3 M10×1-5g6g; 螺母块零件图 matching threaded feature"
+      }
+    },
+    {
+      "src": "kg-112",
+      "dst": "kg-113",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "BOM item 9 and STEP occurrence 0:1:1:1:2"
+      }
+    },
+    {
+      "src": "kg-112",
+      "dst": "kg-125",
+      "type": "HAS_MATING",
+      "props": {
+        "sigma_locator": "item 3 M10×1-5g6g; 螺母块零件图 matching threaded feature"
+      }
+    },
+    {
+      "src": "kg-112",
+      "dst": "kg-128",
+      "type": "HAS_MATING",
+      "props": {
+        "sigma_locator": "main section, items 8 and 9"
+      }
+    },
+    {
+      "src": "kg-115",
+      "dst": "kg-20",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "front view note"
+      }
+    },
+    {
+      "src": "kg-115",
+      "dst": "kg-111",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "items 2 and 4"
+      }
+    },
+    {
+      "src": "kg-115",
+      "dst": "kg-116",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "BOM item 4 and STEP occurrence 0:1:1:1:3"
+      }
+    },
+    {
+      "src": "kg-115",
+      "dst": "kg-112",
+      "type": "HAS_MATING",
+      "props": {
+        "sigma_locator": "A-A and main section, items 4 and 9"
+      }
+    },
+    {
+      "src": "kg-115",
+      "dst": "kg-117",
+      "type": "HAS_MATING",
+      "props": {
+        "sigma_locator": "items 2 and 4"
+      }
+    },
+    {
+      "src": "kg-115",
+      "dst": "kg-125",
+      "type": "HAS_MATING",
+      "props": {
+        "sigma_locator": "A-A view, items 3 and 4"
+      }
+    },
+    {
+      "src": "kg-115",
+      "dst": "kg-19",
+      "type": "HAS_PARAMETER",
+      "props": {
+        "sigma_locator": "front view note"
+      }
+    },
+    {
+      "src": "kg-117",
+      "dst": "kg-16",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "A-A and main views"
+      }
+    },
+    {
+      "src": "kg-117",
+      "dst": "kg-111",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "items 2 and 10"
+      }
+    },
+    {
+      "src": "kg-117",
+      "dst": "kg-118",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "BOM item 2, occurrence A and STEP occurrence 0:1:1:1:4"
+      }
+    },
+    {
+      "src": "kg-117",
+      "dst": "kg-122",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "BOM item 2, occurrence B and STEP occurrence 0:1:1:1:7"
+      }
+    },
+    {
+      "src": "kg-117",
+      "dst": "kg-119",
+      "type": "HAS_MATING",
+      "props": {
+        "sigma_locator": "two countersunk holes per jaw plate; BOM item 10 quantity 4"
+      }
+    },
+    {
+      "src": "kg-117",
+      "dst": "kg-28",
+      "type": "JOINED_BY",
+      "props": {
+        "sigma_locator": "items 2 and 10"
+      }
+    },
+    {
+      "src": "kg-117",
+      "dst": "kg-21",
+      "type": "HAS_PARAMETER",
+      "props": {
+        "sigma_locator": "A-A and main views"
+      }
+    },
+    {
+      "src": "kg-119",
+      "dst": "kg-111",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "BOM item 10, occurrence D and STEP occurrence 0:1:1:1:9"
+      }
+    },
+    {
+      "src": "kg-119",
+      "dst": "kg-120",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "BOM item 10, occurrence A and STEP occurrence 0:1:1:1:5"
+      }
+    },
+    {
+      "src": "kg-119",
+      "dst": "kg-121",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "BOM item 10, occurrence B and STEP occurrence 0:1:1:1:6"
+      }
+    },
+    {
+      "src": "kg-119",
+      "dst": "kg-123",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "BOM item 10, occurrence C and STEP occurrence 0:1:1:1:8"
+      }
+    },
+    {
+      "src": "kg-119",
+      "dst": "kg-124",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "BOM item 10, occurrence D and STEP occurrence 0:1:1:1:9"
+      }
+    },
+    {
+      "src": "kg-125",
+      "dst": "kg-127",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "item 3"
+      }
+    },
+    {
+      "src": "kg-125",
+      "dst": "kg-126",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "BOM item 3 and STEP occurrence 0:1:1:1:10"
+      }
+    },
+    {
+      "src": "kg-125",
+      "dst": "kg-22",
+      "type": "HAS_PARAMETER",
+      "props": {
+        "sigma_locator": "item 3"
+      }
+    },
+    {
+      "src": "kg-128",
+      "dst": "kg-111",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "main section, items 8 and 9"
+      }
+    },
+    {
+      "src": "kg-128",
+      "dst": "kg-130",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "left-end φ4 cross hole matched with pin 4×20"
+      }
+    },
+    {
+      "src": "kg-128",
+      "dst": "kg-129",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "BOM item 8 and STEP occurrence 0:1:1:1:11"
+      }
+    },
+    {
+      "src": "kg-128",
+      "dst": "kg-131",
+      "type": "HAS_MATING",
+      "props": {
+        "sigma_locator": "right end items 8 and 11"
+      }
+    },
+    {
+      "src": "kg-128",
+      "dst": "kg-133",
+      "type": "HAS_MATING",
+      "props": {
+        "sigma_locator": "left end items 6 and 8"
+      }
+    },
+    {
+      "src": "kg-128",
+      "dst": "kg-135",
+      "type": "HAS_MATING",
+      "props": {
+        "sigma_locator": "left-end φ4 cross hole matched with pin 4×20"
+      }
+    },
+    {
+      "src": "kg-128",
+      "dst": "kg-137",
+      "type": "HAS_MATING",
+      "props": {
+        "sigma_locator": "left end items 5 and 8"
+      }
+    },
+    {
+      "src": "kg-128",
+      "dst": "kg-27",
+      "type": "JOINED_BY",
+      "props": {
+        "sigma_locator": "main section, items 8 and 9"
+      }
+    },
+    {
+      "src": "kg-131",
+      "dst": "kg-127",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "item 11"
+      }
+    },
+    {
+      "src": "kg-131",
+      "dst": "kg-132",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "BOM item 11 and STEP occurrence 0:1:1:1:12"
+      }
+    },
+    {
+      "src": "kg-131",
+      "dst": "kg-25",
+      "type": "HAS_PARAMETER",
+      "props": {
+        "sigma_locator": "item 11"
+      }
+    },
+    {
+      "src": "kg-133",
+      "dst": "kg-127",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "item 6 φ4 pin hole"
+      }
+    },
+    {
+      "src": "kg-133",
+      "dst": "kg-134",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "BOM item 6 and STEP occurrence 0:1:1:1:13"
+      }
+    },
+    {
+      "src": "kg-133",
+      "dst": "kg-135",
+      "type": "HAS_MATING",
+      "props": {
+        "sigma_locator": "item 6 pin hole φ4 matched with item 7 pin 4×20"
+      }
+    },
+    {
+      "src": "kg-133",
+      "dst": "kg-29",
+      "type": "JOINED_BY",
+      "props": {
+        "sigma_locator": "item 6 φ4 pin hole"
+      }
+    },
+    {
+      "src": "kg-133",
+      "dst": "kg-24",
+      "type": "HAS_PARAMETER",
+      "props": {
+        "sigma_locator": "item 6"
+      }
+    },
+    {
+      "src": "kg-135",
+      "dst": "kg-111",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "BOM item 7, circular-ring/screw left-end pin position and STEP occurrence 0:1:1:1:14"
+      }
+    },
+    {
+      "src": "kg-135",
+      "dst": "kg-136",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "BOM item 7, circular-ring/screw left-end pin position and STEP occurrence 0:1:1:1:14"
+      }
+    },
+    {
+      "src": "kg-137",
+      "dst": "kg-127",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "item 5"
+      }
+    },
+    {
+      "src": "kg-137",
+      "dst": "kg-138",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "BOM item 5 and STEP occurrence 0:1:1:1:15"
+      }
+    },
+    {
+      "src": "kg-137",
+      "dst": "kg-23",
+      "type": "HAS_PARAMETER",
+      "props": {
+        "sigma_locator": "item 5"
+      }
+    },
+    {
+      "src": "kg-139",
+      "dst": "kg-140",
+      "type": "HAS_ASSEMBLY",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-139",
+      "dst": "kg-141",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-110",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/固定钳身"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-113",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/螺母"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-116",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/活动钳身"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-118",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/护口板１"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-120",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/螺丝钉1"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-121",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/螺丝钉2"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-122",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/护口板2"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-123",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/螺丝钉3"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-124",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/螺丝钉4"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-126",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/螺钉"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-129",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/螺杆"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-132",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/垫圈"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-134",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/圆环"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-136",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/Backup of 圆杆"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-138",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/垫圈1"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-1",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/螺母"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-2",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/活动钳身"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-3",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/护口板１"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-4",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/螺丝钉1"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-5",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/螺丝钉2"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-6",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/护口板2"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-7",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/螺丝钉3"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-8",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/螺丝钉4"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-9",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/螺钉"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-10",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/螺杆"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-11",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/垫圈"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-12",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/圆环"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-13",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/Backup of 圆杆"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-14",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/垫圈1"
+      }
+    },
+    {
+      "src": "kg-140",
+      "dst": "kg-142",
+      "type": "HAS_COMPONENT",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/固定钳身"
+      }
+    },
+    {
+      "src": "kg-141",
+      "dst": "kg-141",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-141",
+      "dst": "kg-110",
+      "type": "CONTAINS",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-141",
+      "dst": "kg-113",
+      "type": "CONTAINS",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-141",
+      "dst": "kg-116",
+      "type": "CONTAINS",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-141",
+      "dst": "kg-118",
+      "type": "CONTAINS",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-141",
+      "dst": "kg-120",
+      "type": "CONTAINS",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-141",
+      "dst": "kg-121",
+      "type": "CONTAINS",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-141",
+      "dst": "kg-122",
+      "type": "CONTAINS",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-141",
+      "dst": "kg-123",
+      "type": "CONTAINS",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-141",
+      "dst": "kg-124",
+      "type": "CONTAINS",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-141",
+      "dst": "kg-126",
+      "type": "CONTAINS",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-141",
+      "dst": "kg-129",
+      "type": "CONTAINS",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-141",
+      "dst": "kg-132",
+      "type": "CONTAINS",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-141",
+      "dst": "kg-134",
+      "type": "CONTAINS",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-141",
+      "dst": "kg-136",
+      "type": "CONTAINS",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-141",
+      "dst": "kg-138",
+      "type": "CONTAINS",
+      "props": {
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-142",
+      "dst": "kg-110",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "虎钳装配体_complete/固定钳身"
+      }
+    },
+    {
+      "src": "kg-142",
+      "dst": "kg-141",
+      "type": "FROM_SOURCE",
+      "props": {
+        "locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-142",
+      "dst": "kg-110",
+      "type": "MAPS_TO",
+      "props": {
+        "sigma_locator": "虎钳装配体_complete/固定钳身"
+      }
+    },
+    {
+      "src": "kg-142",
+      "dst": "kg-1",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coplanar planar faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-142",
+      "dst": "kg-2",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-142",
+      "dst": "kg-3",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-142",
+      "dst": "kg-4",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-142",
+      "dst": "kg-5",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-142",
+      "dst": "kg-6",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-142",
+      "dst": "kg-7",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-142",
+      "dst": "kg-8",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-142",
+      "dst": "kg-10",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-142",
+      "dst": "kg-11",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-142",
+      "dst": "kg-12",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    },
+    {
+      "src": "kg-142",
+      "dst": "kg-14",
+      "type": "HAS_MATING",
+      "props": {
+        "description": "coaxial cylindrical faces detected from STEP geometry",
+        "sigma_locator": "<local-path>"
+      }
+    }
+  ]
+}

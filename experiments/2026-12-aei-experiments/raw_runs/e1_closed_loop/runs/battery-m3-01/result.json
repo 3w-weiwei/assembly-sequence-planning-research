@@ -1,0 +1,105 @@
+{
+  "case": "battery",
+  "arm": "M3",
+  "repeat": 1,
+  "time_utc": "2026-12-17T15:56:41.948341+00:00",
+  "iterations": [],
+  "status": "Blocked",
+  "schema_arrivals": 0,
+  "geometry_arrivals": 0,
+  "feedback_updates": 0,
+  "protocol_sources": [
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/protocol.json",
+      "sha256": "879c95edd9d5d25f484f400f548a28667c89740ea59934916d7e62b1897340ea",
+      "bytes": 945
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/prompt.json",
+      "sha256": "ae28ab5859f4a479b926536ac69d97b08f30767557a652415cb3425f91e817d5",
+      "bytes": 3064
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/batch.py",
+      "sha256": "baa0eb50ea9e398e4ac244376a72c87d49c9afc42ca21225d61fe9ce5e18fff0",
+      "bytes": 9012
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/assets.py",
+      "sha256": "3cab909819e0e3c7b266d4cc38ee6f1542c095be5ff0243ad102d9fee4bb268a",
+      "bytes": 7589
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/transport.py",
+      "sha256": "f99116a3219df6024e79ec045cc79d38ed75e27f863d6a591ddc202bc4fc8ac2",
+      "bytes": 6365
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/gates.py",
+      "sha256": "9fb349e48ba11b7ef322ff156ca5dc01a6324ae3d9c55f52940ffaf0f6f04b3a",
+      "bytes": 8065
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/geometry_engine.py",
+      "sha256": "413f54dbf46d30320c5d3d4b23e7d733c9c5f2e2ae2dd9dba3b19532b751b024",
+      "bytes": 3687
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/run_online.ps1",
+      "sha256": "fc3b22f63aaae73c76ba6ec9a79e7350b02b6132974d9a7e56d229ca8d972a6c",
+      "bytes": 1297
+    }
+  ],
+  "schema": {
+    "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/assembly_plan.schema.json",
+    "sha256": "578650bf3eaf11b4bc755c5e9ae187f049aa9e5c4b76befc7535c8d5e27ed2ca",
+    "bytes": 43394
+  },
+  "input_manifest": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/manifest.json",
+    "sha256": "310b8588cbe9e90dab0e39e090e23da3108b78f5dabfa5818c3919d721cfbdcd",
+    "bytes": 2398
+  },
+  "models": {
+    "status": 200,
+    "wall_s": 0.20300000003771856,
+    "models": [
+      {
+        "id": "deepseek-flash",
+        "name": "DeepSeek-V4.1-Flash",
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "text"
+        ]
+      },
+      {
+        "id": "deepseek-v4-pro",
+        "name": "DeepSeek-V4-Pro",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ]
+      }
+    ]
+  },
+  "reason": "No complete schema-valid candidate in allocated recovery",
+  "usage": {
+    "input": 165301,
+    "output": 30772,
+    "cache_hit": 58624,
+    "cache_miss": 106677
+  },
+  "uncertain_budget_reservations": {
+    "input": 0,
+    "output": 0
+  },
+  "http_attempts": 5,
+  "planning_http_attempts": 4,
+  "max_wall_s": 900,
+  "wall_s": 74.75
+}

@@ -1,0 +1,69 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "max_tokens": 256,
+    "stream": false,
+    "temperature": 0.0,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "message_summaries": [
+    {
+      "role": "user",
+      "content": {
+        "characters": 74,
+        "sha256": "6145424fa2abb01b5f259e95cdfaad71b50dc29caba2126eac0d2c5e020e0071"
+      },
+      "tool_call_count": 0
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_call_count": 1
+    },
+    {
+      "role": "tool",
+      "content": {
+        "characters": 8,
+        "sha256": "2646f2fff1a0131d63018cd3a6497b2a596c5aa8d1dc2b9cd72b456a49fcb3d2"
+      },
+      "tool_call_count": 0
+    }
+  ],
+  "tool_names": [
+    "lookup_marker"
+  ],
+  "request_body_sha256": "86177a2970fa7fc2984dcb2e5eef9eab90d81f7217c3dfc3573d24acc8ac36e0",
+  "http_status": 200,
+  "latency_to_headers_s": 0.37441270000999793,
+  "reply": {
+    "id": "9126075b-decd-4de8-8b06-12e1a4d5438d",
+    "object": "chat.completion",
+    "created": 1797521210,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "COBALT-4"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 346,
+      "completion_tokens": 5,
+      "total_tokens": 351,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 218
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "wall_s": 0.3744732000050135
+}

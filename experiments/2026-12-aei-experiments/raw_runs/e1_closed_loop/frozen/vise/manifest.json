@@ -1,0 +1,60 @@
+{
+  "case": "vise",
+  "step": {
+    "path": "data/raw/vise/虎钳装配体_complete.STEP",
+    "sha256": "b34293b60f71b9a9109d7fd783d3dc783dc6d238570a29592bbb96f81fe28879",
+    "bytes": 6598811
+  },
+  "preflight_input_manifest": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/input_manifest.json",
+    "sha256": "08dfe559b783dfc741def503987dfc37dba78b7ac6786c0ef0272565508b5849",
+    "bytes": 20200
+  },
+  "source_count": {
+    "设计说明书正文.pdf": 31
+  },
+  "entrypoints": [
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/assets.py",
+      "sha256": "3cab909819e0e3c7b266d4cc38ee6f1542c095be5ff0243ad102d9fee4bb268a",
+      "bytes": 7589
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/probe.py",
+      "sha256": "c4fefd7a948b1af8bacf84a1400f6ca7968abeca921c3b7a3a5882c9b5e315d4",
+      "bytes": 10333
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/cad-iso.png",
+      "sha256": "bf2ce6688d17502d0732a6b5ca30ddbec9b75cc7324c670a8f6be6b3c2f5f18a",
+      "bytes": 32519
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/cad.json",
+      "sha256": "82162b3a1a69e9b85e9f9b83955f17ab7802a6065780095ea5cd258fc98b9a7b",
+      "bytes": 51295
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/graph_read_only.json",
+      "sha256": "6be24dcbedb31fd51d5ebecc9d57b1c5143a39b997bf33bed8147d6fdc295afb",
+      "bytes": 2687
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/kg_projection.json",
+      "sha256": "57a36d742b883124c36680820dca469a1eed3e7dd64edefaf6c3a28c696f7ddc",
+      "bytes": 77172
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/source_drawings.json",
+      "sha256": "069f098cbe51e776a3f5505346eb5a289d927c74a5d02bc2c1a250ab9edd1973",
+      "bytes": 1644
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/source_text.json",
+      "sha256": "8aa0a1d824984df29ed87706c749093378d05e76b2f3d56a702de4b29e360c48",
+      "bytes": 54119
+    }
+  ]
+}

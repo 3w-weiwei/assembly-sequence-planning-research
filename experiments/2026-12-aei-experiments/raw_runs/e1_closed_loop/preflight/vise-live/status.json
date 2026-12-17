@@ -1,0 +1,88 @@
+{
+  "repo": "<repo>",
+  "case": "vise",
+  "kind": "fresh preflight",
+  "time_utc": "2026-12-17T15:26:47.268862+00:00",
+  "packages": {
+    "langchain-openai": "1.1.16",
+    "langgraph": "1.1.10",
+    "neo4j": "6.1.0",
+    "pydantic": "2.12.5"
+  },
+  "models": {
+    "status": 200,
+    "wall_s": 0.26816599996527657,
+    "catalog": {
+      "id": "deepseek-flash",
+      "name": "DeepSeek-V4.1-Flash",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ]
+    }
+  },
+  "structured": {
+    "ok": true,
+    "fixture": "aei-fixture",
+    "native_schema": "step-to-process/assembly-plan/v1"
+  },
+  "tool_roundtrip": {
+    "ok": true,
+    "name": "lookup_marker",
+    "fixture_return": "COBALT-4"
+  },
+  "cad": {
+    "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+    "tool": "cad_render_view",
+    "case_cache": {
+      "source.step": {
+        "sha256": "b34293b60f71b9a9109d7fd783d3dc783dc6d238570a29592bbb96f81fe28879",
+        "bytes": 6598811
+      },
+      "manifest.json": {
+        "sha256": "9f96293a8ed4cd6fbe01d0ac2921c7706e1a702c2f501bb65fe503f59da9e45f",
+        "bytes": 1111
+      },
+      "assembly.json": {
+        "sha256": "a9bf188921249288ae5a1f975d74a2a390c6db0ff997c444ddaeae561ac70032",
+        "bytes": 14403003
+      },
+      "thumbnail.svg": {
+        "sha256": "021e0974d94951d1f038f4cfd5f30ddb75f77171c61232e9b9ce9a802ad5682b",
+        "bytes": 2337
+      }
+    },
+    "view": "iso",
+    "parts": 15,
+    "wall_s": 5.849666699999943,
+    "png": {
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/preflight/vise-live/cad-23c608c5e9f3.png",
+        "sha256": "23c608c5e9f3f50d5d0206745a72f5c65ec8154c7488c9c146f5d2a415f6df2e",
+        "bytes": 85776
+      },
+      "sha256": "23c608c5e9f3f50d5d0206745a72f5c65ec8154c7488c9c146f5d2a415f6df2e",
+      "width": 640,
+      "height": 513,
+      "bytes": 85776
+    }
+  },
+  "vision": {
+    "ok": true,
+    "expected": "mechanical_vise",
+    "response": {
+      "category": "mechanical_vise",
+      "cue": "threaded screw with a jaw and mounting holes"
+    }
+  },
+  "graph": {
+    "port": 17687,
+    "access": "READ",
+    "queries": {},
+    "error_type": "ServiceUnavailable",
+    "wall_s": 2.050673000048846
+  }
+}
