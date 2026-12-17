@@ -1,0 +1,16 @@
+{
+  "initial": "Rejected",
+  "category": "TN",
+  "evidence_valid": true,
+  "geometry": "Rejected",
+  "scope": "full",
+  "wall_s": 0.0,
+  "measurement_reused": true,
+  "repair": {
+    "path_status": "Accepted",
+    "native_evidence_valid": false,
+    "terminal": "Held",
+    "reason": "Split from the rigid group on first-collision evidence; deferred motions remain unverified.",
+    "elapsed_s": 6.469000000040978
+  }
+}

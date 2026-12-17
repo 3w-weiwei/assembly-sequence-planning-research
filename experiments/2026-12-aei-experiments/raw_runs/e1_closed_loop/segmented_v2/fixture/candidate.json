@@ -1,0 +1,194 @@
+{
+  "schema_version": "step-to-process/assembly-plan/v1",
+  "project_id": "synthetic-contract-v2",
+  "part_analyses": [
+    {
+      "part_id": "part-A"
+    },
+    {
+      "part_id": "part-B"
+    },
+    {
+      "part_id": "part-C"
+    }
+  ],
+  "sequence_steps": [
+    {
+      "step_id": "S1",
+      "label": "Place plain block on workstation fixture",
+      "operation": "Place plain block on workstation fixture",
+      "process_primitive": "loading",
+      "interface_spec": {
+        "process_primitive": "loading",
+        "base_part_ids": [
+          "part-A"
+        ],
+        "moving_part_ids": [],
+        "expected_contact_or_mate": null,
+        "field_evidence_ids": {
+          "prim": [
+            "D1"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "D1"
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S2",
+      "label": "Insert plain pin into plain block",
+      "operation": "Insert plain pin into plain block",
+      "process_primitive": "pin_insertion",
+      "interface_spec": {
+        "process_primitive": "pin_insertion",
+        "base_part_ids": [
+          "part-A"
+        ],
+        "moving_part_ids": [
+          "part-B"
+        ],
+        "expected_contact_or_mate": null,
+        "field_evidence_ids": {
+          "prim": [
+            "D1"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "D1"
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S3",
+      "label": "Mount plain cap onto plain pin",
+      "operation": "Mount plain cap onto plain pin",
+      "process_primitive": "cover_closure",
+      "interface_spec": {
+        "process_primitive": "cover_closure",
+        "base_part_ids": [
+          "part-A",
+          "part-B"
+        ],
+        "moving_part_ids": [
+          "part-C"
+        ],
+        "expected_contact_or_mate": null,
+        "field_evidence_ids": {
+          "prim": [
+            "D1"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "D1"
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    }
+  ],
+  "constraint_dag": {
+    "nodes": [
+      {
+        "node_id": "S1",
+        "label": "Place plain block on workstation fixture"
+      },
+      {
+        "node_id": "S2",
+        "label": "Insert plain pin into plain block"
+      },
+      {
+        "node_id": "S3",
+        "label": "Mount plain cap onto plain pin"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "E1",
+        "source": "S1",
+        "target": "S2",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "source_rule": null,
+        "rationale": "D1 documents placing the block before inserting the pin.",
+        "evidence_ids": [
+          "D1"
+        ]
+      },
+      {
+        "edge_id": "E2",
+        "source": "S2",
+        "target": "S3",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "source_rule": null,
+        "rationale": "D1 documents inserting the pin before mounting its cap.",
+        "evidence_ids": [
+          "D1"
+        ]
+      },
+      {
+        "edge_id": "E3",
+        "source": "S1",
+        "target": "S3",
+        "dependency_type": "kg_process_precedence",
+        "constraint_strength": "soft",
+        "is_hard_constraint": false,
+        "source_rule": null,
+        "rationale": "Transitive ordering from the documented block-then-pin-then-cap sequence.",
+        "evidence_ids": [
+          "D1"
+        ]
+      }
+    ]
+  },
+  "evidence_trace": [
+    {
+      "evidence_id": "D1",
+      "source_tool": "fixture",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "synthetic instructions line 1",
+      "source_locator": "synthetic instructions line 1"
+    }
+  ],
+  "knowledge_gaps": [
+    {
+      "gap_id": "G1",
+      "target": "plan",
+      "reason": "No case data; D1 is a synthetic experiment documenting only the block, pin, and cap order."
+    }
+  ]
+}

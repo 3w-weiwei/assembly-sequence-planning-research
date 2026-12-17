@@ -1,5 +1,55 @@
 # AEI E1–E4 Windows 阶段报告
 
+## 接续结果 · 紧凑分段协议
+
+接续自 `8de60132c2b7425dd23028c0c09e4d75d4f2f2ee`。整包试验保留于下文及原始目录。新协议下双方首轮均停在严格骨架校验。E1 扩批暂停，独立 E2 四模式与 E3 五路径实测已完成，E4 证据沿用前次核验内容。
+
+| 案例 | 条件 | 执行 n/计划 n | 终态 | Schema / EvidenceGate / GeoGate / 反馈 | 覆盖 | 请求 | 输入 / 输出 Token | 壁钟 s |
+| --- | --- | ---: | --- | --- | --- | ---: | ---: | ---: |
+| 虎钳 | B1 | 0/3 | 未运行 | — | — | — | — | — |
+| 虎钳 | B2 | 0/3 | 未运行 | — | — | — | — | — |
+| 虎钳 | M3 | 1/3 | Blocked | 0 / 0 / 0 / 0 | 未测 | 5 | 141,328 / 10,026 | 38.484 |
+| 电池 | B1 | 0/3 | 未运行 | — | — | — | — | — |
+| 电池 | B2 | 0/3 | 未运行 | — | — | — | — | — |
+| 电池 | M3 | 1/3 | Blocked | 0 / 0 / 0 / 0 | 未测 | 5 | 160,305 / 12,385 | 45.250 |
+
+`deepseek-flash`（官方 V4.1-Flash-1214，温度 0，关闭 thinking）10 次请求均 HTTP 200。四次骨架回复均完整结束，电池 KRA 的单次中间回复在 4,000 Token 截断。两案初稿都含未登记取证引用。虎钳恢复稿在 `S4` 把 `node-13` 写成 `node13`，电池恢复稿重复提交六组有向边。冻结的单次纠错用完后停批，原稿和纠错稿保留；两案未进入属性分段生成或真值门判断。条件门到达率均为 0/1，`n=1` 的样本方差与未触发的修复及覆盖均无可用观测。新两次合计 301,633 输入、22,411 输出 Token，估费 US$0.0303–0.0606。两代实跑费用合计约 US$0.0984–0.1968，额外两次合成样例约 US$0.00044–0.00089。未启动其他在线重复或切换模型。[新配置与锁](raw_runs/e1_closed_loop/segmented_v2/lock.json) · [虎钳轨迹](raw_runs/e1_closed_loop/segmented_v2/runs/vise-m3-01/result.json) · [电池轨迹](raw_runs/e1_closed_loop/segmented_v2/runs/battery-m3-01/result.json)
+
+实跑前两套回环图库的遥测设置已复查，独立重取了两案真实 CAD 截图，电池按尺寸自适应取景。共同输入与前次清单哈希一致。分段合成样例通过标准 Schema，捕获非法引用和缺段，并由原生 EvidenceGate 返回七项实际问题。OCC 7.9.0 使用现有 Boolean 路径算法在合成方块的终态记录约 1 mm³ 重叠。合成调用单列，不纳入案例重复。[合成模型结果](raw_runs/e1_closed_loop/segmented_v2/fixture/result.json) · [合成 OCC](raw_runs/e1_closed_loop/segmented_v2/synthetic_occ.json)
+
+### E2 配对门控
+
+同一组 13 个候选在四模式下实测。两项合法范围分别为虎钳登记路径下的修订方案和电池前五步。TP 为合法范围放行，TN 为非法范围拦截或暂缓，FP 为非法范围放行，FN 为合法范围拦截或暂缓。下表只含初始判定。[冻结候选与真值](raw_runs/e2_paired_ablation/batch_v1/manifest.json) · [逐候选结果](raw_runs/e2_paired_ablation/batch_v1/results.json)
+
+| 模式 | TP | TN | FP | FN |
+| --- | ---: | ---: | ---: | ---: |
+| R0 无门 | 2 | 0 | 11 | 0 |
+| R1 几何门 | 2 | 2 | 9 | 0 |
+| R2 证据门 | 2 | 0 | 11 | 0 |
+| R3 双门 | 2 | 2 | 9 | 0 |
+
+两案分别调用各自原生 EvidenceGate。该组编辑保留原有引用和置信度，原生门未识别遗漏、错绑、重复和造值等语义变更。两项实际几何拦截为虎钳 +X 三件预装及电池 S6 名义终态。−Z 先装螺钉场景的完整 61 样本未观察到正交叠，未证实预登记的物理前置阻挡，按原预期计为初始 FP。+X 依据螺母块的首碰反馈拆出该件，剩余刚体重新采样通过。拆出件的引入路径尚未验证，修订后原生证据门也未通过，R3 修复尝试 1、局部路径通过 1、整案放行 0。E2 对完全同路径的几何观察复用 E3 新测并记录来源，−Z 和修后路径另算；电池 S6 不改设计或终态。两项许可仍受对应离散路径和案例范围限制。[+X 修后记录](raw_runs/e2_paired_ablation/batch_v1/vise_plus_x_aggregate/R3/trial.json) · [−Z 实测](raw_runs/e2_paired_ablation/batch_v1/vise_minus_z_blocker/R1/geometry/gate.json)
+
+### E3 新测五路径
+
+OCCT 7.9.0 各路径只计算一次半步联合网格，保留全部未阈值过滤的逐对布尔量。复算三种网格 × 三档体积阈值共 45 行，五条路径各 9/9 判定一致，布尔失败 0。1.0 mm 半步相位保留物理起点和终点，OCCT 默认 fuzzy 独立于三档过滤阈值。[逐路径及阈值复算](raw_runs/e3_geo_sensitivity/sensitivity.csv)
+
+| 路径 | 判定 | 联合采样 | 首碰剩余位置 mm（基准 / 半步网格） | 峰值 mm³（基准 / 相位变更） | 新测 s |
+| --- | --- | ---: | --- | --- | ---: |
+| V-G1 | Rejected | 321 | 74 / 74.5，`node-2` 对 `node-3` | 4403.5103 / 4403.3225 | 43.114 |
+| V-G3 | Accepted | 321 | 无 | 0 / 0 | 17.817 |
+| V-G4a | Accepted | 121 | 无 | 0 / 0 | 10.911 |
+| B-G1-S5 | Accepted | 61 | 无 | 0 / 0 | 0.249 |
+| B-G1-S6 | Rejected | 61 | 0 / 0，`node-21` 对 `node-3` 至 `node-13` | 531.6604 / 531.6604 | 0.526 |
+
+V-G1 的 0.5 mm 网格峰值与基准一致，半步相位峰值差 −0.1878 mm³。电池 S6 在名义终态的 531.6604 mm³ 与 P2 口径相符，保持工程待核。E3 是独立 OCC 几何取证，不能代替两案 E1 零到达所缺的候选门控。[E3 机器读结果](raw_runs/e3_geo_sensitivity/sensitivity.json)
+
+### 接续复算
+
+配置名与本机路径沿用预检角色名。在对应 Python 环境使用 `-B -X utf8`。按案例分别设置原生 Harness 的 `PYTHONPATH`，`paired.py evidence-only --case <case>` 可复核 R2，`paired.py run` 将 R0/R1/R3 与相同输入配对。OCC 运行前配置 7.9.0 环境与 `AEI_OCC_ROOT`；`checkpoint.py --check` 从保存的逐对值重算。总入口为 `verify_delivery.py --check`。E1 本次已暂停扩批，密封文件保留供获授权接续。
+
+## 历史首轮 · 整包协议
+
 2026-12-18。基线 `70e5a8c00537308028f475a0569caf6c6d125467`，分支 `exp/2026-12-aei-experiments`。两案 M3 首轮均因候选输出截断，恢复后仍未形成合法 JSON，按批准的关口停止在线扩批。E4 离线来源审计和盲评 CSV 已交付。这里记录已执行试验和待执行模块的实际范围。
 
 ## E1 两案 M3 首轮

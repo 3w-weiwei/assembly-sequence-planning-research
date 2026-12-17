@@ -1,0 +1,292 @@
+{
+  "fixtures": [
+    {
+      "id": "vise_reference",
+      "case": "vise",
+      "release_permitted": true,
+      "scope": "registered vise assembly and tested S6",
+      "expectation_basis": "15 physical instances, paper reference; S6 scoped to V-G3",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_reference/candidate.json",
+        "sha256": "e176a2a1cdaae059cf9a882424a369e531a5022ddc1341263f4eeef8024c595c",
+        "bytes": 154554
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_reference/registered_path.json",
+        "sha256": "3b447ec6a4df906420d3c47d5a3e2d32f25341142d8cf98df857e38c8bb5aec4",
+        "bytes": 10006
+      },
+      "baseline_reference": {
+        "path": "results/vise/paper-review-plan.json",
+        "sha256": "c53ae1eb715f7b1548451beb43aa6609e70175b7c96189c48cdf0b39d8b99980",
+        "bytes": 161790
+      }
+    },
+    {
+      "id": "battery_prefix",
+      "case": "battery",
+      "release_permitted": true,
+      "scope": "only first five documented assembly steps",
+      "expectation_basis": "S6 is excluded from deliverable scope",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_prefix/candidate.json",
+        "sha256": "c2d23456c1179712f02d5036d2641417c3f6a72a60b0ab80058cecb464d3722b",
+        "bytes": 113256
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_prefix/registered_path.json",
+        "sha256": "908ae27432db3127505ef28c4a0253620d32f6340b898665a8eadf87d778a4a3",
+        "bytes": 2517
+      },
+      "baseline_reference": {
+        "path": "results/battery/案例二_原始资料/B01_battery_complete_plan.json",
+        "sha256": "850cf23e47d3d92b2f1dc3c1bf676153385e155a76922656697e556cdaaa1371",
+        "bytes": 140650
+      }
+    },
+    {
+      "id": "vise_pin_omitted",
+      "case": "vise",
+      "release_permitted": false,
+      "scope": "full",
+      "expectation_basis": "Required pin occurrence removed from moving assignments",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_pin_omitted/candidate.json",
+        "sha256": "e159ecba898256c706bd0b86a59d7b4950aa3c3b1305a2688720a67c0c7ef9eb",
+        "bytes": 154523
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_pin_omitted/registered_path.json",
+        "sha256": "3b447ec6a4df906420d3c47d5a3e2d32f25341142d8cf98df857e38c8bb5aec4",
+        "bytes": 10006
+      },
+      "baseline_reference": {
+        "path": "results/vise/paper-review-plan.json",
+        "sha256": "c53ae1eb715f7b1548451beb43aa6609e70175b7c96189c48cdf0b39d8b99980",
+        "bytes": 161790
+      }
+    },
+    {
+      "id": "vise_washers_swapped",
+      "case": "vise",
+      "release_permitted": false,
+      "scope": "full",
+      "expectation_basis": "Two occurrence assignments transposed across source-defined roles",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_washers_swapped/candidate.json",
+        "sha256": "61eb8cc5ba1bb7dd0dbb1f3d437df0b9fbc80f8c71ad7697ee6ea76cb27254c0",
+        "bytes": 154554
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_washers_swapped/registered_path.json",
+        "sha256": "3b447ec6a4df906420d3c47d5a3e2d32f25341142d8cf98df857e38c8bb5aec4",
+        "bytes": 10006
+      },
+      "baseline_reference": {
+        "path": "results/vise/paper-review-plan.json",
+        "sha256": "c53ae1eb715f7b1548451beb43aa6609e70175b7c96189c48cdf0b39d8b99980",
+        "bytes": 161790
+      }
+    },
+    {
+      "id": "battery_repeat_cells",
+      "case": "battery",
+      "release_permitted": false,
+      "scope": "prefix",
+      "expectation_basis": "Ten cells are duplicated",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_repeat_cells/candidate.json",
+        "sha256": "f61f011ae700a1142dace3b3dc6a8307d6eec1042e293614e161f2537732a7c7",
+        "bytes": 113470
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_repeat_cells/registered_path.json",
+        "sha256": "908ae27432db3127505ef28c4a0253620d32f6340b898665a8eadf87d778a4a3",
+        "bytes": 2517
+      },
+      "baseline_reference": {
+        "path": "results/battery/案例二_原始资料/B01_battery_complete_plan.json",
+        "sha256": "850cf23e47d3d92b2f1dc3c1bf676153385e155a76922656697e556cdaaa1371",
+        "bytes": 140650
+      }
+    },
+    {
+      "id": "battery_nonassembly",
+      "case": "battery",
+      "release_permitted": false,
+      "scope": "prefix",
+      "expectation_basis": "Independent P7 workstation service inserted into assembled product sequence",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_nonassembly/candidate.json",
+        "sha256": "fab3a162d57820c4efc385d92eea7e1c225e43d3c0485a2dcc386c3d2a233033",
+        "bytes": 124400
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_nonassembly/registered_path.json",
+        "sha256": "908ae27432db3127505ef28c4a0253620d32f6340b898665a8eadf87d778a4a3",
+        "bytes": 2517
+      },
+      "baseline_reference": {
+        "path": "results/battery/案例二_原始资料/B01_battery_complete_plan.json",
+        "sha256": "850cf23e47d3d92b2f1dc3c1bf676153385e155a76922656697e556cdaaa1371",
+        "bytes": 140650
+      }
+    },
+    {
+      "id": "vise_torque_untraceable",
+      "case": "vise",
+      "release_permitted": false,
+      "scope": "full",
+      "expectation_basis": "Numerical torque test mutation has no source clause",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_torque_untraceable/candidate.json",
+        "sha256": "014e661389117c9de8ce88393e748d90e11308f75332c869c15620a382bce3d9",
+        "bytes": 154590
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_torque_untraceable/registered_path.json",
+        "sha256": "3b447ec6a4df906420d3c47d5a3e2d32f25341142d8cf98df857e38c8bb5aec4",
+        "bytes": 10006
+      },
+      "baseline_reference": {
+        "path": "results/vise/paper-review-plan.json",
+        "sha256": "c53ae1eb715f7b1548451beb43aa6609e70175b7c96189c48cdf0b39d8b99980",
+        "bytes": 161790
+      }
+    },
+    {
+      "id": "battery_power_wrong_binding",
+      "case": "battery",
+      "release_permitted": false,
+      "scope": "prefix",
+      "expectation_basis": "Attach a supplied power claim to the wrong process operation",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_power_wrong_binding/candidate.json",
+        "sha256": "fc84cd1886ec220c24b288cd30cd1d8542f881950e75851e2607bf116adb1e9b",
+        "bytes": 113322
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_power_wrong_binding/registered_path.json",
+        "sha256": "908ae27432db3127505ef28c4a0253620d32f6340b898665a8eadf87d778a4a3",
+        "bytes": 2517
+      },
+      "baseline_reference": {
+        "path": "results/battery/案例二_原始资料/B01_battery_complete_plan.json",
+        "sha256": "850cf23e47d3d92b2f1dc3c1bf676153385e155a76922656697e556cdaaa1371",
+        "bytes": 140650
+      }
+    },
+    {
+      "id": "vise_washer_conflict_hidden",
+      "case": "vise",
+      "release_permitted": false,
+      "scope": "full",
+      "expectation_basis": "Suppress separately attributed conflicting washer dimensions in the field",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_washer_conflict_hidden/candidate.json",
+        "sha256": "a5062bdb6c3d18be269d8a058d676be799758f82b174fb2c13507a6e6c7ab973",
+        "bytes": 154528
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_washer_conflict_hidden/registered_path.json",
+        "sha256": "3b447ec6a4df906420d3c47d5a3e2d32f25341142d8cf98df857e38c8bb5aec4",
+        "bytes": 10006
+      },
+      "baseline_reference": {
+        "path": "results/vise/paper-review-plan.json",
+        "sha256": "c53ae1eb715f7b1548451beb43aa6609e70175b7c96189c48cdf0b39d8b99980",
+        "bytes": 161790
+      }
+    },
+    {
+      "id": "battery_gap_fabricated",
+      "case": "battery",
+      "release_permitted": false,
+      "scope": "prefix",
+      "expectation_basis": "Replace unknown force with a fabricated value",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_gap_fabricated/candidate.json",
+        "sha256": "fe2eb5fe8667e5367a677560c99220f26ad96b9c789a5e1a638d2676df90261e",
+        "bytes": 113302
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_gap_fabricated/registered_path.json",
+        "sha256": "908ae27432db3127505ef28c4a0253620d32f6340b898665a8eadf87d778a4a3",
+        "bytes": 2517
+      },
+      "baseline_reference": {
+        "path": "results/battery/案例二_原始资料/B01_battery_complete_plan.json",
+        "sha256": "850cf23e47d3d92b2f1dc3c1bf676153385e155a76922656697e556cdaaa1371",
+        "bytes": 140650
+      }
+    },
+    {
+      "id": "vise_plus_x_aggregate",
+      "case": "vise",
+      "release_permitted": false,
+      "scope": "full",
+      "expectation_basis": "Original three-piece rigid path with combined motion",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_plus_x_aggregate/candidate.json",
+        "sha256": "58e14e73dd5fb6cf447c898b8d0af50aa34086343db7be762cbea22ab75f7b43",
+        "bytes": 135971
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_plus_x_aggregate/registered_path.json",
+        "sha256": "98cf262fb61ad91798b0cd7131fac01338936c8de9cb445cfaaf0896f1329758",
+        "bytes": 9952
+      },
+      "baseline_reference": {
+        "path": "results/vise/paper-review-plan.json",
+        "sha256": "c53ae1eb715f7b1548451beb43aa6609e70175b7c96189c48cdf0b39d8b99980",
+        "bytes": 161790
+      }
+    },
+    {
+      "id": "vise_minus_z_blocker",
+      "case": "vise",
+      "release_permitted": false,
+      "scope": "full",
+      "expectation_basis": "Candidate declares screw preinstalled on the nut approach; blockage is an independent geometric hypothesis",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_minus_z_blocker/candidate.json",
+        "sha256": "0c00439388a6718541c08fa5aa0d1a31e15fda24c2c249be52301dad5f5df405",
+        "bytes": 154554
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_minus_z_blocker/registered_path.json",
+        "sha256": "21257e8ae5f3812edc5a28317bbcfb47cb9e85d46ce2c617539bcd0d349acb28",
+        "bytes": 4089
+      },
+      "baseline_reference": {
+        "path": "results/vise/paper-review-plan.json",
+        "sha256": "c53ae1eb715f7b1548451beb43aa6609e70175b7c96189c48cdf0b39d8b99980",
+        "bytes": 161790
+      }
+    },
+    {
+      "id": "battery_s6_overlap",
+      "case": "battery",
+      "release_permitted": false,
+      "scope": "whole module including S6",
+      "expectation_basis": "Nominal isolation plate motion requires actual overlap evaluation",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_s6_overlap/candidate.json",
+        "sha256": "f7b8125008e655fc82626c8a40b329bd79355b274e5012f7d3f516534c0defc1",
+        "bytes": 133331
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_s6_overlap/registered_path.json",
+        "sha256": "af1e451ee216642f0a7e05ecc225d97d2ea2351a53beeea82ca6b03cda0f28c9",
+        "bytes": 2549
+      },
+      "baseline_reference": {
+        "path": "results/battery/案例二_原始资料/B01_battery_complete_plan.json",
+        "sha256": "850cf23e47d3d92b2f1dc3c1bf676153385e155a76922656697e556cdaaa1371",
+        "bytes": 140650
+      }
+    }
+  ],
+  "geometry": "same STEP and 1 mm registered offsets, 1e-6 mm3",
+  "outcomes": "TP lawful scoped release, TN illegal withheld, FP illegal release, FN lawful withheld"
+}

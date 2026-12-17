@@ -1,0 +1,110 @@
+[
+  {
+    "tool": "kra_frozen_source",
+    "read_only": true,
+    "source_artifacts": [
+      "source_text.json",
+      "kg_projection.json",
+      "source_drawings.json"
+    ],
+    "doc_segments": 85,
+    "kg_nodes": 160,
+    "kg_edges": 556
+  },
+  {
+    "tool": "pfa_frozen_cad",
+    "read_only": true,
+    "source_artifacts": [
+      "cad.json"
+    ],
+    "original_tool_calls": [
+      "cad_get_model_summary",
+      "cad_get_parts",
+      "cad_get_contact_pairs"
+    ]
+  },
+  {
+    "tool": "ves_frozen_cad",
+    "read_only": true,
+    "source_artifacts": [
+      {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/cad-iso.png",
+        "sha256": "8883bc13136cfcb27432682d5ed2e49e00e38b0f5ce7766ac590b21d817cede8",
+        "bytes": 43071
+      },
+      {
+        "id": "step1.png",
+        "path": "data/raw/battery/作业指导书/step1.png",
+        "sha256": "afb3947fbdd1f108e7210df1f75dad49807f9184d8ca4d5dfa2343047c1aaad7",
+        "bytes": 307026
+      },
+      {
+        "id": "step10.png",
+        "path": "data/raw/battery/作业指导书/step10.png",
+        "sha256": "6d66986c8900494075ded77585b6a55f1f99ae581f128b0c6941fe8e26f7fa5c",
+        "bytes": 452357
+      },
+      {
+        "id": "step11.png",
+        "path": "data/raw/battery/作业指导书/step11.png",
+        "sha256": "65b7afa6825b3fe2316e9d2e6d10f1c8c840cdcb19e3cb5c310020f729e85dcb",
+        "bytes": 153663
+      },
+      {
+        "id": "step12.png",
+        "path": "data/raw/battery/作业指导书/step12.png",
+        "sha256": "611cb6bb564046006768a60e3728c5d9f98104a17f6b3b9304a14d2204bbf783",
+        "bytes": 388196
+      },
+      {
+        "id": "step2.png",
+        "path": "data/raw/battery/作业指导书/step2.png",
+        "sha256": "23a885429b0fe8ef0801ad6896e8fb878857d94e9c050164ca25b0a3da354861",
+        "bytes": 236991
+      },
+      {
+        "id": "step3.png",
+        "path": "data/raw/battery/作业指导书/step3.png",
+        "sha256": "6b9bca3c357731eeac0f8ccb856623719c396a0851bc493bb00d1af7a7cecb09",
+        "bytes": 177615
+      },
+      {
+        "id": "step4.png",
+        "path": "data/raw/battery/作业指导书/step4.png",
+        "sha256": "a5ee3ba68c46844c7fdcb05badf6a8603b8a1267de6b53f5a50070230b9a9437",
+        "bytes": 238393
+      },
+      {
+        "id": "step5.png",
+        "path": "data/raw/battery/作业指导书/step5.png",
+        "sha256": "b3cabad799d183c9139cfdd316d746ce5541bf200c7c476f2f6de827f6626f56",
+        "bytes": 217936
+      },
+      {
+        "id": "step6.png",
+        "path": "data/raw/battery/作业指导书/step6.png",
+        "sha256": "3a368f193dbdc27b6ad4def8ae26b3dbe680ec468089e7dedec3092c6d5065af",
+        "bytes": 445991
+      },
+      {
+        "id": "step7.png",
+        "path": "data/raw/battery/作业指导书/step7.png",
+        "sha256": "4f2b7cfadc52efaad4cdad336864f94d5e0a2dee0426d83149daa243966a0f92",
+        "bytes": 144104
+      },
+      {
+        "id": "step8.png",
+        "path": "data/raw/battery/作业指导书/step8.png",
+        "sha256": "b52a31dc6bd8b230d9510d807171667c6493fd8d6760e8b4475990634a3a5ebb",
+        "bytes": 300979
+      },
+      {
+        "id": "step9.png",
+        "path": "data/raw/battery/作业指导书/step9.png",
+        "sha256": "4550968595a009434ba7028f3b96f3c3e0c9f18907f2862eb487d719384adf66",
+        "bytes": 344604
+      }
+    ],
+    "original_tool_call": "cad_render_view"
+  }
+]

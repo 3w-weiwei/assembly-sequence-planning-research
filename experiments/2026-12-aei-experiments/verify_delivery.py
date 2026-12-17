@@ -14,6 +14,8 @@ import sys
 ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parents[1]
 E1 = ROOT / 'raw_runs/e1_closed_loop'
+V2 = E1 / 'segmented_v2'
+E2 = ROOT / 'raw_runs/e2_paired_ablation/batch_v1'
 E3 = ROOT / 'raw_runs/e3_geo_sensitivity'
 E4 = ROOT / 'raw_runs/e4_audit_and_blind_pack'
 BASE = '70e5a8c00537308028f475a0569caf6c6d125467'
@@ -105,6 +107,66 @@ def result_dict(values):
     return {key: values[key] for key in ('input', 'output', 'cache_hit', 'cache_miss')}
 
 
+def continued_metrics():
+    totals = Counter()
+    cases = []
+    for item in read(V2 / 'lock.json')['files']:
+        verify_ref(item)
+    for case in ('vise', 'battery'):
+        folder = V2 / 'runs' / f'{case}-m3-01'
+        row = read(folder / 'result.json')
+        assert row['status'] == 'Blocked' and not (row['iterations'] or row['schema_arrivals'] or row['geometry_arrivals'])
+        for key in ('input_manifest', 'protocol_lock'):
+            verify_ref(row[key])
+        traces = [read(path) for path in sorted((folder / 'http').glob('*.json'))]
+        assert len(traces) == row['http_attempts'] == 5
+        usage = Counter()
+        finish_reasons = Counter()
+        for trace in traces:
+            assert trace['http_status'] == 200 and trace['response']['model'] == 'deepseek-flash'
+            assert trace['request']['temperature'] == 0 and trace['request']['thinking'] == {'type': 'disabled'}
+            finish = trace['response']['choices'][0]['finish_reason']
+            finish_reasons[finish] += 1
+            if trace['stage'] == 'planning_skeleton':
+                assert finish == 'stop'
+            u = trace['response']['usage']
+            usage.update(dict(input=u['prompt_tokens'], output=u['completion_tokens'], cache_hit=u['prompt_cache_hit_tokens'], cache_miss=u['prompt_cache_miss_tokens']))
+        assert result_dict(usage) == row['usage']
+        totals.update(usage)
+        errors = [read(path)['error'] for path in sorted((folder / 'candidate-00').glob('*-error.json'))]
+        assert len(errors) == 2
+        cases.extend([{'case': case, 'arm': arm, 'actual_n': 0, 'planned_n': 3} for arm in ('B1', 'B2')])
+        cases.append({'case': case, 'arm': 'M3', 'actual_n': 1, 'planned_n': 3, 'sample_variance': None, 'run': row,
+                      'errors': errors, 'request_finish_reasons': dict(finish_reasons)})
+    fee = (totals['cache_hit']*.003 + totals['cache_miss']*.15 + totals['output']*.60) / 1_000_000
+    fixture = read(V2 / 'fixture/result.json')
+    assert fixture['passed'] and len(fixture['rejected_mutations']) == 2
+    assert read(V2 / 'synthetic_occ.json')['status'] == 'Rejected'
+    return {'conditions': cases, 'attention': 'both new independent M3 repeats stopped at the locked wire contract',
+            'usage': result_dict(totals), 'offpeak_peak_usd': [fee, 2*fee], 'synthetic_fixture': fixture}
+
+
+def offline_metrics():
+    fixtures = read(E2 / 'manifest.json')['fixtures']
+    assert len(fixtures) == 13 and sum(f['release_permitted'] for f in fixtures) == 2
+    for fixture in fixtures:
+        for key in ('candidate', 'path', 'baseline_reference'):
+            verify_ref(fixture[key])
+    e2 = {'status': 'evidence_mode_executed', 'freeze_count': len(fixtures)}
+    records = [row for case in ('vise','battery') for row in read(E2 / f'R2_{case}_results.json')['records']]
+    assert {row['fixture'] for row in records} == {row['id'] for row in fixtures}
+    e2['native_R2_confusion'] = dict(Counter(row['classification'] for row in records))
+    if (E2 / 'results.json').exists():
+        paired = read(E2 / 'results.json')
+        e2.update(status='paired_executed', results=paired)
+        assert len(paired['fixtures']) == 13
+        for mode, matrix in paired['confusion'].items():
+            assert matrix == dict(Counter(item['trials'][mode]['category'] for item in paired['fixtures']))
+    rows = read(E3 / 'sensitivity.json')
+    assert len(rows['rows']) == 45
+    return e2, rows
+
+
 def metrics():
     groups = collect()
     tokens = verify_pilots(groups)
@@ -113,7 +175,8 @@ def metrics():
     files = []
     for path in sorted(ROOT.rglob('*')):
         relative = path.relative_to(ROOT)
-        if set(relative.parts) & {'runtime', '__pycache__', 'node_modules'} or relative.name in ('metrics_summary.json', 'remote_verification.json'):
+        if (set(relative.parts) & {'runtime', '__pycache__', 'node_modules'} or any(part.endswith('.tmp') for part in relative.parts)
+                or relative.name in ('metrics_summary.json', 'remote_verification.json')):
             continue
         if not path.is_file():
             continue
@@ -121,11 +184,11 @@ def metrics():
         if path.suffix in ('.json', '.jsonl', '.csv', '.md'):
             assert not SENSITIVE.search(path.read_text(encoding='utf-8-sig')), relative.as_posix()
         files.append(artifact(path))
-    return {'baseline': BASE, 'branch': 'exp/2026-12-aei-experiments', 'delivery': 'stage_stopped_before_online_expansion',
+    e2, e3 = offline_metrics()
+    return {'baseline': BASE, 'branch': 'exp/2026-12-aei-experiments', 'delivery': 'segmented_stage_stopped_before_online_expansion',
             'e1': {'states_by_condition': groups, 'usage': result_dict(tokens), 'offpeak_peak_usd': [cost, 2 * cost],
                    'successive_request_counts': {'http_200': 10, 'length_truncations': 4, 'complete_subagent_responses': 6}},
-            'e2': {'status': 'not_executed', 'paired_modes_measured': 0},
-            'e3': {'status': 'paths_frozen_not_executed', 'path_ids': [path['id'] for path in read(E3 / 'paths.json')]},
+            'e1_segmented': continued_metrics(), 'e2': e2, 'e3': e3,
             'e4': {'status': 'executed', 'fixed_reference_items': len(a4['fixed_items']),
                    'cad_pair_counts': dict(Counter(row['case'] for row in a4['cad_pair_crosswalk'])),
                    'references_by_case': a4['references_by_case'], 'candidate_crosswalk_unknowns': a4['unknown_pair_count'],
@@ -148,13 +211,14 @@ def main():
     assert all(name.startswith(PREFIX) for name in git('ls-files', '--others', '--exclude-standard').splitlines())
     if args.check:
         subprocess.run([sys.executable, '-B', '-X', 'utf8', str(E4 / 'audit.py'), '--check'], check=True)
+        subprocess.run([sys.executable, '-B', '-X', 'utf8', str(E3 / 'checkpoint.py'), '--check'], check=True)
     data = metrics()
     manifest = ROOT / 'metrics_summary.json'
     if args.write:
         manifest.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     else:
         assert read(manifest) == data
-        print(f"Verified two blocked E1 pilots, E4 source audit, 95 blind items and {len(data['artifacts'])} artifact hashes")
+        print(f"Verified both E1 protocol cohorts, E2 fixtures, E3 measurements, E4 blind review and {len(data['artifacts'])} artifact hashes")
 
 
 if __name__ == '__main__':

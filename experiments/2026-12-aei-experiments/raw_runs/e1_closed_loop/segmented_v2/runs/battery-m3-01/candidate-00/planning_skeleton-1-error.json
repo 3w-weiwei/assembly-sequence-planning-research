@@ -1,0 +1,4 @@
+{
+  "error": "Invalid/duplicate edge",
+  "exception": "ValueError"
+}

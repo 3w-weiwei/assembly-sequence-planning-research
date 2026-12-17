@@ -1,0 +1,648 @@
+{
+  "schema_version": "step-to-process/assembly-plan/v1",
+  "project_id": "synthetic-contract-v2",
+  "model_summary": "",
+  "part_analyses": [
+    {
+      "part_id": "part-A",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "part-B",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "part-C",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    }
+  ],
+  "evidence_trace": [
+    {
+      "evidence_id": "D1",
+      "source_tool": "fixture",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "synthetic instructions line 1",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": "synthetic instructions line 1",
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    }
+  ],
+  "knowledge_retrievals": [],
+  "constraint_dag": {
+    "nodes": [
+      {
+        "node_id": "S1",
+        "label": "Place plain block on workstation fixture",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S2",
+        "label": "Insert plain pin into plain block",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S3",
+        "label": "Mount plain cap onto plain pin",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "E1",
+        "source": "S1",
+        "target": "S2",
+        "dependency_type": "process_precedence",
+        "rationale": "D1 documents placing the block before inserting the pin.",
+        "evidence_ids": [
+          "D1"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Medium"
+      },
+      {
+        "edge_id": "E2",
+        "source": "S2",
+        "target": "S3",
+        "dependency_type": "process_precedence",
+        "rationale": "D1 documents inserting the pin before mounting its cap.",
+        "evidence_ids": [
+          "D1"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Medium"
+      },
+      {
+        "edge_id": "E3",
+        "source": "S1",
+        "target": "S3",
+        "dependency_type": "kg_process_precedence",
+        "rationale": "Transitive ordering from the documented block-then-pin-then-cap sequence.",
+        "evidence_ids": [
+          "D1"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      }
+    ],
+    "unresolved_cycles": []
+  },
+  "sequence_steps": [
+    {
+      "step_id": "S1",
+      "label": "Place plain block on workstation fixture",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "loading",
+      "operation": "Place plain block on workstation fixture",
+      "interface_spec": {
+        "process_primitive": "loading",
+        "field_evidence_ids": {
+          "prim": [
+            "D1"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "part-A"
+        ],
+        "moving_part_ids": [],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": null,
+        "verification_need": [],
+        "evidence_ids": [
+          "D1"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [
+        "Step process intent does not meet tau=L2_or_LKG."
+      ],
+      "confidence": "Unknown",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S2",
+      "label": "Insert plain pin into plain block",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "pin_insertion",
+      "operation": "Insert plain pin into plain block",
+      "interface_spec": {
+        "process_primitive": "pin_insertion",
+        "field_evidence_ids": {
+          "prim": [
+            "D1"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "part-A"
+        ],
+        "moving_part_ids": [
+          "part-B"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": null,
+        "verification_need": [],
+        "evidence_ids": [
+          "D1"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [
+        "Step process intent does not meet tau=L2_or_LKG."
+      ],
+      "confidence": "Unknown",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S3",
+      "label": "Mount plain cap onto plain pin",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "cover_closure",
+      "operation": "Mount plain cap onto plain pin",
+      "interface_spec": {
+        "process_primitive": "cover_closure",
+        "field_evidence_ids": {
+          "prim": [
+            "D1"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "part-A",
+          "part-B"
+        ],
+        "moving_part_ids": [
+          "part-C"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": null,
+        "verification_need": [],
+        "evidence_ids": [
+          "D1"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [
+        "Step process intent does not meet tau=L2_or_LKG."
+      ],
+      "confidence": "Unknown",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    }
+  ],
+  "subassemblies": [],
+  "open_risks": [
+    {
+      "risk_id": "risk-S1-1",
+      "description": "Step process intent does not meet tau=L2_or_LKG.",
+      "affected_parts": [],
+      "affected_steps": [
+        "S1"
+      ],
+      "evidence_ids": [
+        "D1"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Check missing evidence before manufacturing use."
+    },
+    {
+      "risk_id": "risk-S2-2",
+      "description": "Step process intent does not meet tau=L2_or_LKG.",
+      "affected_parts": [],
+      "affected_steps": [
+        "S2"
+      ],
+      "evidence_ids": [
+        "D1"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Check missing evidence before manufacturing use."
+    },
+    {
+      "risk_id": "risk-S3-3",
+      "description": "Step process intent does not meet tau=L2_or_LKG.",
+      "affected_parts": [],
+      "affected_steps": [
+        "S3"
+      ],
+      "evidence_ids": [
+        "D1"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Check missing evidence before manufacturing use."
+    }
+  ],
+  "knowledge_gaps": [
+    {
+      "gap_id": "G1",
+      "target": "plan",
+      "reason": "No case data; D1 is a synthetic experiment documenting only the block, pin, and cap order.",
+      "current_best_level": null,
+      "evidence_ids": [],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-step-S1-1",
+      "target": "S1",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "D1"
+      ],
+      "affected_parts": [],
+      "affected_steps": [
+        "S1"
+      ],
+      "missing_evidence": [
+        "valid L2 visual artifact",
+        "L_KG traceable triple",
+        "L1 geometry support"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-step-S2-2",
+      "target": "S2",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "D1"
+      ],
+      "affected_parts": [],
+      "affected_steps": [
+        "S2"
+      ],
+      "missing_evidence": [
+        "valid L2 visual artifact",
+        "L_KG traceable triple",
+        "L1 geometry support"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-step-S3-3",
+      "target": "S3",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "D1"
+      ],
+      "affected_parts": [],
+      "affected_steps": [
+        "S3"
+      ],
+      "missing_evidence": [
+        "valid L2 visual artifact",
+        "L_KG traceable triple",
+        "L1 geometry support"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-edge-E1-4",
+      "target": "E1",
+      "reason": "Hard constraint edge is missing source_rule Phi id.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "D1"
+      ],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [
+        "L1 geometry",
+        "valid L2 visual artifact",
+        "L_KG traceable triple"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-edge-E1-5",
+      "target": "E1",
+      "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "D1"
+      ],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [
+        "L1 geometry",
+        "valid L2 visual artifact",
+        "L_KG traceable triple"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-edge-E2-6",
+      "target": "E2",
+      "reason": "Hard constraint edge is missing source_rule Phi id.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "D1"
+      ],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [
+        "L1 geometry",
+        "valid L2 visual artifact",
+        "L_KG traceable triple"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-edge-E2-7",
+      "target": "E2",
+      "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "D1"
+      ],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [
+        "L1 geometry",
+        "valid L2 visual artifact",
+        "L_KG traceable triple"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    }
+  ],
+  "global_assumptions": [],
+  "human_review_items": [],
+  "metadata": {
+    "evidence_gate": {
+      "tau": "L2_or_LKG",
+      "Kmax": 2,
+      "q_min": 0.65,
+      "valid": false,
+      "issue_count": 7
+    }
+  }
+}

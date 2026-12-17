@@ -1,0 +1,2338 @@
+{
+  "rows": [
+    {
+      "path": "V-G1",
+      "grid": "baseline_1mm",
+      "threshold_mm3": 1e-07,
+      "status": "Rejected",
+      "expected_samples": 161,
+      "incomplete_samples": 0,
+      "peak_mm3": 4403.510286442836,
+      "peak_observed_mm3": 4403.510286442836,
+      "first_collision": {
+        "offset_mm": 74.0,
+        "sample_index_union": 172,
+        "translation_mm": [
+          -74.0,
+          0.0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "node-2",
+            "node-3",
+            535.1826622136651
+          ]
+        ]
+      },
+      "union_boolean_wall_s": 43.114414100011345,
+      "union_expected_samples": 321,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": 0.0
+    },
+    {
+      "path": "V-G1",
+      "grid": "baseline_1mm",
+      "threshold_mm3": 1e-06,
+      "status": "Rejected",
+      "expected_samples": 161,
+      "incomplete_samples": 0,
+      "peak_mm3": 4403.510286442836,
+      "peak_observed_mm3": 4403.510286442836,
+      "first_collision": {
+        "offset_mm": 74.0,
+        "sample_index_union": 172,
+        "translation_mm": [
+          -74.0,
+          0.0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "node-2",
+            "node-3",
+            535.1826622136651
+          ]
+        ]
+      },
+      "union_boolean_wall_s": 43.114414100011345,
+      "union_expected_samples": 321,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": 0.0
+    },
+    {
+      "path": "V-G1",
+      "grid": "baseline_1mm",
+      "threshold_mm3": 1e-05,
+      "status": "Rejected",
+      "expected_samples": 161,
+      "incomplete_samples": 0,
+      "peak_mm3": 4403.510286442836,
+      "peak_observed_mm3": 4403.510286442836,
+      "first_collision": {
+        "offset_mm": 74.0,
+        "sample_index_union": 172,
+        "translation_mm": [
+          -74.0,
+          0.0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "node-2",
+            "node-3",
+            535.1826622136651
+          ]
+        ]
+      },
+      "union_boolean_wall_s": 43.114414100011345,
+      "union_expected_samples": 321,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": 0.0
+    },
+    {
+      "path": "V-G1",
+      "grid": "fine_0_5mm",
+      "threshold_mm3": 1e-07,
+      "status": "Rejected",
+      "expected_samples": 321,
+      "incomplete_samples": 0,
+      "peak_mm3": 4403.510286442836,
+      "peak_observed_mm3": 4403.510286442836,
+      "first_collision": {
+        "offset_mm": 74.5,
+        "sample_index_union": 171,
+        "translation_mm": [
+          -74.5,
+          0.0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "node-2",
+            "node-3",
+            251.49549636611877
+          ]
+        ]
+      },
+      "union_boolean_wall_s": 43.114414100011345,
+      "union_expected_samples": 321,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": 0.5
+    },
+    {
+      "path": "V-G1",
+      "grid": "fine_0_5mm",
+      "threshold_mm3": 1e-06,
+      "status": "Rejected",
+      "expected_samples": 321,
+      "incomplete_samples": 0,
+      "peak_mm3": 4403.510286442836,
+      "peak_observed_mm3": 4403.510286442836,
+      "first_collision": {
+        "offset_mm": 74.5,
+        "sample_index_union": 171,
+        "translation_mm": [
+          -74.5,
+          0.0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "node-2",
+            "node-3",
+            251.49549636611877
+          ]
+        ]
+      },
+      "union_boolean_wall_s": 43.114414100011345,
+      "union_expected_samples": 321,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": 0.5
+    },
+    {
+      "path": "V-G1",
+      "grid": "fine_0_5mm",
+      "threshold_mm3": 1e-05,
+      "status": "Rejected",
+      "expected_samples": 321,
+      "incomplete_samples": 0,
+      "peak_mm3": 4403.510286442836,
+      "peak_observed_mm3": 4403.510286442836,
+      "first_collision": {
+        "offset_mm": 74.5,
+        "sample_index_union": 171,
+        "translation_mm": [
+          -74.5,
+          0.0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "node-2",
+            "node-3",
+            251.49549636611877
+          ]
+        ]
+      },
+      "union_boolean_wall_s": 43.114414100011345,
+      "union_expected_samples": 321,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": 0.5
+    },
+    {
+      "path": "V-G1",
+      "grid": "phase_plus_0_5mm",
+      "threshold_mm3": 1e-07,
+      "status": "Rejected",
+      "expected_samples": 162,
+      "incomplete_samples": 0,
+      "peak_mm3": 4403.322476165512,
+      "peak_observed_mm3": 4403.322476165512,
+      "first_collision": {
+        "offset_mm": 74.5,
+        "sample_index_union": 171,
+        "translation_mm": [
+          -74.5,
+          0.0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "node-2",
+            "node-3",
+            251.49549636611877
+          ]
+        ]
+      },
+      "union_boolean_wall_s": 43.114414100011345,
+      "union_expected_samples": 321,
+      "peak_delta_from_baseline_mm3": -0.18781027732438815,
+      "first_offset_delta_from_baseline_mm": 0.5
+    },
+    {
+      "path": "V-G1",
+      "grid": "phase_plus_0_5mm",
+      "threshold_mm3": 1e-06,
+      "status": "Rejected",
+      "expected_samples": 162,
+      "incomplete_samples": 0,
+      "peak_mm3": 4403.322476165512,
+      "peak_observed_mm3": 4403.322476165512,
+      "first_collision": {
+        "offset_mm": 74.5,
+        "sample_index_union": 171,
+        "translation_mm": [
+          -74.5,
+          0.0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "node-2",
+            "node-3",
+            251.49549636611877
+          ]
+        ]
+      },
+      "union_boolean_wall_s": 43.114414100011345,
+      "union_expected_samples": 321,
+      "peak_delta_from_baseline_mm3": -0.18781027732438815,
+      "first_offset_delta_from_baseline_mm": 0.5
+    },
+    {
+      "path": "V-G1",
+      "grid": "phase_plus_0_5mm",
+      "threshold_mm3": 1e-05,
+      "status": "Rejected",
+      "expected_samples": 162,
+      "incomplete_samples": 0,
+      "peak_mm3": 4403.322476165512,
+      "peak_observed_mm3": 4403.322476165512,
+      "first_collision": {
+        "offset_mm": 74.5,
+        "sample_index_union": 171,
+        "translation_mm": [
+          -74.5,
+          0.0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "node-2",
+            "node-3",
+            251.49549636611877
+          ]
+        ]
+      },
+      "union_boolean_wall_s": 43.114414100011345,
+      "union_expected_samples": 321,
+      "peak_delta_from_baseline_mm3": -0.18781027732438815,
+      "first_offset_delta_from_baseline_mm": 0.5
+    },
+    {
+      "path": "V-G3",
+      "grid": "baseline_1mm",
+      "threshold_mm3": 1e-07,
+      "status": "Accepted",
+      "expected_samples": 161,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 17.81691019999562,
+      "union_expected_samples": 321,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "V-G3",
+      "grid": "baseline_1mm",
+      "threshold_mm3": 1e-06,
+      "status": "Accepted",
+      "expected_samples": 161,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 17.81691019999562,
+      "union_expected_samples": 321,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "V-G3",
+      "grid": "baseline_1mm",
+      "threshold_mm3": 1e-05,
+      "status": "Accepted",
+      "expected_samples": 161,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 17.81691019999562,
+      "union_expected_samples": 321,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "V-G3",
+      "grid": "fine_0_5mm",
+      "threshold_mm3": 1e-07,
+      "status": "Accepted",
+      "expected_samples": 321,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 17.81691019999562,
+      "union_expected_samples": 321,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "V-G3",
+      "grid": "fine_0_5mm",
+      "threshold_mm3": 1e-06,
+      "status": "Accepted",
+      "expected_samples": 321,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 17.81691019999562,
+      "union_expected_samples": 321,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "V-G3",
+      "grid": "fine_0_5mm",
+      "threshold_mm3": 1e-05,
+      "status": "Accepted",
+      "expected_samples": 321,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 17.81691019999562,
+      "union_expected_samples": 321,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "V-G3",
+      "grid": "phase_plus_0_5mm",
+      "threshold_mm3": 1e-07,
+      "status": "Accepted",
+      "expected_samples": 162,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 17.81691019999562,
+      "union_expected_samples": 321,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "V-G3",
+      "grid": "phase_plus_0_5mm",
+      "threshold_mm3": 1e-06,
+      "status": "Accepted",
+      "expected_samples": 162,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 17.81691019999562,
+      "union_expected_samples": 321,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "V-G3",
+      "grid": "phase_plus_0_5mm",
+      "threshold_mm3": 1e-05,
+      "status": "Accepted",
+      "expected_samples": 162,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 17.81691019999562,
+      "union_expected_samples": 321,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "V-G4a",
+      "grid": "baseline_1mm",
+      "threshold_mm3": 1e-07,
+      "status": "Accepted",
+      "expected_samples": 61,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 10.91102649999084,
+      "union_expected_samples": 121,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "V-G4a",
+      "grid": "baseline_1mm",
+      "threshold_mm3": 1e-06,
+      "status": "Accepted",
+      "expected_samples": 61,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 10.91102649999084,
+      "union_expected_samples": 121,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "V-G4a",
+      "grid": "baseline_1mm",
+      "threshold_mm3": 1e-05,
+      "status": "Accepted",
+      "expected_samples": 61,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 10.91102649999084,
+      "union_expected_samples": 121,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "V-G4a",
+      "grid": "fine_0_5mm",
+      "threshold_mm3": 1e-07,
+      "status": "Accepted",
+      "expected_samples": 121,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 10.91102649999084,
+      "union_expected_samples": 121,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "V-G4a",
+      "grid": "fine_0_5mm",
+      "threshold_mm3": 1e-06,
+      "status": "Accepted",
+      "expected_samples": 121,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 10.91102649999084,
+      "union_expected_samples": 121,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "V-G4a",
+      "grid": "fine_0_5mm",
+      "threshold_mm3": 1e-05,
+      "status": "Accepted",
+      "expected_samples": 121,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 10.91102649999084,
+      "union_expected_samples": 121,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "V-G4a",
+      "grid": "phase_plus_0_5mm",
+      "threshold_mm3": 1e-07,
+      "status": "Accepted",
+      "expected_samples": 62,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 10.91102649999084,
+      "union_expected_samples": 121,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "V-G4a",
+      "grid": "phase_plus_0_5mm",
+      "threshold_mm3": 1e-06,
+      "status": "Accepted",
+      "expected_samples": 62,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 10.91102649999084,
+      "union_expected_samples": 121,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "V-G4a",
+      "grid": "phase_plus_0_5mm",
+      "threshold_mm3": 1e-05,
+      "status": "Accepted",
+      "expected_samples": 62,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 10.91102649999084,
+      "union_expected_samples": 121,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "B-G1-S5",
+      "grid": "baseline_1mm",
+      "threshold_mm3": 1e-07,
+      "status": "Accepted",
+      "expected_samples": 31,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 0.24934969999594614,
+      "union_expected_samples": 61,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "B-G1-S5",
+      "grid": "baseline_1mm",
+      "threshold_mm3": 1e-06,
+      "status": "Accepted",
+      "expected_samples": 31,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 0.24934969999594614,
+      "union_expected_samples": 61,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "B-G1-S5",
+      "grid": "baseline_1mm",
+      "threshold_mm3": 1e-05,
+      "status": "Accepted",
+      "expected_samples": 31,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 0.24934969999594614,
+      "union_expected_samples": 61,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "B-G1-S5",
+      "grid": "fine_0_5mm",
+      "threshold_mm3": 1e-07,
+      "status": "Accepted",
+      "expected_samples": 61,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 0.24934969999594614,
+      "union_expected_samples": 61,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "B-G1-S5",
+      "grid": "fine_0_5mm",
+      "threshold_mm3": 1e-06,
+      "status": "Accepted",
+      "expected_samples": 61,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 0.24934969999594614,
+      "union_expected_samples": 61,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "B-G1-S5",
+      "grid": "fine_0_5mm",
+      "threshold_mm3": 1e-05,
+      "status": "Accepted",
+      "expected_samples": 61,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 0.24934969999594614,
+      "union_expected_samples": 61,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "B-G1-S5",
+      "grid": "phase_plus_0_5mm",
+      "threshold_mm3": 1e-07,
+      "status": "Accepted",
+      "expected_samples": 32,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 0.24934969999594614,
+      "union_expected_samples": 61,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "B-G1-S5",
+      "grid": "phase_plus_0_5mm",
+      "threshold_mm3": 1e-06,
+      "status": "Accepted",
+      "expected_samples": 32,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 0.24934969999594614,
+      "union_expected_samples": 61,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "B-G1-S5",
+      "grid": "phase_plus_0_5mm",
+      "threshold_mm3": 1e-05,
+      "status": "Accepted",
+      "expected_samples": 32,
+      "incomplete_samples": 0,
+      "peak_mm3": 0.0,
+      "peak_observed_mm3": 0.0,
+      "first_collision": null,
+      "union_boolean_wall_s": 0.24934969999594614,
+      "union_expected_samples": 61,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": null
+    },
+    {
+      "path": "B-G1-S6",
+      "grid": "baseline_1mm",
+      "threshold_mm3": 1e-07,
+      "status": "Rejected",
+      "expected_samples": 31,
+      "incomplete_samples": 0,
+      "peak_mm3": 531.6604189101747,
+      "peak_observed_mm3": 531.6604189101747,
+      "first_collision": {
+        "offset_mm": 0.0,
+        "sample_index_union": 60,
+        "translation_mm": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "node-3",
+            "node-21",
+            43.30127018922256
+          ],
+          [
+            "node-4",
+            "node-21",
+            43.30127018922276
+          ],
+          [
+            "node-5",
+            "node-21",
+            43.301270189222826
+          ],
+          [
+            "node-6",
+            "node-21",
+            43.30127018922288
+          ],
+          [
+            "node-7",
+            "node-21",
+            43.301270189223196
+          ],
+          [
+            "node-8",
+            "node-21",
+            98.64771701794312
+          ],
+          [
+            "node-9",
+            "node-21",
+            43.30127018922351
+          ],
+          [
+            "node-10",
+            "node-21",
+            43.30127018922358
+          ],
+          [
+            "node-11",
+            "node-21",
+            43.30127018922371
+          ],
+          [
+            "node-12",
+            "node-21",
+            43.30127018922378
+          ],
+          [
+            "node-13",
+            "node-21",
+            43.3012701892228
+          ]
+        ]
+      },
+      "union_boolean_wall_s": 0.5259268000372685,
+      "union_expected_samples": 61,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": 0.0
+    },
+    {
+      "path": "B-G1-S6",
+      "grid": "baseline_1mm",
+      "threshold_mm3": 1e-06,
+      "status": "Rejected",
+      "expected_samples": 31,
+      "incomplete_samples": 0,
+      "peak_mm3": 531.6604189101747,
+      "peak_observed_mm3": 531.6604189101747,
+      "first_collision": {
+        "offset_mm": 0.0,
+        "sample_index_union": 60,
+        "translation_mm": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "node-3",
+            "node-21",
+            43.30127018922256
+          ],
+          [
+            "node-4",
+            "node-21",
+            43.30127018922276
+          ],
+          [
+            "node-5",
+            "node-21",
+            43.301270189222826
+          ],
+          [
+            "node-6",
+            "node-21",
+            43.30127018922288
+          ],
+          [
+            "node-7",
+            "node-21",
+            43.301270189223196
+          ],
+          [
+            "node-8",
+            "node-21",
+            98.64771701794312
+          ],
+          [
+            "node-9",
+            "node-21",
+            43.30127018922351
+          ],
+          [
+            "node-10",
+            "node-21",
+            43.30127018922358
+          ],
+          [
+            "node-11",
+            "node-21",
+            43.30127018922371
+          ],
+          [
+            "node-12",
+            "node-21",
+            43.30127018922378
+          ],
+          [
+            "node-13",
+            "node-21",
+            43.3012701892228
+          ]
+        ]
+      },
+      "union_boolean_wall_s": 0.5259268000372685,
+      "union_expected_samples": 61,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": 0.0
+    },
+    {
+      "path": "B-G1-S6",
+      "grid": "baseline_1mm",
+      "threshold_mm3": 1e-05,
+      "status": "Rejected",
+      "expected_samples": 31,
+      "incomplete_samples": 0,
+      "peak_mm3": 531.6604189101747,
+      "peak_observed_mm3": 531.6604189101747,
+      "first_collision": {
+        "offset_mm": 0.0,
+        "sample_index_union": 60,
+        "translation_mm": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "node-3",
+            "node-21",
+            43.30127018922256
+          ],
+          [
+            "node-4",
+            "node-21",
+            43.30127018922276
+          ],
+          [
+            "node-5",
+            "node-21",
+            43.301270189222826
+          ],
+          [
+            "node-6",
+            "node-21",
+            43.30127018922288
+          ],
+          [
+            "node-7",
+            "node-21",
+            43.301270189223196
+          ],
+          [
+            "node-8",
+            "node-21",
+            98.64771701794312
+          ],
+          [
+            "node-9",
+            "node-21",
+            43.30127018922351
+          ],
+          [
+            "node-10",
+            "node-21",
+            43.30127018922358
+          ],
+          [
+            "node-11",
+            "node-21",
+            43.30127018922371
+          ],
+          [
+            "node-12",
+            "node-21",
+            43.30127018922378
+          ],
+          [
+            "node-13",
+            "node-21",
+            43.3012701892228
+          ]
+        ]
+      },
+      "union_boolean_wall_s": 0.5259268000372685,
+      "union_expected_samples": 61,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": 0.0
+    },
+    {
+      "path": "B-G1-S6",
+      "grid": "fine_0_5mm",
+      "threshold_mm3": 1e-07,
+      "status": "Rejected",
+      "expected_samples": 61,
+      "incomplete_samples": 0,
+      "peak_mm3": 531.6604189101747,
+      "peak_observed_mm3": 531.6604189101747,
+      "first_collision": {
+        "offset_mm": 0.0,
+        "sample_index_union": 60,
+        "translation_mm": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "node-3",
+            "node-21",
+            43.30127018922256
+          ],
+          [
+            "node-4",
+            "node-21",
+            43.30127018922276
+          ],
+          [
+            "node-5",
+            "node-21",
+            43.301270189222826
+          ],
+          [
+            "node-6",
+            "node-21",
+            43.30127018922288
+          ],
+          [
+            "node-7",
+            "node-21",
+            43.301270189223196
+          ],
+          [
+            "node-8",
+            "node-21",
+            98.64771701794312
+          ],
+          [
+            "node-9",
+            "node-21",
+            43.30127018922351
+          ],
+          [
+            "node-10",
+            "node-21",
+            43.30127018922358
+          ],
+          [
+            "node-11",
+            "node-21",
+            43.30127018922371
+          ],
+          [
+            "node-12",
+            "node-21",
+            43.30127018922378
+          ],
+          [
+            "node-13",
+            "node-21",
+            43.3012701892228
+          ]
+        ]
+      },
+      "union_boolean_wall_s": 0.5259268000372685,
+      "union_expected_samples": 61,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": 0.0
+    },
+    {
+      "path": "B-G1-S6",
+      "grid": "fine_0_5mm",
+      "threshold_mm3": 1e-06,
+      "status": "Rejected",
+      "expected_samples": 61,
+      "incomplete_samples": 0,
+      "peak_mm3": 531.6604189101747,
+      "peak_observed_mm3": 531.6604189101747,
+      "first_collision": {
+        "offset_mm": 0.0,
+        "sample_index_union": 60,
+        "translation_mm": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "node-3",
+            "node-21",
+            43.30127018922256
+          ],
+          [
+            "node-4",
+            "node-21",
+            43.30127018922276
+          ],
+          [
+            "node-5",
+            "node-21",
+            43.301270189222826
+          ],
+          [
+            "node-6",
+            "node-21",
+            43.30127018922288
+          ],
+          [
+            "node-7",
+            "node-21",
+            43.301270189223196
+          ],
+          [
+            "node-8",
+            "node-21",
+            98.64771701794312
+          ],
+          [
+            "node-9",
+            "node-21",
+            43.30127018922351
+          ],
+          [
+            "node-10",
+            "node-21",
+            43.30127018922358
+          ],
+          [
+            "node-11",
+            "node-21",
+            43.30127018922371
+          ],
+          [
+            "node-12",
+            "node-21",
+            43.30127018922378
+          ],
+          [
+            "node-13",
+            "node-21",
+            43.3012701892228
+          ]
+        ]
+      },
+      "union_boolean_wall_s": 0.5259268000372685,
+      "union_expected_samples": 61,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": 0.0
+    },
+    {
+      "path": "B-G1-S6",
+      "grid": "fine_0_5mm",
+      "threshold_mm3": 1e-05,
+      "status": "Rejected",
+      "expected_samples": 61,
+      "incomplete_samples": 0,
+      "peak_mm3": 531.6604189101747,
+      "peak_observed_mm3": 531.6604189101747,
+      "first_collision": {
+        "offset_mm": 0.0,
+        "sample_index_union": 60,
+        "translation_mm": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "node-3",
+            "node-21",
+            43.30127018922256
+          ],
+          [
+            "node-4",
+            "node-21",
+            43.30127018922276
+          ],
+          [
+            "node-5",
+            "node-21",
+            43.301270189222826
+          ],
+          [
+            "node-6",
+            "node-21",
+            43.30127018922288
+          ],
+          [
+            "node-7",
+            "node-21",
+            43.301270189223196
+          ],
+          [
+            "node-8",
+            "node-21",
+            98.64771701794312
+          ],
+          [
+            "node-9",
+            "node-21",
+            43.30127018922351
+          ],
+          [
+            "node-10",
+            "node-21",
+            43.30127018922358
+          ],
+          [
+            "node-11",
+            "node-21",
+            43.30127018922371
+          ],
+          [
+            "node-12",
+            "node-21",
+            43.30127018922378
+          ],
+          [
+            "node-13",
+            "node-21",
+            43.3012701892228
+          ]
+        ]
+      },
+      "union_boolean_wall_s": 0.5259268000372685,
+      "union_expected_samples": 61,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": 0.0
+    },
+    {
+      "path": "B-G1-S6",
+      "grid": "phase_plus_0_5mm",
+      "threshold_mm3": 1e-07,
+      "status": "Rejected",
+      "expected_samples": 32,
+      "incomplete_samples": 0,
+      "peak_mm3": 531.6604189101747,
+      "peak_observed_mm3": 531.6604189101747,
+      "first_collision": {
+        "offset_mm": 0.0,
+        "sample_index_union": 60,
+        "translation_mm": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "node-3",
+            "node-21",
+            43.30127018922256
+          ],
+          [
+            "node-4",
+            "node-21",
+            43.30127018922276
+          ],
+          [
+            "node-5",
+            "node-21",
+            43.301270189222826
+          ],
+          [
+            "node-6",
+            "node-21",
+            43.30127018922288
+          ],
+          [
+            "node-7",
+            "node-21",
+            43.301270189223196
+          ],
+          [
+            "node-8",
+            "node-21",
+            98.64771701794312
+          ],
+          [
+            "node-9",
+            "node-21",
+            43.30127018922351
+          ],
+          [
+            "node-10",
+            "node-21",
+            43.30127018922358
+          ],
+          [
+            "node-11",
+            "node-21",
+            43.30127018922371
+          ],
+          [
+            "node-12",
+            "node-21",
+            43.30127018922378
+          ],
+          [
+            "node-13",
+            "node-21",
+            43.3012701892228
+          ]
+        ]
+      },
+      "union_boolean_wall_s": 0.5259268000372685,
+      "union_expected_samples": 61,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": 0.0
+    },
+    {
+      "path": "B-G1-S6",
+      "grid": "phase_plus_0_5mm",
+      "threshold_mm3": 1e-06,
+      "status": "Rejected",
+      "expected_samples": 32,
+      "incomplete_samples": 0,
+      "peak_mm3": 531.6604189101747,
+      "peak_observed_mm3": 531.6604189101747,
+      "first_collision": {
+        "offset_mm": 0.0,
+        "sample_index_union": 60,
+        "translation_mm": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "node-3",
+            "node-21",
+            43.30127018922256
+          ],
+          [
+            "node-4",
+            "node-21",
+            43.30127018922276
+          ],
+          [
+            "node-5",
+            "node-21",
+            43.301270189222826
+          ],
+          [
+            "node-6",
+            "node-21",
+            43.30127018922288
+          ],
+          [
+            "node-7",
+            "node-21",
+            43.301270189223196
+          ],
+          [
+            "node-8",
+            "node-21",
+            98.64771701794312
+          ],
+          [
+            "node-9",
+            "node-21",
+            43.30127018922351
+          ],
+          [
+            "node-10",
+            "node-21",
+            43.30127018922358
+          ],
+          [
+            "node-11",
+            "node-21",
+            43.30127018922371
+          ],
+          [
+            "node-12",
+            "node-21",
+            43.30127018922378
+          ],
+          [
+            "node-13",
+            "node-21",
+            43.3012701892228
+          ]
+        ]
+      },
+      "union_boolean_wall_s": 0.5259268000372685,
+      "union_expected_samples": 61,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": 0.0
+    },
+    {
+      "path": "B-G1-S6",
+      "grid": "phase_plus_0_5mm",
+      "threshold_mm3": 1e-05,
+      "status": "Rejected",
+      "expected_samples": 32,
+      "incomplete_samples": 0,
+      "peak_mm3": 531.6604189101747,
+      "peak_observed_mm3": 531.6604189101747,
+      "first_collision": {
+        "offset_mm": 0.0,
+        "sample_index_union": 60,
+        "translation_mm": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "node-3",
+            "node-21",
+            43.30127018922256
+          ],
+          [
+            "node-4",
+            "node-21",
+            43.30127018922276
+          ],
+          [
+            "node-5",
+            "node-21",
+            43.301270189222826
+          ],
+          [
+            "node-6",
+            "node-21",
+            43.30127018922288
+          ],
+          [
+            "node-7",
+            "node-21",
+            43.301270189223196
+          ],
+          [
+            "node-8",
+            "node-21",
+            98.64771701794312
+          ],
+          [
+            "node-9",
+            "node-21",
+            43.30127018922351
+          ],
+          [
+            "node-10",
+            "node-21",
+            43.30127018922358
+          ],
+          [
+            "node-11",
+            "node-21",
+            43.30127018922371
+          ],
+          [
+            "node-12",
+            "node-21",
+            43.30127018922378
+          ],
+          [
+            "node-13",
+            "node-21",
+            43.3012701892228
+          ]
+        ]
+      },
+      "union_boolean_wall_s": 0.5259268000372685,
+      "union_expected_samples": 61,
+      "peak_delta_from_baseline_mm3": 0.0,
+      "first_offset_delta_from_baseline_mm": 0.0
+    }
+  ],
+  "audit": [
+    {
+      "path": "V-G1",
+      "pairs_saved": 963,
+      "pruned": 510,
+      "failed_pairs": 0,
+      "unreadable_lines": 0,
+      "union_samples_seen": 321,
+      "wall_s": 43.114414100011345,
+      "stable_status_count": 9,
+      "comparisons": 9,
+      "endpoint_observations": [
+        {
+          "sample_index": 320,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-2",
+          "moving": "node-3",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 320,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-2",
+          "moving": "node-4",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 320,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-2",
+          "moving": "node-11",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "path": "V-G3",
+      "pairs_saved": 5136,
+      "pruned": 4476,
+      "failed_pairs": 0,
+      "unreadable_lines": 0,
+      "union_samples_seen": 321,
+      "wall_s": 17.81691019999562,
+      "stable_status_count": 9,
+      "comparisons": 9,
+      "endpoint_observations": [
+        {
+          "sample_index": 320,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-2",
+          "moving": "node-4",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 320,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-8",
+          "moving": "node-4",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 320,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-9",
+          "moving": "node-4",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 320,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-10",
+          "moving": "node-4",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 320,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-2",
+          "moving": "node-5",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 320,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-8",
+          "moving": "node-5",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 320,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-9",
+          "moving": "node-5",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 320,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-10",
+          "moving": "node-5",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 320,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-2",
+          "moving": "node-6",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 320,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-8",
+          "moving": "node-6",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 320,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-9",
+          "moving": "node-6",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 320,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-10",
+          "moving": "node-6",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 320,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-2",
+          "moving": "node-7",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 320,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-8",
+          "moving": "node-7",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 320,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-9",
+          "moving": "node-7",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 320,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-10",
+          "moving": "node-7",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "path": "V-G4a",
+      "pairs_saved": 968,
+      "pruned": 785,
+      "failed_pairs": 0,
+      "unreadable_lines": 0,
+      "union_samples_seen": 121,
+      "wall_s": 10.91102649999084,
+      "stable_status_count": 9,
+      "comparisons": 9,
+      "endpoint_observations": [
+        {
+          "sample_index": 120,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-2",
+          "moving": "node-3",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 120,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-4",
+          "moving": "node-3",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 120,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-5",
+          "moving": "node-3",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 120,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-6",
+          "moving": "node-3",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 120,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-7",
+          "moving": "node-3",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 120,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-8",
+          "moving": "node-3",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 120,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-9",
+          "moving": "node-3",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 120,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-10",
+          "moving": "node-3",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "path": "B-G1-S5",
+      "pairs_saved": 1037,
+      "pruned": 1033,
+      "failed_pairs": 0,
+      "unreadable_lines": 0,
+      "union_samples_seen": 61,
+      "wall_s": 0.24934969999594614,
+      "stable_status_count": 9,
+      "comparisons": 9,
+      "endpoint_observations": [
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-3",
+          "moving": "node-20",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-4",
+          "moving": "node-20",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-5",
+          "moving": "node-20",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-6",
+          "moving": "node-20",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-7",
+          "moving": "node-20",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-8",
+          "moving": "node-20",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-9",
+          "moving": "node-20",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-10",
+          "moving": "node-20",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-11",
+          "moving": "node-20",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-12",
+          "moving": "node-20",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-13",
+          "moving": "node-20",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-14",
+          "moving": "node-20",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-15",
+          "moving": "node-20",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-16",
+          "moving": "node-20",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-17",
+          "moving": "node-20",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-18",
+          "moving": "node-20",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "static": "node-19",
+          "moving": "node-20",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "path": "B-G1-S6",
+      "pairs_saved": 1098,
+      "pruned": 1072,
+      "failed_pairs": 0,
+      "unreadable_lines": 0,
+      "union_samples_seen": 61,
+      "wall_s": 0.5259268000372685,
+      "stable_status_count": 9,
+      "comparisons": 9,
+      "endpoint_observations": [
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "static": "node-3",
+          "moving": "node-21",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 43.30127018922256
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "static": "node-4",
+          "moving": "node-21",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 43.30127018922276
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "static": "node-5",
+          "moving": "node-21",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 43.301270189222826
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "static": "node-6",
+          "moving": "node-21",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 43.30127018922288
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "static": "node-7",
+          "moving": "node-21",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 43.301270189223196
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "static": "node-8",
+          "moving": "node-21",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 98.64771701794312
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "static": "node-9",
+          "moving": "node-21",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 43.30127018922351
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "static": "node-10",
+          "moving": "node-21",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 43.30127018922358
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "static": "node-11",
+          "moving": "node-21",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 43.30127018922371
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "static": "node-12",
+          "moving": "node-21",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 43.30127018922378
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "static": "node-13",
+          "moving": "node-21",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 43.3012701892228
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "static": "node-14",
+          "moving": "node-21",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "static": "node-15",
+          "moving": "node-21",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "static": "node-16",
+          "moving": "node-21",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "static": "node-17",
+          "moving": "node-21",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "static": "node-18",
+          "moving": "node-21",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "static": "node-19",
+          "moving": "node-21",
+          "pruned": false,
+          "boolean_done": true,
+          "volume_mm3": 0.0
+        },
+        {
+          "sample_index": 60,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "static": "node-20",
+          "moving": "node-21",
+          "pruned": true,
+          "boolean_done": null,
+          "volume_mm3": 0.0
+        }
+      ]
+    }
+  ],
+  "configuration": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e3_geo_sensitivity/paths.json",
+    "sha256": "b50868673f469692d93208bb3ae74da05be8bbcc6bbc1c76ab347050ee5ded21"
+  }
+}

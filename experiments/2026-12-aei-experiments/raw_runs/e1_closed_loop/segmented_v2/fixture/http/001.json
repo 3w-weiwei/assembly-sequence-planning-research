@@ -1,0 +1,59 @@
+{
+  "stage": "planning_skeleton",
+  "attempt_in_call": 1,
+  "request": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "max_tokens": 12000,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Synthetic experiment. Place a block, insert a pin, then mount its cap. D1 documents that order. No case data."
+      },
+      {
+        "role": "user",
+        "content": "Return exactly one JSON with version, steps, edges, gaps. Each ordered step only has id, label, moving, base. Physical IDs are only the listed node IDs. A moving list means this step installs those exact occurrences; for later rigid insertion move all genuinely carried parts together only once. Keep product assembly distinct from workstation activities. Use stable S1, S2... across repairs. Edges have a,b,strength (hard/soft),relation,rule (nullable),why,refs (registered citation strings). Each gap has target (step ID or plan), reason. Preserve source conflicts and unknowns. Each string <=240 characters and label <=120. Do not place source/KG IDs into physical roles. Avoid inventing evidence, permissions or gate outcomes. Output compact JSON. 18 steps maximum.\nVersion: aei-segments/v2\nPhysical IDs: {\"part-A\":\"plain block\",\"part-B\":\"plain pin\",\"part-C\":\"plain cap\"}\nRegistered evidence citation IDs: [\"D1\"]\nEdge relations: [\"kg_process_precedence\",\"process_precedence\",\"quality_gate_precedence\",\"spatial_precedence\",\"mating_order\",\"accessibility\",\"blocking_priority\",\"enclosure_priority\",\"fastener_after\",\"fixture_before\",\"spatial_prerequisite\",\"mating_sequence\",\"access_preservation\",\"blocker_precedence\",\"enclosure_precedence\",\"subassembly_merge\",\"closure_sequence\",\"fastening_prerequisite\",\"tooling_prerequisite\",\"human_review_required\",\"unknown\"]"
+      }
+    ],
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "body_sha256": "c90ecaa6b4f7649522aeba387b6d37d84a6b930ff1216876575baf12a09f4c72",
+  "input_admission_reservation": 2774,
+  "image_blocks": 0,
+  "http_status": 200,
+  "response": {
+    "id": "a7e0195e-6d20-413d-bb00-74ff9b70befe",
+    "object": "chat.completion",
+    "created": 1797524040,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"version\":\"aei-segments/v2\",\"steps\":[{\"id\":\"S1\",\"label\":\"Place plain block on workstation fixture\",\"moving\":[],\"base\":[\"part-A\"]},{\"id\":\"S2\",\"label\":\"Insert plain pin into plain block\",\"moving\":[\"part-B\"],\"base\":[\"part-A\"]},{\"id\":\"S3\",\"label\":\"Mount plain cap onto plain pin\",\"moving\":[\"part-C\"],\"base\":[\"part-A\",\"part-B\"]}],\"edges\":[{\"a\":\"S1\",\"b\":\"S2\",\"strength\":\"hard\",\"relation\":\"process_precedence\",\"rule\":null,\"why\":\"D1 documents placing the block before inserting the pin.\",\"refs\":[\"D1\"]},{\"a\":\"S2\",\"b\":\"S3\",\"strength\":\"hard\",\"relation\":\"process_precedence\",\"rule\":null,\"why\":\"D1 documents inserting the pin before mounting its cap.\",\"refs\":[\"D1\"]},{\"a\":\"S1\",\"b\":\"S3\",\"strength\":\"soft\",\"relation\":\"kg_process_precedence\",\"rule\":null,\"why\":\"Transitive ordering from the documented block-then-pin-then-cap sequence.\",\"refs\":[\"D1\"]}],\"gaps\":[{\"target\":\"plan\",\"reason\":\"No case data; D1 is a synthetic experiment documenting only the block, pin, and cap order.\"}]}"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 369,
+      "completion_tokens": 285,
+      "total_tokens": 654,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 369
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "wall_s": 1.2660000000032596
+}

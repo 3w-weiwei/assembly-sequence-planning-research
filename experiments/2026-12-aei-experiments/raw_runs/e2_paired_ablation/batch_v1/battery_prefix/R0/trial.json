@@ -1,0 +1,9 @@
+{
+  "initial": "Accepted",
+  "category": "TP",
+  "evidence_valid": null,
+  "geometry": null,
+  "scope": "only first five documented assembly steps",
+  "wall_s": 0.0,
+  "measurement_reused": false
+}

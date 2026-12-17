@@ -1,0 +1,26 @@
+{
+  "path": "V-G3",
+  "grid": "baseline_1mm",
+  "threshold_mm3": 1e-06,
+  "status": "Accepted",
+  "expected_samples": 161,
+  "incomplete_samples": 0,
+  "peak_mm3": 0.0,
+  "peak_observed_mm3": 0.0,
+  "first_collision": null,
+  "union_boolean_wall_s": 17.81691019999562,
+  "union_expected_samples": 321,
+  "peak_delta_from_baseline_mm3": 0.0,
+  "first_offset_delta_from_baseline_mm": null,
+  "cache_hit": true,
+  "measurements": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e3_geo_sensitivity/V-G3/pairs.jsonl",
+    "sha256": "439c4ae75eaa5c50a9381174e05aa3a9616c12bbe822df0a2e7259aad8e68624",
+    "bytes": 820040
+  },
+  "source": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e3_geo_sensitivity/sensitivity.json",
+    "sha256": "58f47ab78e65f4e3fac2a4e67b18daff7a2f1279754e19b3ae83e125bf60ae83",
+    "bytes": 59043
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "case": "vise",
+  "arm": "M3",
+  "repeat": 1,
+  "generation": "aei-segments/v2",
+  "status": "Blocked",
+  "iterations": [],
+  "schema_arrivals": 0,
+  "geometry_arrivals": 0,
+  "feedback_updates": 0,
+  "input_manifest": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/manifest.json",
+    "sha256": "9c57f61911cd81f5f830260ddee8b7c0df3be9b01dac0a77c8acd2a2d53752ea",
+    "bytes": 2365
+  },
+  "protocol_lock": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/segmented_v2/lock.json",
+    "sha256": "def0076812e36fdbe9e3407abe42afcd62cba7be6a2f96f65bbf98150470325f",
+    "bytes": 3526
+  },
+  "reason": "ValueError: planning_skeleton: Illegal physical ID in moving",
+  "usage": {
+    "input": 141328,
+    "output": 10026,
+    "cache_hit": 90368,
+    "cache_miss": 50960
+  },
+  "http_attempts": 5,
+  "wall_s": 38.48399999999674
+}

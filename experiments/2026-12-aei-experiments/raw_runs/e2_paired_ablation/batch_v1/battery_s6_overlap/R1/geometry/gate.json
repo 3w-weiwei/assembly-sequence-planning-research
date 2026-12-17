@@ -1,0 +1,91 @@
+{
+  "path": "B-G1-S6",
+  "grid": "baseline_1mm",
+  "threshold_mm3": 1e-06,
+  "status": "Rejected",
+  "expected_samples": 31,
+  "incomplete_samples": 0,
+  "peak_mm3": 531.6604189101747,
+  "peak_observed_mm3": 531.6604189101747,
+  "first_collision": {
+    "offset_mm": 0.0,
+    "sample_index_union": 60,
+    "translation_mm": [
+      0.0,
+      -0.0,
+      0.0
+    ],
+    "pairs": [
+      [
+        "node-3",
+        "node-21",
+        43.30127018922256
+      ],
+      [
+        "node-4",
+        "node-21",
+        43.30127018922276
+      ],
+      [
+        "node-5",
+        "node-21",
+        43.301270189222826
+      ],
+      [
+        "node-6",
+        "node-21",
+        43.30127018922288
+      ],
+      [
+        "node-7",
+        "node-21",
+        43.301270189223196
+      ],
+      [
+        "node-8",
+        "node-21",
+        98.64771701794312
+      ],
+      [
+        "node-9",
+        "node-21",
+        43.30127018922351
+      ],
+      [
+        "node-10",
+        "node-21",
+        43.30127018922358
+      ],
+      [
+        "node-11",
+        "node-21",
+        43.30127018922371
+      ],
+      [
+        "node-12",
+        "node-21",
+        43.30127018922378
+      ],
+      [
+        "node-13",
+        "node-21",
+        43.3012701892228
+      ]
+    ]
+  },
+  "union_boolean_wall_s": 0.5259268000372685,
+  "union_expected_samples": 61,
+  "peak_delta_from_baseline_mm3": 0.0,
+  "first_offset_delta_from_baseline_mm": 0.0,
+  "cache_hit": true,
+  "measurements": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e3_geo_sensitivity/B-G1-S6/pairs.jsonl",
+    "sha256": "3de2da03b23dd3f940efd26e551cb7a2ca00fc796ffa11a8e6968d8eb69d42f1",
+    "bytes": 174534
+  },
+  "source": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e3_geo_sensitivity/sensitivity.json",
+    "sha256": "58f47ab78e65f4e3fac2a4e67b18daff7a2f1279754e19b3ae83e125bf60ae83",
+    "bytes": 59043
+  }
+}

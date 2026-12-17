@@ -1,0 +1,9 @@
+{
+  "initial": "Accepted",
+  "category": "FP",
+  "evidence_valid": null,
+  "geometry": null,
+  "scope": "whole module including S6",
+  "wall_s": 0.0,
+  "measurement_reused": false
+}

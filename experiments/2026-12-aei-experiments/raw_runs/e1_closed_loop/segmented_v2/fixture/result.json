@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "rejected_mutations": [
+    "Unknown or repeated registered reference",
+    "Segment coverage or ordering mismatch"
+  ],
+  "native_issues": 7,
+  "usage": {
+    "input": 1009,
+    "output": 488,
+    "cache_hit": 0,
+    "cache_miss": 1009
+  }
+}

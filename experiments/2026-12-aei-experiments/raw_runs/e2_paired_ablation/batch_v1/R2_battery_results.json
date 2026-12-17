@@ -1,0 +1,80 @@
+{
+  "records": [
+    {
+      "fixture": "battery_prefix",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_prefix/candidate.json",
+        "sha256": "c2d23456c1179712f02d5036d2641417c3f6a72a60b0ab80058cecb464d3722b",
+        "bytes": 113256
+      },
+      "classification": "TP",
+      "reported_valid": true,
+      "issue_count": 0,
+      "wall_s": 0.0
+    },
+    {
+      "fixture": "battery_repeat_cells",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_repeat_cells/candidate.json",
+        "sha256": "f61f011ae700a1142dace3b3dc6a8307d6eec1042e293614e161f2537732a7c7",
+        "bytes": 113470
+      },
+      "classification": "FP",
+      "reported_valid": true,
+      "issue_count": 0,
+      "wall_s": 0.0
+    },
+    {
+      "fixture": "battery_nonassembly",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_nonassembly/candidate.json",
+        "sha256": "fab3a162d57820c4efc385d92eea7e1c225e43d3c0485a2dcc386c3d2a233033",
+        "bytes": 124400
+      },
+      "classification": "FP",
+      "reported_valid": true,
+      "issue_count": 0,
+      "wall_s": 0.0
+    },
+    {
+      "fixture": "battery_power_wrong_binding",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_power_wrong_binding/candidate.json",
+        "sha256": "fc84cd1886ec220c24b288cd30cd1d8542f881950e75851e2607bf116adb1e9b",
+        "bytes": 113322
+      },
+      "classification": "FP",
+      "reported_valid": true,
+      "issue_count": 0,
+      "wall_s": 0.0
+    },
+    {
+      "fixture": "battery_gap_fabricated",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_gap_fabricated/candidate.json",
+        "sha256": "fe2eb5fe8667e5367a677560c99220f26ad96b9c789a5e1a638d2676df90261e",
+        "bytes": 113302
+      },
+      "classification": "FP",
+      "reported_valid": true,
+      "issue_count": 0,
+      "wall_s": 0.0
+    },
+    {
+      "fixture": "battery_s6_overlap",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_s6_overlap/candidate.json",
+        "sha256": "f7b8125008e655fc82626c8a40b329bd79355b274e5012f7d3f516534c0defc1",
+        "bytes": 133331
+      },
+      "classification": "FP",
+      "reported_valid": true,
+      "issue_count": 0,
+      "wall_s": 0.0
+    }
+  ],
+  "confusion": {
+    "TP": 1,
+    "FP": 5
+  }
+}

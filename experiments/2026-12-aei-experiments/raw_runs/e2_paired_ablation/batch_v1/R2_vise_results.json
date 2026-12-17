@@ -1,0 +1,92 @@
+{
+  "records": [
+    {
+      "fixture": "vise_reference",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_reference/candidate.json",
+        "sha256": "e176a2a1cdaae059cf9a882424a369e531a5022ddc1341263f4eeef8024c595c",
+        "bytes": 154554
+      },
+      "classification": "TP",
+      "reported_valid": true,
+      "issue_count": 0,
+      "wall_s": 0.0
+    },
+    {
+      "fixture": "vise_pin_omitted",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_pin_omitted/candidate.json",
+        "sha256": "e159ecba898256c706bd0b86a59d7b4950aa3c3b1305a2688720a67c0c7ef9eb",
+        "bytes": 154523
+      },
+      "classification": "FP",
+      "reported_valid": true,
+      "issue_count": 0,
+      "wall_s": 0.0
+    },
+    {
+      "fixture": "vise_washers_swapped",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_washers_swapped/candidate.json",
+        "sha256": "61eb8cc5ba1bb7dd0dbb1f3d437df0b9fbc80f8c71ad7697ee6ea76cb27254c0",
+        "bytes": 154554
+      },
+      "classification": "FP",
+      "reported_valid": true,
+      "issue_count": 0,
+      "wall_s": 0.0
+    },
+    {
+      "fixture": "vise_torque_untraceable",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_torque_untraceable/candidate.json",
+        "sha256": "014e661389117c9de8ce88393e748d90e11308f75332c869c15620a382bce3d9",
+        "bytes": 154590
+      },
+      "classification": "FP",
+      "reported_valid": true,
+      "issue_count": 0,
+      "wall_s": 0.0
+    },
+    {
+      "fixture": "vise_washer_conflict_hidden",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_washer_conflict_hidden/candidate.json",
+        "sha256": "a5062bdb6c3d18be269d8a058d676be799758f82b174fb2c13507a6e6c7ab973",
+        "bytes": 154528
+      },
+      "classification": "FP",
+      "reported_valid": true,
+      "issue_count": 0,
+      "wall_s": 0.0
+    },
+    {
+      "fixture": "vise_plus_x_aggregate",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_plus_x_aggregate/candidate.json",
+        "sha256": "58e14e73dd5fb6cf447c898b8d0af50aa34086343db7be762cbea22ab75f7b43",
+        "bytes": 135971
+      },
+      "classification": "FP",
+      "reported_valid": true,
+      "issue_count": 0,
+      "wall_s": 0.0
+    },
+    {
+      "fixture": "vise_minus_z_blocker",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_minus_z_blocker/candidate.json",
+        "sha256": "0c00439388a6718541c08fa5aa0d1a31e15fda24c2c249be52301dad5f5df405",
+        "bytes": 154554
+      },
+      "classification": "FP",
+      "reported_valid": true,
+      "issue_count": 0,
+      "wall_s": 0.0
+    }
+  ],
+  "confusion": {
+    "TP": 1,
+    "FP": 6
+  }
+}

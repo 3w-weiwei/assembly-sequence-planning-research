@@ -1,0 +1,84 @@
+{
+  "files": [
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/segmented_v2/contract.py",
+      "sha256": "56685fadcd8cad8b251425cc39da178025fe9176a34d0190eb5e94afb3cdacc3",
+      "bytes": 5708
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/segmented_v2/ready.py",
+      "sha256": "9dd09020ee049794d90cd6d962d624451acf366d718a5a9301764695ecf4dd9a",
+      "bytes": 1318
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/segmented_v2/segmented.py",
+      "sha256": "12a7d06fb994b390ca5b589aeae47ed1756fb6e83711277901f9111facfbffda",
+      "bytes": 10275
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/segmented_v2/synthetic_occ.py",
+      "sha256": "0d1c7d803c40a672d148a4ac060e4be45f282ea3edb455a0f0609bc0cd3fc9f0",
+      "bytes": 890
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/segmented_v2/protocol.json",
+      "sha256": "8dc9c0c10cd46c9a35364c5419089db52a4c5f1bffc8d0e5448ef40376857175",
+      "bytes": 1919
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/segmented_v2/launch.ps1",
+      "sha256": "7d15d246bdda3385600d2c22c846dd0f53cf62311b4ab48e3341d1f843ba2915",
+      "bytes": 1093
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/protocol.json",
+      "sha256": "879c95edd9d5d25f484f400f548a28667c89740ea59934916d7e62b1897340ea",
+      "bytes": 945
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/prompt.json",
+      "sha256": "ae28ab5859f4a479b926536ac69d97b08f30767557a652415cb3425f91e817d5",
+      "bytes": 3064
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/assets.py",
+      "sha256": "3cab909819e0e3c7b266d4cc38ee6f1542c095be5ff0243ad102d9fee4bb268a",
+      "bytes": 7589
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/gates.py",
+      "sha256": "9fb349e48ba11b7ef322ff156ca5dc01a6324ae3d9c55f52940ffaf0f6f04b3a",
+      "bytes": 8065
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/geometry_engine.py",
+      "sha256": "413f54dbf46d30320c5d3d4b23e7d733c9c5f2e2ae2dd9dba3b19532b751b024",
+      "bytes": 3687
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/batch.py",
+      "sha256": "baa0eb50ea9e398e4ac244376a72c87d49c9afc42ca21225d61fe9ce5e18fff0",
+      "bytes": 9012
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/transport.py",
+      "sha256": "f99116a3219df6024e79ec045cc79d38ed75e27f863d6a591ddc202bc4fc8ac2",
+      "bytes": 6365
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/assembly_plan.schema.json",
+      "sha256": "578650bf3eaf11b4bc755c5e9ae187f049aa9e5c4b76befc7535c8d5e27ed2ca",
+      "bytes": 43394
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/manifest.json",
+      "sha256": "9c57f61911cd81f5f830260ddee8b7c0df3be9b01dac0a77c8acd2a2d53752ea",
+      "bytes": 2365
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/manifest.json",
+      "sha256": "310b8588cbe9e90dab0e39e090e23da3108b78f5dabfa5818c3919d721cfbdcd",
+      "bytes": 2398
+    }
+  ]
+}

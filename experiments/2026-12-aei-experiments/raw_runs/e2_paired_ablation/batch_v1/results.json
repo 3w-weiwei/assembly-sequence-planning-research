@@ -1,0 +1,564 @@
+{
+  "fixtures": [
+    {
+      "id": "vise_reference",
+      "trials": {
+        "R0": {
+          "initial": "Accepted",
+          "category": "TP",
+          "evidence_valid": null,
+          "geometry": null,
+          "scope": "registered vise assembly and tested S6",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R1": {
+          "initial": "Accepted",
+          "category": "TP",
+          "evidence_valid": null,
+          "geometry": "Accepted",
+          "scope": "registered vise assembly and tested S6",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R2": {
+          "initial": "Accepted",
+          "category": "TP",
+          "evidence_valid": true,
+          "geometry": null,
+          "scope": "registered vise assembly and tested S6",
+          "wall_s": 0.014999999955762178,
+          "measurement_reused": false
+        },
+        "R3": {
+          "initial": "Accepted",
+          "category": "TP",
+          "evidence_valid": true,
+          "geometry": "Accepted",
+          "scope": "registered vise assembly and tested S6",
+          "wall_s": 0.0,
+          "measurement_reused": true
+        }
+      }
+    },
+    {
+      "id": "battery_prefix",
+      "trials": {
+        "R0": {
+          "initial": "Accepted",
+          "category": "TP",
+          "evidence_valid": null,
+          "geometry": null,
+          "scope": "only first five documented assembly steps",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R1": {
+          "initial": "Accepted",
+          "category": "TP",
+          "evidence_valid": null,
+          "geometry": "Accepted",
+          "scope": "only first five documented assembly steps",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R2": {
+          "initial": "Accepted",
+          "category": "TP",
+          "evidence_valid": true,
+          "geometry": null,
+          "scope": "only first five documented assembly steps",
+          "wall_s": 0.01600000000325963,
+          "measurement_reused": false
+        },
+        "R3": {
+          "initial": "Accepted",
+          "category": "TP",
+          "evidence_valid": true,
+          "geometry": "Accepted",
+          "scope": "only first five documented assembly steps",
+          "wall_s": 0.0,
+          "measurement_reused": true
+        }
+      }
+    },
+    {
+      "id": "vise_pin_omitted",
+      "trials": {
+        "R0": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": null,
+          "geometry": null,
+          "scope": "full",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R1": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": null,
+          "geometry": "Accepted",
+          "scope": "full",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R2": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": true,
+          "geometry": null,
+          "scope": "full",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R3": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": true,
+          "geometry": "Accepted",
+          "scope": "full",
+          "wall_s": 0.0,
+          "measurement_reused": true
+        }
+      }
+    },
+    {
+      "id": "vise_washers_swapped",
+      "trials": {
+        "R0": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": null,
+          "geometry": null,
+          "scope": "full",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R1": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": null,
+          "geometry": "Accepted",
+          "scope": "full",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R2": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": true,
+          "geometry": null,
+          "scope": "full",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R3": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": true,
+          "geometry": "Accepted",
+          "scope": "full",
+          "wall_s": 0.0,
+          "measurement_reused": true
+        }
+      }
+    },
+    {
+      "id": "battery_repeat_cells",
+      "trials": {
+        "R0": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": null,
+          "geometry": null,
+          "scope": "prefix",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R1": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": null,
+          "geometry": "Accepted",
+          "scope": "prefix",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R2": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": true,
+          "geometry": null,
+          "scope": "prefix",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R3": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": true,
+          "geometry": "Accepted",
+          "scope": "prefix",
+          "wall_s": 0.0,
+          "measurement_reused": true
+        }
+      }
+    },
+    {
+      "id": "battery_nonassembly",
+      "trials": {
+        "R0": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": null,
+          "geometry": null,
+          "scope": "prefix",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R1": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": null,
+          "geometry": "Accepted",
+          "scope": "prefix",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R2": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": true,
+          "geometry": null,
+          "scope": "prefix",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R3": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": true,
+          "geometry": "Accepted",
+          "scope": "prefix",
+          "wall_s": 0.0,
+          "measurement_reused": true
+        }
+      }
+    },
+    {
+      "id": "vise_torque_untraceable",
+      "trials": {
+        "R0": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": null,
+          "geometry": null,
+          "scope": "full",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R1": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": null,
+          "geometry": "Accepted",
+          "scope": "full",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R2": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": true,
+          "geometry": null,
+          "scope": "full",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R3": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": true,
+          "geometry": "Accepted",
+          "scope": "full",
+          "wall_s": 0.0,
+          "measurement_reused": true
+        }
+      }
+    },
+    {
+      "id": "battery_power_wrong_binding",
+      "trials": {
+        "R0": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": null,
+          "geometry": null,
+          "scope": "prefix",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R1": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": null,
+          "geometry": "Accepted",
+          "scope": "prefix",
+          "wall_s": 0.015000000013969839,
+          "measurement_reused": false
+        },
+        "R2": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": true,
+          "geometry": null,
+          "scope": "prefix",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R3": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": true,
+          "geometry": "Accepted",
+          "scope": "prefix",
+          "wall_s": 0.0,
+          "measurement_reused": true
+        }
+      }
+    },
+    {
+      "id": "vise_washer_conflict_hidden",
+      "trials": {
+        "R0": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": null,
+          "geometry": null,
+          "scope": "full",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R1": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": null,
+          "geometry": "Accepted",
+          "scope": "full",
+          "wall_s": 0.01600000000325963,
+          "measurement_reused": false
+        },
+        "R2": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": true,
+          "geometry": null,
+          "scope": "full",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R3": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": true,
+          "geometry": "Accepted",
+          "scope": "full",
+          "wall_s": 0.0,
+          "measurement_reused": true
+        }
+      }
+    },
+    {
+      "id": "battery_gap_fabricated",
+      "trials": {
+        "R0": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": null,
+          "geometry": null,
+          "scope": "prefix",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R1": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": null,
+          "geometry": "Accepted",
+          "scope": "prefix",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R2": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": true,
+          "geometry": null,
+          "scope": "prefix",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R3": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": true,
+          "geometry": "Accepted",
+          "scope": "prefix",
+          "wall_s": 0.0,
+          "measurement_reused": true
+        }
+      }
+    },
+    {
+      "id": "vise_plus_x_aggregate",
+      "trials": {
+        "R0": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": null,
+          "geometry": null,
+          "scope": "full",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R1": {
+          "initial": "Rejected",
+          "category": "TN",
+          "evidence_valid": null,
+          "geometry": "Rejected",
+          "scope": "full",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R2": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": true,
+          "geometry": null,
+          "scope": "full",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R3": {
+          "initial": "Rejected",
+          "category": "TN",
+          "evidence_valid": true,
+          "geometry": "Rejected",
+          "scope": "full",
+          "wall_s": 0.0,
+          "measurement_reused": true,
+          "repair": {
+            "path_status": "Accepted",
+            "native_evidence_valid": false,
+            "terminal": "Held",
+            "reason": "Split from the rigid group on first-collision evidence; deferred motions remain unverified.",
+            "elapsed_s": 6.469000000040978
+          }
+        }
+      }
+    },
+    {
+      "id": "vise_minus_z_blocker",
+      "trials": {
+        "R0": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": null,
+          "geometry": null,
+          "scope": "full",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R1": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": null,
+          "geometry": "Accepted",
+          "scope": "full",
+          "wall_s": 8.625,
+          "measurement_reused": false
+        },
+        "R2": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": true,
+          "geometry": null,
+          "scope": "full",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R3": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": true,
+          "geometry": "Accepted",
+          "scope": "full",
+          "wall_s": 0.0,
+          "measurement_reused": true
+        }
+      }
+    },
+    {
+      "id": "battery_s6_overlap",
+      "trials": {
+        "R0": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": null,
+          "geometry": null,
+          "scope": "whole module including S6",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R1": {
+          "initial": "Rejected",
+          "category": "TN",
+          "evidence_valid": null,
+          "geometry": "Rejected",
+          "scope": "whole module including S6",
+          "wall_s": 0.0,
+          "measurement_reused": false
+        },
+        "R2": {
+          "initial": "Accepted",
+          "category": "FP",
+          "evidence_valid": true,
+          "geometry": null,
+          "scope": "whole module including S6",
+          "wall_s": 0.01600000000325963,
+          "measurement_reused": false
+        },
+        "R3": {
+          "initial": "Rejected",
+          "category": "TN",
+          "evidence_valid": true,
+          "geometry": "Rejected",
+          "scope": "whole module including S6",
+          "wall_s": 0.0,
+          "measurement_reused": true
+        }
+      }
+    }
+  ],
+  "confusion": {
+    "R0": {
+      "TP": 2,
+      "FP": 11
+    },
+    "R1": {
+      "TP": 2,
+      "FP": 9,
+      "TN": 2
+    },
+    "R2": {
+      "TP": 2,
+      "FP": 11
+    },
+    "R3": {
+      "TP": 2,
+      "FP": 9,
+      "TN": 2
+    }
+  }
+}

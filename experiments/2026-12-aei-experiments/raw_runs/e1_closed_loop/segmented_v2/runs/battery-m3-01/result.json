@@ -1,0 +1,30 @@
+{
+  "case": "battery",
+  "arm": "M3",
+  "repeat": 1,
+  "generation": "aei-segments/v2",
+  "status": "Blocked",
+  "iterations": [],
+  "schema_arrivals": 0,
+  "geometry_arrivals": 0,
+  "feedback_updates": 0,
+  "input_manifest": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/manifest.json",
+    "sha256": "310b8588cbe9e90dab0e39e090e23da3108b78f5dabfa5818c3919d721cfbdcd",
+    "bytes": 2398
+  },
+  "protocol_lock": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/segmented_v2/lock.json",
+    "sha256": "def0076812e36fdbe9e3407abe42afcd62cba7be6a2f96f65bbf98150470325f",
+    "bytes": 3526
+  },
+  "reason": "ValueError: planning_skeleton: Invalid/duplicate edge",
+  "usage": {
+    "input": 160305,
+    "output": 12385,
+    "cache_hit": 102912,
+    "cache_miss": 57393
+  },
+  "http_attempts": 5,
+  "wall_s": 45.25
+}

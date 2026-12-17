@@ -1,0 +1,13 @@
+{
+  "wire_version": "aei-segments/v2",
+  "parent_budget": "../protocol.json",
+  "chunk_size": 6,
+  "max_steps": 18,
+  "max_stage_http_attempts": 8,
+  "stage_slots": "initial including optional M3 roles: 8; revision 1: 8; revision 2: 8",
+  "max_wire_corrections_per_stage": 1,
+  "stage_reserved_output_tokens": 32000,
+  "repair": "Re-emit the complete new skeleton and every segment after actual gate feedback; each segment bound to its designated skeleton IDs. No splice from the historical one-package protocol.",
+  "skeleton_prompt": "Return exactly one JSON with version, steps, edges, gaps. Each ordered step only has id, label, moving, base. Physical IDs are only the listed node IDs. A moving list means this step installs those exact occurrences; for later rigid insertion move all genuinely carried parts together only once. Keep product assembly distinct from workstation activities. Use stable S1, S2... across repairs. Edges have a,b,strength (hard/soft),relation,rule (nullable),why,refs (registered citation strings). Each gap has target (step ID or plan), reason. Preserve source conflicts and unknowns. Each string <=240 characters and label <=120. Do not place source/KG IDs into physical roles. Avoid inventing evidence, permissions or gate outcomes. Output compact JSON. 18 steps maximum.",
+  "segment_prompt": "Return exactly one JSON with version and rows. For every supplied step ID in order, a row contains id, prim, operation, mate, direction, pose, gamma, refs. prim is an allowed enum. mate, pose, gamma are short strings or null; direction is an assembly approach vector of three numbers in [-1,1] or null. Use null when unsupported. operation is a short description. refs is an object with exactly prim,B_M,F,Theta,Gamma mapping to arrays of at most five registered IDs. Do not modify skeleton steps, edges, or roles. Do not claim a gate ran. Length <=240 per string. Output compact JSON."
+}

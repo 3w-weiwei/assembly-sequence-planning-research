@@ -1,0 +1,9 @@
+{
+  "index": 0,
+  "message": {
+    "role": "assistant",
+    "content": "{\"version\":\"aei-segments/v2\",\"steps\":[{\"id\":\"S1\",\"label\":\"Place plain block on workstation fixture\",\"moving\":[],\"base\":[\"part-A\"]},{\"id\":\"S2\",\"label\":\"Insert plain pin into plain block\",\"moving\":[\"part-B\"],\"base\":[\"part-A\"]},{\"id\":\"S3\",\"label\":\"Mount plain cap onto plain pin\",\"moving\":[\"part-C\"],\"base\":[\"part-A\",\"part-B\"]}],\"edges\":[{\"a\":\"S1\",\"b\":\"S2\",\"strength\":\"hard\",\"relation\":\"process_precedence\",\"rule\":null,\"why\":\"D1 documents placing the block before inserting the pin.\",\"refs\":[\"D1\"]},{\"a\":\"S2\",\"b\":\"S3\",\"strength\":\"hard\",\"relation\":\"process_precedence\",\"rule\":null,\"why\":\"D1 documents inserting the pin before mounting its cap.\",\"refs\":[\"D1\"]},{\"a\":\"S1\",\"b\":\"S3\",\"strength\":\"soft\",\"relation\":\"kg_process_precedence\",\"rule\":null,\"why\":\"Transitive ordering from the documented block-then-pin-then-cap sequence.\",\"refs\":[\"D1\"]}],\"gaps\":[{\"target\":\"plan\",\"reason\":\"No case data; D1 is a synthetic experiment documenting only the block, pin, and cap order.\"}]}"
+  },
+  "logprobs": null,
+  "finish_reason": "stop"
+}
