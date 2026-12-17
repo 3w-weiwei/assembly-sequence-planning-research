@@ -1,5 +1,33 @@
 # AEI E1–E4 Windows 阶段报告
 
+## 收官试验 · mixed_v4
+
+基线 `16247f0cea62ab10a6fcba65f89f457d53af986e`。收官准入未通过，E1 扩批暂停。虎钳完成骨架和前两段属性，但末段拒绝。电池三次组装均进入原生 EvidenceGate，但三个候选均未给移动件分配任何物理实例，未到达实际 GeoGate。两代 Flash 与早期 Pro/Flash 原始轨迹继续保留，各批单列。
+
+| 案例 | 条件 | n/计划 | 终态 | Schema / EvidenceGate / 实际 GeoGate / 反馈更新 | 物理覆盖 | 请求 | 输入 / 输出 Token | 壁钟 s |
+| --- | --- | ---: | --- | --- | --- | ---: | ---: | ---: |
+| 虎钳 | B1 | 0/3 | 未运行 | — | — | — | — | — |
+| 虎钳 | B2 | 0/3 | 未运行 | — | — | — | — | — |
+| 虎钳 | M3 | 1/3 | Blocked | 0 / 0 / 0 / 0 | 未测 | 8 | 262,748 / 4,966 | 46.234 |
+| 电池 | B1 | 0/3 | 未运行 | — | — | — | — | — |
+| 电池 | B2 | 0/3 | 未运行 | — | — | — | — | — |
+| 电池 | M3 | 1/3 | Held | 3 / 3 / 0 / 2 | 0/19 | 13 | 654,182 / 16,912 | 125.859 |
+
+虎钳接受的骨架含 13 条边。末段对 S13 的 `prim` 两次引用 `kg-27`，该 ID 不在本案合法证据注册表，原稿和一次恢复均被拒绝。电池起初沿 WI 列出 12 个工位，首稿 11 条硬边，修订改为 11 条软边，仍没有任何 `moving_part_ids`。EvidenceGate 三轮返回 34、12、12 项问题。两次真实证据/可触发性反馈均未恢复物理映射，保留非装配工位混入和 19 项物理遗漏。电池没有现场 S6 几何结果或修复放行，先前 531.66 mm³ 的独立结果维持其原范围。仅以末次合规候选统计结构覆盖，虎钳未组装完整，覆盖无观测。条件样本量为 1 时报告壁钟均值和单点范围，方差和置信区间未估计。 [虎钳轨迹](raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/result.json) · [电池轨迹](raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/result.json) · [继续条件](raw_runs/e1_closed_loop/mixed_v4/admission.json)
+
+共用提示明确直接前驱、去可传递冗余、每对端点最多一条、总边数最多 45、每边及每属性引用字段最多 5 个 ID，并提供最小合法边和留缺示例。虎钳 57 个合法证据 ID、电池 159 个，随角色、骨架、属性、一次有界恢复及后续修订请求发送。复核逐条比对实际请求存档中的完整注册表序列、SHA-256、规则和图像路由。冻语料、原校验器与标准 Schema 保持。Pro 仅接收文本，Flash 共用 VES 接收真实 CAD 与文档图，哈希与工具轨迹已保存。图谱只读及三项关闭遥测设置已复查。合成三步通过原生标准组装、EvidenceGate 实际调用和 OCC 7.9.0 方块布尔取证，静态测试拒绝超 45 边、超 5 引用、非法 ID 和缺段。合成调用单列。 [锁及源散列](raw_runs/e1_closed_loop/mixed_v4/lock.json) · [虎钳注册表](raw_runs/e1_closed_loop/mixed_v4/registries/vise.json) · [电池注册表](raw_runs/e1_closed_loop/mixed_v4/registries/battery.json) · [合成调用](raw_runs/e1_closed_loop/mixed_v4/fixture/result.json)
+
+模型为官方 `deepseek-v4-pro`（V4-Pro-0813）与 `deepseek-flash`（V4.1-Flash-1214），温度 0、关闭 thinking。保留 24 次实际 HTTP、1M 输入、96k 输出、900 s、`Lmax=2`、原 OCC 阈值和时窗。虎钳最高费率估算 Pro US$0.15045、Flash US$0.00202，电池 Pro US$0.29180、Flash US$0.00339。含合成，新批非高峰至高峰估费 **US$0.22652–0.45303**。以较贵首轮外推 12 次高峰约 **US$3.54230**，实际门控条件未满足。其余 10 次在线和 6 次 B1 均未运行。密封凭据仍处于获授权的暂停状态。 [模型版本和费率](https://api-docs.deepseek.com/quick_start/pricing/)
+
+| 模块 | 收官统计 | 证据边界 |
+| --- | --- | --- |
+| E1 | mixed_v4 M3 2 次，原生证据门 1/2 次试次到达，实际几何门 0/2 | 两个先验条件中费用满足，门到达未满足。B1、B2 无运行观测 |
+| E2 | 校正批 18 个；R3 拦截 6/16 反例，放行 2/2 限定正例 | 原生证据门拦 3 个定向故障，缺失结构化冲突披露未拦；前置螺母 −Z 路径新测 161 点 |
+| E3 | 五条路径、45 组；每路径 9/9 判定一致 | 离散几何，不代表连续扫掠；电池 S6 独立测得 531.6604 mm³ 终态交叠 |
+| E4 | 固定 70 项、CAD 候选 33/46 对、参考邻接 16/5 项、盲评 95 行 | 未确认的非装配对维持待核，两位评分栏均为空 |
+
+复现时按案例加载现有 Harness 的 `PYTHONPATH`，按预检方式启动回环图库和 CAD，配置 OCC 7.9.0。`mixed_v4/final_trial.py ready <case-runtime-root> <local-graph-config>` 冻结输入，`mixed_v4/synthetic_occ.py` 运行合成 Boolean，`mixed_v4/launch.ps1 synthetic M3 1 <case-runtime-root> <harness-python> <occ-root>` 执行合成模型。正式两案将 `synthetic` 替换为 `vise` 或 `battery`，使用干净输出目录；`final_trial.py admit` 复核继续条件。已采集证据可直接通过 `verify_delivery.py --check` 核验。 [机读计量及产物散列](metrics_summary.json)
+
 ## Pro 文本与共享 Flash VES 首轮
 
 起点为 `f52c34bd3b9263cb05515a0421d7926d226e1342`。官方 `/models` 与请求日志核实纯文本调用使用 `deepseek-v4-pro`（V4-Pro-0813），图像仅由共享 `deepseek-flash`（V4.1-Flash-1214）接收。两者温度 0、关闭 thinking。冻结计划为 B2 单主 Agent 与 M3 的 APO/KRA/PFA 使用 Pro，双方同一次 Flash VES 文本接口、图像哈希和来源。B2 尚未运行，配置对称性以冻结协议为限。底层语料、候选组装、两个原生门和 24 请求/1M 输入/96k 输出/900 s、`L_max=2` 均沿用。图谱只读端口、禁用遥测设置和两案真实 CAD 取景重新核验。 [版本锁](raw_runs/e1_closed_loop/mixed_v3/lock.json) · [官方费率与能力](https://api-docs.deepseek.com/quick_start/pricing/)

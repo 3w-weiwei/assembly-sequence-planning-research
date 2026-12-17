@@ -1,0 +1,191 @@
+{
+  "schema_version": "step-to-process/assembly-plan/v1",
+  "project_id": "synthetic-contract-v4",
+  "part_analyses": [
+    {
+      "part_id": "part-A"
+    },
+    {
+      "part_id": "part-B"
+    },
+    {
+      "part_id": "part-C"
+    }
+  ],
+  "sequence_steps": [
+    {
+      "step_id": "S1",
+      "label": "Place block",
+      "operation": "Place block",
+      "process_primitive": "loading",
+      "interface_spec": {
+        "process_primitive": "loading",
+        "base_part_ids": [],
+        "moving_part_ids": [
+          "part-A"
+        ],
+        "expected_contact_or_mate": null,
+        "field_evidence_ids": {
+          "prim": [
+            "D1"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "D1"
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            0,
+            -1
+          ],
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S2",
+      "label": "Insert pin",
+      "operation": "Insert pin",
+      "process_primitive": "pin_insertion",
+      "interface_spec": {
+        "process_primitive": "pin_insertion",
+        "base_part_ids": [
+          "part-A"
+        ],
+        "moving_part_ids": [
+          "part-B"
+        ],
+        "expected_contact_or_mate": "part-B to part-A",
+        "field_evidence_ids": {
+          "prim": [
+            "D1"
+          ],
+          "B_M": [
+            "D1"
+          ],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "D1"
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            0,
+            -1
+          ],
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S3",
+      "label": "Mount cap",
+      "operation": "Mount cap",
+      "process_primitive": "cover_closure",
+      "interface_spec": {
+        "process_primitive": "cover_closure",
+        "base_part_ids": [
+          "part-A",
+          "part-B"
+        ],
+        "moving_part_ids": [
+          "part-C"
+        ],
+        "expected_contact_or_mate": "part-C to part-A and part-B",
+        "field_evidence_ids": {
+          "prim": [
+            "D1"
+          ],
+          "B_M": [
+            "D1"
+          ],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "D1"
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            0,
+            -1
+          ],
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    }
+  ],
+  "constraint_dag": {
+    "nodes": [
+      {
+        "node_id": "S1",
+        "label": "Place block"
+      },
+      {
+        "node_id": "S2",
+        "label": "Insert pin"
+      },
+      {
+        "node_id": "S3",
+        "label": "Mount cap"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "E1",
+        "source": "S1",
+        "target": "S2",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "source_rule": null,
+        "rationale": "Pin insertion requires block placed first",
+        "evidence_ids": [
+          "D1"
+        ]
+      },
+      {
+        "edge_id": "E2",
+        "source": "S2",
+        "target": "S3",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "source_rule": null,
+        "rationale": "Cap mounting requires pin inserted",
+        "evidence_ids": [
+          "D1"
+        ]
+      }
+    ]
+  },
+  "evidence_trace": [
+    {
+      "evidence_id": "D1",
+      "source_tool": "fixture",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "synthetic instructions line 1",
+      "source_locator": "synthetic instructions line 1"
+    }
+  ],
+  "knowledge_gaps": []
+}

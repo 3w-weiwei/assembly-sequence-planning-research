@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "captured_invalid": [
+    "Edge count",
+    "Unknown or repeated registered reference",
+    "Unknown or repeated registered reference",
+    "Segment coverage or ordering mismatch"
+  ],
+  "issues": 7,
+  "meters": {
+    "deepseek-v4-pro": {
+      "http_attempts": 2,
+      "input": 2371,
+      "hit": 0,
+      "miss": 2371,
+      "output": 565,
+      "peak_usd": 0.0053671199999999995
+    }
+  }
+}

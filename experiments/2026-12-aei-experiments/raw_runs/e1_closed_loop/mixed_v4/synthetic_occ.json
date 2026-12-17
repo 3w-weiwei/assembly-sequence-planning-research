@@ -1,0 +1,48 @@
+{
+  "status": "Rejected",
+  "samples": [
+    {
+      "offset_mm": 3.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 2.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 1.0,
+      "total_interference_volume_mm3": 0.0,
+      "interfering_pairs": [],
+      "status": "Accepted"
+    },
+    {
+      "offset_mm": 0.0,
+      "total_interference_volume_mm3": 0.9999999999999998,
+      "interfering_pairs": [
+        [
+          "fixed",
+          "moving"
+        ]
+      ],
+      "status": "Rejected"
+    }
+  ],
+  "max_interference_volume_mm3": 0.9999999999999998,
+  "first_interference_offset_mm": 0.0,
+  "interfering_pairs": [
+    [
+      "fixed",
+      "moving"
+    ]
+  ],
+  "sample_count": 4,
+  "limitations": [
+    "Result is limited to the recorded discrete translation path and sampling interval."
+  ],
+  "booleans": 2,
+  "occ": "7.9.0"
+}

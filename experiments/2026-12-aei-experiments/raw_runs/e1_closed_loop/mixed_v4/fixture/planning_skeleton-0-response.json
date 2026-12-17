@@ -1,0 +1,9 @@
+{
+  "index": 0,
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"version\": \"aei-segments/v2\",\n  \"steps\": [\n    {\"id\": \"S1\", \"label\": \"Place block\", \"moving\": [\"part-A\"], \"base\": []},\n    {\"id\": \"S2\", \"label\": \"Insert pin\", \"moving\": [\"part-B\"], \"base\": [\"part-A\"]},\n    {\"id\": \"S3\", \"label\": \"Mount cap\", \"moving\": [\"part-C\"], \"base\": [\"part-A\", \"part-B\"]}\n  ],\n  \"edges\": [\n    {\"a\": \"S1\", \"b\": \"S2\", \"strength\": \"hard\", \"relation\": \"process_precedence\", \"rule\": null, \"why\": \"Pin insertion requires block placed first\", \"refs\": [\"D1\"]},\n    {\"a\": \"S2\", \"b\": \"S3\", \"strength\": \"hard\", \"relation\": \"process_precedence\", \"rule\": null, \"why\": \"Cap mounting requires pin inserted\", \"refs\": [\"D1\"]}\n  ],\n  \"gaps\": []\n}"
+  },
+  "logprobs": null,
+  "finish_reason": "stop"
+}

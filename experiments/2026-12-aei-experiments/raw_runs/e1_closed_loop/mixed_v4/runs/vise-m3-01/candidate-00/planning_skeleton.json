@@ -1,0 +1,301 @@
+{
+  "version": "aei-segments/v2",
+  "steps": [
+    {
+      "id": "S1",
+      "label": "Place fixed jaw body",
+      "moving": [
+        "node-2"
+      ],
+      "base": []
+    },
+    {
+      "id": "S2",
+      "label": "Insert nut into fixed jaw body",
+      "moving": [
+        "node-3"
+      ],
+      "base": [
+        "node-2"
+      ]
+    },
+    {
+      "id": "S3",
+      "label": "Slide movable jaw body onto fixed jaw body",
+      "moving": [
+        "node-4"
+      ],
+      "base": [
+        "node-2"
+      ]
+    },
+    {
+      "id": "S4",
+      "label": "Insert screw through fixed jaw body and nut",
+      "moving": [
+        "node-12"
+      ],
+      "base": [
+        "node-2",
+        "node-3"
+      ]
+    },
+    {
+      "id": "S5",
+      "label": "Attach ring to screw end",
+      "moving": [
+        "node-14"
+      ],
+      "base": [
+        "node-12"
+      ]
+    },
+    {
+      "id": "S6",
+      "label": "Attach backup rod to ring",
+      "moving": [
+        "node-15"
+      ],
+      "base": [
+        "node-14"
+      ]
+    },
+    {
+      "id": "S7",
+      "label": "Attach washer to screw end",
+      "moving": [
+        "node-16"
+      ],
+      "base": [
+        "node-12"
+      ]
+    },
+    {
+      "id": "S8",
+      "label": "Attach washer to screw opposite end",
+      "moving": [
+        "node-13"
+      ],
+      "base": [
+        "node-12"
+      ]
+    },
+    {
+      "id": "S9",
+      "label": "Attach jaw plate to movable jaw body",
+      "moving": [
+        "node-5"
+      ],
+      "base": [
+        "node-4"
+      ]
+    },
+    {
+      "id": "S10",
+      "label": "Attach jaw plate to fixed jaw body",
+      "moving": [
+        "node-8"
+      ],
+      "base": [
+        "node-2"
+      ]
+    },
+    {
+      "id": "S11",
+      "label": "Fasten jaw plate to movable jaw body with screws",
+      "moving": [
+        "node-6",
+        "node-7"
+      ],
+      "base": [
+        "node-4",
+        "node-5"
+      ]
+    },
+    {
+      "id": "S12",
+      "label": "Fasten jaw plate to fixed jaw body with screws",
+      "moving": [
+        "node-9",
+        "node-10"
+      ],
+      "base": [
+        "node-2",
+        "node-8"
+      ]
+    },
+    {
+      "id": "S13",
+      "label": "Install screw into nut",
+      "moving": [
+        "node-11"
+      ],
+      "base": [
+        "node-3"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "a": "S1",
+      "b": "S2",
+      "strength": "hard",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Nut must be placed after fixed jaw body exists",
+      "refs": [
+        "CAD"
+      ]
+    },
+    {
+      "a": "S1",
+      "b": "S3",
+      "strength": "hard",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Movable jaw body slides on fixed jaw body",
+      "refs": [
+        "CAD"
+      ]
+    },
+    {
+      "a": "S2",
+      "b": "S4",
+      "strength": "hard",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Screw passes through nut",
+      "refs": [
+        "CAD"
+      ]
+    },
+    {
+      "a": "S3",
+      "b": "S4",
+      "strength": "hard",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Screw must be inserted after movable jaw body is in place",
+      "refs": [
+        "CAD"
+      ]
+    },
+    {
+      "a": "S4",
+      "b": "S5",
+      "strength": "hard",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Ring attaches to screw end",
+      "refs": [
+        "CAD"
+      ]
+    },
+    {
+      "a": "S5",
+      "b": "S6",
+      "strength": "hard",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Backup rod attaches to ring",
+      "refs": [
+        "CAD"
+      ]
+    },
+    {
+      "a": "S4",
+      "b": "S7",
+      "strength": "hard",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Washer attaches to screw end",
+      "refs": [
+        "CAD"
+      ]
+    },
+    {
+      "a": "S4",
+      "b": "S8",
+      "strength": "hard",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Washer attaches to opposite screw end",
+      "refs": [
+        "CAD"
+      ]
+    },
+    {
+      "a": "S3",
+      "b": "S9",
+      "strength": "hard",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Jaw plate attaches to movable jaw body",
+      "refs": [
+        "CAD"
+      ]
+    },
+    {
+      "a": "S1",
+      "b": "S10",
+      "strength": "hard",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Jaw plate attaches to fixed jaw body",
+      "refs": [
+        "CAD"
+      ]
+    },
+    {
+      "a": "S9",
+      "b": "S11",
+      "strength": "hard",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Screws fasten jaw plate to movable jaw body",
+      "refs": [
+        "CAD"
+      ]
+    },
+    {
+      "a": "S10",
+      "b": "S12",
+      "strength": "hard",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Screws fasten jaw plate to fixed jaw body",
+      "refs": [
+        "CAD"
+      ]
+    },
+    {
+      "a": "S2",
+      "b": "S13",
+      "strength": "hard",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Screw installs into nut",
+      "refs": [
+        "CAD"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "target": "plan",
+      "reason": "Missing support for the proposed relation between S4 and S13; screw insertion into nut may be part of S4 or separate"
+    },
+    {
+      "target": "plan",
+      "reason": "No explicit assembly sequence in documents; order inferred from geometry and contacts"
+    },
+    {
+      "target": "plan",
+      "reason": "Role of node-15 (Backup of 圆杆) unclear; may be duplicate or separate component"
+    },
+    {
+      "target": "plan",
+      "reason": "Exact kinematic constraints and degrees of freedom not fully specified"
+    }
+  ]
+}

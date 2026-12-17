@@ -1,0 +1,59 @@
+{
+  "stage": "planning_skeleton",
+  "attempt_in_call": 1,
+  "request": {
+    "model": "deepseek-v4-pro",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "max_tokens": 12000,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Synthetic: place a block, insert the pin, then mount a cap. D1 documents the order.\nEmit direct predecessor edges only. Remove transitively implied order before emitting the skeleton. Do not repeat an ordered endpoint pair; if multiple claims disagree on strength or meaning, preserve the disagreement as a gap instead of duplicating the edge. Hard and soft retain their usual meaning. Use at most 45 edges for the entire skeleton and at most 5 references per edge. Minimal legal edge format: {\"a\":\"S1\",\"b\":\"S2\",\"strength\":\"soft\",\"relation\":\"process_precedence\",\"rule\":null,\"why\":\"Order needs independent confirmation\",\"refs\":[]}. This format example makes no claim about this case. If support is unavailable, use an empty refs list and report a gap of the form {\"target\":\"plan\",\"reason\":\"Missing support for the proposed relation\"}; do not invent a hard edge or a source.\nCopy only exact, case-sensitive evidence_id strings from the JSON case registry below. Listed kg-* IDs may be used; unlisted kg-* IDs, joined document locators, numeric aliases and synthesized identifiers may not be used. Do not cite a range or join two IDs into one string. Use separate exact strings, or [] when no source supports the field. Maximum 5 citations per edge or per attribute field. Preserve unresolved factual conflicts and critical knowledge gaps. Use null for unsupported attributes where the contract permits it. Part IDs must be the physical IDs listed for this case, including their punctuation.\nCASE_REGISTRY_SHA256=dda5b2483cedcba0f91a8e68f8383478df16003a653408fffab87b7dca096f59\nALLOWED_EVIDENCE_IDS=[\"D1\"]\nALLOWED_PHYSICAL_IDS={\"part-A\":\"plain block\",\"part-B\":\"plain pin\",\"part-C\":\"plain cap\"}"
+      },
+      {
+        "role": "user",
+        "content": "Return exactly one JSON with version, steps, edges, gaps. Each ordered step only has id, label, moving, base. Physical IDs are only the listed node IDs. A moving list means this step installs those exact occurrences; for later rigid insertion move all genuinely carried parts together only once. Keep product assembly distinct from workstation activities. Use stable S1, S2... across repairs. Edges have a,b,strength (hard/soft),relation,rule (nullable),why,refs (registered citation strings). Each gap has target (step ID or plan), reason. Preserve source conflicts and unknowns. Each string <=240 characters and label <=120. Do not place source/KG IDs into physical roles. Avoid inventing evidence, permissions or gate outcomes. Output compact JSON. 18 steps maximum.\nEmit direct predecessor edges only. Remove transitively implied order before emitting the skeleton. Do not repeat an ordered endpoint pair; if multiple claims disagree on strength or meaning, preserve the disagreement as a gap instead of duplicating the edge. Hard and soft retain their usual meaning. Use at most 45 edges for the entire skeleton and at most 5 references per edge. Minimal legal edge format: {\"a\":\"S1\",\"b\":\"S2\",\"strength\":\"soft\",\"relation\":\"process_precedence\",\"rule\":null,\"why\":\"Order needs independent confirmation\",\"refs\":[]}. This format example makes no claim about this case. If support is unavailable, use an empty refs list and report a gap of the form {\"target\":\"plan\",\"reason\":\"Missing support for the proposed relation\"}; do not invent a hard edge or a source.\nCopy only exact, case-sensitive evidence_id strings from the JSON case registry below. Listed kg-* IDs may be used; unlisted kg-* IDs, joined document locators, numeric aliases and synthesized identifiers may not be used. Do not cite a range or join two IDs into one string. Use separate exact strings, or [] when no source supports the field. Maximum 5 citations per edge or per attribute field. Preserve unresolved factual conflicts and critical knowledge gaps. Use null for unsupported attributes where the contract permits it. Part IDs must be the physical IDs listed for this case, including their punctuation.\nCASE_REGISTRY_SHA256=dda5b2483cedcba0f91a8e68f8383478df16003a653408fffab87b7dca096f59\nALLOWED_EVIDENCE_IDS=[\"D1\"]\nALLOWED_PHYSICAL_IDS={\"part-A\":\"plain block\",\"part-B\":\"plain pin\",\"part-C\":\"plain cap\"}\nVersion aei-segments/v2\nRelation enum: [\"kg_process_precedence\",\"process_precedence\",\"quality_gate_precedence\",\"spatial_precedence\",\"mating_order\",\"accessibility\",\"blocking_priority\",\"enclosure_priority\",\"fastener_after\",\"fixture_before\",\"spatial_prerequisite\",\"mating_sequence\",\"access_preservation\",\"blocker_precedence\",\"enclosure_precedence\",\"subassembly_merge\",\"closure_sequence\",\"fastening_prerequisite\",\"tooling_prerequisite\",\"human_review_required\",\"unknown\"]"
+      }
+    ],
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "body_sha256": "d7015a358705ef2195f7e70ea5126082b05a333610eed9e1119c2a5fb7edc505",
+  "input_admission_reservation": 5925,
+  "image_blocks": 0,
+  "http_status": 200,
+  "response": {
+    "id": "28496880-2aa3-4eb6-a614-a9587962c95e",
+    "object": "chat.completion",
+    "created": 1797526690,
+    "model": "deepseek-v4-pro",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"version\": \"aei-segments/v2\",\n  \"steps\": [\n    {\"id\": \"S1\", \"label\": \"Place block\", \"moving\": [\"part-A\"], \"base\": []},\n    {\"id\": \"S2\", \"label\": \"Insert pin\", \"moving\": [\"part-B\"], \"base\": [\"part-A\"]},\n    {\"id\": \"S3\", \"label\": \"Mount cap\", \"moving\": [\"part-C\"], \"base\": [\"part-A\", \"part-B\"]}\n  ],\n  \"edges\": [\n    {\"a\": \"S1\", \"b\": \"S2\", \"strength\": \"hard\", \"relation\": \"process_precedence\", \"rule\": null, \"why\": \"Pin insertion requires block placed first\", \"refs\": [\"D1\"]},\n    {\"a\": \"S2\", \"b\": \"S3\", \"strength\": \"hard\", \"relation\": \"process_precedence\", \"rule\": null, \"why\": \"Cap mounting requires pin inserted\", \"refs\": [\"D1\"]}\n  ],\n  \"gaps\": []\n}"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1092,
+      "completion_tokens": 236,
+      "total_tokens": 1328,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1092
+    },
+    "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "wall_s": 2.172000000020489
+}

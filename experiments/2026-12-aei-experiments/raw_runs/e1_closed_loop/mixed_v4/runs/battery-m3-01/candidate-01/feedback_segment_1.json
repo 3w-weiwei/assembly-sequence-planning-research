@@ -1,0 +1,119 @@
+{
+  "version": "aei-segments/v2",
+  "rows": [
+    {
+      "id": "S1",
+      "prim": "loading",
+      "operation": "电芯上料：滚筒输送机输送盛具，六轴机器人夹取电芯放置到回转工作台",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "作业指导书.html#text=12",
+          "工艺文档.pdf#page=1"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      }
+    },
+    {
+      "id": "S2",
+      "prim": "plasma_cleaning",
+      "operation": "电芯等离子清洗：三轴直角坐标机器人带动等离子喷头对电芯正反两面清洗",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "作业指导书.html#text=18",
+          "工艺文档.pdf#page=1"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      }
+    },
+    {
+      "id": "S3",
+      "prim": "adhesive_application",
+      "operation": "电芯涂胶：三轴直角坐标机器人涂胶头沿方形轨迹涂胶",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "作业指导书.html#text=24",
+          "工艺文档.pdf#page=1"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      }
+    },
+    {
+      "id": "S4",
+      "prim": "stacking",
+      "operation": "电芯堆叠组装：六轴协作机器人抓取涂胶电芯堆叠至旋转工作台半成品模组",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "作业指导书.html#text=30",
+          "工艺文档.pdf#page=1"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      }
+    },
+    {
+      "id": "S5",
+      "prim": "stacking",
+      "operation": "端板/绝缘板堆叠：六轴堆叠机器人夹取绝缘板和端板，清洗涂胶后堆叠至模组两端",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "作业指导书.html#text=36",
+          "工艺文档.pdf#page=1"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      }
+    },
+    {
+      "id": "S6",
+      "prim": "welding",
+      "operation": "端板与侧板焊接：气动推杆夹紧，侧板上料机器人贴合侧板，焊接机器人焊接",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "作业指导书.html#text=42",
+          "工艺文档.pdf#page=2"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      }
+    }
+  ]
+}

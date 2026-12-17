@@ -1,0 +1,10 @@
+{
+  "version": "aei-mixed/v4",
+  "prior": "../mixed_v3/protocol.json",
+  "wire_contract": "../segmented_v2/contract.py",
+  "maximum_edges": 45,
+  "maximum_references_per_edge": 5,
+  "shared_dag": "Emit direct predecessor edges only. Remove transitively implied order before emitting the skeleton. Do not repeat an ordered endpoint pair; if multiple claims disagree on strength or meaning, preserve the disagreement as a gap instead of duplicating the edge. Hard and soft retain their usual meaning. Use at most 45 edges for the entire skeleton and at most 5 references per edge. Minimal legal edge format: {\"a\":\"S1\",\"b\":\"S2\",\"strength\":\"soft\",\"relation\":\"process_precedence\",\"rule\":null,\"why\":\"Order needs independent confirmation\",\"refs\":[]}. This format example makes no claim about this case. If support is unavailable, use an empty refs list and report a gap of the form {\"target\":\"plan\",\"reason\":\"Missing support for the proposed relation\"}; do not invent a hard edge or a source.",
+  "shared_evidence": "Copy only exact, case-sensitive evidence_id strings from the JSON case registry below. Listed kg-* IDs may be used; unlisted kg-* IDs, joined document locators, numeric aliases and synthesized identifiers may not be used. Do not cite a range or join two IDs into one string. Use separate exact strings, or [] when no source supports the field. Maximum 5 citations per edge or per attribute field. Preserve unresolved factual conflicts and critical knowledge gaps. Use null for unsupported attributes where the contract permits it. Part IDs must be the physical IDs listed for this case, including their punctuation.",
+  "geometry_sampling": "Existing path extraction, threshold, OCC version, input, pairing, and gate disposition are unchanged. Launch the existing OCC engine for every check inside this batch; no earlier candidate or other experiment may provide a result."
+}

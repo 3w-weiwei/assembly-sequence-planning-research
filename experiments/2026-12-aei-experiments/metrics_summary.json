@@ -1,7 +1,7 @@
 {
   "baseline": "70e5a8c00537308028f475a0569caf6c6d125467",
   "branch": "exp/2026-12-aei-experiments",
-  "delivery": "mixed_stage_stopped_and_corrected_E2_delivered",
+  "delivery": "mixed_v4_closing_cohort",
   "e1": {
     "states_by_condition": [
       {
@@ -633,6 +633,856 @@
     "offpeak_usd": 0.20414032799999998,
     "peak_usd_twelve_at_max_pilot": 2.8832347200000004,
     "peak_limit_usd": 10
+  },
+  "e1_final": {
+    "conditions": [
+      {
+        "case": "vise",
+        "arm": "B1",
+        "planned_n": 3,
+        "actual_n": 0,
+        "runs": [],
+        "terminal_counts": {},
+        "gate_trial_counts": {
+          "schema_arrivals": 0,
+          "evidence_arrivals": 0,
+          "geometry_arrivals": 0
+        },
+        "gate_trial_fractions": null,
+        "wall_s": null,
+        "requests": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "repaired_to_whole_scope": 0
+      },
+      {
+        "case": "vise",
+        "arm": "B2",
+        "planned_n": 3,
+        "actual_n": 0,
+        "runs": [],
+        "terminal_counts": {},
+        "gate_trial_counts": {
+          "schema_arrivals": 0,
+          "evidence_arrivals": 0,
+          "geometry_arrivals": 0
+        },
+        "gate_trial_fractions": null,
+        "wall_s": null,
+        "requests": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "repaired_to_whole_scope": 0
+      },
+      {
+        "case": "vise",
+        "arm": "M3",
+        "planned_n": 3,
+        "actual_n": 1,
+        "runs": [
+          {
+            "run": {
+              "case": "vise",
+              "arm": "M3",
+              "repeat": 1,
+              "status": "Blocked",
+              "schema_arrivals": 0,
+              "evidence_arrivals": 0,
+              "geometry_arrivals": 0,
+              "feedback_updates": 0,
+              "iterations": [],
+              "lock": {
+                "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/lock.json",
+                "sha256": "50324488a92e737b987f0199c3048d54fa2f0871526d1f1c21186058e2717d4f",
+                "bytes": 5183
+              },
+              "input": {
+                "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/manifest.json",
+                "sha256": "9c57f61911cd81f5f830260ddee8b7c0df3be9b01dac0a77c8acd2a2d53752ea",
+                "bytes": 2365
+              },
+              "registry": {
+                "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/registries/vise.json",
+                "sha256": "3baaa17d1f20c0c9fcc88e5ba77b17ca6a481fc649f3e0eb29c8e8bd77922241",
+                "bytes": 17918
+              },
+              "reason": "ValueError: planning_segment_3: Unknown or repeated registered reference",
+              "http_attempts": 8,
+              "meters": {
+                "deepseek-flash": {
+                  "http_attempts": 1,
+                  "input": 3899,
+                  "hit": 0,
+                  "miss": 3899,
+                  "output": 710,
+                  "peak_usd": 0.0020217
+                },
+                "deepseek-v4-pro": {
+                  "http_attempts": 7,
+                  "input": 258849,
+                  "hit": 163072,
+                  "miss": 95777,
+                  "output": 4256,
+                  "peak_usd": 0.150454568
+                }
+              },
+              "wall_s": 46.23399999999674
+            },
+            "external_scores": []
+          }
+        ],
+        "terminal_counts": {
+          "Blocked": 1
+        },
+        "gate_trial_counts": {
+          "schema_arrivals": 0,
+          "evidence_arrivals": 0,
+          "geometry_arrivals": 0
+        },
+        "gate_trial_fractions": {
+          "schema_arrivals": 0.0,
+          "evidence_arrivals": 0.0,
+          "geometry_arrivals": 0.0
+        },
+        "wall_s": {
+          "mean": 46.23399999999674,
+          "sample_variance": null,
+          "range": [
+            46.23399999999674,
+            46.23399999999674
+          ],
+          "student_t_95_ci": null
+        },
+        "requests": {
+          "mean": 8,
+          "sample_variance": null,
+          "range": [
+            8,
+            8
+          ],
+          "student_t_95_ci": null
+        },
+        "input_tokens": {
+          "mean": 262748,
+          "sample_variance": null,
+          "range": [
+            262748,
+            262748
+          ],
+          "student_t_95_ci": null
+        },
+        "output_tokens": {
+          "mean": 4966,
+          "sample_variance": null,
+          "range": [
+            4966,
+            4966
+          ],
+          "student_t_95_ci": null
+        },
+        "repaired_to_whole_scope": 0
+      },
+      {
+        "case": "battery",
+        "arm": "B1",
+        "planned_n": 3,
+        "actual_n": 0,
+        "runs": [],
+        "terminal_counts": {},
+        "gate_trial_counts": {
+          "schema_arrivals": 0,
+          "evidence_arrivals": 0,
+          "geometry_arrivals": 0
+        },
+        "gate_trial_fractions": null,
+        "wall_s": null,
+        "requests": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "repaired_to_whole_scope": 0
+      },
+      {
+        "case": "battery",
+        "arm": "B2",
+        "planned_n": 3,
+        "actual_n": 0,
+        "runs": [],
+        "terminal_counts": {},
+        "gate_trial_counts": {
+          "schema_arrivals": 0,
+          "evidence_arrivals": 0,
+          "geometry_arrivals": 0
+        },
+        "gate_trial_fractions": null,
+        "wall_s": null,
+        "requests": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "repaired_to_whole_scope": 0
+      },
+      {
+        "case": "battery",
+        "arm": "M3",
+        "planned_n": 3,
+        "actual_n": 1,
+        "runs": [
+          {
+            "run": {
+              "case": "battery",
+              "arm": "M3",
+              "repeat": 1,
+              "status": "Held",
+              "schema_arrivals": 3,
+              "evidence_arrivals": 3,
+              "geometry_arrivals": 0,
+              "feedback_updates": 2,
+              "iterations": [
+                {
+                  "status": "Held",
+                  "scope": "registered discrete interface and case-specific structural scope",
+                  "coverage": {
+                    "covered": 0,
+                    "denominator": 19,
+                    "missing": [
+                      "node-10",
+                      "node-11",
+                      "node-12",
+                      "node-13",
+                      "node-14",
+                      "node-15",
+                      "node-16",
+                      "node-17",
+                      "node-18",
+                      "node-19",
+                      "node-20",
+                      "node-21",
+                      "node-3",
+                      "node-4",
+                      "node-5",
+                      "node-6",
+                      "node-7",
+                      "node-8",
+                      "node-9"
+                    ],
+                    "duplicate": [],
+                    "unregistered": [],
+                    "steps": 12,
+                    "hard_edges": 11,
+                    "soft_edges": 0,
+                    "dangling_edges": [],
+                    "hard_acyclic": true,
+                    "duplicate_step_id": false
+                  },
+                  "evidence_gate": {
+                    "valid": false,
+                    "wall_s": 0.0,
+                    "issues": [
+                      {
+                        "target": "S1",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S2",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S3",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S4",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S5",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S6",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S7",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S8",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S9",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S10",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S11",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S12",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "E1",
+                        "reason": "Hard constraint edge is missing source_rule Phi id.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "E1",
+                        "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "E2",
+                        "reason": "Hard constraint edge is missing source_rule Phi id.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "E2",
+                        "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "E3",
+                        "reason": "Hard constraint edge is missing source_rule Phi id.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "E3",
+                        "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "E4",
+                        "reason": "Hard constraint edge is missing source_rule Phi id.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "E4",
+                        "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "E5",
+                        "reason": "Hard constraint edge is missing source_rule Phi id.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "E5",
+                        "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "E6",
+                        "reason": "Hard constraint edge is missing source_rule Phi id.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "E6",
+                        "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "E7",
+                        "reason": "Hard constraint edge is missing source_rule Phi id.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "E7",
+                        "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "E8",
+                        "reason": "Hard constraint edge is missing source_rule Phi id.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "E8",
+                        "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "E9",
+                        "reason": "Hard constraint edge is missing source_rule Phi id.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "E9",
+                        "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "E10",
+                        "reason": "Hard constraint edge is missing source_rule Phi id.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "E10",
+                        "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "E11",
+                        "reason": "Hard constraint edge is missing source_rule Phi id.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "E11",
+                        "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+                        "severity": "Medium"
+                      }
+                    ]
+                  },
+                  "geometry_gate": {
+                    "status": "Held",
+                    "reason": "No candidate step moves the registered interface occurrence.",
+                    "called": false
+                  },
+                  "candidate": {
+                    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-00/candidate.json",
+                    "sha256": "77deaa502e9b988fe77288797bc80951ac8ea7db4b5f43e07c0bf59aeb80ee28",
+                    "bytes": 30449
+                  },
+                  "geometry_actual": false
+                },
+                {
+                  "status": "Held",
+                  "scope": "registered discrete interface and case-specific structural scope",
+                  "coverage": {
+                    "covered": 0,
+                    "denominator": 19,
+                    "missing": [
+                      "node-10",
+                      "node-11",
+                      "node-12",
+                      "node-13",
+                      "node-14",
+                      "node-15",
+                      "node-16",
+                      "node-17",
+                      "node-18",
+                      "node-19",
+                      "node-20",
+                      "node-21",
+                      "node-3",
+                      "node-4",
+                      "node-5",
+                      "node-6",
+                      "node-7",
+                      "node-8",
+                      "node-9"
+                    ],
+                    "duplicate": [],
+                    "unregistered": [],
+                    "steps": 12,
+                    "hard_edges": 0,
+                    "soft_edges": 11,
+                    "dangling_edges": [],
+                    "hard_acyclic": true,
+                    "duplicate_step_id": false
+                  },
+                  "evidence_gate": {
+                    "valid": false,
+                    "wall_s": 0.0,
+                    "issues": [
+                      {
+                        "target": "S1",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S2",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S3",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S4",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S5",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S6",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S7",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S8",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S9",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S10",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S11",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S12",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      }
+                    ]
+                  },
+                  "geometry_gate": {
+                    "status": "Held",
+                    "reason": "No candidate step moves the registered interface occurrence.",
+                    "called": false
+                  },
+                  "candidate": {
+                    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-01/candidate.json",
+                    "sha256": "5a01fa957e08cef436e415c990b0c478709c0952721c9c8188aa230ff1ccc9a0",
+                    "bytes": 25806
+                  },
+                  "geometry_actual": false
+                },
+                {
+                  "status": "Held",
+                  "scope": "registered discrete interface and case-specific structural scope",
+                  "coverage": {
+                    "covered": 0,
+                    "denominator": 19,
+                    "missing": [
+                      "node-10",
+                      "node-11",
+                      "node-12",
+                      "node-13",
+                      "node-14",
+                      "node-15",
+                      "node-16",
+                      "node-17",
+                      "node-18",
+                      "node-19",
+                      "node-20",
+                      "node-21",
+                      "node-3",
+                      "node-4",
+                      "node-5",
+                      "node-6",
+                      "node-7",
+                      "node-8",
+                      "node-9"
+                    ],
+                    "duplicate": [],
+                    "unregistered": [],
+                    "steps": 12,
+                    "hard_edges": 0,
+                    "soft_edges": 11,
+                    "dangling_edges": [],
+                    "hard_acyclic": true,
+                    "duplicate_step_id": false
+                  },
+                  "evidence_gate": {
+                    "valid": false,
+                    "wall_s": 0.0,
+                    "issues": [
+                      {
+                        "target": "S1",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S2",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S3",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S4",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S5",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S6",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S7",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S8",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S9",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S10",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S11",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      },
+                      {
+                        "target": "S12",
+                        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+                        "severity": "Medium"
+                      }
+                    ]
+                  },
+                  "geometry_gate": {
+                    "status": "Held",
+                    "reason": "No candidate step moves the registered interface occurrence.",
+                    "called": false
+                  },
+                  "candidate": {
+                    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-02/candidate.json",
+                    "sha256": "5a01fa957e08cef436e415c990b0c478709c0952721c9c8188aa230ff1ccc9a0",
+                    "bytes": 25806
+                  },
+                  "geometry_actual": false
+                }
+              ],
+              "lock": {
+                "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/lock.json",
+                "sha256": "50324488a92e737b987f0199c3048d54fa2f0871526d1f1c21186058e2717d4f",
+                "bytes": 5183
+              },
+              "input": {
+                "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/manifest.json",
+                "sha256": "310b8588cbe9e90dab0e39e090e23da3108b78f5dabfa5818c3919d721cfbdcd",
+                "bytes": 2398
+              },
+              "registry": {
+                "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/registries/battery.json",
+                "sha256": "47cdd27bd196581f4c606f41ec69211e76270ad359f5ad6f5edbf6cedd461e96",
+                "bytes": 45064
+              },
+              "http_attempts": 13,
+              "meters": {
+                "deepseek-flash": {
+                  "http_attempts": 1,
+                  "input": 5578,
+                  "hit": 128,
+                  "miss": 5450,
+                  "output": 1459,
+                  "peak_usd": 0.0033865680000000004
+                },
+                "deepseek-v4-pro": {
+                  "http_attempts": 12,
+                  "input": 648604,
+                  "hit": 490240,
+                  "miss": 158364,
+                  "output": 15453,
+                  "peak_usd": 0.29180491999999997
+                }
+              },
+              "wall_s": 125.85899999999674
+            },
+            "external_scores": [
+              {
+                "evaluation_only_reference": {
+                  "path": "results/battery/案例二_原始资料/B01_battery_complete_plan.json",
+                  "bytes": 140650,
+                  "sha256": "850cf23e47d3d92b2f1dc3c1bf676153385e155a76922656697e556cdaaa1371"
+                },
+                "step_role_alignment": "unique exact moving group; ambiguous/split groups unresolved",
+                "matched_step_count": 0,
+                "unmatched_step_count": 12,
+                "base_disagreements_on_matched_steps": [],
+                "direct_edges": {
+                  "hard": 11
+                },
+                "direct_edge_matches": {},
+                "nonassembly_primitive_flags": [
+                  "S1",
+                  "S2",
+                  "S3",
+                  "S7",
+                  "S8",
+                  "S11",
+                  "S12"
+                ]
+              },
+              {
+                "evaluation_only_reference": {
+                  "path": "results/battery/案例二_原始资料/B01_battery_complete_plan.json",
+                  "bytes": 140650,
+                  "sha256": "850cf23e47d3d92b2f1dc3c1bf676153385e155a76922656697e556cdaaa1371"
+                },
+                "step_role_alignment": "unique exact moving group; ambiguous/split groups unresolved",
+                "matched_step_count": 0,
+                "unmatched_step_count": 12,
+                "base_disagreements_on_matched_steps": [],
+                "direct_edges": {
+                  "soft": 11
+                },
+                "direct_edge_matches": {},
+                "nonassembly_primitive_flags": [
+                  "S1",
+                  "S2",
+                  "S3",
+                  "S7",
+                  "S8",
+                  "S11",
+                  "S12"
+                ]
+              },
+              {
+                "evaluation_only_reference": {
+                  "path": "results/battery/案例二_原始资料/B01_battery_complete_plan.json",
+                  "bytes": 140650,
+                  "sha256": "850cf23e47d3d92b2f1dc3c1bf676153385e155a76922656697e556cdaaa1371"
+                },
+                "step_role_alignment": "unique exact moving group; ambiguous/split groups unresolved",
+                "matched_step_count": 0,
+                "unmatched_step_count": 12,
+                "base_disagreements_on_matched_steps": [],
+                "direct_edges": {
+                  "soft": 11
+                },
+                "direct_edge_matches": {},
+                "nonassembly_primitive_flags": [
+                  "S1",
+                  "S2",
+                  "S3",
+                  "S7",
+                  "S8",
+                  "S11",
+                  "S12"
+                ]
+              }
+            ]
+          }
+        ],
+        "terminal_counts": {
+          "Held": 1
+        },
+        "gate_trial_counts": {
+          "schema_arrivals": 1,
+          "evidence_arrivals": 1,
+          "geometry_arrivals": 0
+        },
+        "gate_trial_fractions": {
+          "schema_arrivals": 1.0,
+          "evidence_arrivals": 1.0,
+          "geometry_arrivals": 0.0
+        },
+        "wall_s": {
+          "mean": 125.85899999999674,
+          "sample_variance": null,
+          "range": [
+            125.85899999999674,
+            125.85899999999674
+          ],
+          "student_t_95_ci": null
+        },
+        "requests": {
+          "mean": 13,
+          "sample_variance": null,
+          "range": [
+            13,
+            13
+          ],
+          "student_t_95_ci": null
+        },
+        "input_tokens": {
+          "mean": 654182,
+          "sample_variance": null,
+          "range": [
+            654182,
+            654182
+          ],
+          "student_t_95_ci": null
+        },
+        "output_tokens": {
+          "mean": 16912,
+          "sample_variance": null,
+          "range": [
+            16912,
+            16912
+          ],
+          "student_t_95_ci": null
+        },
+        "repaired_to_whole_scope": 0
+      }
+    ],
+    "admission": {
+      "both_native_gates": false,
+      "pilot_max_peak_usd": 0.29519148799999995,
+      "projected_12_peak_usd": 3.5422978559999994,
+      "continue": false,
+      "cost_cap_usd": 10
+    },
+    "synthetic": {
+      "passed": true,
+      "captured_invalid": [
+        "Edge count",
+        "Unknown or repeated registered reference",
+        "Unknown or repeated registered reference",
+        "Segment coverage or ordering mismatch"
+      ],
+      "issues": 7,
+      "meters": {
+        "deepseek-v4-pro": {
+          "http_attempts": 2,
+          "input": 2371,
+          "hit": 0,
+          "miss": 2371,
+          "output": 565,
+          "peak_usd": 0.0053671199999999995
+        }
+      }
+    },
+    "peak_usd": 0.4530348759999999,
+    "offpeak_usd": 0.22651743799999996
   },
   "e2": {
     "status": "paired_executed",
@@ -7924,6 +8774,526 @@
       "sha256": "f84755fb5e7b68a7df2eec6b3ea1ca31337fe2a01398a9a63e8cc094e6e72046"
     },
     {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/admission.json",
+      "bytes": 175,
+      "sha256": "6c25084c21207f88a8af9eb38733b3eba9db169cd354a5bfc2597eb3ea5cfa74"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/baseline.py",
+      "bytes": 5066,
+      "sha256": "c4855500e6bfc07e3b41f7df54bc91322bb974d7f3c15ec681584e19de0e38d5"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/final_trial.py",
+      "bytes": 12027,
+      "sha256": "93106da156f1cfec35c12286631242e87e3318339d6c546aa2eab1da11374155"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/fixture/candidate.json",
+      "bytes": 4398,
+      "sha256": "ee212cbbcc7aa99990b03aeead9b8aad0a8700d670df393fa428659ca743a088"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/fixture/evidence_gate.json",
+      "bytes": 2277,
+      "sha256": "22e31dda9e9985a23cee52a08bd148f84e33e4647393b03f25e613f78677625a"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/fixture/http/001.json",
+      "bytes": 6836,
+      "sha256": "7b5619abd4b7bf67f232b890f778e57b3b9b9591616cc56985aa4e62508d44c6"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/fixture/http/002.json",
+      "bytes": 7855,
+      "sha256": "dbf360b64a7283c2245b92de92671cee9ff9666a5ccb40c846e0257c261635a9"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/fixture/model_catalog.json",
+      "bytes": 479,
+      "sha256": "060f13d0a05f0e0288407ad784764d8cc3dcbdf7b3cb2968ba6c21fc2237d4db"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/fixture/native_gate_plan.json",
+      "bytes": 18007,
+      "sha256": "c2c46fbffdf3435007efd00201f4371bd8333908bed2126aad72991727f2cfaa"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/fixture/planning_segment_1-0-response.json",
+      "bytes": 1331,
+      "sha256": "45e840db47f1ccc664612ead86e54de0055949a2bc3853fa752b3ab109437d08"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/fixture/planning_segment_1.json",
+      "bytes": 1299,
+      "sha256": "61105890ece8b8910b5af5f03afb8ae950ddb8abd13a5962857f110882e51a60"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/fixture/planning_skeleton-0-response.json",
+      "bytes": 912,
+      "sha256": "2069c3edbbc5c23c8c3a0815ed974065a3f63f8ba56df2b53ca362a9531e55c6"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/fixture/planning_skeleton.json",
+      "bytes": 1020,
+      "sha256": "5f000b5d9a7d381ed6334d3c5314b9a27e9f01cfaa11483ce15d45bacdeef73f"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/fixture/registry.json",
+      "bytes": 373,
+      "sha256": "dda5b2483cedcba0f91a8e68f8383478df16003a653408fffab87b7dca096f59"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/fixture/result.json",
+      "bytes": 437,
+      "sha256": "74d3efc7a5b36edc6d23d23ec95979a129cd7553acc60019544e1cc04732a110"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/geometry_run.py",
+      "bytes": 2244,
+      "sha256": "14840a09fed21d81138ac169ee03c88848a0fc3f9fbc710ea9a0b7f0811c98b1"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/launch.ps1",
+      "bytes": 1095,
+      "sha256": "dc10e618320485bb45905e05a53d62a94f41ab5ba68f7d2c1ee795ebb9d3c6c8"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/lock.json",
+      "bytes": 5183,
+      "sha256": "50324488a92e737b987f0199c3048d54fa2f0871526d1f1c21186058e2717d4f"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/protocol.json",
+      "bytes": 1918,
+      "sha256": "87a30ab4a59a58c54fa95eaf9d23d2e03d9d0a5c5436834336b0865f4eaf64d5"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/readiness/battery/cad-iso.png",
+      "bytes": 43071,
+      "sha256": "8883bc13136cfcb27432682d5ed2e49e00e38b0f5ce7766ac590b21d817cede8"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/readiness/battery/observation_tool_events.json",
+      "bytes": 3558,
+      "sha256": "5af628dd2f306ba9c2e91ec6b5859d02728caf48898b78a6cebd5ec7758f44e2"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/readiness/battery/status.json",
+      "bytes": 3836,
+      "sha256": "acd491a14cbec51bf4eed0f7bbeb6fda237d378e61c02405ea00401bb2d5be0d"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/readiness/vise/cad-iso.png",
+      "bytes": 32519,
+      "sha256": "bf2ce6688d17502d0732a6b5ca30ddbec9b75cc7324c670a8f6be6b3c2f5f18a"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/readiness/vise/observation_tool_events.json",
+      "bytes": 2692,
+      "sha256": "8d5c4908cf7532c1eaa23473a611947b8f733b5b6aff6cad9ad1440e8718add1"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/readiness/vise/status.json",
+      "bytes": 3821,
+      "sha256": "19c43786cc62df67a07de4c9297ad7f075364c255e6730909361895591963640"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/registries/battery.json",
+      "bytes": 45064,
+      "sha256": "47cdd27bd196581f4c606f41ec69211e76270ad359f5ad6f5edbf6cedd461e96"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/registries/vise.json",
+      "bytes": 17918,
+      "sha256": "3baaa17d1f20c0c9fcc88e5ba77b17ca6a481fc649f3e0eb29c8e8bd77922241"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-00/candidate.json",
+      "bytes": 30449,
+      "sha256": "77deaa502e9b988fe77288797bc80951ac8ea7db4b5f43e07c0bf59aeb80ee28"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-00/evidence_gate.json",
+      "bytes": 13589,
+      "sha256": "59c8fe8e9b1f7c9fa8a8278d4682896314101169ac87d059bc61fe60cd2995c0"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-00/feedback.json",
+      "bytes": 6207,
+      "sha256": "6ea182715f01825af2334dd9df3fb2052311422c4130246d6b0ae8ccbe91078c"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-00/native_gate_plan.json",
+      "bytes": 97468,
+      "sha256": "4031927699c9ef440269fb45d7e8c0559fe572804d374c1c8f4ded715d2da656"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-00/planning_segment_1-0-response.json",
+      "bytes": 3166,
+      "sha256": "cc0d6ce38c9e34d2ee3e35bc9d2afbba089af184bc1f9d48ea9c2bb4167e82bf"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-00/planning_segment_1.json",
+      "bytes": 3008,
+      "sha256": "65b313999621462196b3a5ea535a68d50016c26aeadb1c372efb262ac10f233d"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-00/planning_segment_2-0-error.json",
+      "bytes": 103,
+      "sha256": "a551d50e49eb846b8c42dc725fabc91d45d04a639c6ffa601203d4e7cfc92379"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-00/planning_segment_2-0-response.json",
+      "bytes": 3434,
+      "sha256": "4c6ebd8d14cd5e3649acc0a05f38911eca9c207e104a5838a542e97831bc0d61"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-00/planning_segment_2-1-response.json",
+      "bytes": 3423,
+      "sha256": "2c2a574d3134adce3fd1ba3b1963bb6d62859ae4034eef8f9ecab60bc8430544"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-00/planning_segment_2.json",
+      "bytes": 3373,
+      "sha256": "84cdd49f618cc0c3bc14b2fda7a81fef29464c64db86346b29a66ac24c59000d"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-00/planning_skeleton-0-response.json",
+      "bytes": 6329,
+      "sha256": "f2d3cbe80b5142b29b278a02ff9049ead9cd13044f47c25b4b66c76020707040"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-00/planning_skeleton.json",
+      "bytes": 5687,
+      "sha256": "170aaac43f14cd0e8c68b0d00a0dee8badbba5d298bb7916b15d747a2a6a5ea3"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-01/candidate.json",
+      "bytes": 25806,
+      "sha256": "5a01fa957e08cef436e415c990b0c478709c0952721c9c8188aa230ff1ccc9a0"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-01/evidence_gate.json",
+      "bytes": 4926,
+      "sha256": "056a14c9e590e36c2e07929f98a8d5edc3e9fd942958151eabd2505894ca6c78"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-01/feedback.json",
+      "bytes": 3002,
+      "sha256": "50dd74b0dc803ddffa43de8fe80adf77b0ad17b809f3f02fe91d0293f7a5ffff"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-01/feedback_segment_1-0-response.json",
+      "bytes": 3166,
+      "sha256": "cc0d6ce38c9e34d2ee3e35bc9d2afbba089af184bc1f9d48ea9c2bb4167e82bf"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-01/feedback_segment_1.json",
+      "bytes": 3008,
+      "sha256": "65b313999621462196b3a5ea535a68d50016c26aeadb1c372efb262ac10f233d"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-01/feedback_segment_2-0-response.json",
+      "bytes": 3423,
+      "sha256": "2c2a574d3134adce3fd1ba3b1963bb6d62859ae4034eef8f9ecab60bc8430544"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-01/feedback_segment_2.json",
+      "bytes": 3373,
+      "sha256": "84cdd49f618cc0c3bc14b2fda7a81fef29464c64db86346b29a66ac24c59000d"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-01/feedback_skeleton-0-response.json",
+      "bytes": 4874,
+      "sha256": "1d6331c45d317b0c3478b9536bf5812e07104e11e208ce38f6254ebb59344cc5"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-01/feedback_skeleton.json",
+      "bytes": 4290,
+      "sha256": "7ad1dc973c703cfa5ccc448b571281f97e493c49afa133482b8d4b7e0a0d385f"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-01/native_gate_plan.json",
+      "bytes": 75305,
+      "sha256": "6f0f71f54cdff526232c29c94128783d2fea31d4a70718b5e249e41e41c01531"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-02/candidate.json",
+      "bytes": 25806,
+      "sha256": "5a01fa957e08cef436e415c990b0c478709c0952721c9c8188aa230ff1ccc9a0"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-02/evidence_gate.json",
+      "bytes": 4926,
+      "sha256": "056a14c9e590e36c2e07929f98a8d5edc3e9fd942958151eabd2505894ca6c78"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-02/feedback.json",
+      "bytes": 3002,
+      "sha256": "6ba0c2f5b4e8237f157d31f45f6284511a9c8ce00254aef6c51a93a288146f7e"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-02/feedback_segment_1-0-response.json",
+      "bytes": 3166,
+      "sha256": "cc0d6ce38c9e34d2ee3e35bc9d2afbba089af184bc1f9d48ea9c2bb4167e82bf"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-02/feedback_segment_1.json",
+      "bytes": 3008,
+      "sha256": "65b313999621462196b3a5ea535a68d50016c26aeadb1c372efb262ac10f233d"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-02/feedback_segment_2-0-response.json",
+      "bytes": 3423,
+      "sha256": "2c2a574d3134adce3fd1ba3b1963bb6d62859ae4034eef8f9ecab60bc8430544"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-02/feedback_segment_2.json",
+      "bytes": 3373,
+      "sha256": "84cdd49f618cc0c3bc14b2fda7a81fef29464c64db86346b29a66ac24c59000d"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-02/feedback_skeleton-0-response.json",
+      "bytes": 4874,
+      "sha256": "1d6331c45d317b0c3478b9536bf5812e07104e11e208ce38f6254ebb59344cc5"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-02/feedback_skeleton.json",
+      "bytes": 4290,
+      "sha256": "7ad1dc973c703cfa5ccc448b571281f97e493c49afa133482b8d4b7e0a0d385f"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-02/native_gate_plan.json",
+      "bytes": 75305,
+      "sha256": "6f0f71f54cdff526232c29c94128783d2fea31d4a70718b5e249e41e41c01531"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/http/001.json",
+      "bytes": 19789,
+      "sha256": "f35296bdf65698cacf9ddb39d077155b58d595a1557b46708a6702c4b0a0a646"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/http/002.json",
+      "bytes": 120918,
+      "sha256": "c4dc010a8601790df6c1ed843db6f49359db9f60f0bc05d88ec4782a64a5a252"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/http/003.json",
+      "bytes": 62510,
+      "sha256": "03400054665659ae0517bb5a7d773ce4f7348eed0ff5b97c5ba72c6aa9f77aca"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/http/004.json",
+      "bytes": 202575,
+      "sha256": "05e409f32ad4b826902f0bc4b1e6169a9718fd6143b93b0cc004fc63dfa78031"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/http/005.json",
+      "bytes": 203620,
+      "sha256": "4f4a104ca923ce74960633ace4ac5c747d5f858f13f813bf1b7dc1f2bb234225"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/http/006.json",
+      "bytes": 203889,
+      "sha256": "82f69127af531ddc35aa0d9c67132c99b87d7f95ae55c9d151af73567361e437"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/http/007.json",
+      "bytes": 204002,
+      "sha256": "b6e6ba09aac89657df2a161ac0ef068231f46cf5a02be3d783fd389f8cdf054a"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/http/008.json",
+      "bytes": 229196,
+      "sha256": "8da40d622e1d61dcecc6c87cfa00ea805cfb0afbb74ae7ae719a7cfbd81eb336"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/http/009.json",
+      "bytes": 230623,
+      "sha256": "ac3ae2312bf35873f1c01a6b3c5a7701233fd42e054e0be1d2ce993fc9e01224"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/http/010.json",
+      "bytes": 230883,
+      "sha256": "8e2e00ea19aff82c8d54451c2ce3c199b939140eac05af3f98f019676fa6d859"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/http/011.json",
+      "bytes": 223020,
+      "sha256": "f8b957e8a8b60e598010b1601781a4f8aa37a1a7e125581958b3664b66fb3c38"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/http/012.json",
+      "bytes": 224446,
+      "sha256": "1917b18d58359e18fbb2eed5606e963991d58136a0449186faed2a8f643c16a6"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/http/013.json",
+      "bytes": 224706,
+      "sha256": "ada1910cced113efda6907b5ff8a483598b53f4bd1b550ea4bcb1c501fda8ea8"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/kra.json",
+      "bytes": 9527,
+      "sha256": "4599f0f5ae167025f3d79df092f741465bd0e74adc4d6db655ced2b4d85dc27d"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/model_catalog.json",
+      "bytes": 479,
+      "sha256": "457aa782f3c589ca4a16ad5472f5d715c97f847c94fc5f4d82eba1d7e80e2a48"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/observation_tool_events.json",
+      "bytes": 3558,
+      "sha256": "5af628dd2f306ba9c2e91ec6b5859d02728caf48898b78a6cebd5ec7758f44e2"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/pfa.json",
+      "bytes": 14074,
+      "sha256": "361b2522c0749b7604ba1eafae72652847590dce0171132cc3ec38ac8af5cb4d"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/result.json",
+      "bytes": 15366,
+      "sha256": "89618bf5e249bcdfb08a69b5deff24e76d0782a737fc73f4f9e872ea80d2311e"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/ves.json",
+      "bytes": 7048,
+      "sha256": "d12b0bfd349ae7fbd9b2048ac26aac2ad83688dc1cc3823159ba12902bcc6f25"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/candidate-00/planning_segment_1-0-response.json",
+      "bytes": 2666,
+      "sha256": "91e1cf5bfe86399b0342590e2d5a8382e752de0157521d95de6e9cc3aed5dccb"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/candidate-00/planning_segment_1.json",
+      "bytes": 2724,
+      "sha256": "a9f9216e87c867a927f9d20abe63d10eccebada0aefb2059ea9a08b003eb7e4f"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/candidate-00/planning_segment_2-0-response.json",
+      "bytes": 2694,
+      "sha256": "53b5ce6a918845efb09f7b8cf17ab16f9a5b865baa86877625b1736063f40f46"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/candidate-00/planning_segment_2.json",
+      "bytes": 2686,
+      "sha256": "daaf1baeaf4a126970693424c6b55d578e21744bf003cf18133d0cbabfce04be"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/candidate-00/planning_segment_3-0-error.json",
+      "bytes": 91,
+      "sha256": "3f249d48582a220bb7ee655a2a83b8b768c57232d8186fcbdbb0d472791d0200"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/candidate-00/planning_segment_3-0-response.json",
+      "bytes": 610,
+      "sha256": "67dcbd69362532fbe238eafc718afef9db971ee6b0ad999591f33b53a770d565"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/candidate-00/planning_segment_3-1-error.json",
+      "bytes": 91,
+      "sha256": "3f249d48582a220bb7ee655a2a83b8b768c57232d8186fcbdbb0d472791d0200"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/candidate-00/planning_segment_3-1-response.json",
+      "bytes": 610,
+      "sha256": "67dcbd69362532fbe238eafc718afef9db971ee6b0ad999591f33b53a770d565"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/candidate-00/planning_skeleton-0-response.json",
+      "bytes": 4880,
+      "sha256": "304327b6594973aeb301d3e3b976d64e5edd6f9bfbd128b4df01ebfaa021ffe5"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/candidate-00/planning_skeleton.json",
+      "bytes": 6146,
+      "sha256": "38d55562fdf74219177eccd6b0385747c4ca8007e32b0962971fbb343d17961f"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/http/001.json",
+      "bytes": 12085,
+      "sha256": "ec4c05f1bc4c32974edb7a17367fbba900e6f36014cc9c884c9098ba30f16c35"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/http/002.json",
+      "bytes": 118014,
+      "sha256": "e07714c04880446d0e1ea22e9fc43de2b69d96ca368bb313bc34edcf2ef6b3c3"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/http/003.json",
+      "bytes": 39366,
+      "sha256": "96506a833c5ce5823b144ea735e9f9d9d7786e80486162a83964b096e4d3eb93"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/http/004.json",
+      "bytes": 167652,
+      "sha256": "d745d7c8968ee1ec357f970f598ea38e0ec6008bb3865ae19939eccc2286991e"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/http/005.json",
+      "bytes": 169651,
+      "sha256": "c34f3ac54f8676c0d04187db66f2ce758ea0aeaeb5ec9ef9b63dc8e556cd4421"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/http/006.json",
+      "bytes": 169681,
+      "sha256": "619cba95d009ee3ae8d33405ba303067cae13a0e4cd299c3d4b90f65c8460ef7"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/http/007.json",
+      "bytes": 167559,
+      "sha256": "bd8dc7d75f0332b471d7372d3ead6abb04436d3e9c751b5dfeac3e44eb6391ff"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/http/008.json",
+      "bytes": 167671,
+      "sha256": "f759a504fe796e023e054eca60ddcab1e54af66cdedc651fae40b0a3f0795bb8"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/kra.json",
+      "bytes": 2247,
+      "sha256": "1d90b6b77f1054d0ca3fae3fd6bdc099d8cacfafcbd6e5a51d3ecdea1dfe2968"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/model_catalog.json",
+      "bytes": 479,
+      "sha256": "457aa782f3c589ca4a16ad5472f5d715c97f847c94fc5f4d82eba1d7e80e2a48"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/observation_tool_events.json",
+      "bytes": 2692,
+      "sha256": "8d5c4908cf7532c1eaa23473a611947b8f733b5b6aff6cad9ad1440e8718add1"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/pfa.json",
+      "bytes": 3279,
+      "sha256": "273a6f029487a53576ada2a961b4f21a7ad54514ecf65df35d7c496a17b82b6e"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/result.json",
+      "bytes": 1396,
+      "sha256": "f3eb1f0a887b142ce83e95d37a63c0b1170099f97bb0c208469d39357247ae9d"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/vise-m3-01/ves.json",
+      "bytes": 3380,
+      "sha256": "2ec0a3da4b3344f7cc87a38cb9bd465de3e9cedc86bb14c4cf7d8c8500b5fadf"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/synthetic_occ.json",
+      "bytes": 1063,
+      "sha256": "7f6fb9d0e6592d3e7a30b333e7610ecae8554ef4b2e8eb09cb9c37832c0e4ef2"
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/synthetic_occ.py",
+      "bytes": 298,
+      "sha256": "63d50a868bc89cce6d2d88deb10e590e8976a0297dc3b2c127503e4db64cc31c"
+    },
+    {
       "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/pilot_lock.json",
       "bytes": 2461,
       "sha256": "dda242f4e7442bc6276693a2b413c3f58b652db73a12c3598ffaca1fd04b971b"
@@ -10365,13 +11735,13 @@
     },
     {
       "path": "experiments/2026-12-aei-experiments/SUMMARY.md",
-      "bytes": 21299,
-      "sha256": "dda0f708cb09a9d5e1024436d99cdd31b42e9d0d15690b83eb7ccaad31ef6d30"
+      "bytes": 26412,
+      "sha256": "766f0b4a7de90ece89e663fcfcefcc4214ce265d4b5d37b4b012c20bf3af10fd"
     },
     {
       "path": "experiments/2026-12-aei-experiments/verify_delivery.py",
-      "bytes": 15659,
-      "sha256": "1253dd43e504bd13e452bcd892dc6f4c0d7e0573074e1974ad3497fce91ec7b1"
+      "bytes": 24585,
+      "sha256": "192dbf0ff5123bfcf8be157f0137c444b9e174bdf807342c2bf12dfba2b96e37"
     }
   ]
 }

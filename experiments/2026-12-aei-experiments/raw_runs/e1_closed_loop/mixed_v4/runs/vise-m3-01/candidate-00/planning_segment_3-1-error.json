@@ -1,0 +1,4 @@
+{
+  "error": "Unknown or repeated registered reference",
+  "exception": "ValueError"
+}

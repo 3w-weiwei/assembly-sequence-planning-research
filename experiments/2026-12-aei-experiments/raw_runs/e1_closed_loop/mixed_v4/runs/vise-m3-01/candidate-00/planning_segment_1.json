@@ -1,0 +1,143 @@
+{
+  "version": "aei-segments/v2",
+  "rows": [
+    {
+      "id": "S1",
+      "prim": "loading",
+      "operation": "Place fixed jaw body as base",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "CAD"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      }
+    },
+    {
+      "id": "S2",
+      "prim": "planar_mating",
+      "operation": "Insert nut into fixed jaw body",
+      "mate": "nut to fixed jaw body",
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "CAD"
+        ],
+        "B_M": [
+          "CAD"
+        ],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      }
+    },
+    {
+      "id": "S3",
+      "prim": "planar_mating",
+      "operation": "Slide movable jaw body onto fixed jaw body",
+      "mate": "movable jaw body to fixed jaw body",
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "CAD"
+        ],
+        "B_M": [
+          "CAD"
+        ],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      }
+    },
+    {
+      "id": "S4",
+      "prim": "cylindrical_insertion",
+      "operation": "Insert screw through fixed jaw body and nut",
+      "mate": "screw to fixed jaw body and nut",
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "CAD"
+        ],
+        "B_M": [
+          "CAD"
+        ],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      }
+    },
+    {
+      "id": "S5",
+      "prim": "cylindrical_insertion",
+      "operation": "Attach ring to screw end",
+      "mate": "ring to screw",
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "CAD"
+        ],
+        "B_M": [
+          "CAD"
+        ],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      }
+    },
+    {
+      "id": "S6",
+      "prim": "cylindrical_insertion",
+      "operation": "Attach backup rod to ring",
+      "mate": "backup rod to ring",
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "CAD"
+        ],
+        "B_M": [
+          "CAD"
+        ],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      }
+    }
+  ]
+}

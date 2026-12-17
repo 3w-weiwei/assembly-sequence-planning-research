@@ -1,0 +1,467 @@
+{
+  "schema_version": "step-to-process/evidence-gate-report/v1",
+  "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+  "valid": false,
+  "issues": [
+    {
+      "issue_id": "gap-step-S1-1",
+      "severity": "Medium",
+      "target": "S1",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [
+        "作业指导书.html#text=12",
+        "工艺文档.pdf#page=1"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S2-2",
+      "severity": "Medium",
+      "target": "S2",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [
+        "作业指导书.html#text=18",
+        "工艺文档.pdf#page=1"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S3-3",
+      "severity": "Medium",
+      "target": "S3",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [
+        "作业指导书.html#text=24",
+        "工艺文档.pdf#page=1"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S4-4",
+      "severity": "Medium",
+      "target": "S4",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [
+        "作业指导书.html#text=30",
+        "工艺文档.pdf#page=1"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S5-5",
+      "severity": "Medium",
+      "target": "S5",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [
+        "作业指导书.html#text=36",
+        "工艺文档.pdf#page=1"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S6-6",
+      "severity": "Medium",
+      "target": "S6",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [
+        "作业指导书.html#text=42",
+        "工艺文档.pdf#page=2"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S7-7",
+      "severity": "Medium",
+      "target": "S7",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [
+        "作业指导书.html#text=48",
+        "作业指导书.html#text=49",
+        "作业指导书.html#text=50",
+        "工艺文档.pdf#page=2"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S8-8",
+      "severity": "Medium",
+      "target": "S8",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [
+        "作业指导书.html#text=54",
+        "作业指导书.html#text=55",
+        "作业指导书.html#text=56",
+        "工艺文档.pdf#page=2"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S9-9",
+      "severity": "Medium",
+      "target": "S9",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [
+        "作业指导书.html#text=60",
+        "作业指导书.html#text=61",
+        "作业指导书.html#text=62",
+        "工艺文档.pdf#page=2"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S10-10",
+      "severity": "Medium",
+      "target": "S10",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [
+        "作业指导书.html#text=66",
+        "作业指导书.html#text=67",
+        "作业指导书.html#text=68",
+        "工艺文档.pdf#page=3"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S11-11",
+      "severity": "Medium",
+      "target": "S11",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [
+        "作业指导书.html#text=72",
+        "作业指导书.html#text=73",
+        "作业指导书.html#text=74",
+        "工艺文档.pdf#page=3"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S12-12",
+      "severity": "Medium",
+      "target": "S12",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [
+        "作业指导书.html#text=78",
+        "作业指导书.html#text=79",
+        "作业指导书.html#text=80",
+        "工艺文档.pdf#page=3"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E1-13",
+      "severity": "Medium",
+      "target": "E1",
+      "reason": "Hard constraint edge is missing source_rule Phi id.",
+      "evidence_ids": [
+        "作业指导书.html#text=10",
+        "作业指导书.html#text=16",
+        "工艺文档.pdf#page=1"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E1-14",
+      "severity": "Medium",
+      "target": "E1",
+      "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+      "evidence_ids": [
+        "作业指导书.html#text=10",
+        "作业指导书.html#text=16",
+        "工艺文档.pdf#page=1"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E2-15",
+      "severity": "Medium",
+      "target": "E2",
+      "reason": "Hard constraint edge is missing source_rule Phi id.",
+      "evidence_ids": [
+        "作业指导书.html#text=16",
+        "作业指导书.html#text=22",
+        "工艺文档.pdf#page=1"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E2-16",
+      "severity": "Medium",
+      "target": "E2",
+      "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+      "evidence_ids": [
+        "作业指导书.html#text=16",
+        "作业指导书.html#text=22",
+        "工艺文档.pdf#page=1"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E3-17",
+      "severity": "Medium",
+      "target": "E3",
+      "reason": "Hard constraint edge is missing source_rule Phi id.",
+      "evidence_ids": [
+        "作业指导书.html#text=22",
+        "作业指导书.html#text=28",
+        "工艺文档.pdf#page=1"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E3-18",
+      "severity": "Medium",
+      "target": "E3",
+      "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+      "evidence_ids": [
+        "作业指导书.html#text=22",
+        "作业指导书.html#text=28",
+        "工艺文档.pdf#page=1"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E4-19",
+      "severity": "Medium",
+      "target": "E4",
+      "reason": "Hard constraint edge is missing source_rule Phi id.",
+      "evidence_ids": [
+        "作业指导书.html#text=28",
+        "作业指导书.html#text=34",
+        "工艺文档.pdf#page=1"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E4-20",
+      "severity": "Medium",
+      "target": "E4",
+      "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+      "evidence_ids": [
+        "作业指导书.html#text=28",
+        "作业指导书.html#text=34",
+        "工艺文档.pdf#page=1"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E5-21",
+      "severity": "Medium",
+      "target": "E5",
+      "reason": "Hard constraint edge is missing source_rule Phi id.",
+      "evidence_ids": [
+        "作业指导书.html#text=34",
+        "作业指导书.html#text=40",
+        "工艺文档.pdf#page=1"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E5-22",
+      "severity": "Medium",
+      "target": "E5",
+      "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+      "evidence_ids": [
+        "作业指导书.html#text=34",
+        "作业指导书.html#text=40",
+        "工艺文档.pdf#page=1"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E6-23",
+      "severity": "Medium",
+      "target": "E6",
+      "reason": "Hard constraint edge is missing source_rule Phi id.",
+      "evidence_ids": [
+        "作业指导书.html#text=40",
+        "作业指导书.html#text=46",
+        "工艺文档.pdf#page=2"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E6-24",
+      "severity": "Medium",
+      "target": "E6",
+      "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+      "evidence_ids": [
+        "作业指导书.html#text=40",
+        "作业指导书.html#text=46",
+        "工艺文档.pdf#page=2"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E7-25",
+      "severity": "Medium",
+      "target": "E7",
+      "reason": "Hard constraint edge is missing source_rule Phi id.",
+      "evidence_ids": [
+        "作业指导书.html#text=46",
+        "作业指导书.html#text=52",
+        "工艺文档.pdf#page=2"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E7-26",
+      "severity": "Medium",
+      "target": "E7",
+      "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+      "evidence_ids": [
+        "作业指导书.html#text=46",
+        "作业指导书.html#text=52",
+        "工艺文档.pdf#page=2"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E8-27",
+      "severity": "Medium",
+      "target": "E8",
+      "reason": "Hard constraint edge is missing source_rule Phi id.",
+      "evidence_ids": [
+        "作业指导书.html#text=52",
+        "作业指导书.html#text=58",
+        "工艺文档.pdf#page=2"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E8-28",
+      "severity": "Medium",
+      "target": "E8",
+      "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+      "evidence_ids": [
+        "作业指导书.html#text=52",
+        "作业指导书.html#text=58",
+        "工艺文档.pdf#page=2"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E9-29",
+      "severity": "Medium",
+      "target": "E9",
+      "reason": "Hard constraint edge is missing source_rule Phi id.",
+      "evidence_ids": [
+        "作业指导书.html#text=58",
+        "作业指导书.html#text=64",
+        "工艺文档.pdf#page=2"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E9-30",
+      "severity": "Medium",
+      "target": "E9",
+      "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+      "evidence_ids": [
+        "作业指导书.html#text=58",
+        "作业指导书.html#text=64",
+        "工艺文档.pdf#page=2"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E10-31",
+      "severity": "Medium",
+      "target": "E10",
+      "reason": "Hard constraint edge is missing source_rule Phi id.",
+      "evidence_ids": [
+        "作业指导书.html#text=64",
+        "作业指导书.html#text=70",
+        "工艺文档.pdf#page=3"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E10-32",
+      "severity": "Medium",
+      "target": "E10",
+      "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+      "evidence_ids": [
+        "作业指导书.html#text=64",
+        "作业指导书.html#text=70",
+        "工艺文档.pdf#page=3"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E11-33",
+      "severity": "Medium",
+      "target": "E11",
+      "reason": "Hard constraint edge is missing source_rule Phi id.",
+      "evidence_ids": [
+        "作业指导书.html#text=70",
+        "作业指导书.html#text=76",
+        "工艺文档.pdf#page=3"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E11-34",
+      "severity": "Medium",
+      "target": "E11",
+      "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+      "evidence_ids": [
+        "作业指导书.html#text=70",
+        "作业指导书.html#text=76",
+        "工艺文档.pdf#page=3"
+      ],
+      "action": "knowledge_gap_added"
+    }
+  ],
+  "added_gap_ids": [
+    "gap-step-S1-1",
+    "gap-step-S2-2",
+    "gap-step-S3-3",
+    "gap-step-S4-4",
+    "gap-step-S5-5",
+    "gap-step-S6-6",
+    "gap-step-S7-7",
+    "gap-step-S8-8",
+    "gap-step-S9-9",
+    "gap-step-S10-10",
+    "gap-step-S11-11",
+    "gap-step-S12-12",
+    "gap-edge-E1-13",
+    "gap-edge-E1-14",
+    "gap-edge-E2-15",
+    "gap-edge-E2-16",
+    "gap-edge-E3-17",
+    "gap-edge-E3-18",
+    "gap-edge-E4-19",
+    "gap-edge-E4-20",
+    "gap-edge-E5-21",
+    "gap-edge-E5-22",
+    "gap-edge-E6-23",
+    "gap-edge-E6-24",
+    "gap-edge-E7-25",
+    "gap-edge-E7-26",
+    "gap-edge-E8-27",
+    "gap-edge-E8-28",
+    "gap-edge-E9-29",
+    "gap-edge-E9-30",
+    "gap-edge-E10-31",
+    "gap-edge-E10-32",
+    "gap-edge-E11-33",
+    "gap-edge-E11-34"
+  ],
+  "downgraded_steps": [],
+  "downgraded_edges": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "E10",
+    "E11"
+  ],
+  "candidate_states": {},
+  "wall_s": 0.0
+}

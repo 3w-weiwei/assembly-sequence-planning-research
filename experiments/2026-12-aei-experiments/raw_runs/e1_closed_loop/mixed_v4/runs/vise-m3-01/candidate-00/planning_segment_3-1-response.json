@@ -1,0 +1,9 @@
+{
+  "index": 0,
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"version\": \"aei-segments/v2\",\n  \"rows\": [\n    {\n      \"id\": \"S13\",\n      \"prim\": \"threaded_fastening\",\n      \"operation\": \"Install screw into nut\",\n      \"mate\": \"screw-nut threaded interface\",\n      \"direction\": null,\n      \"pose\": null,\n      \"gamma\": null,\n      \"refs\": {\n        \"prim\": [\"CAD\", \"kg-27\"],\n        \"B_M\": [],\n        \"F\": [],\n        \"Theta\": [],\n        \"Gamma\": []\n      }\n    }\n  ]\n}"
+  },
+  "logprobs": null,
+  "finish_reason": "stop"
+}

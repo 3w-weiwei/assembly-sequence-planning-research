@@ -1,0 +1,137 @@
+{
+  "version": "aei-segments/v2",
+  "rows": [
+    {
+      "id": "S7",
+      "prim": "cylindrical_insertion",
+      "operation": "Attach washer to screw end",
+      "mate": "node-16 to node-12",
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "CAD"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      }
+    },
+    {
+      "id": "S8",
+      "prim": "cylindrical_insertion",
+      "operation": "Attach washer to screw opposite end",
+      "mate": "node-13 to node-12",
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "CAD"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      }
+    },
+    {
+      "id": "S9",
+      "prim": "planar_mating",
+      "operation": "Attach jaw plate to movable jaw body",
+      "mate": "node-5 to node-4",
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "CAD"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      }
+    },
+    {
+      "id": "S10",
+      "prim": "planar_mating",
+      "operation": "Attach jaw plate to fixed jaw body",
+      "mate": "node-8 to node-2",
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "CAD"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      }
+    },
+    {
+      "id": "S11",
+      "prim": "threaded_fastening",
+      "operation": "Fasten jaw plate to movable jaw body with screws",
+      "mate": "node-6,node-7 to node-4,node-5",
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "CAD"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      }
+    },
+    {
+      "id": "S12",
+      "prim": "threaded_fastening",
+      "operation": "Fasten jaw plate to fixed jaw body with screws",
+      "mate": "node-9,node-10 to node-2,node-8",
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "CAD"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      }
+    }
+  ]
+}

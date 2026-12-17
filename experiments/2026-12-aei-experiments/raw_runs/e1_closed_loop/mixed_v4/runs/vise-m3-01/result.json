@@ -1,0 +1,47 @@
+{
+  "case": "vise",
+  "arm": "M3",
+  "repeat": 1,
+  "status": "Blocked",
+  "schema_arrivals": 0,
+  "evidence_arrivals": 0,
+  "geometry_arrivals": 0,
+  "feedback_updates": 0,
+  "iterations": [],
+  "lock": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/lock.json",
+    "sha256": "50324488a92e737b987f0199c3048d54fa2f0871526d1f1c21186058e2717d4f",
+    "bytes": 5183
+  },
+  "input": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/manifest.json",
+    "sha256": "9c57f61911cd81f5f830260ddee8b7c0df3be9b01dac0a77c8acd2a2d53752ea",
+    "bytes": 2365
+  },
+  "registry": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/registries/vise.json",
+    "sha256": "3baaa17d1f20c0c9fcc88e5ba77b17ca6a481fc649f3e0eb29c8e8bd77922241",
+    "bytes": 17918
+  },
+  "reason": "ValueError: planning_segment_3: Unknown or repeated registered reference",
+  "http_attempts": 8,
+  "meters": {
+    "deepseek-flash": {
+      "http_attempts": 1,
+      "input": 3899,
+      "hit": 0,
+      "miss": 3899,
+      "output": 710,
+      "peak_usd": 0.0020217
+    },
+    "deepseek-v4-pro": {
+      "http_attempts": 7,
+      "input": 258849,
+      "hit": 163072,
+      "miss": 95777,
+      "output": 4256,
+      "peak_usd": 0.150454568
+    }
+  },
+  "wall_s": 46.23399999999674
+}

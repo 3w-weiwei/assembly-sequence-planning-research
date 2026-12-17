@@ -1,0 +1,499 @@
+{
+  "case": "battery",
+  "arm": "M3",
+  "repeat": 1,
+  "status": "Held",
+  "schema_arrivals": 3,
+  "evidence_arrivals": 3,
+  "geometry_arrivals": 0,
+  "feedback_updates": 2,
+  "iterations": [
+    {
+      "status": "Held",
+      "scope": "registered discrete interface and case-specific structural scope",
+      "coverage": {
+        "covered": 0,
+        "denominator": 19,
+        "missing": [
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19",
+          "node-20",
+          "node-21",
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9"
+        ],
+        "duplicate": [],
+        "unregistered": [],
+        "steps": 12,
+        "hard_edges": 11,
+        "soft_edges": 0,
+        "dangling_edges": [],
+        "hard_acyclic": true,
+        "duplicate_step_id": false
+      },
+      "evidence_gate": {
+        "valid": false,
+        "wall_s": 0.0,
+        "issues": [
+          {
+            "target": "S1",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S2",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S3",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S4",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S5",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S6",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S7",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S8",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S9",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S10",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S11",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S12",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E1",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E1",
+            "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E2",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E2",
+            "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E3",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E3",
+            "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E4",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E4",
+            "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E5",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E5",
+            "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E6",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E6",
+            "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E7",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E7",
+            "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E8",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E8",
+            "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E9",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E9",
+            "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E10",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E10",
+            "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E11",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E11",
+            "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+            "severity": "Medium"
+          }
+        ]
+      },
+      "geometry_gate": {
+        "status": "Held",
+        "reason": "No candidate step moves the registered interface occurrence.",
+        "called": false
+      },
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-00/candidate.json",
+        "sha256": "77deaa502e9b988fe77288797bc80951ac8ea7db4b5f43e07c0bf59aeb80ee28",
+        "bytes": 30449
+      },
+      "geometry_actual": false
+    },
+    {
+      "status": "Held",
+      "scope": "registered discrete interface and case-specific structural scope",
+      "coverage": {
+        "covered": 0,
+        "denominator": 19,
+        "missing": [
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19",
+          "node-20",
+          "node-21",
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9"
+        ],
+        "duplicate": [],
+        "unregistered": [],
+        "steps": 12,
+        "hard_edges": 0,
+        "soft_edges": 11,
+        "dangling_edges": [],
+        "hard_acyclic": true,
+        "duplicate_step_id": false
+      },
+      "evidence_gate": {
+        "valid": false,
+        "wall_s": 0.0,
+        "issues": [
+          {
+            "target": "S1",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S2",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S3",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S4",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S5",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S6",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S7",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S8",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S9",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S10",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S11",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S12",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          }
+        ]
+      },
+      "geometry_gate": {
+        "status": "Held",
+        "reason": "No candidate step moves the registered interface occurrence.",
+        "called": false
+      },
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-01/candidate.json",
+        "sha256": "5a01fa957e08cef436e415c990b0c478709c0952721c9c8188aa230ff1ccc9a0",
+        "bytes": 25806
+      },
+      "geometry_actual": false
+    },
+    {
+      "status": "Held",
+      "scope": "registered discrete interface and case-specific structural scope",
+      "coverage": {
+        "covered": 0,
+        "denominator": 19,
+        "missing": [
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19",
+          "node-20",
+          "node-21",
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9"
+        ],
+        "duplicate": [],
+        "unregistered": [],
+        "steps": 12,
+        "hard_edges": 0,
+        "soft_edges": 11,
+        "dangling_edges": [],
+        "hard_acyclic": true,
+        "duplicate_step_id": false
+      },
+      "evidence_gate": {
+        "valid": false,
+        "wall_s": 0.0,
+        "issues": [
+          {
+            "target": "S1",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S2",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S3",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S4",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S5",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S6",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S7",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S8",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S9",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S10",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S11",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S12",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          }
+        ]
+      },
+      "geometry_gate": {
+        "status": "Held",
+        "reason": "No candidate step moves the registered interface occurrence.",
+        "called": false
+      },
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/runs/battery-m3-01/candidate-02/candidate.json",
+        "sha256": "5a01fa957e08cef436e415c990b0c478709c0952721c9c8188aa230ff1ccc9a0",
+        "bytes": 25806
+      },
+      "geometry_actual": false
+    }
+  ],
+  "lock": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/lock.json",
+    "sha256": "50324488a92e737b987f0199c3048d54fa2f0871526d1f1c21186058e2717d4f",
+    "bytes": 5183
+  },
+  "input": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/manifest.json",
+    "sha256": "310b8588cbe9e90dab0e39e090e23da3108b78f5dabfa5818c3919d721cfbdcd",
+    "bytes": 2398
+  },
+  "registry": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/registries/battery.json",
+    "sha256": "47cdd27bd196581f4c606f41ec69211e76270ad359f5ad6f5edbf6cedd461e96",
+    "bytes": 45064
+  },
+  "http_attempts": 13,
+  "meters": {
+    "deepseek-flash": {
+      "http_attempts": 1,
+      "input": 5578,
+      "hit": 128,
+      "miss": 5450,
+      "output": 1459,
+      "peak_usd": 0.0033865680000000004
+    },
+    "deepseek-v4-pro": {
+      "http_attempts": 12,
+      "input": 648604,
+      "hit": 490240,
+      "miss": 158364,
+      "output": 15453,
+      "peak_usd": 0.29180491999999997
+    }
+  },
+  "wall_s": 125.85899999999674
+}

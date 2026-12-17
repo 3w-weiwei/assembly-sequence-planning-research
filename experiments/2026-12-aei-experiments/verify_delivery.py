@@ -16,6 +16,7 @@ REPO = ROOT.parents[1]
 E1 = ROOT / 'raw_runs/e1_closed_loop'
 V2 = E1 / 'segmented_v2'
 MIXED = E1 / 'mixed_v3'
+FINAL = E1 / 'mixed_v4'
 E2 = ROOT / 'raw_runs/e2_paired_ablation/batch_v1'
 CORRECTED = E2.parent / 'correction_v2'
 E3 = ROOT / 'raw_runs/e3_geo_sensitivity'
@@ -232,6 +233,151 @@ def corrected_metrics():
     return result
 
 
+def nullable_stats(values):
+    if not values:
+        return None
+    mean=statistics.mean(values)
+    variance=statistics.variance(values) if len(values)>1 else None
+    multiplier={2:12.706,3:4.303}.get(len(values))
+    radius=multiplier*(variance/len(values))**.5 if multiplier is not None else None
+    return {'mean':mean,'sample_variance':variance,'range':[min(values),max(values)],
+            'student_t_95_ci':[mean-radius,mean+radius] if radius is not None else None}
+
+
+def score_plan(plan, case):
+    reference=(REPO/'results/vise/paper-review-plan.json' if case=='vise' else next((REPO/'results/battery').rglob('B01_*')))
+    expected=read(reference)
+    def signature(step):
+        return tuple(sorted(step.get('interface_spec',{}).get('moving_part_ids',[])))
+    expected_sets={}
+    for row in expected['sequence_steps']:
+        if signature(row):
+            expected_sets.setdefault(signature(row),[]).append(row)
+    mapping={}
+    role_disagreements=[]
+    for row in plan['sequence_steps']:
+        possible=expected_sets.get(signature(row),[])
+        if len(possible)==1:
+            hit=possible[0]
+            mapping[row['step_id']]=hit['step_id']
+            def base(step): return set(step.get('interface_spec',{}).get('base_part_ids',[]))
+            if base(row)!=base(hit):
+                role_disagreements.append({'step':row['step_id'],'observed':sorted(base(row)),'reference':sorted(base(hit))})
+    def strength(row):
+        return 'hard' if row.get('constraint_strength')=='hard' or row.get('is_hard_constraint') else row.get('constraint_strength','unknown')
+    ref_edges={(e['source'],e['target'],strength(e)) for e in expected['constraint_dag']['edges']}
+    matches=Counter()
+    declared=Counter()
+    for e in plan['constraint_dag']['edges']:
+        kind=strength(e); declared[kind]+=1
+        if (mapping.get(e['source']),mapping.get(e['target']),kind) in ref_edges:
+            matches[kind]+=1
+    nonassembly={'surface_cleaning','cleaning','inspection','leak_test','air_tightness_test','quality_inspection','transport','storage',
+                 'plasma_cleaning','adhesive_application','weld_cleaning','eol_testing','low_voltage_inspection'}
+    facilities={'loading','unloading'} if case=='battery' else set()
+    flags=[s['step_id'] for s in plan['sequence_steps'] if s.get('process_primitive') in nonassembly
+           or s.get('process_primitive') in facilities and not signature(s)]
+    return {'evaluation_only_reference':artifact(reference),'step_role_alignment':'unique exact moving group; ambiguous/split groups unresolved',
+            'matched_step_count':len(mapping),'unmatched_step_count':len(plan['sequence_steps'])-len(mapping),
+            'base_disagreements_on_matched_steps':role_disagreements,'direct_edges':dict(declared),'direct_edge_matches':dict(matches),
+            'nonassembly_primitive_flags':flags}
+
+
+def final_cohort_metrics():
+    rates=read(MIXED/'protocol.json')
+    lock=read(FINAL/'lock.json')
+    cohort=read(FINAL/'admission.json')
+    for item in lock['files']:
+        verify_ref(item)
+    controls=read(E1/'protocol.json')
+    folders=[FINAL/'fixture',*sorted((FINAL/'runs').iterdir())]
+    selected={}
+    by_condition=[]
+    sum_peak=0.0
+    fixture=read(FINAL/'fixture/result.json')
+    assert fixture['passed'] and len(fixture['captured_invalid'])==4
+    assert read(FINAL/'synthetic_occ.json')['status']=='Rejected'
+    for folder in folders:
+        row=read(folder/'result.json')
+        if folder.name=='fixture':
+            registry_path=folder/'registry.json'
+        else:
+            for key in ('input','lock'):
+                verify_ref(row[key])
+            registry_path=FINAL/'registries'/f"{row['case']}.json"
+            if row['arm']!='B1':
+                verify_ref(row['registry'])
+                assert row['registry']==artifact(registry_path)
+        registry=read(registry_path)['evidence']
+        exact_list='ALLOWED_EVIDENCE_IDS='+json.dumps(list(registry),ensure_ascii=False,separators=(',',':'))
+        stamp='CASE_REGISTRY_SHA256='+digest(registry_path)
+        traces=sorted(folder.glob('http/*.json'))
+        meters={}
+        for p in traces:
+            trace=read(p); req=trace['request']; model=req['model']
+            sender='\n'.join(m['content'] if isinstance(m.get('content'),str) else '\n'.join(b.get('text','') for b in m.get('content',[]) if b['type']=='text') for m in req['messages'])
+            assert exact_list in sender and stamp in sender and 'at most 45 edges' in sender and 'at most 5 references per edge' in sender
+            assert req['temperature']==0 and req['thinking']=={'type':'disabled'}
+            assert model==rates['vision' if trace['image_blocks'] else 'text']
+            response=trace.get('response',{})
+            if response:
+                assert response['model']==model
+            usage=response.get('usage',{})
+            m=meters.setdefault(model,{'http_attempts':0,'input':0,'hit':0,'miss':0,'output':0,'peak_usd':0.0})
+            m['http_attempts']+=1
+            for key,label in [('input','prompt_tokens'),('hit','prompt_cache_hit_tokens'),('miss','prompt_cache_miss_tokens'),('output','completion_tokens')]:
+                m[key]+=usage.get(label,0)
+            hit,miss,output=rates['peak'][model]
+            if usage:
+                m['peak_usd']+=(hit*usage['prompt_cache_hit_tokens']+miss*usage['prompt_cache_miss_tokens']+output*usage['completion_tokens'])/1e6
+            elif trace.get('http_status') in (None,200):
+                m['peak_usd']+=(miss*trace['input_admission_reservation']+output*req['max_tokens'])/1e6
+        assert meters.keys()==row['meters'].keys()
+        assert all(abs(v-row['meters'][model][key])<1e-9 for model,usage in meters.items() for key,v in usage.items())
+        sum_peak+=sum(m['peak_usd'] for m in meters.values())
+        if folder.name=='fixture':
+            continue
+        assert len(traces)==row['http_attempts']<=controls['request_limit']
+        assert sum(model['input'] for model in meters.values())<=controls['input_token_limit']
+        assert sum(model['output'] for model in meters.values())<=controls['output_token_limit']
+        assert row['feedback_updates']<=controls['l_max']
+        evaluated=[]
+        for review in row['iterations']:
+            candidate=review.get('candidate')
+            if candidate:
+                verify_ref(candidate)
+            plan=read(REPO/candidate['path'] if candidate else folder/'candidate.json')
+            geometry=review['geometry_gate']
+            if geometry.get('raw_pairs'):
+                verify_ref(geometry['raw_pairs'])
+                assert geometry['cache_hit'] is False
+            evaluated.append(score_plan(plan,row['case']))
+        if row['arm']!='B1':
+            assert len(row['iterations'])==row['evidence_arrivals']<=row['schema_arrivals']
+            assert sum(i['geometry_actual'] for i in row['iterations'])==row['geometry_arrivals']
+        selected.setdefault((row['case'],row['arm']),[]).append({'run':row,'external_scores':evaluated})
+    for case in ('vise','battery'):
+        for arm in ('B1','B2','M3'):
+            records=selected.get((case,arm),[])
+            attempts=[r['run'] for r in records]
+            gates={k:sum(r[k]>0 for r in attempts) for k in ('schema_arrivals','evidence_arrivals','geometry_arrivals')}
+            assert len({r['repeat'] for r in attempts})==len(attempts)<=3
+            by_condition.append({'case':case,'arm':arm,'planned_n':3,'actual_n':len(attempts),'runs':records,
+                'terminal_counts':dict(Counter(r['status'] for r in attempts)),'gate_trial_counts':gates,
+                'gate_trial_fractions':{key: value/len(attempts) for key,value in gates.items()} if attempts else None,
+                'wall_s':nullable_stats([r['wall_s'] for r in attempts]), 'requests':nullable_stats([r['http_attempts'] for r in attempts]),
+                'input_tokens':nullable_stats([sum(v['input'] for v in r['meters'].values()) for r in attempts]),
+                'output_tokens':nullable_stats([sum(v['output'] for v in r['meters'].values()) for r in attempts]),
+                'repaired_to_whole_scope':sum(int(r['status']=='Accepted' and r['feedback_updates']>0) for r in attempts)})
+    assert sum_peak<=rates['max_batch_peak_usd']
+    pilots=[next(r['run'] for r in selected[(case,'M3')] if r['run']['repeat']==1) for case in ('vise','battery')]
+    observed=all(r['schema_arrivals'] and r['evidence_arrivals'] and r['geometry_arrivals'] for r in pilots)
+    assert cohort['both_native_gates']==observed and cohort['continue']==(observed and cohort['projected_12_peak_usd']<=10)
+    if not cohort['continue']:
+        assert sum(g['actual_n'] for g in by_condition)==2
+    return {'conditions':by_condition,'admission':cohort,'synthetic':fixture,'peak_usd':sum_peak,'offpeak_usd':sum_peak/2}
+
+
 def metrics():
     groups = collect()
     tokens = verify_pilots(groups)
@@ -250,10 +396,11 @@ def metrics():
             assert not SENSITIVE.search(path.read_text(encoding='utf-8-sig')), relative.as_posix()
         files.append(artifact(path))
     e2, e3 = offline_metrics()
-    return {'baseline': BASE, 'branch': 'exp/2026-12-aei-experiments', 'delivery': 'mixed_stage_stopped_and_corrected_E2_delivered',
+    return {'baseline': BASE, 'branch': 'exp/2026-12-aei-experiments', 'delivery': 'mixed_v4_closing_cohort',
             'e1': {'states_by_condition': groups, 'usage': result_dict(tokens), 'offpeak_peak_usd': [cost, 2 * cost],
                    'successive_request_counts': {'http_200': 10, 'length_truncations': 4, 'complete_subagent_responses': 6}},
-            'e1_segmented': continued_metrics(), 'e1_mixed': mixed_metrics(), 'e2': e2, 'e2_corrected': corrected_metrics(), 'e3': e3,
+            'e1_segmented': continued_metrics(), 'e1_mixed': mixed_metrics(), 'e1_final':final_cohort_metrics(),
+            'e2': e2, 'e2_corrected': corrected_metrics(), 'e3': e3,
             'e4': {'status': 'executed', 'fixed_reference_items': len(a4['fixed_items']),
                    'cad_pair_counts': dict(Counter(row['case'] for row in a4['cad_pair_crosswalk'])),
                    'references_by_case': a4['references_by_case'], 'candidate_crosswalk_unknowns': a4['unknown_pair_count'],
@@ -284,7 +431,7 @@ def main():
         manifest.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     else:
         assert read(manifest) == data
-        print(f"Verified three E1 protocol cohorts, both E2 batches, E3 measurements, E4 blind review and {len(data['artifacts'])} artifact hashes")
+        print(f"Verified four E1 protocol cohorts, both E2 batches, E3 measurements, E4 blind review and {len(data['artifacts'])} artifact hashes")
 
 
 if __name__ == '__main__':

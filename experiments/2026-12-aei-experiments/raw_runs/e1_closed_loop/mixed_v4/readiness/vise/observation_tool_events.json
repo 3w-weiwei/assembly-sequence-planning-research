@@ -1,0 +1,80 @@
+[
+  {
+    "tool": "kra_frozen_source",
+    "read_only": true,
+    "source_artifacts": [
+      "source_text.json",
+      "kg_projection.json",
+      "source_drawings.json"
+    ],
+    "doc_segments": 31,
+    "kg_nodes": 142,
+    "kg_edges": 300
+  },
+  {
+    "tool": "pfa_frozen_cad",
+    "read_only": true,
+    "source_artifacts": [
+      "cad.json"
+    ],
+    "original_tool_calls": [
+      "cad_get_model_summary",
+      "cad_get_parts",
+      "cad_get_contact_pairs"
+    ]
+  },
+  {
+    "tool": "ves_frozen_cad",
+    "read_only": true,
+    "source_artifacts": [
+      {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/cad-iso.png",
+        "sha256": "bf2ce6688d17502d0732a6b5ca30ddbec9b75cc7324c670a8f6be6b3c2f5f18a",
+        "bytes": 32519
+      },
+      {
+        "id": "固定钳座零件工作图.png",
+        "path": "data/raw/vise/机用虎钳整套图纸/固定钳座零件工作图.png",
+        "sha256": "8c578599c8bdfb5a2c86011624bdc1b6a46878a4eea794115f1cdda74fb1b583",
+        "bytes": 33534
+      },
+      {
+        "id": "小零件图.png",
+        "path": "data/raw/vise/机用虎钳整套图纸/小零件图.png",
+        "sha256": "dda580930d6b4abe43463c238e6291d6f2726cf35ca36342a41eed6ee5a94df2",
+        "bytes": 88589
+      },
+      {
+        "id": "机用虎钳装配图.png",
+        "path": "data/raw/vise/机用虎钳整套图纸/机用虎钳装配图.png",
+        "sha256": "ba7b96545089ac4a7f162cfff5479a6cd697003c9735d641aaf2a46a8b1ddb95",
+        "bytes": 46361
+      },
+      {
+        "id": "活动钳身零件图.PNG",
+        "path": "data/raw/vise/机用虎钳整套图纸/活动钳身零件图.PNG",
+        "sha256": "fb8efc3110cdf060d26a70a5b64c370aacdb47ed42839fccb8c97da9643e6621",
+        "bytes": 38809
+      },
+      {
+        "id": "螺杆零件工作图.png",
+        "path": "data/raw/vise/机用虎钳整套图纸/螺杆零件工作图.png",
+        "sha256": "dfa9a2dc56399b6c11e02c59bcbf6b322d52b025011618037a0769cc8e321d19",
+        "bytes": 30573
+      },
+      {
+        "id": "螺母块零件图.png",
+        "path": "data/raw/vise/机用虎钳整套图纸/螺母块零件图.png",
+        "sha256": "3431010d086c9ee72b232331d0508b0ee46e8c6b26f023d5a830a3ed3e914051",
+        "bytes": 27593
+      },
+      {
+        "id": "钳口板零件工作图.png",
+        "path": "data/raw/vise/机用虎钳整套图纸/钳口板零件工作图.png",
+        "sha256": "ca6a7821ffefcb29e0554d4c2ac6189106e061fd42284328f13713c97eaaadb3",
+        "bytes": 28281
+      }
+    ],
+    "original_tool_call": "cad_render_view"
+  }
+]

@@ -1,0 +1,428 @@
+{
+  "physical": {
+    "node-2": "固定钳身",
+    "node-3": "螺母",
+    "node-4": "活动钳身",
+    "node-5": "护口板１",
+    "node-6": "螺丝钉1",
+    "node-7": "螺丝钉2",
+    "node-8": "护口板2",
+    "node-9": "螺丝钉3",
+    "node-10": "螺丝钉4",
+    "node-11": "螺钉",
+    "node-12": "螺杆",
+    "node-13": "垫圈",
+    "node-14": "圆环",
+    "node-15": "Backup of 圆杆",
+    "node-16": "垫圈1"
+  },
+  "evidence": {
+    "CAD": {
+      "evidence_id": "CAD",
+      "source_tool": "pfa_frozen_cad",
+      "evidence_level": "L1_geometry_fact",
+      "summary": "Frozen CAD model and part inventory",
+      "source_locator": "Frozen CAD model and part inventory"
+    },
+    "VES": {
+      "evidence_id": "VES",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/cad-iso.png",
+      "source_locator": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/cad-iso.png",
+      "artifact_path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/cad-iso.png"
+    },
+    "设计说明书正文.pdf#page=1": {
+      "evidence_id": "设计说明书正文.pdf#page=1",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=1",
+      "source_locator": "设计说明书正文.pdf#page=1"
+    },
+    "设计说明书正文.pdf#page=2": {
+      "evidence_id": "设计说明书正文.pdf#page=2",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=2",
+      "source_locator": "设计说明书正文.pdf#page=2"
+    },
+    "设计说明书正文.pdf#page=3": {
+      "evidence_id": "设计说明书正文.pdf#page=3",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=3",
+      "source_locator": "设计说明书正文.pdf#page=3"
+    },
+    "设计说明书正文.pdf#page=4": {
+      "evidence_id": "设计说明书正文.pdf#page=4",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=4",
+      "source_locator": "设计说明书正文.pdf#page=4"
+    },
+    "设计说明书正文.pdf#page=5": {
+      "evidence_id": "设计说明书正文.pdf#page=5",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=5",
+      "source_locator": "设计说明书正文.pdf#page=5"
+    },
+    "设计说明书正文.pdf#page=6": {
+      "evidence_id": "设计说明书正文.pdf#page=6",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=6",
+      "source_locator": "设计说明书正文.pdf#page=6"
+    },
+    "设计说明书正文.pdf#page=7": {
+      "evidence_id": "设计说明书正文.pdf#page=7",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=7",
+      "source_locator": "设计说明书正文.pdf#page=7"
+    },
+    "设计说明书正文.pdf#page=8": {
+      "evidence_id": "设计说明书正文.pdf#page=8",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=8",
+      "source_locator": "设计说明书正文.pdf#page=8"
+    },
+    "设计说明书正文.pdf#page=9": {
+      "evidence_id": "设计说明书正文.pdf#page=9",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=9",
+      "source_locator": "设计说明书正文.pdf#page=9"
+    },
+    "设计说明书正文.pdf#page=10": {
+      "evidence_id": "设计说明书正文.pdf#page=10",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=10",
+      "source_locator": "设计说明书正文.pdf#page=10"
+    },
+    "设计说明书正文.pdf#page=11": {
+      "evidence_id": "设计说明书正文.pdf#page=11",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=11",
+      "source_locator": "设计说明书正文.pdf#page=11"
+    },
+    "设计说明书正文.pdf#page=12": {
+      "evidence_id": "设计说明书正文.pdf#page=12",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=12",
+      "source_locator": "设计说明书正文.pdf#page=12"
+    },
+    "设计说明书正文.pdf#page=13": {
+      "evidence_id": "设计说明书正文.pdf#page=13",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=13",
+      "source_locator": "设计说明书正文.pdf#page=13"
+    },
+    "设计说明书正文.pdf#page=14": {
+      "evidence_id": "设计说明书正文.pdf#page=14",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=14",
+      "source_locator": "设计说明书正文.pdf#page=14"
+    },
+    "设计说明书正文.pdf#page=15": {
+      "evidence_id": "设计说明书正文.pdf#page=15",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=15",
+      "source_locator": "设计说明书正文.pdf#page=15"
+    },
+    "设计说明书正文.pdf#page=16": {
+      "evidence_id": "设计说明书正文.pdf#page=16",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=16",
+      "source_locator": "设计说明书正文.pdf#page=16"
+    },
+    "设计说明书正文.pdf#page=17": {
+      "evidence_id": "设计说明书正文.pdf#page=17",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=17",
+      "source_locator": "设计说明书正文.pdf#page=17"
+    },
+    "设计说明书正文.pdf#page=18": {
+      "evidence_id": "设计说明书正文.pdf#page=18",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=18",
+      "source_locator": "设计说明书正文.pdf#page=18"
+    },
+    "设计说明书正文.pdf#page=19": {
+      "evidence_id": "设计说明书正文.pdf#page=19",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=19",
+      "source_locator": "设计说明书正文.pdf#page=19"
+    },
+    "设计说明书正文.pdf#page=20": {
+      "evidence_id": "设计说明书正文.pdf#page=20",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=20",
+      "source_locator": "设计说明书正文.pdf#page=20"
+    },
+    "设计说明书正文.pdf#page=21": {
+      "evidence_id": "设计说明书正文.pdf#page=21",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=21",
+      "source_locator": "设计说明书正文.pdf#page=21"
+    },
+    "设计说明书正文.pdf#page=22": {
+      "evidence_id": "设计说明书正文.pdf#page=22",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=22",
+      "source_locator": "设计说明书正文.pdf#page=22"
+    },
+    "设计说明书正文.pdf#page=23": {
+      "evidence_id": "设计说明书正文.pdf#page=23",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=23",
+      "source_locator": "设计说明书正文.pdf#page=23"
+    },
+    "设计说明书正文.pdf#page=24": {
+      "evidence_id": "设计说明书正文.pdf#page=24",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=24",
+      "source_locator": "设计说明书正文.pdf#page=24"
+    },
+    "设计说明书正文.pdf#page=25": {
+      "evidence_id": "设计说明书正文.pdf#page=25",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=25",
+      "source_locator": "设计说明书正文.pdf#page=25"
+    },
+    "设计说明书正文.pdf#page=26": {
+      "evidence_id": "设计说明书正文.pdf#page=26",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=26",
+      "source_locator": "设计说明书正文.pdf#page=26"
+    },
+    "设计说明书正文.pdf#page=27": {
+      "evidence_id": "设计说明书正文.pdf#page=27",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=27",
+      "source_locator": "设计说明书正文.pdf#page=27"
+    },
+    "设计说明书正文.pdf#page=28": {
+      "evidence_id": "设计说明书正文.pdf#page=28",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=28",
+      "source_locator": "设计说明书正文.pdf#page=28"
+    },
+    "设计说明书正文.pdf#page=29": {
+      "evidence_id": "设计说明书正文.pdf#page=29",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=29",
+      "source_locator": "设计说明书正文.pdf#page=29"
+    },
+    "设计说明书正文.pdf#page=30": {
+      "evidence_id": "设计说明书正文.pdf#page=30",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=30",
+      "source_locator": "设计说明书正文.pdf#page=30"
+    },
+    "设计说明书正文.pdf#page=31": {
+      "evidence_id": "设计说明书正文.pdf#page=31",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "设计说明书正文.pdf#page=31",
+      "source_locator": "设计说明书正文.pdf#page=31"
+    },
+    "固定钳座零件工作图.png": {
+      "evidence_id": "固定钳座零件工作图.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/vise/机用虎钳整套图纸/固定钳座零件工作图.png",
+      "source_locator": "data/raw/vise/机用虎钳整套图纸/固定钳座零件工作图.png",
+      "artifact_path": "data/raw/vise/机用虎钳整套图纸/固定钳座零件工作图.png"
+    },
+    "小零件图.png": {
+      "evidence_id": "小零件图.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/vise/机用虎钳整套图纸/小零件图.png",
+      "source_locator": "data/raw/vise/机用虎钳整套图纸/小零件图.png",
+      "artifact_path": "data/raw/vise/机用虎钳整套图纸/小零件图.png"
+    },
+    "机用虎钳装配图.png": {
+      "evidence_id": "机用虎钳装配图.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/vise/机用虎钳整套图纸/机用虎钳装配图.png",
+      "source_locator": "data/raw/vise/机用虎钳整套图纸/机用虎钳装配图.png",
+      "artifact_path": "data/raw/vise/机用虎钳整套图纸/机用虎钳装配图.png"
+    },
+    "活动钳身零件图.PNG": {
+      "evidence_id": "活动钳身零件图.PNG",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/vise/机用虎钳整套图纸/活动钳身零件图.PNG",
+      "source_locator": "data/raw/vise/机用虎钳整套图纸/活动钳身零件图.PNG",
+      "artifact_path": "data/raw/vise/机用虎钳整套图纸/活动钳身零件图.PNG"
+    },
+    "螺杆零件工作图.png": {
+      "evidence_id": "螺杆零件工作图.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/vise/机用虎钳整套图纸/螺杆零件工作图.png",
+      "source_locator": "data/raw/vise/机用虎钳整套图纸/螺杆零件工作图.png",
+      "artifact_path": "data/raw/vise/机用虎钳整套图纸/螺杆零件工作图.png"
+    },
+    "螺母块零件图.png": {
+      "evidence_id": "螺母块零件图.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/vise/机用虎钳整套图纸/螺母块零件图.png",
+      "source_locator": "data/raw/vise/机用虎钳整套图纸/螺母块零件图.png",
+      "artifact_path": "data/raw/vise/机用虎钳整套图纸/螺母块零件图.png"
+    },
+    "钳口板零件工作图.png": {
+      "evidence_id": "钳口板零件工作图.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/vise/机用虎钳整套图纸/钳口板零件工作图.png",
+      "source_locator": "data/raw/vise/机用虎钳整套图纸/钳口板零件工作图.png",
+      "artifact_path": "data/raw/vise/机用虎钳整套图纸/钳口板零件工作图.png"
+    },
+    "kg-63": {
+      "evidence_id": "kg-63",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-66": {
+      "evidence_id": "kg-66",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-69": {
+      "evidence_id": "kg-69",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-72": {
+      "evidence_id": "kg-72",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-74": {
+      "evidence_id": "kg-74",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-76": {
+      "evidence_id": "kg-76",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-78": {
+      "evidence_id": "kg-78",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-81": {
+      "evidence_id": "kg-81",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-84": {
+      "evidence_id": "kg-84",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-87": {
+      "evidence_id": "kg-87",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-90": {
+      "evidence_id": "kg-90",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-93": {
+      "evidence_id": "kg-93",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-96": {
+      "evidence_id": "kg-96",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-99": {
+      "evidence_id": "kg-99",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-102": {
+      "evidence_id": "kg-102",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-105": {
+      "evidence_id": "kg-105",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-108": {
+      "evidence_id": "kg-108",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    }
+  }
+}
