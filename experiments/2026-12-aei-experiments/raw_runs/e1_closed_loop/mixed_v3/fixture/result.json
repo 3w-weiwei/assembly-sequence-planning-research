@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "rejected_mutations": 2,
+  "native_issues": 7,
+  "meters": {
+    "deepseek-v4-pro": {
+      "http_records": 2,
+      "input": 1073,
+      "hit": 0,
+      "miss": 1073,
+      "output": 615,
+      "peak_usd": 0.0038517599999999996
+    }
+  }
+}

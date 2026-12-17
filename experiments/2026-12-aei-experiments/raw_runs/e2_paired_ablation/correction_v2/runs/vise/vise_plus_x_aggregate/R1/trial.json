@@ -1,0 +1,59 @@
+{
+  "fixture": "vise_plus_x_aggregate",
+  "mode": "R1",
+  "candidate": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_plus_x_aggregate/candidate.json",
+    "sha256": "58e14e73dd5fb6cf447c898b8d0af50aa34086343db7be762cbea22ab75f7b43",
+    "bytes": 135971
+  },
+  "path": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_plus_x_aggregate/registered_path.json",
+    "sha256": "98cf262fb61ad91798b0cd7131fac01338936c8de9cb445cfaaf0896f1329758",
+    "bytes": 9952
+  },
+  "evidence_reached": false,
+  "geometry_reached": true,
+  "evidence": null,
+  "geometry": {
+    "input": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/1637e4b67ee90a0b9b28/input.json",
+      "sha256": "3108b04b08cbbdd1fa2483ad6e24174ed8dbe555c1a84a0a5d04129bbc24e4cf",
+      "bytes": 3328
+    },
+    "report": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/1637e4b67ee90a0b9b28/solver.json",
+      "sha256": "28fed9c3a195581d17cae60f7ca178e3e4f52adb4e3d0e8774cca32aaa7b29b1",
+      "bytes": 716
+    },
+    "raw_pairs": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/1637e4b67ee90a0b9b28/pairs.jsonl",
+      "sha256": "84c98c786254ad6088ed0b432cc4d93604b9c51d2e00d2e06b4e1adf55915cc2",
+      "bytes": 77804
+    },
+    "scope_sha256": "1637e4b67ee90a0b9b282be1f204cdd6e0623c9574cffa8d1675d1d88407afb8",
+    "status": "Rejected",
+    "samples": 161,
+    "first_collision": {
+      "sample_index": 86,
+      "offset_mm": 74.0,
+      "translation_mm": [
+        -74.0,
+        0.0,
+        0.0
+      ],
+      "pairs": [
+        {
+          "static": "node-2",
+          "moving": "node-3",
+          "volume_mm3": 535.1826622136651
+        }
+      ]
+    },
+    "peak_mm3": 4403.510286442836,
+    "wall_s": 21.093323400011286,
+    "same_batch_geometry_reuse": false
+  },
+  "initial": "Rejected",
+  "repairs": [],
+  "wall_s": 22.969000000040978
+}

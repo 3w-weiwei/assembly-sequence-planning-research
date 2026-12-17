@@ -1,0 +1,280 @@
+{
+  "fixture": "vise_minus_z_nut_preinstalled",
+  "mode": "R3",
+  "candidate": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/frozen/vise_minus_z_nut_preinstalled/candidate.json",
+    "sha256": "2d4dc640ed2442a09c48addcc35712b2483cafe0ece040f5dfe380d2666a2568",
+    "bytes": 149052
+  },
+  "path": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/frozen/vise_minus_z_nut_preinstalled/path.json",
+    "sha256": "c26e9546c83df4fd087a965a1f653eef7e9c6a78e61a1e2ba93ca617e434764b",
+    "bytes": 1863
+  },
+  "evidence_reached": true,
+  "geometry_reached": true,
+  "evidence": {
+    "status": "Accepted",
+    "issues": 0,
+    "gate_source": {
+      "path": "src/vise/harness/src/agent/evidence_gate.py",
+      "sha256": "0e061f6d1ed69fae6349803a7c5e3710585ad8e994ca585d08ebb7be2016e7a3",
+      "bytes": 22853
+    },
+    "report": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/runs/vise/vise_minus_z_nut_preinstalled/R3/evidence_gate.json",
+      "sha256": "f57d468172a7f25b91ec0e6a41b86695e51f8fa8c966e3b81ff6fd5426a91423",
+      "bytes": 284
+    }
+  },
+  "geometry": {
+    "input": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/c47acb25f6c2ecbb8b5c/input.json",
+      "sha256": "f379251654026d1f82a41313fc05949d7657ca7fd94d8d4cb2d0bfb17819ccfc",
+      "bytes": 2981
+    },
+    "report": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/c47acb25f6c2ecbb8b5c/solver.json",
+      "sha256": "04d1c3edc262c9beca6b0f9d39405a6e8d3b37626fc5fa375b0f7d2149592596",
+      "bytes": 832
+    },
+    "raw_pairs": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/c47acb25f6c2ecbb8b5c/pairs.jsonl",
+      "sha256": "eec10cced71c18a34f6cd9057fd9ae87c9cfd637d413e6ddef9170977959c91b",
+      "bytes": 51867
+    },
+    "scope_sha256": "c47acb25f6c2ecbb8b5c1e888ea3a32ceaee2dd8f230b6f819a7ee96c968b3e1",
+    "status": "Rejected",
+    "samples": 161,
+    "first_collision": {
+      "sample_index": 103,
+      "offset_mm": 57,
+      "translation_mm": [
+        0.0,
+        0.0,
+        57.0
+      ],
+      "pairs": [
+        {
+          "static": "node-2",
+          "moving": "node-4",
+          "volume_mm3": 676.4849286704989
+        },
+        {
+          "static": "node-3",
+          "moving": "node-4",
+          "volume_mm3": 824.9767445244545
+        }
+      ]
+    },
+    "peak_mm3": 65599.92923891619,
+    "wall_s": 39.350493699952494,
+    "same_batch_geometry_reuse": true
+  },
+  "initial": "Rejected",
+  "repairs": [
+    {
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/runs/vise/vise_minus_z_nut_preinstalled/R3/repair-01/candidate.json",
+        "sha256": "01f474dbc91e2cd8f0f779388ff56d2ef72a1cafad5ad26235de153b58f90a78",
+        "bytes": 148875
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/runs/vise/vise_minus_z_nut_preinstalled/R3/repair-01/path.json",
+        "sha256": "026765e8cd64ce9ae10fc1a5552a725f4ff6332b7feadf55de41f06498411b72",
+        "bytes": 1830
+      },
+      "rationale": "Keep original -Z direction and remove stationary nut as a diagnostic.",
+      "trigger": {
+        "input": {
+          "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/c47acb25f6c2ecbb8b5c/input.json",
+          "sha256": "f379251654026d1f82a41313fc05949d7657ca7fd94d8d4cb2d0bfb17819ccfc",
+          "bytes": 2981
+        },
+        "report": {
+          "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/c47acb25f6c2ecbb8b5c/solver.json",
+          "sha256": "04d1c3edc262c9beca6b0f9d39405a6e8d3b37626fc5fa375b0f7d2149592596",
+          "bytes": 832
+        },
+        "raw_pairs": {
+          "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/c47acb25f6c2ecbb8b5c/pairs.jsonl",
+          "sha256": "eec10cced71c18a34f6cd9057fd9ae87c9cfd637d413e6ddef9170977959c91b",
+          "bytes": 51867
+        },
+        "scope_sha256": "c47acb25f6c2ecbb8b5c1e888ea3a32ceaee2dd8f230b6f819a7ee96c968b3e1",
+        "status": "Rejected",
+        "samples": 161,
+        "first_collision": {
+          "sample_index": 103,
+          "offset_mm": 57,
+          "translation_mm": [
+            0.0,
+            0.0,
+            57.0
+          ],
+          "pairs": [
+            {
+              "static": "node-2",
+              "moving": "node-4",
+              "volume_mm3": 676.4849286704989
+            },
+            {
+              "static": "node-3",
+              "moving": "node-4",
+              "volume_mm3": 824.9767445244545
+            }
+          ]
+        },
+        "peak_mm3": 65599.92923891619,
+        "wall_s": 39.350493699952494,
+        "same_batch_geometry_reuse": true
+      },
+      "geometry": {
+        "input": {
+          "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/2d4bc796260478c069fd/input.json",
+          "sha256": "a85cf4cabe7fea7e18d0bd283dc883193850b7778b1a02d3c8882104d2db8679",
+          "bytes": 2964
+        },
+        "report": {
+          "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/2d4bc796260478c069fd/solver.json",
+          "sha256": "8f01f4e01b179bef7a945503ca5357e9e8719df667c76b39c50a177e4d40384f",
+          "bytes": 714
+        },
+        "raw_pairs": {
+          "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/2d4bc796260478c069fd/pairs.jsonl",
+          "sha256": "95dbd870ec286f8ccf59b9e268f680022f7e3d0791f269d125f21c90508d23fb",
+          "bytes": 25986
+        },
+        "scope_sha256": "2d4bc796260478c069fd9870bfb1a39d7e06e1f7a43a5a64906c72689eb1cd57",
+        "status": "Rejected",
+        "samples": 161,
+        "first_collision": {
+          "sample_index": 103,
+          "offset_mm": 57,
+          "translation_mm": [
+            0.0,
+            0.0,
+            57.0
+          ],
+          "pairs": [
+            {
+              "static": "node-2",
+              "moving": "node-4",
+              "volume_mm3": 676.4849286704989
+            }
+          ]
+        },
+        "peak_mm3": 50888.13889052802,
+        "wall_s": 3.7979772000107914,
+        "same_batch_geometry_reuse": false
+      },
+      "evidence": {
+        "status": "Accepted",
+        "issues": 0,
+        "gate_source": {
+          "path": "src/vise/harness/src/agent/evidence_gate.py",
+          "sha256": "0e061f6d1ed69fae6349803a7c5e3710585ad8e994ca585d08ebb7be2016e7a3",
+          "bytes": 22853
+        },
+        "report": {
+          "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/runs/vise/vise_minus_z_nut_preinstalled/R3/repair-01/evidence_gate.json",
+          "sha256": "f57d468172a7f25b91ec0e6a41b86695e51f8fa8c966e3b81ff6fd5426a91423",
+          "bytes": 284
+        }
+      },
+      "whole_scope": "Held"
+    },
+    {
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/runs/vise/vise_minus_z_nut_preinstalled/R3/repair-02/candidate.json",
+        "sha256": "af496ad2d2dca809f4986fff5b6c40751eb990be09a83accfb90238dbc5540df",
+        "bytes": 149052
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/runs/vise/vise_minus_z_nut_preinstalled/R3/repair-02/path.json",
+        "sha256": "b348d6b92c8dd1cc53cccb6d368a85911f82fe893efbdca6ca26727b29b77f7f",
+        "bytes": 1830
+      },
+      "rationale": "Use the STEP/assembly-drawing +X guide for body only; deferred installation remains unverified.",
+      "trigger": {
+        "input": {
+          "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/2d4bc796260478c069fd/input.json",
+          "sha256": "a85cf4cabe7fea7e18d0bd283dc883193850b7778b1a02d3c8882104d2db8679",
+          "bytes": 2964
+        },
+        "report": {
+          "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/2d4bc796260478c069fd/solver.json",
+          "sha256": "8f01f4e01b179bef7a945503ca5357e9e8719df667c76b39c50a177e4d40384f",
+          "bytes": 714
+        },
+        "raw_pairs": {
+          "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/2d4bc796260478c069fd/pairs.jsonl",
+          "sha256": "95dbd870ec286f8ccf59b9e268f680022f7e3d0791f269d125f21c90508d23fb",
+          "bytes": 25986
+        },
+        "scope_sha256": "2d4bc796260478c069fd9870bfb1a39d7e06e1f7a43a5a64906c72689eb1cd57",
+        "status": "Rejected",
+        "samples": 161,
+        "first_collision": {
+          "sample_index": 103,
+          "offset_mm": 57,
+          "translation_mm": [
+            0.0,
+            0.0,
+            57.0
+          ],
+          "pairs": [
+            {
+              "static": "node-2",
+              "moving": "node-4",
+              "volume_mm3": 676.4849286704989
+            }
+          ]
+        },
+        "peak_mm3": 50888.13889052802,
+        "wall_s": 3.7979772000107914,
+        "same_batch_geometry_reuse": false
+      },
+      "geometry": {
+        "input": {
+          "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/29e6a4fa01bc4ce7030f/input.json",
+          "sha256": "b900f007eda8fcb092427f6041dec2ae0ed8763e1a118aff6e9d5ef1bbc26a18",
+          "bytes": 2965
+        },
+        "report": {
+          "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/29e6a4fa01bc4ce7030f/solver.json",
+          "sha256": "a54de4eb2c74ce15ac2fb75faff7f74f5c1e3b0a5dc8656cd6d8438b7d806828",
+          "bytes": 440
+        },
+        "raw_pairs": {
+          "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/29e6a4fa01bc4ce7030f/pairs.jsonl",
+          "sha256": "05772becbf29617426fa3615cc46430319f90bc4f50c917ec50920440cea757b",
+          "bytes": 25350
+        },
+        "scope_sha256": "29e6a4fa01bc4ce7030fd55de2cb5b014ee579a4e0eb84f270d46640317ab576",
+        "status": "Accepted",
+        "samples": 161,
+        "first_collision": null,
+        "peak_mm3": 0.0,
+        "wall_s": 2.878763999964576,
+        "same_batch_geometry_reuse": false
+      },
+      "evidence": {
+        "status": "Accepted",
+        "issues": 0,
+        "gate_source": {
+          "path": "src/vise/harness/src/agent/evidence_gate.py",
+          "sha256": "0e061f6d1ed69fae6349803a7c5e3710585ad8e994ca585d08ebb7be2016e7a3",
+          "bytes": 22853
+        },
+        "report": {
+          "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/runs/vise/vise_minus_z_nut_preinstalled/R3/repair-02/evidence_gate.json",
+          "sha256": "f57d468172a7f25b91ec0e6a41b86695e51f8fa8c966e3b81ff6fd5426a91423",
+          "bytes": 284
+        }
+      },
+      "whole_scope": "Held"
+    }
+  ],
+  "wall_s": 10.48399999999674
+}

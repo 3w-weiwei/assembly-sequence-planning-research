@@ -1,0 +1,9 @@
+{
+  "index": 0,
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"version\": \"aei-segments/v2\",\n  \"rows\": [\n    {\n      \"id\": \"S1\",\n      \"prim\": \"stacking\",\n      \"operation\": \"Place block\",\n      \"mate\": null,\n      \"direction\": [0, 0, -1],\n      \"pose\": null,\n      \"gamma\": null,\n      \"refs\": {\n        \"prim\": [\"D1\"],\n        \"B_M\": [],\n        \"F\": [],\n        \"Theta\": [],\n        \"Gamma\": []\n      }\n    },\n    {\n      \"id\": \"S2\",\n      \"prim\": \"pin_insertion\",\n      \"operation\": \"Insert pin\",\n      \"mate\": \"part-A\",\n      \"direction\": [0, 0, -1],\n      \"pose\": null,\n      \"gamma\": null,\n      \"refs\": {\n        \"prim\": [\"D1\"],\n        \"B_M\": [\"D1\"],\n        \"F\": [],\n        \"Theta\": [],\n        \"Gamma\": []\n      }\n    },\n    {\n      \"id\": \"S3\",\n      \"prim\": \"cover_closure\",\n      \"operation\": \"Mount cap\",\n      \"mate\": \"part-A,part-B\",\n      \"direction\": [0, 0, -1],\n      \"pose\": null,\n      \"gamma\": null,\n      \"refs\": {\n        \"prim\": [\"D1\"],\n        \"B_M\": [\"D1\"],\n        \"F\": [],\n        \"Theta\": [],\n        \"Gamma\": []\n      }\n    }\n  ]\n}"
+  },
+  "logprobs": null,
+  "finish_reason": "stop"
+}

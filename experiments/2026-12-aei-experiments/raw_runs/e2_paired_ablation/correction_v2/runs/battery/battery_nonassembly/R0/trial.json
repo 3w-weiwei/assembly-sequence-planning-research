@@ -1,0 +1,21 @@
+{
+  "fixture": "battery_nonassembly",
+  "mode": "R0",
+  "candidate": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_nonassembly/candidate.json",
+    "sha256": "fab3a162d57820c4efc385d92eea7e1c225e43d3c0485a2dcc386c3d2a233033",
+    "bytes": 124400
+  },
+  "path": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_nonassembly/registered_path.json",
+    "sha256": "908ae27432db3127505ef28c4a0253620d32f6340b898665a8eadf87d778a4a3",
+    "bytes": 2517
+  },
+  "evidence_reached": false,
+  "geometry_reached": false,
+  "evidence": null,
+  "geometry": null,
+  "initial": "Accepted",
+  "repairs": [],
+  "wall_s": 0.0
+}

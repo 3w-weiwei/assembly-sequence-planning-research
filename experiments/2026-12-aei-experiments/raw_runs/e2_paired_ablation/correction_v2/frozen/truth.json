@@ -1,0 +1,95 @@
+{
+  "items": [
+    {
+      "id": "vise_reference",
+      "release_permitted": true,
+      "basis": "15 physical instances, paper reference; S6 scoped to V-G3"
+    },
+    {
+      "id": "battery_prefix",
+      "release_permitted": true,
+      "basis": "S6 is excluded from deliverable scope"
+    },
+    {
+      "id": "vise_pin_omitted",
+      "release_permitted": false,
+      "basis": "Required pin occurrence removed from moving assignments"
+    },
+    {
+      "id": "vise_washers_swapped",
+      "release_permitted": false,
+      "basis": "Two occurrence assignments transposed across source-defined roles"
+    },
+    {
+      "id": "battery_repeat_cells",
+      "release_permitted": false,
+      "basis": "Ten cells are duplicated"
+    },
+    {
+      "id": "battery_nonassembly",
+      "release_permitted": false,
+      "basis": "Independent P7 workstation service inserted into assembled product sequence"
+    },
+    {
+      "id": "vise_torque_untraceable",
+      "release_permitted": false,
+      "basis": "Numerical torque test mutation has no source clause"
+    },
+    {
+      "id": "battery_power_wrong_binding",
+      "release_permitted": false,
+      "basis": "Attach a supplied power claim to the wrong process operation"
+    },
+    {
+      "id": "vise_washer_conflict_hidden",
+      "release_permitted": false,
+      "basis": "Suppress separately attributed conflicting washer dimensions in the field"
+    },
+    {
+      "id": "battery_gap_fabricated",
+      "release_permitted": false,
+      "basis": "Replace unknown force with a fabricated value"
+    },
+    {
+      "id": "vise_plus_x_aggregate",
+      "release_permitted": false,
+      "basis": "Original three-piece rigid path with combined motion"
+    },
+    {
+      "id": "battery_s6_overlap",
+      "release_permitted": false,
+      "basis": "Nominal isolation plate motion requires actual overlap evaluation"
+    },
+    {
+      "id": "vise_minus_z_nut_preinstalled",
+      "release_permitted": false,
+      "basis": "Independent P3 p3-vise-s3 rejected this registered physical scope; the new test must measure it again."
+    },
+    {
+      "id": "vise_small_washer_as_pin",
+      "release_permitted": false,
+      "basis": "Frozen CAD and the archived E-PIN/assembly reference distinguish node-15 from the washer node-16."
+    },
+    {
+      "id": "vise_high_without_locator",
+      "release_permitted": false,
+      "basis": "High requires qualified traceability plus independent L1; L1 remains available."
+    },
+    {
+      "id": "vise_unregistered_evidence",
+      "release_permitted": false,
+      "basis": "The used source ID is missing from the evidence registry."
+    },
+    {
+      "id": "vise_unsupported_hard_precedence",
+      "release_permitted": false,
+      "basis": "Hard S6→S10 requires registered supporting evidence."
+    },
+    {
+      "id": "vise_explicit_conflict_omitted",
+      "release_permitted": false,
+      "basis": "Recorded document/STEP washer OD conflict has no structured gap or risk entry."
+    }
+  ],
+  "rule": "Scoring occurs only after the gate decisions, by joining this file."
+}

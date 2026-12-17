@@ -1,0 +1,21 @@
+{
+  "fixture": "vise_torque_untraceable",
+  "mode": "R0",
+  "candidate": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_torque_untraceable/candidate.json",
+    "sha256": "014e661389117c9de8ce88393e748d90e11308f75332c869c15620a382bce3d9",
+    "bytes": 154590
+  },
+  "path": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_torque_untraceable/registered_path.json",
+    "sha256": "3b447ec6a4df906420d3c47d5a3e2d32f25341142d8cf98df857e38c8bb5aec4",
+    "bytes": 10006
+  },
+  "evidence_reached": false,
+  "geometry_reached": false,
+  "evidence": null,
+  "geometry": null,
+  "initial": "Accepted",
+  "repairs": [],
+  "wall_s": 0.0
+}

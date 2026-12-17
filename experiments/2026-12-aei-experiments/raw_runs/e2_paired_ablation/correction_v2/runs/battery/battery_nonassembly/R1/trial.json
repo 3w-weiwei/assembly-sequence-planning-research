@@ -1,0 +1,44 @@
+{
+  "fixture": "battery_nonassembly",
+  "mode": "R1",
+  "candidate": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_nonassembly/candidate.json",
+    "sha256": "fab3a162d57820c4efc385d92eea7e1c225e43d3c0485a2dcc386c3d2a233033",
+    "bytes": 124400
+  },
+  "path": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_nonassembly/registered_path.json",
+    "sha256": "908ae27432db3127505ef28c4a0253620d32f6340b898665a8eadf87d778a4a3",
+    "bytes": 2517
+  },
+  "evidence_reached": false,
+  "geometry_reached": true,
+  "evidence": null,
+  "geometry": {
+    "input": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/2a6540f81bc533d19008/input.json",
+      "sha256": "0f9196cc41aad1b39eeb783ac425ccb22ae2d887bae5523feb93908688b116a0",
+      "bytes": 1809
+    },
+    "report": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/2a6540f81bc533d19008/solver.json",
+      "sha256": "4fdedc3dd63e6b7bf7cf6829ef9fa05d0998896ab30d2407b2a6b735eba98384",
+      "bytes": 443
+    },
+    "raw_pairs": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/2a6540f81bc533d19008/pairs.jsonl",
+      "sha256": "fd2c9838c3ec403668024c36df4572675836cf67a6d1958bc4c30c5abfddeb09",
+      "bytes": 83070
+    },
+    "scope_sha256": "2a6540f81bc533d190087c66bb8d67655c9d60d63f17f4d7fdf2bfc860654ddc",
+    "status": "Accepted",
+    "samples": 31,
+    "first_collision": null,
+    "peak_mm3": 0.0,
+    "wall_s": 0.13888980000047013,
+    "same_batch_geometry_reuse": true
+  },
+  "initial": "Accepted",
+  "repairs": [],
+  "wall_s": 0.01600000000325963
+}

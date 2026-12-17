@@ -1,0 +1,42 @@
+{
+  "case": "battery",
+  "arm": "M3",
+  "repeat": 1,
+  "status": "Blocked",
+  "schema_arrivals": 0,
+  "evidence_arrivals": 0,
+  "geometry_arrivals": 0,
+  "feedback_updates": 0,
+  "iterations": [],
+  "lock": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v3/lock.json",
+    "sha256": "b584b2ee95b0f53e9efa8db0a76866ab4c41e835638e8f71b5f667123bf9973c",
+    "bytes": 3511
+  },
+  "input": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/manifest.json",
+    "sha256": "310b8588cbe9e90dab0e39e090e23da3108b78f5dabfa5818c3919d721cfbdcd",
+    "bytes": 2398
+  },
+  "reason": "ValueError: planning_skeleton: Edge count",
+  "http_attempts": 5,
+  "meters": {
+    "deepseek-flash": {
+      "http_records": 1,
+      "input": 3992,
+      "hit": 0,
+      "miss": 3992,
+      "output": 2778,
+      "peak_usd": 0.0045312
+    },
+    "deepseek-v4-pro": {
+      "http_records": 4,
+      "input": 154120,
+      "hit": 47360,
+      "miss": 106760,
+      "output": 23417,
+      "peak_usd": 0.23573836
+    }
+  },
+  "wall_s": 174.954000000027
+}

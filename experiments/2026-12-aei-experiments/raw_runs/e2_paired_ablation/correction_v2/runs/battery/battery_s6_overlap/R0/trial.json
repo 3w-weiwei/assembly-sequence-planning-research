@@ -1,0 +1,21 @@
+{
+  "fixture": "battery_s6_overlap",
+  "mode": "R0",
+  "candidate": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_s6_overlap/candidate.json",
+    "sha256": "f7b8125008e655fc82626c8a40b329bd79355b274e5012f7d3f516534c0defc1",
+    "bytes": 133331
+  },
+  "path": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_s6_overlap/registered_path.json",
+    "sha256": "af1e451ee216642f0a7e05ecc225d97d2ea2351a53beeea82ca6b03cda0f28c9",
+    "bytes": 2549
+  },
+  "evidence_reached": false,
+  "geometry_reached": false,
+  "evidence": null,
+  "geometry": null,
+  "initial": "Accepted",
+  "repairs": [],
+  "wall_s": 0.0
+}

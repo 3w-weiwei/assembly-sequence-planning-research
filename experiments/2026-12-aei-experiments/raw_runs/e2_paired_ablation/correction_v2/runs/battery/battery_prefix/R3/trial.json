@@ -1,0 +1,57 @@
+{
+  "fixture": "battery_prefix",
+  "mode": "R3",
+  "candidate": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_prefix/candidate.json",
+    "sha256": "c2d23456c1179712f02d5036d2641417c3f6a72a60b0ab80058cecb464d3722b",
+    "bytes": 113256
+  },
+  "path": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_prefix/registered_path.json",
+    "sha256": "908ae27432db3127505ef28c4a0253620d32f6340b898665a8eadf87d778a4a3",
+    "bytes": 2517
+  },
+  "evidence_reached": true,
+  "geometry_reached": true,
+  "evidence": {
+    "status": "Accepted",
+    "issues": 0,
+    "gate_source": {
+      "path": "src/battery/harness/src/agent/evidence_gate.py",
+      "sha256": "51715977d1f2a000fdbfdff3b7cc85a8523fd0cdbeb227d0ebf7d11e33e09fbd",
+      "bytes": 21668
+    },
+    "report": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/runs/battery/battery_prefix/R3/evidence_gate.json",
+      "sha256": "fa64c1089c72c7522959c6832e73ed8e996c2632307c5bf53e3d723f8a08595d",
+      "bytes": 284
+    }
+  },
+  "geometry": {
+    "input": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/2a6540f81bc533d19008/input.json",
+      "sha256": "0f9196cc41aad1b39eeb783ac425ccb22ae2d887bae5523feb93908688b116a0",
+      "bytes": 1809
+    },
+    "report": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/2a6540f81bc533d19008/solver.json",
+      "sha256": "4fdedc3dd63e6b7bf7cf6829ef9fa05d0998896ab30d2407b2a6b735eba98384",
+      "bytes": 443
+    },
+    "raw_pairs": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/2a6540f81bc533d19008/pairs.jsonl",
+      "sha256": "fd2c9838c3ec403668024c36df4572675836cf67a6d1958bc4c30c5abfddeb09",
+      "bytes": 83070
+    },
+    "scope_sha256": "2a6540f81bc533d190087c66bb8d67655c9d60d63f17f4d7fdf2bfc860654ddc",
+    "status": "Accepted",
+    "samples": 31,
+    "first_collision": null,
+    "peak_mm3": 0.0,
+    "wall_s": 0.13888980000047013,
+    "same_batch_geometry_reuse": true
+  },
+  "initial": "Accepted",
+  "repairs": [],
+  "wall_s": 0.01600000000325963
+}

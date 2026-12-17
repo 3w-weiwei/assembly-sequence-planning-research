@@ -1,0 +1,31 @@
+{
+  "schema_version": "step-to-process/evidence-gate-report/v1",
+  "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+  "valid": false,
+  "issues": [
+    {
+      "issue_id": "gap-step-S7-1",
+      "severity": "Medium",
+      "target": "S7",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S8-2",
+      "severity": "Medium",
+      "target": "S8",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [],
+      "action": "knowledge_gap_added"
+    }
+  ],
+  "added_gap_ids": [
+    "gap-step-S7-1",
+    "gap-step-S8-2"
+  ],
+  "downgraded_steps": [],
+  "downgraded_edges": [],
+  "candidate_states": {},
+  "wall_s": 0.0
+}

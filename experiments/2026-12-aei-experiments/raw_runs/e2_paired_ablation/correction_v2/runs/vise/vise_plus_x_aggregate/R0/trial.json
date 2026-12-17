@@ -1,0 +1,21 @@
+{
+  "fixture": "vise_plus_x_aggregate",
+  "mode": "R0",
+  "candidate": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_plus_x_aggregate/candidate.json",
+    "sha256": "58e14e73dd5fb6cf447c898b8d0af50aa34086343db7be762cbea22ab75f7b43",
+    "bytes": 135971
+  },
+  "path": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_plus_x_aggregate/registered_path.json",
+    "sha256": "98cf262fb61ad91798b0cd7131fac01338936c8de9cb445cfaaf0896f1329758",
+    "bytes": 9952
+  },
+  "evidence_reached": false,
+  "geometry_reached": false,
+  "evidence": null,
+  "geometry": null,
+  "initial": "Accepted",
+  "repairs": [],
+  "wall_s": 0.01600000000325963
+}

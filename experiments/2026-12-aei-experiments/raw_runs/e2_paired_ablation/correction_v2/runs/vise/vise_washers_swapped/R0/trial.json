@@ -1,0 +1,21 @@
+{
+  "fixture": "vise_washers_swapped",
+  "mode": "R0",
+  "candidate": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_washers_swapped/candidate.json",
+    "sha256": "61eb8cc5ba1bb7dd0dbb1f3d437df0b9fbc80f8c71ad7697ee6ea76cb27254c0",
+    "bytes": 154554
+  },
+  "path": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_washers_swapped/registered_path.json",
+    "sha256": "3b447ec6a4df906420d3c47d5a3e2d32f25341142d8cf98df857e38c8bb5aec4",
+    "bytes": 10006
+  },
+  "evidence_reached": false,
+  "geometry_reached": false,
+  "evidence": null,
+  "geometry": null,
+  "initial": "Accepted",
+  "repairs": [],
+  "wall_s": 0.0
+}

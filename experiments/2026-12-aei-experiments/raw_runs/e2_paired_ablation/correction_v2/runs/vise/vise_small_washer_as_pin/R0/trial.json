@@ -1,0 +1,21 @@
+{
+  "fixture": "vise_small_washer_as_pin",
+  "mode": "R0",
+  "candidate": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/frozen/vise_small_washer_as_pin/candidate.json",
+    "sha256": "331628466515d059279d9bb7d56b0d3f0c825ad613c99da56964452085ce5182",
+    "bytes": 145243
+  },
+  "path": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_reference/registered_path.json",
+    "sha256": "3b447ec6a4df906420d3c47d5a3e2d32f25341142d8cf98df857e38c8bb5aec4",
+    "bytes": 10006
+  },
+  "evidence_reached": false,
+  "geometry_reached": false,
+  "evidence": null,
+  "geometry": null,
+  "initial": "Accepted",
+  "repairs": [],
+  "wall_s": 0.0
+}

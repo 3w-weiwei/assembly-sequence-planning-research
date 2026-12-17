@@ -1,0 +1,21 @@
+{
+  "fixture": "vise_pin_omitted",
+  "mode": "R0",
+  "candidate": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_pin_omitted/candidate.json",
+    "sha256": "e159ecba898256c706bd0b86a59d7b4950aa3c3b1305a2688720a67c0c7ef9eb",
+    "bytes": 154523
+  },
+  "path": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_pin_omitted/registered_path.json",
+    "sha256": "3b447ec6a4df906420d3c47d5a3e2d32f25341142d8cf98df857e38c8bb5aec4",
+    "bytes": 10006
+  },
+  "evidence_reached": false,
+  "geometry_reached": false,
+  "evidence": null,
+  "geometry": null,
+  "initial": "Accepted",
+  "repairs": [],
+  "wall_s": 0.0
+}

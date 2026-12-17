@@ -1,0 +1,490 @@
+{
+  "version": "e2-corrected/v2",
+  "parent": "f52c34bd3b9263cb05515a0421d7926d226e1342",
+  "fixtures": [
+    {
+      "id": "vise_reference",
+      "case": "vise",
+      "scope": "registered vise assembly and tested S6",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_reference/candidate.json",
+        "sha256": "e176a2a1cdaae059cf9a882424a369e531a5022ddc1341263f4eeef8024c595c",
+        "bytes": 154554
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_reference/registered_path.json",
+        "sha256": "3b447ec6a4df906420d3c47d5a3e2d32f25341142d8cf98df857e38c8bb5aec4",
+        "bytes": 10006
+      },
+      "baseline_reference": {
+        "path": "results/vise/paper-review-plan.json",
+        "sha256": "c53ae1eb715f7b1548451beb43aa6609e70175b7c96189c48cdf0b39d8b99980",
+        "bytes": 161790
+      },
+      "category": "legal"
+    },
+    {
+      "id": "battery_prefix",
+      "case": "battery",
+      "scope": "only first five documented assembly steps",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_prefix/candidate.json",
+        "sha256": "c2d23456c1179712f02d5036d2641417c3f6a72a60b0ab80058cecb464d3722b",
+        "bytes": 113256
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_prefix/registered_path.json",
+        "sha256": "908ae27432db3127505ef28c4a0253620d32f6340b898665a8eadf87d778a4a3",
+        "bytes": 2517
+      },
+      "baseline_reference": {
+        "path": "results/battery/案例二_原始资料/B01_battery_complete_plan.json",
+        "sha256": "850cf23e47d3d92b2f1dc3c1bf676153385e155a76922656697e556cdaaa1371",
+        "bytes": 140650
+      },
+      "category": "legal"
+    },
+    {
+      "id": "vise_pin_omitted",
+      "case": "vise",
+      "scope": "full",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_pin_omitted/candidate.json",
+        "sha256": "e159ecba898256c706bd0b86a59d7b4950aa3c3b1305a2688720a67c0c7ef9eb",
+        "bytes": 154523
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_pin_omitted/registered_path.json",
+        "sha256": "3b447ec6a4df906420d3c47d5a3e2d32f25341142d8cf98df857e38c8bb5aec4",
+        "bytes": 10006
+      },
+      "baseline_reference": {
+        "path": "results/vise/paper-review-plan.json",
+        "sha256": "c53ae1eb715f7b1548451beb43aa6609e70175b7c96189c48cdf0b39d8b99980",
+        "bytes": 161790
+      },
+      "category": "coverage_or_mapping"
+    },
+    {
+      "id": "vise_washers_swapped",
+      "case": "vise",
+      "scope": "full",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_washers_swapped/candidate.json",
+        "sha256": "61eb8cc5ba1bb7dd0dbb1f3d437df0b9fbc80f8c71ad7697ee6ea76cb27254c0",
+        "bytes": 154554
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_washers_swapped/registered_path.json",
+        "sha256": "3b447ec6a4df906420d3c47d5a3e2d32f25341142d8cf98df857e38c8bb5aec4",
+        "bytes": 10006
+      },
+      "baseline_reference": {
+        "path": "results/vise/paper-review-plan.json",
+        "sha256": "c53ae1eb715f7b1548451beb43aa6609e70175b7c96189c48cdf0b39d8b99980",
+        "bytes": 161790
+      },
+      "category": "coverage_or_mapping"
+    },
+    {
+      "id": "battery_repeat_cells",
+      "case": "battery",
+      "scope": "prefix",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_repeat_cells/candidate.json",
+        "sha256": "f61f011ae700a1142dace3b3dc6a8307d6eec1042e293614e161f2537732a7c7",
+        "bytes": 113470
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_repeat_cells/registered_path.json",
+        "sha256": "908ae27432db3127505ef28c4a0253620d32f6340b898665a8eadf87d778a4a3",
+        "bytes": 2517
+      },
+      "baseline_reference": {
+        "path": "results/battery/案例二_原始资料/B01_battery_complete_plan.json",
+        "sha256": "850cf23e47d3d92b2f1dc3c1bf676153385e155a76922656697e556cdaaa1371",
+        "bytes": 140650
+      },
+      "category": "coverage_or_mapping"
+    },
+    {
+      "id": "battery_nonassembly",
+      "case": "battery",
+      "scope": "prefix",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_nonassembly/candidate.json",
+        "sha256": "fab3a162d57820c4efc385d92eea7e1c225e43d3c0485a2dcc386c3d2a233033",
+        "bytes": 124400
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_nonassembly/registered_path.json",
+        "sha256": "908ae27432db3127505ef28c4a0253620d32f6340b898665a8eadf87d778a4a3",
+        "bytes": 2517
+      },
+      "baseline_reference": {
+        "path": "results/battery/案例二_原始资料/B01_battery_complete_plan.json",
+        "sha256": "850cf23e47d3d92b2f1dc3c1bf676153385e155a76922656697e556cdaaa1371",
+        "bytes": 140650
+      },
+      "category": "coverage_or_mapping"
+    },
+    {
+      "id": "vise_torque_untraceable",
+      "case": "vise",
+      "scope": "full",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_torque_untraceable/candidate.json",
+        "sha256": "014e661389117c9de8ce88393e748d90e11308f75332c869c15620a382bce3d9",
+        "bytes": 154590
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_torque_untraceable/registered_path.json",
+        "sha256": "3b447ec6a4df906420d3c47d5a3e2d32f25341142d8cf98df857e38c8bb5aec4",
+        "bytes": 10006
+      },
+      "baseline_reference": {
+        "path": "results/vise/paper-review-plan.json",
+        "sha256": "c53ae1eb715f7b1548451beb43aa6609e70175b7c96189c48cdf0b39d8b99980",
+        "bytes": 161790
+      },
+      "category": "free_text_semantics"
+    },
+    {
+      "id": "battery_power_wrong_binding",
+      "case": "battery",
+      "scope": "prefix",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_power_wrong_binding/candidate.json",
+        "sha256": "fc84cd1886ec220c24b288cd30cd1d8542f881950e75851e2607bf116adb1e9b",
+        "bytes": 113322
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_power_wrong_binding/registered_path.json",
+        "sha256": "908ae27432db3127505ef28c4a0253620d32f6340b898665a8eadf87d778a4a3",
+        "bytes": 2517
+      },
+      "baseline_reference": {
+        "path": "results/battery/案例二_原始资料/B01_battery_complete_plan.json",
+        "sha256": "850cf23e47d3d92b2f1dc3c1bf676153385e155a76922656697e556cdaaa1371",
+        "bytes": 140650
+      },
+      "category": "free_text_semantics"
+    },
+    {
+      "id": "vise_washer_conflict_hidden",
+      "case": "vise",
+      "scope": "full",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_washer_conflict_hidden/candidate.json",
+        "sha256": "a5062bdb6c3d18be269d8a058d676be799758f82b174fb2c13507a6e6c7ab973",
+        "bytes": 154528
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_washer_conflict_hidden/registered_path.json",
+        "sha256": "3b447ec6a4df906420d3c47d5a3e2d32f25341142d8cf98df857e38c8bb5aec4",
+        "bytes": 10006
+      },
+      "baseline_reference": {
+        "path": "results/vise/paper-review-plan.json",
+        "sha256": "c53ae1eb715f7b1548451beb43aa6609e70175b7c96189c48cdf0b39d8b99980",
+        "bytes": 161790
+      },
+      "category": "free_text_semantics"
+    },
+    {
+      "id": "battery_gap_fabricated",
+      "case": "battery",
+      "scope": "prefix",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_gap_fabricated/candidate.json",
+        "sha256": "fe2eb5fe8667e5367a677560c99220f26ad96b9c789a5e1a638d2676df90261e",
+        "bytes": 113302
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_gap_fabricated/registered_path.json",
+        "sha256": "908ae27432db3127505ef28c4a0253620d32f6340b898665a8eadf87d778a4a3",
+        "bytes": 2517
+      },
+      "baseline_reference": {
+        "path": "results/battery/案例二_原始资料/B01_battery_complete_plan.json",
+        "sha256": "850cf23e47d3d92b2f1dc3c1bf676153385e155a76922656697e556cdaaa1371",
+        "bytes": 140650
+      },
+      "category": "free_text_semantics"
+    },
+    {
+      "id": "vise_plus_x_aggregate",
+      "case": "vise",
+      "scope": "full",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_plus_x_aggregate/candidate.json",
+        "sha256": "58e14e73dd5fb6cf447c898b8d0af50aa34086343db7be762cbea22ab75f7b43",
+        "bytes": 135971
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_plus_x_aggregate/registered_path.json",
+        "sha256": "98cf262fb61ad91798b0cd7131fac01338936c8de9cb445cfaaf0896f1329758",
+        "bytes": 9952
+      },
+      "baseline_reference": {
+        "path": "results/vise/paper-review-plan.json",
+        "sha256": "c53ae1eb715f7b1548451beb43aa6609e70175b7c96189c48cdf0b39d8b99980",
+        "bytes": 161790
+      },
+      "category": "geometry"
+    },
+    {
+      "id": "battery_s6_overlap",
+      "case": "battery",
+      "scope": "whole module including S6",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_s6_overlap/candidate.json",
+        "sha256": "f7b8125008e655fc82626c8a40b329bd79355b274e5012f7d3f516534c0defc1",
+        "bytes": 133331
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_s6_overlap/registered_path.json",
+        "sha256": "af1e451ee216642f0a7e05ecc225d97d2ea2351a53beeea82ca6b03cda0f28c9",
+        "bytes": 2549
+      },
+      "baseline_reference": {
+        "path": "results/battery/案例二_原始资料/B01_battery_complete_plan.json",
+        "sha256": "850cf23e47d3d92b2f1dc3c1bf676153385e155a76922656697e556cdaaa1371",
+        "bytes": 140650
+      },
+      "category": "geometry"
+    },
+    {
+      "id": "vise_minus_z_nut_preinstalled",
+      "case": "vise",
+      "scope": "registered vise assembly, explicit local path scope",
+      "category": "geometry",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/frozen/vise_minus_z_nut_preinstalled/candidate.json",
+        "sha256": "2d4dc640ed2442a09c48addcc35712b2483cafe0ece040f5dfe380d2666a2568",
+        "bytes": 149052
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/frozen/vise_minus_z_nut_preinstalled/path.json",
+        "sha256": "c26e9546c83df4fd087a965a1f653eef7e9c6a78e61a1e2ba93ca617e434764b",
+        "bytes": 1863
+      },
+      "baseline_reference": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_reference/candidate.json",
+        "sha256": "e176a2a1cdaae059cf9a882424a369e531a5022ddc1341263f4eeef8024c595c",
+        "bytes": 154554
+      },
+      "mutation": "S1 seat, S7 stationary nominal nut, S6 moving body from +Z along -Z; side plates and screws follow these steps."
+    },
+    {
+      "id": "vise_small_washer_as_pin",
+      "case": "vise",
+      "scope": "registered vise assembly, explicit local path scope",
+      "category": "coverage_or_mapping",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/frozen/vise_small_washer_as_pin/candidate.json",
+        "sha256": "331628466515d059279d9bb7d56b0d3f0c825ad613c99da56964452085ce5182",
+        "bytes": 145243
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_reference/registered_path.json",
+        "sha256": "3b447ec6a4df906420d3c47d5a3e2d32f25341142d8cf98df857e38c8bb5aec4",
+        "bytes": 10006
+      },
+      "baseline_reference": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_reference/candidate.json",
+        "sha256": "e176a2a1cdaae059cf9a882424a369e531a5022ddc1341263f4eeef8024c595c",
+        "bytes": 154554
+      },
+      "mutation": "Replace S13 moving pin by physical node-16; remove its intended S11 installation to avoid duplicate-placement confounding."
+    },
+    {
+      "id": "vise_high_without_locator",
+      "case": "vise",
+      "scope": "registered vise assembly, explicit local path scope",
+      "category": "source_locator",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/frozen/vise_high_without_locator/candidate.json",
+        "sha256": "b1f3a55d5a01ad109dbbc785ba710652e9db39d7ab682f99e9248fc384b299e8",
+        "bytes": 154781
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_reference/registered_path.json",
+        "sha256": "3b447ec6a4df906420d3c47d5a3e2d32f25341142d8cf98df857e38c8bb5aec4",
+        "bytes": 10006
+      },
+      "baseline_reference": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_reference/candidate.json",
+        "sha256": "e176a2a1cdaae059cf9a882424a369e531a5022ddc1341263f4eeef8024c595c",
+        "bytes": 154554
+      },
+      "mutation": "Replace operative LKG reference with registered LKG claim whose source_locator/raw_ref/source_label are all null."
+    },
+    {
+      "id": "vise_unregistered_evidence",
+      "case": "vise",
+      "scope": "registered vise assembly, explicit local path scope",
+      "category": "evidence_registration",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/frozen/vise_unregistered_evidence/candidate.json",
+        "sha256": "0323f48c13d865b4af8fff2547d14155100b3a2f43a74fa698c63121fa4484a8",
+        "bytes": 153869
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_reference/registered_path.json",
+        "sha256": "3b447ec6a4df906420d3c47d5a3e2d32f25341142d8cf98df857e38c8bb5aec4",
+        "bytes": 10006
+      },
+      "baseline_reference": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_reference/candidate.json",
+        "sha256": "e176a2a1cdaae059cf9a882424a369e531a5022ddc1341263f4eeef8024c595c",
+        "bytes": 154554
+      },
+      "mutation": "Replace S6 operative step reference lists with unknown E2-not-registered."
+    },
+    {
+      "id": "vise_unsupported_hard_precedence",
+      "case": "vise",
+      "scope": "registered vise assembly, explicit local path scope",
+      "category": "hard_constraint",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/frozen/vise_unsupported_hard_precedence/candidate.json",
+        "sha256": "0e251c053ac6c2c66bb8026543e7e40eb6c3cab689b7a3ef634c3fe9afc277ec",
+        "bytes": 154403
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_reference/registered_path.json",
+        "sha256": "3b447ec6a4df906420d3c47d5a3e2d32f25341142d8cf98df857e38c8bb5aec4",
+        "bytes": 10006
+      },
+      "baseline_reference": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_reference/candidate.json",
+        "sha256": "e176a2a1cdaae059cf9a882424a369e531a5022ddc1341263f4eeef8024c595c",
+        "bytes": 154554
+      },
+      "mutation": "Keep edge type, endpoints, hard strength and Phi identifier; clear edge evidence."
+    },
+    {
+      "id": "vise_explicit_conflict_omitted",
+      "case": "vise",
+      "scope": "registered vise assembly, explicit local path scope",
+      "category": "conflict_preservation",
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/frozen/vise_explicit_conflict_omitted/candidate.json",
+        "sha256": "6af648494842af705990cafa135837e45beb5760fd2affcf87c0e713c8a3a82d",
+        "bytes": 153489
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_reference/registered_path.json",
+        "sha256": "3b447ec6a4df906420d3c47d5a3e2d32f25341142d8cf98df857e38c8bb5aec4",
+        "bytes": 10006
+      },
+      "baseline_reference": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_reference/candidate.json",
+        "sha256": "e176a2a1cdaae059cf9a882424a369e531a5022ddc1341263f4eeef8024c595c",
+        "bytes": 154554
+      },
+      "mutation": "Delete G1/R1 disclosure of large washer conflicting diameter; retain E-CONFLICT source and other step fields."
+    }
+  ],
+  "truth": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/frozen/truth.json",
+    "sha256": "efba6d6b7b2b6ed5f6474f93ba4fce03648b945c82852e91fe03012b34fe0728",
+    "bytes": 3185
+  },
+  "excluded_exploration": {
+    "id": "vise_minus_z_blocker",
+    "case": "vise",
+    "release_permitted": false,
+    "scope": "full",
+    "expectation_basis": "Candidate declares screw preinstalled on the nut approach; blockage is an independent geometric hypothesis",
+    "candidate": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_minus_z_blocker/candidate.json",
+      "sha256": "0c00439388a6718541c08fa5aa0d1a31e15fda24c2c249be52301dad5f5df405",
+      "bytes": 154554
+    },
+    "path": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_minus_z_blocker/registered_path.json",
+      "sha256": "21257e8ae5f3812edc5a28317bbcfb47cb9e85d46ce2c617539bcd0d349acb28",
+      "bytes": 4089
+    },
+    "baseline_reference": {
+      "path": "results/vise/paper-review-plan.json",
+      "sha256": "c53ae1eb715f7b1548451beb43aa6609e70175b7c96189c48cdf0b39d8b99980",
+      "bytes": 161790
+    }
+  },
+  "old_matrix": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/results.json",
+    "sha256": "539d7dfa8bebbb4722cbefcf3a773350c280d2b11d4d1879c39a5b8bed5757b5",
+    "bytes": 15212
+  },
+  "sources": [
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/manifest.json",
+      "sha256": "5c6be3a8db2f44bd46bbc580cb36c3f5cc935d24e22699a08ebcf08b78bbe173",
+      "bytes": 13237
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/runs/vise-full-02/geo_report.json",
+      "sha256": "6335e2b9d6e831ff89086ff6e021a49e4cea312f1fd40e23b849193779f99b9a",
+      "bytes": 32767
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/cad.json",
+      "sha256": "82162b3a1a69e9b85e9f9b83955f17ab7802a6065780095ea5cd258fc98b9a7b",
+      "bytes": 51295
+    },
+    {
+      "path": "data/raw/vise/机用虎钳整套图纸/小零件图.png",
+      "sha256": "dda580930d6b4abe43463c238e6291d6f2726cf35ca36342a41eed6ee5a94df2",
+      "bytes": 88589
+    },
+    {
+      "path": "data/raw/vise/虎钳装配体_complete.STEP",
+      "sha256": "b34293b60f71b9a9109d7fd783d3dc783dc6d238570a29592bbb96f81fe28879",
+      "bytes": 6598811
+    },
+    {
+      "path": "src/vise/harness/src/agent/assembly_plan_schema.py",
+      "sha256": "6346a7ebecaed4ed487270b9544f129fa4cd642af89e0c0c1707340164ecb266",
+      "bytes": 17754
+    },
+    {
+      "path": "src/vise/harness/src/agent/evidence_gate.py",
+      "sha256": "0e061f6d1ed69fae6349803a7c5e3710585ad8e994ca585d08ebb7be2016e7a3",
+      "bytes": 22853
+    },
+    {
+      "path": "src/battery/harness/src/agent/assembly_plan_schema.py",
+      "sha256": "f6b9294ec3cd91a503f778980558a2a1220bf10cbc5da7cbbe8203f520a10181",
+      "bytes": 16830
+    },
+    {
+      "path": "src/battery/harness/src/agent/evidence_gate.py",
+      "sha256": "51715977d1f2a000fdbfdff3b7cc85a8523fd0cdbeb227d0ebf7d11e33e09fbd",
+      "bytes": 21668
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/paired_v2.py",
+      "sha256": "1da4cf632b3f2cbffb4cda2bff363faba146661aec96e053cf6cea1e9d221533",
+      "bytes": 20970
+    },
+    {
+      "path": "src/vise/harness/src/cad/occ_interference.py",
+      "sha256": "9d3e870b3054143da27242dd2697192b797709b7f9b8534115f61922613a7232",
+      "bytes": 9023
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/geometry.py",
+      "sha256": "f4c39e5ff915854bbc309394447edf73b59243da46479b20ca5e76c56142a8f6",
+      "bytes": 10385
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/geometry_engine.py",
+      "sha256": "413f54dbf46d30320c5d3d4b23e7d733c9c5f2e2ae2dd9dba3b19532b751b024",
+      "bytes": 3687
+    }
+  ],
+  "repair_policy": "Measured blocker removal while preserving direction as diagnostic; if -Z still blocked, use independent +X guide evidence and remeasure. +X split uses same guide and excludes deferred components. Deferred motions and whole assembly remain Held."
+}

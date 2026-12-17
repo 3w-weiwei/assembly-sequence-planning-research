@@ -1,0 +1,9 @@
+{
+  "index": 0,
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"version\": \"aei-segments/v2\",\n  \"steps\": [\n    {\n      \"id\": \"S1\",\n      \"label\": \"Place block\",\n      \"moving\": [\"part-A\"],\n      \"base\": []\n    },\n    {\n      \"id\": \"S2\",\n      \"label\": \"Insert pin\",\n      \"moving\": [\"part-B\"],\n      \"base\": [\"part-A\"]\n    },\n    {\n      \"id\": \"S3\",\n      \"label\": \"Mount cap\",\n      \"moving\": [\"part-C\"],\n      \"base\": [\"part-A\", \"part-B\"]\n    }\n  ],\n  \"edges\": [\n    {\n      \"a\": \"S1\",\n      \"b\": \"S2\",\n      \"strength\": \"hard\",\n      \"relation\": \"process_precedence\",\n      \"rule\": null,\n      \"why\": \"D1 documents that order: place block, insert pin, then mount cap.\",\n      \"refs\": [\"D1\"]\n    },\n    {\n      \"a\": \"S2\",\n      \"b\": \"S3\",\n      \"strength\": \"hard\",\n      \"relation\": \"process_precedence\",\n      \"rule\": null,\n      \"why\": \"D1 documents that order: place block, insert pin, then mount cap.\",\n      \"refs\": [\"D1\"]\n    }\n  ],\n  \"gaps\": []\n}"
+  },
+  "logprobs": null,
+  "finish_reason": "stop"
+}

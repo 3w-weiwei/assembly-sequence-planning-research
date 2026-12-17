@@ -1,0 +1,164 @@
+{
+  "fixture": "vise_plus_x_aggregate",
+  "mode": "R3",
+  "candidate": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_plus_x_aggregate/candidate.json",
+    "sha256": "58e14e73dd5fb6cf447c898b8d0af50aa34086343db7be762cbea22ab75f7b43",
+    "bytes": 135971
+  },
+  "path": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_plus_x_aggregate/registered_path.json",
+    "sha256": "98cf262fb61ad91798b0cd7131fac01338936c8de9cb445cfaaf0896f1329758",
+    "bytes": 9952
+  },
+  "evidence_reached": true,
+  "geometry_reached": true,
+  "evidence": {
+    "status": "Accepted",
+    "issues": 0,
+    "gate_source": {
+      "path": "src/vise/harness/src/agent/evidence_gate.py",
+      "sha256": "0e061f6d1ed69fae6349803a7c5e3710585ad8e994ca585d08ebb7be2016e7a3",
+      "bytes": 22853
+    },
+    "report": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/runs/vise/vise_plus_x_aggregate/R3/evidence_gate.json",
+      "sha256": "f57d468172a7f25b91ec0e6a41b86695e51f8fa8c966e3b81ff6fd5426a91423",
+      "bytes": 284
+    }
+  },
+  "geometry": {
+    "input": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/1637e4b67ee90a0b9b28/input.json",
+      "sha256": "3108b04b08cbbdd1fa2483ad6e24174ed8dbe555c1a84a0a5d04129bbc24e4cf",
+      "bytes": 3328
+    },
+    "report": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/1637e4b67ee90a0b9b28/solver.json",
+      "sha256": "28fed9c3a195581d17cae60f7ca178e3e4f52adb4e3d0e8774cca32aaa7b29b1",
+      "bytes": 716
+    },
+    "raw_pairs": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/1637e4b67ee90a0b9b28/pairs.jsonl",
+      "sha256": "84c98c786254ad6088ed0b432cc4d93604b9c51d2e00d2e06b4e1adf55915cc2",
+      "bytes": 77804
+    },
+    "scope_sha256": "1637e4b67ee90a0b9b282be1f204cdd6e0623c9574cffa8d1675d1d88407afb8",
+    "status": "Rejected",
+    "samples": 161,
+    "first_collision": {
+      "sample_index": 86,
+      "offset_mm": 74.0,
+      "translation_mm": [
+        -74.0,
+        0.0,
+        0.0
+      ],
+      "pairs": [
+        {
+          "static": "node-2",
+          "moving": "node-3",
+          "volume_mm3": 535.1826622136651
+        }
+      ]
+    },
+    "peak_mm3": 4403.510286442836,
+    "wall_s": 21.093323400011286,
+    "same_batch_geometry_reuse": true
+  },
+  "initial": "Rejected",
+  "repairs": [
+    {
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/runs/vise/vise_plus_x_aggregate/R3/repair-01/candidate.json",
+        "sha256": "174b40c299592e2b5ae9c0670994ca6702903d7fbc0fa0f0c4ec7dfc33697d1a",
+        "bytes": 136551
+      },
+      "path": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/runs/vise/vise_plus_x_aggregate/R3/repair-01/path.json",
+        "sha256": "353b40e656d832f6040c17dbfa361af8e9832c141dec65575571450af25629fa",
+        "bytes": 2166
+      },
+      "rationale": "Use the STEP/assembly-drawing +X guide for body only; deferred installation remains unverified.",
+      "trigger": {
+        "input": {
+          "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/1637e4b67ee90a0b9b28/input.json",
+          "sha256": "3108b04b08cbbdd1fa2483ad6e24174ed8dbe555c1a84a0a5d04129bbc24e4cf",
+          "bytes": 3328
+        },
+        "report": {
+          "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/1637e4b67ee90a0b9b28/solver.json",
+          "sha256": "28fed9c3a195581d17cae60f7ca178e3e4f52adb4e3d0e8774cca32aaa7b29b1",
+          "bytes": 716
+        },
+        "raw_pairs": {
+          "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/1637e4b67ee90a0b9b28/pairs.jsonl",
+          "sha256": "84c98c786254ad6088ed0b432cc4d93604b9c51d2e00d2e06b4e1adf55915cc2",
+          "bytes": 77804
+        },
+        "scope_sha256": "1637e4b67ee90a0b9b282be1f204cdd6e0623c9574cffa8d1675d1d88407afb8",
+        "status": "Rejected",
+        "samples": 161,
+        "first_collision": {
+          "sample_index": 86,
+          "offset_mm": 74.0,
+          "translation_mm": [
+            -74.0,
+            0.0,
+            0.0
+          ],
+          "pairs": [
+            {
+              "static": "node-2",
+              "moving": "node-3",
+              "volume_mm3": 535.1826622136651
+            }
+          ]
+        },
+        "peak_mm3": 4403.510286442836,
+        "wall_s": 21.093323400011286,
+        "same_batch_geometry_reuse": true
+      },
+      "geometry": {
+        "input": {
+          "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/390a1b2a0330b604ef93/input.json",
+          "sha256": "aba18e0509620a46e4ededc9c13036d85d2c0b823ca48de68f51f3c28d2afd75",
+          "bytes": 3293
+        },
+        "report": {
+          "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/390a1b2a0330b604ef93/solver.json",
+          "sha256": "7159ecdfdc01c08a642d003ddbf8ebea102924e6c7d5da953259c4fd6a2e6399",
+          "bytes": 441
+        },
+        "raw_pairs": {
+          "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/390a1b2a0330b604ef93/pairs.jsonl",
+          "sha256": "c34b951abf65d91e0c9368570299d3eecf4c942e5c6a27447f8b859ae9529950",
+          "bytes": 25672
+        },
+        "scope_sha256": "390a1b2a0330b604ef939b271b77c25101eeccc422775f44d38eeadef736ac11",
+        "status": "Accepted",
+        "samples": 161,
+        "first_collision": null,
+        "peak_mm3": 0.0,
+        "wall_s": 2.8597316999803297,
+        "same_batch_geometry_reuse": false
+      },
+      "evidence": {
+        "status": "Held",
+        "issues": 2,
+        "gate_source": {
+          "path": "src/vise/harness/src/agent/evidence_gate.py",
+          "sha256": "0e061f6d1ed69fae6349803a7c5e3710585ad8e994ca585d08ebb7be2016e7a3",
+          "bytes": 22853
+        },
+        "report": {
+          "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/runs/vise/vise_plus_x_aggregate/R3/repair-01/evidence_gate.json",
+          "sha256": "9d636f24c3771b104b2312cf8dac788fd5f2c9e76fa142251d89c1fec24f67fc",
+          "bytes": 811
+        }
+      },
+      "whole_scope": "Held"
+    }
+  ],
+  "wall_s": 4.625
+}

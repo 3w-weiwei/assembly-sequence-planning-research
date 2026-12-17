@@ -1,0 +1,34 @@
+{
+  "fixture": "vise_unsupported_hard_precedence",
+  "mode": "R2",
+  "candidate": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/frozen/vise_unsupported_hard_precedence/candidate.json",
+    "sha256": "0e251c053ac6c2c66bb8026543e7e40eb6c3cab689b7a3ef634c3fe9afc277ec",
+    "bytes": 154403
+  },
+  "path": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_reference/registered_path.json",
+    "sha256": "3b447ec6a4df906420d3c47d5a3e2d32f25341142d8cf98df857e38c8bb5aec4",
+    "bytes": 10006
+  },
+  "evidence_reached": true,
+  "geometry_reached": false,
+  "evidence": {
+    "status": "Held",
+    "issues": 1,
+    "gate_source": {
+      "path": "src/vise/harness/src/agent/evidence_gate.py",
+      "sha256": "0e061f6d1ed69fae6349803a7c5e3710585ad8e994ca585d08ebb7be2016e7a3",
+      "bytes": 22853
+    },
+    "report": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/runs/vise/vise_unsupported_hard_precedence/R2/evidence_gate.json",
+      "sha256": "e3239ef023a676a5dd2cbbc2d1f74ca38f5c4161a0239c3350485ce10c09c4a3",
+      "bytes": 567
+    }
+  },
+  "geometry": null,
+  "initial": "Held",
+  "repairs": [],
+  "wall_s": 0.01600000000325963
+}

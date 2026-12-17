@@ -1,0 +1,27 @@
+{
+  "schema_version": "step-to-process/evidence-gate-report/v1",
+  "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+  "valid": false,
+  "issues": [
+    {
+      "issue_id": "gap-step-S6-1",
+      "severity": "Medium",
+      "target": "S6",
+      "reason": "High confidence step lacks tau evidence plus independent L1 support.",
+      "evidence_ids": [
+        "E2-no-locator",
+        "E-GEOM"
+      ],
+      "action": "knowledge_gap_added"
+    }
+  ],
+  "added_gap_ids": [
+    "gap-step-S6-1"
+  ],
+  "downgraded_steps": [
+    "S6"
+  ],
+  "downgraded_edges": [],
+  "candidate_states": {},
+  "wall_s": 0.0
+}

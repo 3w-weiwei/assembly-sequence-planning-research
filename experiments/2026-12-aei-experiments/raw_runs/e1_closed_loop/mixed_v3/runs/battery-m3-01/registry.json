@@ -1,0 +1,1151 @@
+{
+  "physical": {
+    "node-3": "dianxin",
+    "node-4": "dianxin 2",
+    "node-5": "dianxin 3",
+    "node-6": "dianxin 4",
+    "node-7": "dianxin 5",
+    "node-8": "dianxin 6",
+    "node-9": "dianxin 7",
+    "node-10": "dianxin 8",
+    "node-11": "dianxin 9",
+    "node-12": "dianxin 10",
+    "node-13": "dianxin 11",
+    "node-14": "jueyuanban",
+    "node-15": "jueyuanban",
+    "node-16": "duanban",
+    "node-17": "duanban",
+    "node-18": "ceban",
+    "node-19": "ceban",
+    "node-20": "diban",
+    "node-21": "geliban"
+  },
+  "evidence": {
+    "CAD": {
+      "evidence_id": "CAD",
+      "source_tool": "pfa_frozen_cad",
+      "evidence_level": "L1_geometry_fact",
+      "summary": "Frozen CAD model and part inventory",
+      "source_locator": "Frozen CAD model and part inventory"
+    },
+    "VES": {
+      "evidence_id": "VES",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/cad-iso.png",
+      "source_locator": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/cad-iso.png",
+      "artifact_path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/cad-iso.png"
+    },
+    "作业指导书.html#text=1": {
+      "evidence_id": "作业指导书.html#text=1",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=1",
+      "source_locator": "作业指导书.html#text=1"
+    },
+    "作业指导书.html#text=2": {
+      "evidence_id": "作业指导书.html#text=2",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=2",
+      "source_locator": "作业指导书.html#text=2"
+    },
+    "作业指导书.html#text=3": {
+      "evidence_id": "作业指导书.html#text=3",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=3",
+      "source_locator": "作业指导书.html#text=3"
+    },
+    "作业指导书.html#text=4": {
+      "evidence_id": "作业指导书.html#text=4",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=4",
+      "source_locator": "作业指导书.html#text=4"
+    },
+    "作业指导书.html#text=5": {
+      "evidence_id": "作业指导书.html#text=5",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=5",
+      "source_locator": "作业指导书.html#text=5"
+    },
+    "作业指导书.html#text=6": {
+      "evidence_id": "作业指导书.html#text=6",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=6",
+      "source_locator": "作业指导书.html#text=6"
+    },
+    "作业指导书.html#text=7": {
+      "evidence_id": "作业指导书.html#text=7",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=7",
+      "source_locator": "作业指导书.html#text=7"
+    },
+    "作业指导书.html#text=8": {
+      "evidence_id": "作业指导书.html#text=8",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=8",
+      "source_locator": "作业指导书.html#text=8"
+    },
+    "作业指导书.html#text=9": {
+      "evidence_id": "作业指导书.html#text=9",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=9",
+      "source_locator": "作业指导书.html#text=9"
+    },
+    "作业指导书.html#text=10": {
+      "evidence_id": "作业指导书.html#text=10",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=10",
+      "source_locator": "作业指导书.html#text=10"
+    },
+    "作业指导书.html#text=11": {
+      "evidence_id": "作业指导书.html#text=11",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=11",
+      "source_locator": "作业指导书.html#text=11"
+    },
+    "作业指导书.html#text=12": {
+      "evidence_id": "作业指导书.html#text=12",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=12",
+      "source_locator": "作业指导书.html#text=12"
+    },
+    "作业指导书.html#text=13": {
+      "evidence_id": "作业指导书.html#text=13",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=13",
+      "source_locator": "作业指导书.html#text=13"
+    },
+    "作业指导书.html#text=14": {
+      "evidence_id": "作业指导书.html#text=14",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=14",
+      "source_locator": "作业指导书.html#text=14"
+    },
+    "作业指导书.html#text=15": {
+      "evidence_id": "作业指导书.html#text=15",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=15",
+      "source_locator": "作业指导书.html#text=15"
+    },
+    "作业指导书.html#text=16": {
+      "evidence_id": "作业指导书.html#text=16",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=16",
+      "source_locator": "作业指导书.html#text=16"
+    },
+    "作业指导书.html#text=17": {
+      "evidence_id": "作业指导书.html#text=17",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=17",
+      "source_locator": "作业指导书.html#text=17"
+    },
+    "作业指导书.html#text=18": {
+      "evidence_id": "作业指导书.html#text=18",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=18",
+      "source_locator": "作业指导书.html#text=18"
+    },
+    "作业指导书.html#text=19": {
+      "evidence_id": "作业指导书.html#text=19",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=19",
+      "source_locator": "作业指导书.html#text=19"
+    },
+    "作业指导书.html#text=20": {
+      "evidence_id": "作业指导书.html#text=20",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=20",
+      "source_locator": "作业指导书.html#text=20"
+    },
+    "作业指导书.html#text=21": {
+      "evidence_id": "作业指导书.html#text=21",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=21",
+      "source_locator": "作业指导书.html#text=21"
+    },
+    "作业指导书.html#text=22": {
+      "evidence_id": "作业指导书.html#text=22",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=22",
+      "source_locator": "作业指导书.html#text=22"
+    },
+    "作业指导书.html#text=23": {
+      "evidence_id": "作业指导书.html#text=23",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=23",
+      "source_locator": "作业指导书.html#text=23"
+    },
+    "作业指导书.html#text=24": {
+      "evidence_id": "作业指导书.html#text=24",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=24",
+      "source_locator": "作业指导书.html#text=24"
+    },
+    "作业指导书.html#text=25": {
+      "evidence_id": "作业指导书.html#text=25",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=25",
+      "source_locator": "作业指导书.html#text=25"
+    },
+    "作业指导书.html#text=26": {
+      "evidence_id": "作业指导书.html#text=26",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=26",
+      "source_locator": "作业指导书.html#text=26"
+    },
+    "作业指导书.html#text=27": {
+      "evidence_id": "作业指导书.html#text=27",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=27",
+      "source_locator": "作业指导书.html#text=27"
+    },
+    "作业指导书.html#text=28": {
+      "evidence_id": "作业指导书.html#text=28",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=28",
+      "source_locator": "作业指导书.html#text=28"
+    },
+    "作业指导书.html#text=29": {
+      "evidence_id": "作业指导书.html#text=29",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=29",
+      "source_locator": "作业指导书.html#text=29"
+    },
+    "作业指导书.html#text=30": {
+      "evidence_id": "作业指导书.html#text=30",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=30",
+      "source_locator": "作业指导书.html#text=30"
+    },
+    "作业指导书.html#text=31": {
+      "evidence_id": "作业指导书.html#text=31",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=31",
+      "source_locator": "作业指导书.html#text=31"
+    },
+    "作业指导书.html#text=32": {
+      "evidence_id": "作业指导书.html#text=32",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=32",
+      "source_locator": "作业指导书.html#text=32"
+    },
+    "作业指导书.html#text=33": {
+      "evidence_id": "作业指导书.html#text=33",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=33",
+      "source_locator": "作业指导书.html#text=33"
+    },
+    "作业指导书.html#text=34": {
+      "evidence_id": "作业指导书.html#text=34",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=34",
+      "source_locator": "作业指导书.html#text=34"
+    },
+    "作业指导书.html#text=35": {
+      "evidence_id": "作业指导书.html#text=35",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=35",
+      "source_locator": "作业指导书.html#text=35"
+    },
+    "作业指导书.html#text=36": {
+      "evidence_id": "作业指导书.html#text=36",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=36",
+      "source_locator": "作业指导书.html#text=36"
+    },
+    "作业指导书.html#text=37": {
+      "evidence_id": "作业指导书.html#text=37",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=37",
+      "source_locator": "作业指导书.html#text=37"
+    },
+    "作业指导书.html#text=38": {
+      "evidence_id": "作业指导书.html#text=38",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=38",
+      "source_locator": "作业指导书.html#text=38"
+    },
+    "作业指导书.html#text=39": {
+      "evidence_id": "作业指导书.html#text=39",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=39",
+      "source_locator": "作业指导书.html#text=39"
+    },
+    "作业指导书.html#text=40": {
+      "evidence_id": "作业指导书.html#text=40",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=40",
+      "source_locator": "作业指导书.html#text=40"
+    },
+    "作业指导书.html#text=41": {
+      "evidence_id": "作业指导书.html#text=41",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=41",
+      "source_locator": "作业指导书.html#text=41"
+    },
+    "作业指导书.html#text=42": {
+      "evidence_id": "作业指导书.html#text=42",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=42",
+      "source_locator": "作业指导书.html#text=42"
+    },
+    "作业指导书.html#text=43": {
+      "evidence_id": "作业指导书.html#text=43",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=43",
+      "source_locator": "作业指导书.html#text=43"
+    },
+    "作业指导书.html#text=44": {
+      "evidence_id": "作业指导书.html#text=44",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=44",
+      "source_locator": "作业指导书.html#text=44"
+    },
+    "作业指导书.html#text=45": {
+      "evidence_id": "作业指导书.html#text=45",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=45",
+      "source_locator": "作业指导书.html#text=45"
+    },
+    "作业指导书.html#text=46": {
+      "evidence_id": "作业指导书.html#text=46",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=46",
+      "source_locator": "作业指导书.html#text=46"
+    },
+    "作业指导书.html#text=47": {
+      "evidence_id": "作业指导书.html#text=47",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=47",
+      "source_locator": "作业指导书.html#text=47"
+    },
+    "作业指导书.html#text=48": {
+      "evidence_id": "作业指导书.html#text=48",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=48",
+      "source_locator": "作业指导书.html#text=48"
+    },
+    "作业指导书.html#text=49": {
+      "evidence_id": "作业指导书.html#text=49",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=49",
+      "source_locator": "作业指导书.html#text=49"
+    },
+    "作业指导书.html#text=50": {
+      "evidence_id": "作业指导书.html#text=50",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=50",
+      "source_locator": "作业指导书.html#text=50"
+    },
+    "作业指导书.html#text=51": {
+      "evidence_id": "作业指导书.html#text=51",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=51",
+      "source_locator": "作业指导书.html#text=51"
+    },
+    "作业指导书.html#text=52": {
+      "evidence_id": "作业指导书.html#text=52",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=52",
+      "source_locator": "作业指导书.html#text=52"
+    },
+    "作业指导书.html#text=53": {
+      "evidence_id": "作业指导书.html#text=53",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=53",
+      "source_locator": "作业指导书.html#text=53"
+    },
+    "作业指导书.html#text=54": {
+      "evidence_id": "作业指导书.html#text=54",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=54",
+      "source_locator": "作业指导书.html#text=54"
+    },
+    "作业指导书.html#text=55": {
+      "evidence_id": "作业指导书.html#text=55",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=55",
+      "source_locator": "作业指导书.html#text=55"
+    },
+    "作业指导书.html#text=56": {
+      "evidence_id": "作业指导书.html#text=56",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=56",
+      "source_locator": "作业指导书.html#text=56"
+    },
+    "作业指导书.html#text=57": {
+      "evidence_id": "作业指导书.html#text=57",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=57",
+      "source_locator": "作业指导书.html#text=57"
+    },
+    "作业指导书.html#text=58": {
+      "evidence_id": "作业指导书.html#text=58",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=58",
+      "source_locator": "作业指导书.html#text=58"
+    },
+    "作业指导书.html#text=59": {
+      "evidence_id": "作业指导书.html#text=59",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=59",
+      "source_locator": "作业指导书.html#text=59"
+    },
+    "作业指导书.html#text=60": {
+      "evidence_id": "作业指导书.html#text=60",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=60",
+      "source_locator": "作业指导书.html#text=60"
+    },
+    "作业指导书.html#text=61": {
+      "evidence_id": "作业指导书.html#text=61",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=61",
+      "source_locator": "作业指导书.html#text=61"
+    },
+    "作业指导书.html#text=62": {
+      "evidence_id": "作业指导书.html#text=62",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=62",
+      "source_locator": "作业指导书.html#text=62"
+    },
+    "作业指导书.html#text=63": {
+      "evidence_id": "作业指导书.html#text=63",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=63",
+      "source_locator": "作业指导书.html#text=63"
+    },
+    "作业指导书.html#text=64": {
+      "evidence_id": "作业指导书.html#text=64",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=64",
+      "source_locator": "作业指导书.html#text=64"
+    },
+    "作业指导书.html#text=65": {
+      "evidence_id": "作业指导书.html#text=65",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=65",
+      "source_locator": "作业指导书.html#text=65"
+    },
+    "作业指导书.html#text=66": {
+      "evidence_id": "作业指导书.html#text=66",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=66",
+      "source_locator": "作业指导书.html#text=66"
+    },
+    "作业指导书.html#text=67": {
+      "evidence_id": "作业指导书.html#text=67",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=67",
+      "source_locator": "作业指导书.html#text=67"
+    },
+    "作业指导书.html#text=68": {
+      "evidence_id": "作业指导书.html#text=68",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=68",
+      "source_locator": "作业指导书.html#text=68"
+    },
+    "作业指导书.html#text=69": {
+      "evidence_id": "作业指导书.html#text=69",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=69",
+      "source_locator": "作业指导书.html#text=69"
+    },
+    "作业指导书.html#text=70": {
+      "evidence_id": "作业指导书.html#text=70",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=70",
+      "source_locator": "作业指导书.html#text=70"
+    },
+    "作业指导书.html#text=71": {
+      "evidence_id": "作业指导书.html#text=71",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=71",
+      "source_locator": "作业指导书.html#text=71"
+    },
+    "作业指导书.html#text=72": {
+      "evidence_id": "作业指导书.html#text=72",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=72",
+      "source_locator": "作业指导书.html#text=72"
+    },
+    "作业指导书.html#text=73": {
+      "evidence_id": "作业指导书.html#text=73",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=73",
+      "source_locator": "作业指导书.html#text=73"
+    },
+    "作业指导书.html#text=74": {
+      "evidence_id": "作业指导书.html#text=74",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=74",
+      "source_locator": "作业指导书.html#text=74"
+    },
+    "作业指导书.html#text=75": {
+      "evidence_id": "作业指导书.html#text=75",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=75",
+      "source_locator": "作业指导书.html#text=75"
+    },
+    "作业指导书.html#text=76": {
+      "evidence_id": "作业指导书.html#text=76",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=76",
+      "source_locator": "作业指导书.html#text=76"
+    },
+    "作业指导书.html#text=77": {
+      "evidence_id": "作业指导书.html#text=77",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=77",
+      "source_locator": "作业指导书.html#text=77"
+    },
+    "作业指导书.html#text=78": {
+      "evidence_id": "作业指导书.html#text=78",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=78",
+      "source_locator": "作业指导书.html#text=78"
+    },
+    "作业指导书.html#text=79": {
+      "evidence_id": "作业指导书.html#text=79",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=79",
+      "source_locator": "作业指导书.html#text=79"
+    },
+    "作业指导书.html#text=80": {
+      "evidence_id": "作业指导书.html#text=80",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=80",
+      "source_locator": "作业指导书.html#text=80"
+    },
+    "作业指导书.html#text=81": {
+      "evidence_id": "作业指导书.html#text=81",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=81",
+      "source_locator": "作业指导书.html#text=81"
+    },
+    "作业指导书.html#text=82": {
+      "evidence_id": "作业指导书.html#text=82",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=82",
+      "source_locator": "作业指导书.html#text=82"
+    },
+    "工艺文档.pdf#page=1": {
+      "evidence_id": "工艺文档.pdf#page=1",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "工艺文档.pdf#page=1",
+      "source_locator": "工艺文档.pdf#page=1"
+    },
+    "工艺文档.pdf#page=2": {
+      "evidence_id": "工艺文档.pdf#page=2",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "工艺文档.pdf#page=2",
+      "source_locator": "工艺文档.pdf#page=2"
+    },
+    "工艺文档.pdf#page=3": {
+      "evidence_id": "工艺文档.pdf#page=3",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "工艺文档.pdf#page=3",
+      "source_locator": "工艺文档.pdf#page=3"
+    },
+    "step1.png": {
+      "evidence_id": "step1.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/battery/作业指导书/step1.png",
+      "source_locator": "data/raw/battery/作业指导书/step1.png",
+      "artifact_path": "data/raw/battery/作业指导书/step1.png"
+    },
+    "step10.png": {
+      "evidence_id": "step10.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/battery/作业指导书/step10.png",
+      "source_locator": "data/raw/battery/作业指导书/step10.png",
+      "artifact_path": "data/raw/battery/作业指导书/step10.png"
+    },
+    "step11.png": {
+      "evidence_id": "step11.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/battery/作业指导书/step11.png",
+      "source_locator": "data/raw/battery/作业指导书/step11.png",
+      "artifact_path": "data/raw/battery/作业指导书/step11.png"
+    },
+    "step12.png": {
+      "evidence_id": "step12.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/battery/作业指导书/step12.png",
+      "source_locator": "data/raw/battery/作业指导书/step12.png",
+      "artifact_path": "data/raw/battery/作业指导书/step12.png"
+    },
+    "step2.png": {
+      "evidence_id": "step2.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/battery/作业指导书/step2.png",
+      "source_locator": "data/raw/battery/作业指导书/step2.png",
+      "artifact_path": "data/raw/battery/作业指导书/step2.png"
+    },
+    "step3.png": {
+      "evidence_id": "step3.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/battery/作业指导书/step3.png",
+      "source_locator": "data/raw/battery/作业指导书/step3.png",
+      "artifact_path": "data/raw/battery/作业指导书/step3.png"
+    },
+    "step4.png": {
+      "evidence_id": "step4.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/battery/作业指导书/step4.png",
+      "source_locator": "data/raw/battery/作业指导书/step4.png",
+      "artifact_path": "data/raw/battery/作业指导书/step4.png"
+    },
+    "step5.png": {
+      "evidence_id": "step5.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/battery/作业指导书/step5.png",
+      "source_locator": "data/raw/battery/作业指导书/step5.png",
+      "artifact_path": "data/raw/battery/作业指导书/step5.png"
+    },
+    "step6.png": {
+      "evidence_id": "step6.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/battery/作业指导书/step6.png",
+      "source_locator": "data/raw/battery/作业指导书/step6.png",
+      "artifact_path": "data/raw/battery/作业指导书/step6.png"
+    },
+    "step7.png": {
+      "evidence_id": "step7.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/battery/作业指导书/step7.png",
+      "source_locator": "data/raw/battery/作业指导书/step7.png",
+      "artifact_path": "data/raw/battery/作业指导书/step7.png"
+    },
+    "step8.png": {
+      "evidence_id": "step8.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/battery/作业指导书/step8.png",
+      "source_locator": "data/raw/battery/作业指导书/step8.png",
+      "artifact_path": "data/raw/battery/作业指导书/step8.png"
+    },
+    "step9.png": {
+      "evidence_id": "step9.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/battery/作业指导书/step9.png",
+      "source_locator": "data/raw/battery/作业指导书/step9.png",
+      "artifact_path": "data/raw/battery/作业指导书/step9.png"
+    },
+    "kg-4": {
+      "evidence_id": "kg-4",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[5]",
+      "source_locator": "table/tbody/tr[5]"
+    },
+    "kg-8": {
+      "evidence_id": "kg-8",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[6]",
+      "source_locator": "table/tbody/tr[6]"
+    },
+    "kg-12": {
+      "evidence_id": "kg-12",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[9]",
+      "source_locator": "table/tbody/tr[9]"
+    },
+    "kg-14": {
+      "evidence_id": "kg-14",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[10]",
+      "source_locator": "table/tbody/tr[10]"
+    },
+    "kg-17": {
+      "evidence_id": "kg-17",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-21": {
+      "evidence_id": "kg-21",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "zongzhuang/dianxinzongzhuang/jueyuanban",
+      "source_locator": "zongzhuang/dianxinzongzhuang/jueyuanban"
+    },
+    "kg-23": {
+      "evidence_id": "kg-23",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "zongzhuang/dianxinzongzhuang/jueyuanban#2",
+      "source_locator": "zongzhuang/dianxinzongzhuang/jueyuanban#2"
+    },
+    "kg-25": {
+      "evidence_id": "kg-25",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "zongzhuang/dianxinzongzhuang/duanban",
+      "source_locator": "zongzhuang/dianxinzongzhuang/duanban"
+    },
+    "kg-27": {
+      "evidence_id": "kg-27",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "zongzhuang/dianxinzongzhuang/duanban#2",
+      "source_locator": "zongzhuang/dianxinzongzhuang/duanban#2"
+    },
+    "kg-29": {
+      "evidence_id": "kg-29",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "zongzhuang/dianxinzongzhuang/ceban",
+      "source_locator": "zongzhuang/dianxinzongzhuang/ceban"
+    },
+    "kg-31": {
+      "evidence_id": "kg-31",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "zongzhuang/dianxinzongzhuang/ceban#2",
+      "source_locator": "zongzhuang/dianxinzongzhuang/ceban#2"
+    },
+    "kg-33": {
+      "evidence_id": "kg-33",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "zongzhuang/dianxinzongzhuang/diban",
+      "source_locator": "zongzhuang/dianxinzongzhuang/diban"
+    },
+    "kg-35": {
+      "evidence_id": "kg-35",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "zongzhuang/dianxinzongzhuang/geliban",
+      "source_locator": "zongzhuang/dianxinzongzhuang/geliban"
+    },
+    "kg-37": {
+      "evidence_id": "kg-37",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "zongzhuang/dianxinzongzhuang/dianxin",
+      "source_locator": "zongzhuang/dianxinzongzhuang/dianxin"
+    },
+    "kg-39": {
+      "evidence_id": "kg-39",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "zongzhuang/dianxinzongzhuang/dianxin#2",
+      "source_locator": "zongzhuang/dianxinzongzhuang/dianxin#2"
+    },
+    "kg-41": {
+      "evidence_id": "kg-41",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "zongzhuang/dianxinzongzhuang/dianxin#3",
+      "source_locator": "zongzhuang/dianxinzongzhuang/dianxin#3"
+    },
+    "kg-43": {
+      "evidence_id": "kg-43",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "zongzhuang/dianxin",
+      "source_locator": "zongzhuang/dianxin"
+    },
+    "kg-45": {
+      "evidence_id": "kg-45",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "zongzhuang/dianxin#2",
+      "source_locator": "zongzhuang/dianxin#2"
+    },
+    "kg-47": {
+      "evidence_id": "kg-47",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "zongzhuang/dianxin#3",
+      "source_locator": "zongzhuang/dianxin#3"
+    },
+    "kg-49": {
+      "evidence_id": "kg-49",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "zongzhuang/dianxin#4",
+      "source_locator": "zongzhuang/dianxin#4"
+    },
+    "kg-51": {
+      "evidence_id": "kg-51",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "zongzhuang/dianxin#5",
+      "source_locator": "zongzhuang/dianxin#5"
+    },
+    "kg-53": {
+      "evidence_id": "kg-53",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "zongzhuang/dianxin#6",
+      "source_locator": "zongzhuang/dianxin#6"
+    },
+    "kg-55": {
+      "evidence_id": "kg-55",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "zongzhuang/dianxin#7",
+      "source_locator": "zongzhuang/dianxin#7"
+    },
+    "kg-57": {
+      "evidence_id": "kg-57",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "zongzhuang/dianxin#8",
+      "source_locator": "zongzhuang/dianxin#8"
+    },
+    "kg-60": {
+      "evidence_id": "kg-60",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[1]",
+      "source_locator": "table/tbody/tr[1]"
+    },
+    "kg-67": {
+      "evidence_id": "kg-67",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-69": {
+      "evidence_id": "kg-69",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[2]",
+      "source_locator": "table/tbody/tr[2]"
+    },
+    "kg-74": {
+      "evidence_id": "kg-74",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-76": {
+      "evidence_id": "kg-76",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[3]",
+      "source_locator": "table/tbody/tr[3]"
+    },
+    "kg-80": {
+      "evidence_id": "kg-80",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-82": {
+      "evidence_id": "kg-82",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[4]",
+      "source_locator": "table/tbody/tr[4]"
+    },
+    "kg-87": {
+      "evidence_id": "kg-87",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-89": {
+      "evidence_id": "kg-89",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[5]",
+      "source_locator": "table/tbody/tr[5]"
+    },
+    "kg-93": {
+      "evidence_id": "kg-93",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-95": {
+      "evidence_id": "kg-95",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[6]",
+      "source_locator": "table/tbody/tr[6]"
+    },
+    "kg-101": {
+      "evidence_id": "kg-101",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-103": {
+      "evidence_id": "kg-103",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[7]",
+      "source_locator": "table/tbody/tr[7]"
+    },
+    "kg-108": {
+      "evidence_id": "kg-108",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-110": {
+      "evidence_id": "kg-110",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[8]",
+      "source_locator": "table/tbody/tr[8]"
+    },
+    "kg-115": {
+      "evidence_id": "kg-115",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-117": {
+      "evidence_id": "kg-117",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[9]",
+      "source_locator": "table/tbody/tr[9]"
+    },
+    "kg-121": {
+      "evidence_id": "kg-121",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-123": {
+      "evidence_id": "kg-123",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[10]",
+      "source_locator": "table/tbody/tr[10]"
+    },
+    "kg-128": {
+      "evidence_id": "kg-128",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-130": {
+      "evidence_id": "kg-130",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[11]",
+      "source_locator": "table/tbody/tr[11]"
+    },
+    "kg-133": {
+      "evidence_id": "kg-133",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-135": {
+      "evidence_id": "kg-135",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[12]",
+      "source_locator": "table/tbody/tr[12]"
+    },
+    "kg-139": {
+      "evidence_id": "kg-139",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    "kg-140": {
+      "evidence_id": "kg-140",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[1:2]",
+      "source_locator": "table/tbody/tr[1:2]"
+    },
+    "kg-141": {
+      "evidence_id": "kg-141",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[2:3]",
+      "source_locator": "table/tbody/tr[2:3]"
+    },
+    "kg-142": {
+      "evidence_id": "kg-142",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[3:4]",
+      "source_locator": "table/tbody/tr[3:4]"
+    },
+    "kg-143": {
+      "evidence_id": "kg-143",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[4:5]",
+      "source_locator": "table/tbody/tr[4:5]"
+    },
+    "kg-144": {
+      "evidence_id": "kg-144",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[5:6]",
+      "source_locator": "table/tbody/tr[5:6]"
+    },
+    "kg-145": {
+      "evidence_id": "kg-145",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[6:7]",
+      "source_locator": "table/tbody/tr[6:7]"
+    },
+    "kg-146": {
+      "evidence_id": "kg-146",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[7:8]",
+      "source_locator": "table/tbody/tr[7:8]"
+    },
+    "kg-147": {
+      "evidence_id": "kg-147",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[8:9]",
+      "source_locator": "table/tbody/tr[8:9]"
+    },
+    "kg-148": {
+      "evidence_id": "kg-148",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[9:10]",
+      "source_locator": "table/tbody/tr[9:10]"
+    },
+    "kg-149": {
+      "evidence_id": "kg-149",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[10:11]",
+      "source_locator": "table/tbody/tr[10:11]"
+    },
+    "kg-150": {
+      "evidence_id": "kg-150",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[11:12]",
+      "source_locator": "table/tbody/tr[11:12]"
+    },
+    "kg-152": {
+      "evidence_id": "kg-152",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "table/tbody/tr[4]",
+      "source_locator": "table/tbody/tr[4]"
+    }
+  }
+}

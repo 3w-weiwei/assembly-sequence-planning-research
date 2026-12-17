@@ -1,0 +1,90 @@
+{
+  "case": "battery",
+  "step": {
+    "path": "data/raw/battery/zongzhuang.STEP",
+    "sha256": "131ec2b6b905e78949f0533cc6f819cfed259f00d5feadc583ac1684a7f5cc8e",
+    "bytes": 631674
+  },
+  "engine": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/geometry_engine.py",
+    "sha256": "413f54dbf46d30320c5d3d4b23e7d733c9c5f2e2ae2dd9dba3b19532b751b024",
+    "bytes": 3687
+  },
+  "intersection": {
+    "path": "experiments/2026-12-indin-experiments/raw_runs/geometry.py",
+    "sha256": "f4c39e5ff915854bbc309394447edf73b59243da46479b20ca5e76c56142a8f6",
+    "bytes": 10385
+  },
+  "cad_helpers": {
+    "path": "src/vise/harness/src/cad/occ_interference.py",
+    "sha256": "9d3e870b3054143da27242dd2697192b797709b7f9b8534115f61922613a7232",
+    "bytes": 9023
+  },
+  "occ": "7.9.0",
+  "sampling": {
+    "axis": [
+      0,
+      -1,
+      0
+    ],
+    "static": [
+      "node-3",
+      "node-4",
+      "node-5",
+      "node-6",
+      "node-7",
+      "node-8",
+      "node-9",
+      "node-10",
+      "node-11",
+      "node-12",
+      "node-13",
+      "node-14",
+      "node-15",
+      "node-16",
+      "node-17",
+      "node-18",
+      "node-19",
+      "node-20"
+    ],
+    "moving": [
+      "node-21"
+    ],
+    "offsets_mm": [
+      30.0,
+      29.0,
+      28.0,
+      27.0,
+      26.0,
+      25.0,
+      24.0,
+      23.0,
+      22.0,
+      21.0,
+      20.0,
+      19.0,
+      18.0,
+      17.0,
+      16.0,
+      15.0,
+      14.0,
+      13.0,
+      12.0,
+      11.0,
+      10.0,
+      9.0,
+      8.0,
+      7.0,
+      6.0,
+      5.0,
+      4.0,
+      3.0,
+      2.0,
+      1.0,
+      0.0
+    ],
+    "terminal_pose": "nominal authored STEP world placement",
+    "threshold_mm3": 1e-06,
+    "stop_at_hit": false
+  }
+}

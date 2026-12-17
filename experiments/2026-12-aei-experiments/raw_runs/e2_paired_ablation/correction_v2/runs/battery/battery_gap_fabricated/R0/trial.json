@@ -1,0 +1,21 @@
+{
+  "fixture": "battery_gap_fabricated",
+  "mode": "R0",
+  "candidate": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_gap_fabricated/candidate.json",
+    "sha256": "fe2eb5fe8667e5367a677560c99220f26ad96b9c789a5e1a638d2676df90261e",
+    "bytes": 113302
+  },
+  "path": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/battery_gap_fabricated/registered_path.json",
+    "sha256": "908ae27432db3127505ef28c4a0253620d32f6340b898665a8eadf87d778a4a3",
+    "bytes": 2517
+  },
+  "evidence_reached": false,
+  "geometry_reached": false,
+  "evidence": null,
+  "geometry": null,
+  "initial": "Accepted",
+  "repairs": [],
+  "wall_s": 0.01600000000325963
+}

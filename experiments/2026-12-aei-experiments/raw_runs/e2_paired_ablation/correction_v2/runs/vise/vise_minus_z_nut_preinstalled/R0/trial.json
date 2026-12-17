@@ -1,0 +1,21 @@
+{
+  "fixture": "vise_minus_z_nut_preinstalled",
+  "mode": "R0",
+  "candidate": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/frozen/vise_minus_z_nut_preinstalled/candidate.json",
+    "sha256": "2d4dc640ed2442a09c48addcc35712b2483cafe0ece040f5dfe380d2666a2568",
+    "bytes": 149052
+  },
+  "path": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/frozen/vise_minus_z_nut_preinstalled/path.json",
+    "sha256": "c26e9546c83df4fd087a965a1f653eef7e9c6a78e61a1e2ba93ca617e434764b",
+    "bytes": 1863
+  },
+  "evidence_reached": false,
+  "geometry_reached": false,
+  "evidence": null,
+  "geometry": null,
+  "initial": "Accepted",
+  "repairs": [],
+  "wall_s": 0.0
+}

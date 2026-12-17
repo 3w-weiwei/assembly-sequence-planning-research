@@ -1,0 +1,57 @@
+{
+  "fixture": "vise_unsupported_hard_precedence",
+  "mode": "R3",
+  "candidate": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/frozen/vise_unsupported_hard_precedence/candidate.json",
+    "sha256": "0e251c053ac6c2c66bb8026543e7e40eb6c3cab689b7a3ef634c3fe9afc277ec",
+    "bytes": 154403
+  },
+  "path": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_reference/registered_path.json",
+    "sha256": "3b447ec6a4df906420d3c47d5a3e2d32f25341142d8cf98df857e38c8bb5aec4",
+    "bytes": 10006
+  },
+  "evidence_reached": true,
+  "geometry_reached": true,
+  "evidence": {
+    "status": "Held",
+    "issues": 1,
+    "gate_source": {
+      "path": "src/vise/harness/src/agent/evidence_gate.py",
+      "sha256": "0e061f6d1ed69fae6349803a7c5e3710585ad8e994ca585d08ebb7be2016e7a3",
+      "bytes": 22853
+    },
+    "report": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/runs/vise/vise_unsupported_hard_precedence/R3/evidence_gate.json",
+      "sha256": "e3239ef023a676a5dd2cbbc2d1f74ca38f5c4161a0239c3350485ce10c09c4a3",
+      "bytes": 567
+    }
+  },
+  "geometry": {
+    "input": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/3ad1b311477bfa0f9383/input.json",
+      "sha256": "0e07114df92d4751d96e95f1387dd9ad3d8c2f24a20769af6befc6106689f7ac",
+      "bytes": 3390
+    },
+    "report": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/3ad1b311477bfa0f9383/solver.json",
+      "sha256": "6055a934ed732e2760f06d7e1afb636b35d0d802ab002e09614282fe15734a85",
+      "bytes": 440
+    },
+    "raw_pairs": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/measurements/3ad1b311477bfa0f9383/pairs.jsonl",
+      "sha256": "9f812a1ba7235d834585f9fdc8a3440d8bfe7c5b4a9053446bc8917077d8dcd9",
+      "bytes": 410430
+    },
+    "scope_sha256": "3ad1b311477bfa0f93830e071be28500b7e88a0a1340e80e3a291d8c2c234e28",
+    "status": "Accepted",
+    "samples": 161,
+    "first_collision": null,
+    "peak_mm3": 0.0,
+    "wall_s": 10.01821100001689,
+    "same_batch_geometry_reuse": true
+  },
+  "initial": "Held",
+  "repairs": [],
+  "wall_s": 0.014999999955762178
+}

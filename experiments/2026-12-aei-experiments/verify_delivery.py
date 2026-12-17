@@ -15,7 +15,9 @@ ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parents[1]
 E1 = ROOT / 'raw_runs/e1_closed_loop'
 V2 = E1 / 'segmented_v2'
+MIXED = E1 / 'mixed_v3'
 E2 = ROOT / 'raw_runs/e2_paired_ablation/batch_v1'
+CORRECTED = E2.parent / 'correction_v2'
 E3 = ROOT / 'raw_runs/e3_geo_sensitivity'
 E4 = ROOT / 'raw_runs/e4_audit_and_blind_pack'
 BASE = '70e5a8c00537308028f475a0569caf6c6d125467'
@@ -167,6 +169,69 @@ def offline_metrics():
     return e2, rows
 
 
+def mixed_metrics():
+    cfg=read(MIXED/'protocol.json')
+    lock=read(MIXED/'lock.json')
+    for item in lock['files']:
+        verify_ref(item)
+    conditions=[]
+    totals=[]
+    fixture=read(MIXED/'fixture/result.json')
+    assert fixture['passed'] and fixture['rejected_mutations']==2 and read(MIXED/'synthetic_occ.json')['status']=='Rejected'
+    folders=[MIXED/'fixture',*(MIXED/'runs'/f'{case}-m3-01' for case in ('vise','battery'))]
+    for folder in folders:
+        trial=read(folder/'result.json')
+        totals_by_model={}
+        catalog=read(folder/'model_catalog.json')
+        assert catalog['status']==200 and {row['id']:row['input_modalities'] for row in catalog['models']}=={
+            cfg['text']:['text'], cfg['vision']:['text','image']}
+        for file in sorted((folder/'http').glob('*.json')):
+            trace=read(file)
+            request=trace['request']
+            response=trace['response']
+            model=request['model']
+            images=trace['image_blocks']
+            assert model==response['model'] and trace['http_status']==200
+            assert model==cfg['vision' if images else 'text']
+            assert request['temperature']==0 and request['thinking']=={'type':'disabled'}
+            usage=response['usage']
+            row=totals_by_model.setdefault(model,{'http_records':0,'input':0,'hit':0,'miss':0,'output':0,'peak_usd':0.0})
+            row['http_records']+=1
+            for label,key in (('input','prompt_tokens'),('hit','prompt_cache_hit_tokens'),('miss','prompt_cache_miss_tokens'),('output','completion_tokens')):
+                row[label]+=usage[key]
+            row['peak_usd']+=sum(rate*usage[key] for rate,key in zip(cfg['peak'][model],
+                ('prompt_cache_hit_tokens','prompt_cache_miss_tokens','completion_tokens')))/1e6
+        for model,row in trial['meters'].items():
+            assert row.keys()==totals_by_model[model].keys()
+            for key,value in row.items():
+                assert abs(value-totals_by_model[model][key])<1e-9
+        totals.append(sum(row['peak_usd'] for row in totals_by_model.values()))
+        if folder.name!='fixture':
+            assert trial['status']=='Blocked' and trial['schema_arrivals']==trial['evidence_arrivals']==trial['geometry_arrivals']==0
+            for key in ('lock','input'):
+                verify_ref(trial[key])
+            errors=[read(path)['error'] for path in sorted((folder/'candidate-00').glob('*-error.json'))]
+            assert len(errors)==2 and totals_by_model[cfg['vision']]['http_records']==1
+            conditions.extend({'case':trial['case'],'arm':a,'actual_n':0,'planned_n':3} for a in ('B1','B2'))
+            conditions.append({'case':trial['case'],'arm':'M3','actual_n':1,'planned_n':3,'variance':None,'run':trial,'wire_errors':errors})
+    worst=max(totals[1:])
+    return {'conditions':conditions,'fixture':fixture,'peak_usd':sum(totals),'offpeak_usd':sum(totals)/2,
+            'peak_usd_twelve_at_max_pilot':12*worst,'peak_limit_usd':cfg['max_batch_peak_usd']}
+
+
+def corrected_metrics():
+    frozen=read(CORRECTED/'frozen/manifest.json')
+    for item in [*frozen['sources'],frozen['old_matrix'],frozen['truth']]:
+        verify_ref(item)
+    result=read(CORRECTED/'results.json')
+    assert result['denominator']==18 and result['permitted']==2
+    for item in result['fixtures']:
+        for trial in item['trials'].values():
+            for key in ('candidate','path','artifact'):
+                verify_ref(trial[key])
+    return result
+
+
 def metrics():
     groups = collect()
     tokens = verify_pilots(groups)
@@ -185,10 +250,10 @@ def metrics():
             assert not SENSITIVE.search(path.read_text(encoding='utf-8-sig')), relative.as_posix()
         files.append(artifact(path))
     e2, e3 = offline_metrics()
-    return {'baseline': BASE, 'branch': 'exp/2026-12-aei-experiments', 'delivery': 'segmented_stage_stopped_before_online_expansion',
+    return {'baseline': BASE, 'branch': 'exp/2026-12-aei-experiments', 'delivery': 'mixed_stage_stopped_and_corrected_E2_delivered',
             'e1': {'states_by_condition': groups, 'usage': result_dict(tokens), 'offpeak_peak_usd': [cost, 2 * cost],
                    'successive_request_counts': {'http_200': 10, 'length_truncations': 4, 'complete_subagent_responses': 6}},
-            'e1_segmented': continued_metrics(), 'e2': e2, 'e3': e3,
+            'e1_segmented': continued_metrics(), 'e1_mixed': mixed_metrics(), 'e2': e2, 'e2_corrected': corrected_metrics(), 'e3': e3,
             'e4': {'status': 'executed', 'fixed_reference_items': len(a4['fixed_items']),
                    'cad_pair_counts': dict(Counter(row['case'] for row in a4['cad_pair_crosswalk'])),
                    'references_by_case': a4['references_by_case'], 'candidate_crosswalk_unknowns': a4['unknown_pair_count'],
@@ -212,13 +277,14 @@ def main():
     if args.check:
         subprocess.run([sys.executable, '-B', '-X', 'utf8', str(E4 / 'audit.py'), '--check'], check=True)
         subprocess.run([sys.executable, '-B', '-X', 'utf8', str(E3 / 'checkpoint.py'), '--check'], check=True)
+        subprocess.run([sys.executable, '-B', '-X', 'utf8', str(CORRECTED / 'verify_measurements.py')], check=True)
     data = metrics()
     manifest = ROOT / 'metrics_summary.json'
     if args.write:
         manifest.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     else:
         assert read(manifest) == data
-        print(f"Verified both E1 protocol cohorts, E2 fixtures, E3 measurements, E4 blind review and {len(data['artifacts'])} artifact hashes")
+        print(f"Verified three E1 protocol cohorts, both E2 batches, E3 measurements, E4 blind review and {len(data['artifacts'])} artifact hashes")
 
 
 if __name__ == '__main__':

@@ -1,0 +1,34 @@
+{
+  "fixture": "vise_unregistered_evidence",
+  "mode": "R2",
+  "candidate": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/frozen/vise_unregistered_evidence/candidate.json",
+    "sha256": "0323f48c13d865b4af8fff2547d14155100b3a2f43a74fa698c63121fa4484a8",
+    "bytes": 153869
+  },
+  "path": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/batch_v1/vise_reference/registered_path.json",
+    "sha256": "3b447ec6a4df906420d3c47d5a3e2d32f25341142d8cf98df857e38c8bb5aec4",
+    "bytes": 10006
+  },
+  "evidence_reached": true,
+  "geometry_reached": false,
+  "evidence": {
+    "status": "Held",
+    "issues": 1,
+    "gate_source": {
+      "path": "src/vise/harness/src/agent/evidence_gate.py",
+      "sha256": "0e061f6d1ed69fae6349803a7c5e3710585ad8e994ca585d08ebb7be2016e7a3",
+      "bytes": 22853
+    },
+    "report": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e2_paired_ablation/correction_v2/runs/vise/vise_unregistered_evidence/R2/evidence_gate.json",
+      "sha256": "827d2bfa91ab42f921f6f6c0834b7ae3c1f6b8b52f1eebffbf47e08ff5feefb1",
+      "bytes": 588
+    }
+  },
+  "geometry": null,
+  "initial": "Held",
+  "repairs": [],
+  "wall_s": 0.015000000013969839
+}

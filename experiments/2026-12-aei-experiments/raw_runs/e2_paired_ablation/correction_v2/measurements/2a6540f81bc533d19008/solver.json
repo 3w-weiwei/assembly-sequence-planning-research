@@ -1,0 +1,14 @@
+{
+  "status": "Accepted",
+  "case": "battery",
+  "step_sha256": "131ec2b6b905e78949f0533cc6f819cfed259f00d5feadc583ac1684a7f5cc8e",
+  "occ": "7.9.0",
+  "kernel_method": "BRepAlgoAPI_Common one Build, parallel, default fuzzy, bbox pruning",
+  "first_collision": null,
+  "peak_observed_mm3": 0.0,
+  "failed_pairs": 0,
+  "samples_executed": 31,
+  "samples_registered": 31,
+  "complete_grid": true,
+  "wall_s": 0.13888980000047013
+}

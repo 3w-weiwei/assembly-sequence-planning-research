@@ -1,0 +1,24 @@
+{
+  "schema_version": "step-to-process/evidence-gate-report/v1",
+  "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+  "valid": false,
+  "issues": [
+    {
+      "issue_id": "gap-edge-E09-1",
+      "severity": "Medium",
+      "target": "E09",
+      "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+      "evidence_ids": [],
+      "action": "knowledge_gap_added"
+    }
+  ],
+  "added_gap_ids": [
+    "gap-edge-E09-1"
+  ],
+  "downgraded_steps": [],
+  "downgraded_edges": [
+    "E09"
+  ],
+  "candidate_states": {},
+  "wall_s": 0.0
+}

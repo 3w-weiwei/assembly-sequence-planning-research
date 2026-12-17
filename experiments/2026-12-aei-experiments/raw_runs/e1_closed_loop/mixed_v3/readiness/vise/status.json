@@ -1,0 +1,167 @@
+{
+  "port": 17687,
+  "access": "READ",
+  "queries": {
+    "version": {
+      "cypher": "CALL dbms.components() YIELD versions RETURN versions",
+      "rows": [
+        {
+          "versions": [
+            "2026.06.0"
+          ]
+        },
+        {
+          "versions": [
+            "5",
+            "25"
+          ]
+        }
+      ]
+    },
+    "nodes": {
+      "cypher": "MATCH (n) RETURN count(n) AS total",
+      "rows": [
+        {
+          "total": 2136
+        }
+      ]
+    },
+    "relationships": {
+      "cypher": "MATCH ()-[r]->() RETURN count(r) AS total",
+      "rows": [
+        {
+          "total": 2249
+        }
+      ]
+    },
+    "relationship_types": {
+      "cypher": "MATCH ()-[r]->() RETURN type(r) AS type, count(*) AS total ORDER BY type",
+      "rows": [
+        {
+          "type": "CLAIM_TARGET",
+          "total": 17
+        },
+        {
+          "type": "CONTAINS",
+          "total": 18
+        },
+        {
+          "type": "FROM_SOURCE",
+          "total": 82
+        },
+        {
+          "type": "HAS_ACTION",
+          "total": 7
+        },
+        {
+          "type": "HAS_ASSEMBLY",
+          "total": 1
+        },
+        {
+          "type": "HAS_COMPONENT",
+          "total": 26
+        },
+        {
+          "type": "HAS_FACE",
+          "total": 1949
+        },
+        {
+          "type": "HAS_MATING",
+          "total": 54
+        },
+        {
+          "type": "HAS_OPEN_CLAIM",
+          "total": 17
+        },
+        {
+          "type": "HAS_PARAMETER",
+          "total": 7
+        },
+        {
+          "type": "HAS_STEP",
+          "total": 1
+        },
+        {
+          "type": "JOINED_BY",
+          "total": 4
+        },
+        {
+          "type": "MAPS_TO",
+          "total": 30
+        },
+        {
+          "type": "OPERATES_ON",
+          "total": 15
+        },
+        {
+          "type": "RELATED_TO",
+          "total": 17
+        },
+        {
+          "type": "USES_TOOL",
+          "total": 4
+        }
+      ]
+    },
+    "telemetry_settings": {
+      "cypher": "SHOW SETTINGS 'dbms.usage_report.enabled', 'dbms.fleet_manager.enabled', 'server.fleet_discovery.enabled' YIELD name, value RETURN name, value ORDER BY name",
+      "rows": [
+        {
+          "name": "dbms.fleet_manager.enabled",
+          "value": "false"
+        },
+        {
+          "name": "dbms.usage_report.enabled",
+          "value": "false"
+        },
+        {
+          "name": "server.fleet_discovery.enabled",
+          "value": "false"
+        }
+      ]
+    }
+  },
+  "wall_s": 2.533167499990668,
+  "cad": {
+    "view": {
+      "success": true,
+      "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+      "render_mode": "part",
+      "view_state": {
+        "transparency": {},
+        "highlighted_faces": {},
+        "exploded_view": null,
+        "part_transforms": {},
+        "section": {
+          "enabled": false,
+          "axis": "x",
+          "offset": 0
+        }
+      },
+      "evidence": {
+        "camera": {
+          "azimuth": 45,
+          "elevation": 30,
+          "distance": 527,
+          "roll": 0
+        },
+        "view": "iso",
+        "has_image": true,
+        "image_path": "<local-path>",
+        "image_mime_type": "image/png",
+        "warning": null
+      }
+    },
+    "image": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v3/readiness/vise/cad-iso.png",
+      "sha256": "bf2ce6688d17502d0732a6b5ca30ddbec9b75cc7324c670a8f6be6b3c2f5f18a",
+      "bytes": 32519
+    },
+    "tool_names": [
+      "cad_get_model_summary",
+      "cad_get_parts",
+      "cad_get_contact_pairs",
+      "cad_render_view"
+    ]
+  }
+}
