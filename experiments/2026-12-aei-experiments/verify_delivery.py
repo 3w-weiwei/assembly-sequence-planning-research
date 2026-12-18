@@ -17,6 +17,7 @@ E1 = ROOT / 'raw_runs/e1_closed_loop'
 V2 = E1 / 'segmented_v2'
 MIXED = E1 / 'mixed_v3'
 FINAL = E1 / 'mixed_v4'
+V5 = E1 / 'mixed_v5'
 E2 = ROOT / 'raw_runs/e2_paired_ablation/batch_v1'
 CORRECTED = E2.parent / 'correction_v2'
 E3 = ROOT / 'raw_runs/e3_geo_sensitivity'
@@ -283,20 +284,72 @@ def score_plan(plan, case):
             'nonassembly_primitive_flags':flags}
 
 
-def final_cohort_metrics():
+def verify_final_geometry(report):
+    reference=report.get('raw_pairs')
+    if not reference:
+        return
+    verify_ref(reference)
+    raw=REPO/reference['path']
+    path=read(raw.with_name('path.json'))
+    assert all(path[k]==report[k] for k in ('static','moving','axis','threshold_mm3'))
+    if report.get('partial_pairs_retained'):
+        return
+    samples={}
+    seen={}
+    failed=0
+    with raw.open(encoding='utf-8') as stream:
+        for line in stream:
+            pair=json.loads(line)
+            index=pair['sample_index']
+            assert pair['offset_mm']==path['offsets_mm'][index]
+            assert pair['moving'] in path['moving'] and pair['static'] in path['static']
+            seen.setdefault(index,set())
+            key=(pair['static'],pair['moving'])
+            assert key not in seen[index]
+            seen[index].add(key)
+            hits=samples.setdefault(index,[])
+            failed+=pair['boolean_done'] is False
+            if pair['boolean_done'] and pair['volume_mm3']>path['threshold_mm3']:
+                hits.append({'static':pair['static'],'moving':pair['moving'],'volume_mm3':pair['volume_mm3']})
+    assert sorted(samples)==list(range(report['samples_executed']))
+    assert all(len(pairs)==len(path['moving'])*len(path['static']) for pairs in seen.values())
+    assert failed==report['failed_pairs']
+    peak=max(sum(p['volume_mm3'] for p in hits) for hits in samples.values())
+    assert abs(peak-report['peak_observed_mm3'])<1e-8
+    first=next((index for index,hits in samples.items() if hits),None)
+    assert (first is None)==(report['first_collision'] is None)
+    if first is not None:
+        assert report['first_collision']['sample_index']==first and report['first_collision']['pairs']==samples[first]
+    if report['status']=='Accepted':
+        assert report['samples_executed']==len(path['offsets_mm']) and not failed and first is None
+
+
+def final_cohort_metrics(directory=FINAL):
+    closing = directory == V5
     rates=read(MIXED/'protocol.json')
-    lock=read(FINAL/'lock.json')
-    cohort=read(FINAL/'admission.json')
+    lock=read(directory/'lock.json')
+    cohort=read(directory/'admission.json')
     for item in lock['files']:
         verify_ref(item)
     controls=read(E1/'protocol.json')
-    folders=[FINAL/'fixture',*sorted((FINAL/'runs').iterdir())]
+    folders=[directory/'fixture',*sorted((directory/'runs').iterdir())]
     selected={}
     by_condition=[]
+    vision_bodies={}
     sum_peak=0.0
-    fixture=read(FINAL/'fixture/result.json')
+    fixture=read(directory/'fixture/result.json')
     assert fixture['passed'] and len(fixture['captured_invalid'])==4
-    assert read(FINAL/'synthetic_occ.json')['status']=='Rejected'
+    assert read(directory/'synthetic_occ.json')['status']=='Rejected'
+    if closing:
+        control=read(directory/'static_fixture/result.json')
+        assert control['passed'] and control['scripted_provider'] and control['scoped_calls']==2
+        for item in control['unchanged']:
+            verify_ref(item)
+        for case,total in ('vise',15),('battery',19):
+            frozen=read(directory/'registries'/f'{case}_instances.json')
+            verify_ref(frozen['source'])
+            actual=[item['id'] for item in read(REPO/frozen['source']['path'])['parts']['parts']]
+            assert actual==frozen['part_instance_ids'] and len(set(actual))==total
     for folder in folders:
         row=read(folder/'result.json')
         if folder.name=='fixture':
@@ -304,12 +357,14 @@ def final_cohort_metrics():
         else:
             for key in ('input','lock'):
                 verify_ref(row[key])
-            registry_path=FINAL/'registries'/f"{row['case']}.json"
+            registry_path=directory/'registries'/f"{row['case']}.json"
             if row['arm']!='B1':
                 verify_ref(row['registry'])
                 assert row['registry']==artifact(registry_path)
-        registry=read(registry_path)['evidence']
+        registered=read(registry_path)
+        registry=registered['evidence']
         exact_list='ALLOWED_EVIDENCE_IDS='+json.dumps(list(registry),ensure_ascii=False,separators=(',',':'))
+        instance_list='PART_INSTANCE_IDS='+json.dumps(list(registered['physical']),ensure_ascii=False,separators=(',',':'))
         stamp='CASE_REGISTRY_SHA256='+digest(registry_path)
         traces=sorted(folder.glob('http/*.json'))
         meters={}
@@ -317,8 +372,12 @@ def final_cohort_metrics():
             trace=read(p); req=trace['request']; model=req['model']
             sender='\n'.join(m['content'] if isinstance(m.get('content'),str) else '\n'.join(b.get('text','') for b in m.get('content',[]) if b['type']=='text') for m in req['messages'])
             assert exact_list in sender and stamp in sender and 'at most 45 edges' in sender and 'at most 5 references per edge' in sender
+            if closing:
+                assert instance_list in sender and '"base_parts"' in sender and '"moving_parts"' in sender
             assert req['temperature']==0 and req['thinking']=={'type':'disabled'}
             assert model==rates['vision' if trace['image_blocks'] else 'text']
+            if trace['image_blocks'] and folder.name!='fixture':
+                vision_bodies.setdefault(row['case'],set()).add(trace['body_sha256'])
             response=trace.get('response',{})
             if response:
                 assert response['model']==model
@@ -335,9 +394,31 @@ def final_cohort_metrics():
         assert meters.keys()==row['meters'].keys()
         assert all(abs(v-row['meters'][model][key])<1e-9 for model,usage in meters.items() for key,v in usage.items())
         sum_peak+=sum(m['peak_usd'] for m in meters.values())
+        if closing:
+            for recovery in folder.rglob('*-recovery.json'):
+                rec=read(recovery)
+                for item in rec['retained_prior']:
+                    verify_ref(item)
+                if rec['passed'] is not None:
+                    assert rec['retained_prior']==rec['unchanged']
+            for binding_path in folder.rglob('binding.json'):
+                binding=read(binding_path)
+                for source in binding['inputs']:
+                    verify_ref(source)
+                candidate_path=binding_path.with_name('candidate.json')
+                if candidate_path.exists():
+                    steps=read(candidate_path)['sequence_steps']
+                    assert len(steps)==len(binding['mapping'])
+                    for step,role in zip(steps,binding['mapping']):
+                        assert step['step_id']==role['id']
+                        for key in ('base_part_ids','moving_part_ids'):
+                            assert role[key]==step['interface_spec'][key] and set(role[key])<=registered['physical'].keys()
         if folder.name=='fixture':
             continue
         assert len(traces)==row['http_attempts']<=controls['request_limit']
+        if closing and row['arm']!='B1':
+            assert read(folder/'model_catalog.json')['status']==200
+            assert len(traces)+1<=controls['request_limit']
         assert sum(model['input'] for model in meters.values())<=controls['input_token_limit']
         assert sum(model['output'] for model in meters.values())<=controls['output_token_limit']
         assert row['feedback_updates']<=controls['l_max']
@@ -351,6 +432,8 @@ def final_cohort_metrics():
             if geometry.get('raw_pairs'):
                 verify_ref(geometry['raw_pairs'])
                 assert geometry['cache_hit'] is False
+                if closing:
+                    verify_final_geometry(geometry)
             evaluated.append(score_plan(plan,row['case']))
         if row['arm']!='B1':
             assert len(row['iterations'])==row['evidence_arrivals']<=row['schema_arrivals']
@@ -369,12 +452,34 @@ def final_cohort_metrics():
                 'input_tokens':nullable_stats([sum(v['input'] for v in r['meters'].values()) for r in attempts]),
                 'output_tokens':nullable_stats([sum(v['output'] for v in r['meters'].values()) for r in attempts]),
                 'repaired_to_whole_scope':sum(int(r['status']=='Accepted' and r['feedback_updates']>0) for r in attempts)})
+            if closing:
+                by_condition[-1]['peak_usd']=nullable_stats([sum(v['peak_usd'] for v in r['meters'].values()) for r in attempts])
+                by_condition[-1]['final_coverage']=nullable_stats([r['iterations'][-1]['coverage']['covered']/
+                    r['iterations'][-1]['coverage']['denominator'] for r in attempts if r['iterations']])
     assert sum_peak<=rates['max_batch_peak_usd']
     pilots=[next(r['run'] for r in selected[(case,'M3')] if r['run']['repeat']==1) for case in ('vise','battery')]
-    observed=all(r['schema_arrivals'] and r['evidence_arrivals'] and r['geometry_arrivals'] for r in pilots)
-    assert cohort['both_native_gates']==observed and cohort['continue']==(observed and cohort['projected_12_peak_usd']<=10)
-    if not cohort['continue']:
-        assert sum(g['actual_n'] for g in by_condition)==2
+    qualifying=[r['case'] for r in pilots if r['schema_arrivals'] and r['evidence_arrivals'] and r['geometry_arrivals']]
+    highest=max(sum(v['peak_usd'] for v in row['meters'].values()) for row in pilots)
+    assert abs(cohort['projected_12_peak_usd']-12*highest)<1e-9
+    if closing:
+        assert set(cohort['complete_native_chain_cases'])==set(qualifying)
+        assert cohort['continue']==(bool(qualifying) and cohort['projected_12_peak_usd']<=10)
+        for case in ('vise','battery'):
+            assert len(selected[(case,'B1')])==3
+            baseline_paths=[directory/'runs'/f'{case}-b1-{repeat:02d}'/'candidate.json' for repeat in (1,2,3)]
+            assert len({digest(path) for path in baseline_paths})==1
+            assert len(vision_bodies.get(case,set()))<=1
+        total=sum(g['actual_n'] for g in by_condition)
+        if cohort['continue']:
+            if total<18:
+                assert any('US$10 batch cap' in r['run'].get('reason','') for records in selected.values() for r in records)
+        else:
+            assert total==8
+    else:
+        observed=len(qualifying)==2
+        assert cohort['both_native_gates']==observed and cohort['continue']==(observed and cohort['projected_12_peak_usd']<=10)
+        if not cohort['continue']:
+            assert sum(g['actual_n'] for g in by_condition)==2
     return {'conditions':by_condition,'admission':cohort,'synthetic':fixture,'peak_usd':sum_peak,'offpeak_usd':sum_peak/2}
 
 
@@ -396,10 +501,11 @@ def metrics():
             assert not SENSITIVE.search(path.read_text(encoding='utf-8-sig')), relative.as_posix()
         files.append(artifact(path))
     e2, e3 = offline_metrics()
-    return {'baseline': BASE, 'branch': 'exp/2026-12-aei-experiments', 'delivery': 'mixed_v4_closing_cohort',
+    return {'baseline': BASE, 'branch': 'exp/2026-12-aei-experiments', 'delivery': 'mixed_v5_closing_cohort',
             'e1': {'states_by_condition': groups, 'usage': result_dict(tokens), 'offpeak_peak_usd': [cost, 2 * cost],
                    'successive_request_counts': {'http_200': 10, 'length_truncations': 4, 'complete_subagent_responses': 6}},
             'e1_segmented': continued_metrics(), 'e1_mixed': mixed_metrics(), 'e1_final':final_cohort_metrics(),
+            'e1_mixed_v5':final_cohort_metrics(V5),
             'e2': e2, 'e2_corrected': corrected_metrics(), 'e3': e3,
             'e4': {'status': 'executed', 'fixed_reference_items': len(a4['fixed_items']),
                    'cad_pair_counts': dict(Counter(row['case'] for row in a4['cad_pair_crosswalk'])),
@@ -431,7 +537,7 @@ def main():
         manifest.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     else:
         assert read(manifest) == data
-        print(f"Verified four E1 protocol cohorts, both E2 batches, E3 measurements, E4 blind review and {len(data['artifacts'])} artifact hashes")
+        print(f"Verified five E1 protocol cohorts, both E2 batches, E3 measurements, E4 blind review and {len(data['artifacts'])} artifact hashes")
 
 
 if __name__ == '__main__':

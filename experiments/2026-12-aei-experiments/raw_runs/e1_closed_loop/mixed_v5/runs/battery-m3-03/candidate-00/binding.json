@@ -1,0 +1,81 @@
+{
+  "mapping": [
+    {
+      "id": "S1",
+      "base_part_ids": [],
+      "moving_part_ids": []
+    },
+    {
+      "id": "S2",
+      "base_part_ids": [],
+      "moving_part_ids": []
+    },
+    {
+      "id": "S3",
+      "base_part_ids": [],
+      "moving_part_ids": []
+    },
+    {
+      "id": "S4",
+      "base_part_ids": [],
+      "moving_part_ids": []
+    },
+    {
+      "id": "S5",
+      "base_part_ids": [],
+      "moving_part_ids": []
+    },
+    {
+      "id": "S6",
+      "base_part_ids": [],
+      "moving_part_ids": []
+    },
+    {
+      "id": "S7",
+      "base_part_ids": [],
+      "moving_part_ids": []
+    },
+    {
+      "id": "S8",
+      "base_part_ids": [],
+      "moving_part_ids": []
+    },
+    {
+      "id": "S9",
+      "base_part_ids": [],
+      "moving_part_ids": []
+    },
+    {
+      "id": "S10",
+      "base_part_ids": [],
+      "moving_part_ids": []
+    },
+    {
+      "id": "S11",
+      "base_part_ids": [],
+      "moving_part_ids": []
+    },
+    {
+      "id": "S12",
+      "base_part_ids": [],
+      "moving_part_ids": []
+    }
+  ],
+  "inputs": [
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/battery-m3-03/candidate-00/planning_skeleton.json",
+      "sha256": "268695aca819a3612934035a8123c3b6e145e007e14f21aa3230fda8088e4f97",
+      "bytes": 5179
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/battery-m3-03/candidate-00/planning_segment_1.json",
+      "sha256": "4ddf98883e99bf26189a0576b0cacea1768f92beaf3d9dc9d880e3c1ebfe6b1a",
+      "bytes": 2621
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/battery-m3-03/candidate-00/planning_segment_2.json",
+      "sha256": "e59921dfb1a930ef97f98ac0fc4db1251eeb71ba4a605c714783149f5b8afcfe",
+      "bytes": 3468
+    }
+  ]
+}

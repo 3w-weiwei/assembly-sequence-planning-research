@@ -1,0 +1,2814 @@
+{
+  "schema_version": "step-to-process/assembly-plan/v1",
+  "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+  "model_summary": "",
+  "part_analyses": [
+    {
+      "part_id": "node-10",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-11",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-12",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-13",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-14",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-15",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-16",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-17",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-18",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-19",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-20",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-21",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-3",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-4",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-5",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-6",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-7",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-8",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-9",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    }
+  ],
+  "evidence_trace": [
+    {
+      "evidence_id": "CAD",
+      "source_tool": "pfa_frozen_cad",
+      "evidence_level": "L1_geometry_fact",
+      "summary": "Frozen CAD model and part inventory",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": "Frozen CAD model and part inventory",
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "作业指导书.html#text=12",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=12",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": "作业指导书.html#text=12",
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "作业指导书.html#text=18",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=18",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": "作业指导书.html#text=18",
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "作业指导书.html#text=24",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=24",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": "作业指导书.html#text=24",
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "作业指导书.html#text=30",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=30",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": "作业指导书.html#text=30",
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "作业指导书.html#text=36",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=36",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": "作业指导书.html#text=36",
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "作业指导书.html#text=42",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=42",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": "作业指导书.html#text=42",
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "作业指导书.html#text=48",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=48",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": "作业指导书.html#text=48",
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "作业指导书.html#text=54",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=54",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": "作业指导书.html#text=54",
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "作业指导书.html#text=60",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=60",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": "作业指导书.html#text=60",
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "作业指导书.html#text=66",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=66",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": "作业指导书.html#text=66",
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "作业指导书.html#text=72",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=72",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": "作业指导书.html#text=72",
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "作业指导书.html#text=78",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=78",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": "作业指导书.html#text=78",
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "工艺文档.pdf#page=1",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "工艺文档.pdf#page=1",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": "工艺文档.pdf#page=1",
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "工艺文档.pdf#page=2",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "工艺文档.pdf#page=2",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": "工艺文档.pdf#page=2",
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "工艺文档.pdf#page=3",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "工艺文档.pdf#page=3",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": "工艺文档.pdf#page=3",
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    }
+  ],
+  "knowledge_retrievals": [],
+  "constraint_dag": {
+    "nodes": [
+      {
+        "node_id": "S1",
+        "label": "电芯上料",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S2",
+        "label": "电芯等离子清洗",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S3",
+        "label": "电芯涂胶",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S4",
+        "label": "电芯堆叠组装",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S5",
+        "label": "端板/绝缘板堆叠",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S6",
+        "label": "端板与侧板焊接",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S7",
+        "label": "焊缝清理",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S8",
+        "label": "模组低压绝缘检测",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S9",
+        "label": "底板组装",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S10",
+        "label": "线束隔离板组装",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S11",
+        "label": "模组EOL测试",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S12",
+        "label": "模组下线",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "E1",
+        "source": "S1",
+        "target": "S2",
+        "dependency_type": "process_precedence",
+        "rationale": "Documented sequential process step",
+        "evidence_ids": [
+          "作业指导书.html#text=12",
+          "工艺文档.pdf#page=1"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "E2",
+        "source": "S2",
+        "target": "S3",
+        "dependency_type": "process_precedence",
+        "rationale": "Documented sequential process step",
+        "evidence_ids": [
+          "作业指导书.html#text=18",
+          "工艺文档.pdf#page=1"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "E3",
+        "source": "S3",
+        "target": "S4",
+        "dependency_type": "process_precedence",
+        "rationale": "Documented sequential process step",
+        "evidence_ids": [
+          "作业指导书.html#text=24",
+          "工艺文档.pdf#page=1"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "E4",
+        "source": "S4",
+        "target": "S5",
+        "dependency_type": "process_precedence",
+        "rationale": "Documented sequential process step",
+        "evidence_ids": [
+          "作业指导书.html#text=30",
+          "工艺文档.pdf#page=1"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "E5",
+        "source": "S5",
+        "target": "S6",
+        "dependency_type": "process_precedence",
+        "rationale": "Documented sequential process step",
+        "evidence_ids": [
+          "作业指导书.html#text=36",
+          "工艺文档.pdf#page=2"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "E6",
+        "source": "S6",
+        "target": "S7",
+        "dependency_type": "process_precedence",
+        "rationale": "Documented sequential process step",
+        "evidence_ids": [
+          "作业指导书.html#text=42",
+          "工艺文档.pdf#page=2"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "E7",
+        "source": "S7",
+        "target": "S8",
+        "dependency_type": "process_precedence",
+        "rationale": "Documented sequential process step",
+        "evidence_ids": [
+          "作业指导书.html#text=48",
+          "工艺文档.pdf#page=2"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "E8",
+        "source": "S8",
+        "target": "S9",
+        "dependency_type": "process_precedence",
+        "rationale": "Documented sequential process step",
+        "evidence_ids": [
+          "作业指导书.html#text=54",
+          "工艺文档.pdf#page=2"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "E9",
+        "source": "S9",
+        "target": "S10",
+        "dependency_type": "process_precedence",
+        "rationale": "Documented sequential process step",
+        "evidence_ids": [
+          "作业指导书.html#text=60",
+          "工艺文档.pdf#page=3"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "E10",
+        "source": "S10",
+        "target": "S11",
+        "dependency_type": "process_precedence",
+        "rationale": "Documented sequential process step",
+        "evidence_ids": [
+          "作业指导书.html#text=66",
+          "工艺文档.pdf#page=3"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "E11",
+        "source": "S11",
+        "target": "S12",
+        "dependency_type": "process_precedence",
+        "rationale": "Documented sequential process step",
+        "evidence_ids": [
+          "作业指导书.html#text=72",
+          "工艺文档.pdf#page=3"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      }
+    ],
+    "unresolved_cycles": []
+  },
+  "sequence_steps": [
+    {
+      "step_id": "S1",
+      "label": "电芯上料",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "loading",
+      "operation": "电芯上料：机器人从输送机夹取电芯放置到回转工作台",
+      "interface_spec": {
+        "process_primitive": "loading",
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=12",
+            "工艺文档.pdf#page=1"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [],
+        "moving_part_ids": [
+          "node-3"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": null,
+        "verification_need": [],
+        "evidence_ids": [
+          "作业指导书.html#text=12",
+          "工艺文档.pdf#page=1"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [
+        "Step process intent does not meet tau=L2_or_LKG."
+      ],
+      "confidence": "Unknown"
+    },
+    {
+      "step_id": "S2",
+      "label": "电芯等离子清洗",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "plasma_cleaning",
+      "operation": "电芯等离子清洗：机器人对电芯正反两面进行等离子清洗",
+      "interface_spec": {
+        "process_primitive": "plasma_cleaning",
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=18",
+            "工艺文档.pdf#page=1"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [],
+        "moving_part_ids": [
+          "node-3"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": null,
+        "verification_need": [],
+        "evidence_ids": [
+          "作业指导书.html#text=18",
+          "工艺文档.pdf#page=1"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [
+        "Step process intent does not meet tau=L2_or_LKG."
+      ],
+      "confidence": "Unknown"
+    },
+    {
+      "step_id": "S3",
+      "label": "电芯涂胶",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "adhesive_application",
+      "operation": "电芯涂胶：机器人涂胶头沿方形轨迹在电芯表面涂胶",
+      "interface_spec": {
+        "process_primitive": "adhesive_application",
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=24",
+            "工艺文档.pdf#page=1"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [],
+        "moving_part_ids": [
+          "node-3"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": null,
+        "verification_need": [],
+        "evidence_ids": [
+          "作业指导书.html#text=24",
+          "工艺文档.pdf#page=1"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [
+        "Step process intent does not meet tau=L2_or_LKG."
+      ],
+      "confidence": "Unknown"
+    },
+    {
+      "step_id": "S4",
+      "label": "电芯堆叠组装",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "stacking",
+      "operation": "电芯堆叠组装：协作机器人将涂胶电芯堆叠至半成品模组",
+      "interface_spec": {
+        "process_primitive": "stacking",
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=30",
+            "工艺文档.pdf#page=1"
+          ],
+          "B_M": [
+            "CAD"
+          ],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "node-3"
+        ],
+        "moving_part_ids": [
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "planar_mating",
+        "verification_need": [],
+        "evidence_ids": [
+          "CAD",
+          "作业指导书.html#text=30",
+          "工艺文档.pdf#page=1"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [
+        "Step process intent does not meet tau=L2_or_LKG."
+      ],
+      "confidence": "Unknown"
+    },
+    {
+      "step_id": "S5",
+      "label": "端板/绝缘板堆叠",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "stacking",
+      "operation": "端板/绝缘板堆叠：机器人依次夹取绝缘板和端板，清洗涂胶后堆叠至模组两端",
+      "interface_spec": {
+        "process_primitive": "stacking",
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=36",
+            "工艺文档.pdf#page=1"
+          ],
+          "B_M": [
+            "CAD"
+          ],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13"
+        ],
+        "moving_part_ids": [
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "planar_mating",
+        "verification_need": [],
+        "evidence_ids": [
+          "CAD",
+          "作业指导书.html#text=36",
+          "工艺文档.pdf#page=1"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [
+        "Step process intent does not meet tau=L2_or_LKG."
+      ],
+      "confidence": "Unknown"
+    },
+    {
+      "step_id": "S6",
+      "label": "端板与侧板焊接",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "welding",
+      "operation": "端板与侧板焊接：气动推杆夹紧，上料机器人吸取侧板贴合，焊接机器人完成焊接",
+      "interface_spec": {
+        "process_primitive": "welding",
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=42",
+            "工艺文档.pdf#page=2"
+          ],
+          "B_M": [
+            "CAD"
+          ],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17"
+        ],
+        "moving_part_ids": [
+          "node-18",
+          "node-19"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "planar_mating",
+        "verification_need": [],
+        "evidence_ids": [
+          "CAD",
+          "作业指导书.html#text=42",
+          "工艺文档.pdf#page=2"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [
+        "Step process intent does not meet tau=L2_or_LKG."
+      ],
+      "confidence": "Unknown"
+    },
+    {
+      "step_id": "S7",
+      "label": "焊缝清理",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "weld_cleaning",
+      "operation": "机器人夹持模组，使焊缝通过高速旋转的砂轮表面进行清理",
+      "interface_spec": {
+        "process_primitive": "weld_cleaning",
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=48",
+            "工艺文档.pdf#page=2"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19"
+        ],
+        "moving_part_ids": [],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": null,
+        "verification_need": [],
+        "evidence_ids": [
+          "作业指导书.html#text=48",
+          "工艺文档.pdf#page=2"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [
+        "Step process intent does not meet tau=L2_or_LKG."
+      ],
+      "confidence": "Unknown"
+    },
+    {
+      "step_id": "S8",
+      "label": "模组低压绝缘检测",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "low_voltage_inspection",
+      "operation": "检测模组绝缘电阻和强度，机器人将模组侧板朝下放置检测",
+      "interface_spec": {
+        "process_primitive": "low_voltage_inspection",
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=54",
+            "工艺文档.pdf#page=2"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19"
+        ],
+        "moving_part_ids": [],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": null,
+        "verification_need": [],
+        "evidence_ids": [
+          "作业指导书.html#text=54",
+          "工艺文档.pdf#page=2"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [
+        "Step process intent does not meet tau=L2_or_LKG."
+      ],
+      "confidence": "Unknown"
+    },
+    {
+      "step_id": "S9",
+      "label": "底板组装",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "adhesive_application",
+      "operation": "底板清洗涂胶后放入压合装置，与模组压合组装",
+      "interface_spec": {
+        "process_primitive": "adhesive_application",
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=60",
+            "工艺文档.pdf#page=2"
+          ],
+          "B_M": [
+            "CAD"
+          ],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19"
+        ],
+        "moving_part_ids": [
+          "node-20"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "planar_mating",
+        "verification_need": [],
+        "evidence_ids": [
+          "CAD",
+          "作业指导书.html#text=60",
+          "工艺文档.pdf#page=2"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [
+        "Step process intent does not meet tau=L2_or_LKG."
+      ],
+      "confidence": "Unknown"
+    },
+    {
+      "step_id": "S10",
+      "label": "线束隔离板组装",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "laser_welding",
+      "operation": "视觉定位，上料机器人放置隔离板，激光焊接机器人完成焊接",
+      "interface_spec": {
+        "process_primitive": "laser_welding",
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=66",
+            "工艺文档.pdf#page=3"
+          ],
+          "B_M": [
+            "CAD"
+          ],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19",
+          "node-20"
+        ],
+        "moving_part_ids": [
+          "node-21"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "planar_mating",
+        "verification_need": [],
+        "evidence_ids": [
+          "CAD",
+          "作业指导书.html#text=66",
+          "工艺文档.pdf#page=3"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [
+        "Step process intent does not meet tau=L2_or_LKG."
+      ],
+      "confidence": "Unknown"
+    },
+    {
+      "step_id": "S11",
+      "label": "模组EOL测试",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "eol_testing",
+      "operation": "对成品模组进行电气、安全和机械性能的终检",
+      "interface_spec": {
+        "process_primitive": "eol_testing",
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=72",
+            "工艺文档.pdf#page=3"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19",
+          "node-20",
+          "node-21"
+        ],
+        "moving_part_ids": [],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": null,
+        "verification_need": [],
+        "evidence_ids": [
+          "作业指导书.html#text=72",
+          "工艺文档.pdf#page=3"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [
+        "Step process intent does not meet tau=L2_or_LKG."
+      ],
+      "confidence": "Unknown"
+    },
+    {
+      "step_id": "S12",
+      "label": "模组下线",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "unloading",
+      "operation": "成品模组放置到滚筒输送机上完成下料",
+      "interface_spec": {
+        "process_primitive": "unloading",
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=78",
+            "工艺文档.pdf#page=3"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19",
+          "node-20",
+          "node-21"
+        ],
+        "moving_part_ids": [],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": null,
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": null,
+        "verification_need": [],
+        "evidence_ids": [
+          "作业指导书.html#text=78",
+          "工艺文档.pdf#page=3"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [
+        "Step process intent does not meet tau=L2_or_LKG."
+      ],
+      "confidence": "Unknown"
+    }
+  ],
+  "subassemblies": [],
+  "open_risks": [
+    {
+      "risk_id": "risk-S1-1",
+      "description": "Step process intent does not meet tau=L2_or_LKG.",
+      "affected_parts": [],
+      "affected_steps": [
+        "S1"
+      ],
+      "evidence_ids": [
+        "作业指导书.html#text=12",
+        "工艺文档.pdf#page=1"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Check missing evidence before manufacturing use."
+    },
+    {
+      "risk_id": "risk-S2-2",
+      "description": "Step process intent does not meet tau=L2_or_LKG.",
+      "affected_parts": [],
+      "affected_steps": [
+        "S2"
+      ],
+      "evidence_ids": [
+        "作业指导书.html#text=18",
+        "工艺文档.pdf#page=1"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Check missing evidence before manufacturing use."
+    },
+    {
+      "risk_id": "risk-S3-3",
+      "description": "Step process intent does not meet tau=L2_or_LKG.",
+      "affected_parts": [],
+      "affected_steps": [
+        "S3"
+      ],
+      "evidence_ids": [
+        "作业指导书.html#text=24",
+        "工艺文档.pdf#page=1"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Check missing evidence before manufacturing use."
+    },
+    {
+      "risk_id": "risk-S4-4",
+      "description": "Step process intent does not meet tau=L2_or_LKG.",
+      "affected_parts": [],
+      "affected_steps": [
+        "S4"
+      ],
+      "evidence_ids": [
+        "CAD",
+        "作业指导书.html#text=30",
+        "工艺文档.pdf#page=1"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Check missing evidence before manufacturing use."
+    },
+    {
+      "risk_id": "risk-S5-5",
+      "description": "Step process intent does not meet tau=L2_or_LKG.",
+      "affected_parts": [],
+      "affected_steps": [
+        "S5"
+      ],
+      "evidence_ids": [
+        "CAD",
+        "作业指导书.html#text=36",
+        "工艺文档.pdf#page=1"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Check missing evidence before manufacturing use."
+    },
+    {
+      "risk_id": "risk-S6-6",
+      "description": "Step process intent does not meet tau=L2_or_LKG.",
+      "affected_parts": [],
+      "affected_steps": [
+        "S6"
+      ],
+      "evidence_ids": [
+        "CAD",
+        "作业指导书.html#text=42",
+        "工艺文档.pdf#page=2"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Check missing evidence before manufacturing use."
+    },
+    {
+      "risk_id": "risk-S7-7",
+      "description": "Step process intent does not meet tau=L2_or_LKG.",
+      "affected_parts": [],
+      "affected_steps": [
+        "S7"
+      ],
+      "evidence_ids": [
+        "作业指导书.html#text=48",
+        "工艺文档.pdf#page=2"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Check missing evidence before manufacturing use."
+    },
+    {
+      "risk_id": "risk-S8-8",
+      "description": "Step process intent does not meet tau=L2_or_LKG.",
+      "affected_parts": [],
+      "affected_steps": [
+        "S8"
+      ],
+      "evidence_ids": [
+        "作业指导书.html#text=54",
+        "工艺文档.pdf#page=2"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Check missing evidence before manufacturing use."
+    },
+    {
+      "risk_id": "risk-S9-9",
+      "description": "Step process intent does not meet tau=L2_or_LKG.",
+      "affected_parts": [],
+      "affected_steps": [
+        "S9"
+      ],
+      "evidence_ids": [
+        "CAD",
+        "作业指导书.html#text=60",
+        "工艺文档.pdf#page=2"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Check missing evidence before manufacturing use."
+    },
+    {
+      "risk_id": "risk-S10-10",
+      "description": "Step process intent does not meet tau=L2_or_LKG.",
+      "affected_parts": [],
+      "affected_steps": [
+        "S10"
+      ],
+      "evidence_ids": [
+        "CAD",
+        "作业指导书.html#text=66",
+        "工艺文档.pdf#page=3"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Check missing evidence before manufacturing use."
+    },
+    {
+      "risk_id": "risk-S11-11",
+      "description": "Step process intent does not meet tau=L2_or_LKG.",
+      "affected_parts": [],
+      "affected_steps": [
+        "S11"
+      ],
+      "evidence_ids": [
+        "作业指导书.html#text=72",
+        "工艺文档.pdf#page=3"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Check missing evidence before manufacturing use."
+    },
+    {
+      "risk_id": "risk-S12-12",
+      "description": "Step process intent does not meet tau=L2_or_LKG.",
+      "affected_parts": [],
+      "affected_steps": [
+        "S12"
+      ],
+      "evidence_ids": [
+        "作业指导书.html#text=78",
+        "工艺文档.pdf#page=3"
+      ],
+      "severity": "Medium",
+      "recommended_review": "Check missing evidence before manufacturing use."
+    }
+  ],
+  "knowledge_gaps": [
+    {
+      "gap_id": "G1",
+      "target": "S1",
+      "reason": "Base parts for cell loading are not explicitly identified; workstation fixtures are not physical part IDs.",
+      "current_best_level": null,
+      "evidence_ids": [],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "G2",
+      "target": "S2",
+      "reason": "Base parts for plasma cleaning are not explicitly identified; workstation fixtures are not physical part IDs.",
+      "current_best_level": null,
+      "evidence_ids": [],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "G3",
+      "target": "S3",
+      "reason": "Base parts for adhesive dispensing are not explicitly identified; workstation fixtures are not physical part IDs.",
+      "current_best_level": null,
+      "evidence_ids": [],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "G4",
+      "target": "S4",
+      "reason": "Moving parts for stacking are inferred from CAD stack order but not explicitly confirmed by process text.",
+      "current_best_level": null,
+      "evidence_ids": [],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "G5",
+      "target": "S5",
+      "reason": "Moving parts for end plate/insulation board stacking are inferred from CAD and process text but exact instance assignment is uncertain.",
+      "current_best_level": null,
+      "evidence_ids": [],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "G6",
+      "target": "S6",
+      "reason": "Moving parts for side plate welding are inferred from CAD and process text but exact instance assignment is uncertain.",
+      "current_best_level": null,
+      "evidence_ids": [],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "G7",
+      "target": "S7",
+      "reason": "No physical part is moved during weld cleaning; the module is handled by a robot but not installed.",
+      "current_best_level": null,
+      "evidence_ids": [],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "G8",
+      "target": "S8",
+      "reason": "No physical part is moved during insulation testing; the module is handled by a robot but not installed.",
+      "current_best_level": null,
+      "evidence_ids": [],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "G9",
+      "target": "S9",
+      "reason": "Moving part for bottom plate assembly is inferred from CAD and process text but exact instance assignment is uncertain.",
+      "current_best_level": null,
+      "evidence_ids": [],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "G10",
+      "target": "S10",
+      "reason": "Moving part for wire harness isolation board assembly is inferred from CAD and process text but exact instance assignment is uncertain.",
+      "current_best_level": null,
+      "evidence_ids": [],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "G11",
+      "target": "S11",
+      "reason": "No physical part is moved during EOL testing; the module is handled by a robot but not installed.",
+      "current_best_level": null,
+      "evidence_ids": [],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "G12",
+      "target": "S12",
+      "reason": "No physical part is moved during unloading; the module is handled by a robot but not installed.",
+      "current_best_level": null,
+      "evidence_ids": [],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "G13",
+      "target": "plan",
+      "reason": "Missing support for the proposed relation",
+      "current_best_level": null,
+      "evidence_ids": [],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-step-S1-1",
+      "target": "S1",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "作业指导书.html#text=12",
+        "工艺文档.pdf#page=1"
+      ],
+      "affected_parts": [],
+      "affected_steps": [
+        "S1"
+      ],
+      "missing_evidence": [
+        "valid L2 visual artifact",
+        "L_KG traceable triple",
+        "L1 geometry support"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-step-S2-2",
+      "target": "S2",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "作业指导书.html#text=18",
+        "工艺文档.pdf#page=1"
+      ],
+      "affected_parts": [],
+      "affected_steps": [
+        "S2"
+      ],
+      "missing_evidence": [
+        "valid L2 visual artifact",
+        "L_KG traceable triple",
+        "L1 geometry support"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-step-S3-3",
+      "target": "S3",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "作业指导书.html#text=24",
+        "工艺文档.pdf#page=1"
+      ],
+      "affected_parts": [],
+      "affected_steps": [
+        "S3"
+      ],
+      "missing_evidence": [
+        "valid L2 visual artifact",
+        "L_KG traceable triple",
+        "L1 geometry support"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-step-S4-4",
+      "target": "S4",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "CAD",
+        "作业指导书.html#text=30",
+        "工艺文档.pdf#page=1"
+      ],
+      "affected_parts": [],
+      "affected_steps": [
+        "S4"
+      ],
+      "missing_evidence": [
+        "valid L2 visual artifact",
+        "L_KG traceable triple",
+        "L1 geometry support"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-step-S5-5",
+      "target": "S5",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "CAD",
+        "作业指导书.html#text=36",
+        "工艺文档.pdf#page=1"
+      ],
+      "affected_parts": [],
+      "affected_steps": [
+        "S5"
+      ],
+      "missing_evidence": [
+        "valid L2 visual artifact",
+        "L_KG traceable triple",
+        "L1 geometry support"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-step-S6-6",
+      "target": "S6",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "CAD",
+        "作业指导书.html#text=42",
+        "工艺文档.pdf#page=2"
+      ],
+      "affected_parts": [],
+      "affected_steps": [
+        "S6"
+      ],
+      "missing_evidence": [
+        "valid L2 visual artifact",
+        "L_KG traceable triple",
+        "L1 geometry support"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-step-S7-7",
+      "target": "S7",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "作业指导书.html#text=48",
+        "工艺文档.pdf#page=2"
+      ],
+      "affected_parts": [],
+      "affected_steps": [
+        "S7"
+      ],
+      "missing_evidence": [
+        "valid L2 visual artifact",
+        "L_KG traceable triple",
+        "L1 geometry support"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-step-S8-8",
+      "target": "S8",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "作业指导书.html#text=54",
+        "工艺文档.pdf#page=2"
+      ],
+      "affected_parts": [],
+      "affected_steps": [
+        "S8"
+      ],
+      "missing_evidence": [
+        "valid L2 visual artifact",
+        "L_KG traceable triple",
+        "L1 geometry support"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-step-S9-9",
+      "target": "S9",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "CAD",
+        "作业指导书.html#text=60",
+        "工艺文档.pdf#page=2"
+      ],
+      "affected_parts": [],
+      "affected_steps": [
+        "S9"
+      ],
+      "missing_evidence": [
+        "valid L2 visual artifact",
+        "L_KG traceable triple",
+        "L1 geometry support"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-step-S10-10",
+      "target": "S10",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "CAD",
+        "作业指导书.html#text=66",
+        "工艺文档.pdf#page=3"
+      ],
+      "affected_parts": [],
+      "affected_steps": [
+        "S10"
+      ],
+      "missing_evidence": [
+        "valid L2 visual artifact",
+        "L_KG traceable triple",
+        "L1 geometry support"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-step-S11-11",
+      "target": "S11",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "作业指导书.html#text=72",
+        "工艺文档.pdf#page=3"
+      ],
+      "affected_parts": [],
+      "affected_steps": [
+        "S11"
+      ],
+      "missing_evidence": [
+        "valid L2 visual artifact",
+        "L_KG traceable triple",
+        "L1 geometry support"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "gap-step-S12-12",
+      "target": "S12",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "current_best_level": null,
+      "evidence_ids": [
+        "作业指导书.html#text=78",
+        "工艺文档.pdf#page=3"
+      ],
+      "affected_parts": [],
+      "affected_steps": [
+        "S12"
+      ],
+      "missing_evidence": [
+        "valid L2 visual artifact",
+        "L_KG traceable triple",
+        "L1 geometry support"
+      ],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    }
+  ],
+  "global_assumptions": [],
+  "human_review_items": [],
+  "metadata": {
+    "evidence_gate": {
+      "tau": "L2_or_LKG",
+      "Kmax": 2,
+      "q_min": 0.65,
+      "valid": false,
+      "issue_count": 12
+    }
+  }
+}

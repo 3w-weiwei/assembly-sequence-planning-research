@@ -1,0 +1,59 @@
+{
+  "stage": "planning_segment_1",
+  "attempt_in_call": 1,
+  "request": {
+    "model": "deepseek-v4-pro",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "max_tokens": 4000,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Synthetic: place a block, insert the pin, then mount a cap. D1 documents the order.\nEmit direct predecessor edges only. Remove transitively implied order before emitting the skeleton. Do not repeat an ordered endpoint pair; if multiple claims disagree on strength or meaning, preserve the disagreement as a gap instead of duplicating the edge. Hard and soft retain their usual meaning. Use at most 45 edges for the entire skeleton and at most 5 references per edge. Minimal legal edge format: {\"a\":\"S1\",\"b\":\"S2\",\"strength\":\"soft\",\"relation\":\"process_precedence\",\"rule\":null,\"why\":\"Order needs independent confirmation\",\"refs\":[]}. This format example makes no claim about this case. If support is unavailable, use an empty refs list and report a gap of the form {\"target\":\"plan\",\"reason\":\"Missing support for the proposed relation\"}; do not invent a hard edge or a source.\nCopy only exact, case-sensitive evidence_id strings from the JSON case registry below. Listed kg-* IDs may be used; unlisted kg-* IDs, joined document locators, numeric aliases and synthesized identifiers may not be used. Do not cite a range or join two IDs into one string. Use separate exact strings, or [] when no source supports the field. Maximum 5 citations per edge or per attribute field. Preserve unresolved factual conflicts and critical knowledge gaps. Use null for unsupported attributes where the contract permits it. Part IDs must be the physical IDs listed for this case, including their punctuation.\nCASE_REGISTRY_SHA256=dda5b2483cedcba0f91a8e68f8383478df16003a653408fffab87b7dca096f59\nALLOWED_EVIDENCE_IDS=[\"D1\"]\nALLOWED_PHYSICAL_IDS={\"part-A\":\"plain block\",\"part-B\":\"plain pin\",\"part-C\":\"plain cap\"}\nPART_INSTANCE_IDS=[\"part-A\",\"part-B\",\"part-C\"]\nUse verbatim exact CAD instance IDs from the case enum. Put physical parts into the skeleton moving and base arrays when grounded. Attribute rows must explicitly repeat those bindings as moving_parts and base_parts. Canonical mapping follows the checked binding; no inferred aliases or post-hoc IDs. Mark unresolved assignments as gaps and leave them empty; do not invent parts for nonassembly operations.\nSkeleton role field schema: {\"base\":{\"type\":\"array\",\"uniqueItems\":true,\"items\":{\"type\":\"string\",\"enum\":[\"part-A\",\"part-B\",\"part-C\"]}},\"moving\":{\"type\":\"array\",\"uniqueItems\":true,\"items\":{\"type\":\"string\",\"enum\":[\"part-A\",\"part-B\",\"part-C\"]}}}\nAttribute role field schema: {\"base_parts\":{\"type\":\"array\",\"uniqueItems\":true,\"items\":{\"type\":\"string\",\"enum\":[\"part-A\",\"part-B\",\"part-C\"]}},\"moving_parts\":{\"type\":\"array\",\"uniqueItems\":true,\"items\":{\"type\":\"string\",\"enum\":[\"part-A\",\"part-B\",\"part-C\"]}}}\nShape only: for a step whose frozen skeleton base is [example-base] and moving is [example-move], echo base_parts and moving_parts in its attribute row. Example strings are documentation and are never valid case IDs."
+      },
+      {
+        "role": "user",
+        "content": "Return exactly one JSON with version and rows. For every supplied step ID in order, a row contains id, prim, operation, mate, direction, pose, gamma, refs. prim is an allowed enum. mate, pose, gamma are short strings or null; direction is an assembly approach vector of three numbers in [-1,1] or null. Use null when unsupported. operation is a short description. refs is an object with exactly prim,B_M,F,Theta,Gamma mapping to arrays of at most five registered IDs. Do not modify skeleton steps, edges, or roles. Do not claim a gate ran. Length <=240 per string. Output compact JSON. In addition each row MUST contain base_parts and moving_parts arrays copied verbatim from this accepted skeleton. The new role fields are required. \nEmit direct predecessor edges only. Remove transitively implied order before emitting the skeleton. Do not repeat an ordered endpoint pair; if multiple claims disagree on strength or meaning, preserve the disagreement as a gap instead of duplicating the edge. Hard and soft retain their usual meaning. Use at most 45 edges for the entire skeleton and at most 5 references per edge. Minimal legal edge format: {\"a\":\"S1\",\"b\":\"S2\",\"strength\":\"soft\",\"relation\":\"process_precedence\",\"rule\":null,\"why\":\"Order needs independent confirmation\",\"refs\":[]}. This format example makes no claim about this case. If support is unavailable, use an empty refs list and report a gap of the form {\"target\":\"plan\",\"reason\":\"Missing support for the proposed relation\"}; do not invent a hard edge or a source.\nCopy only exact, case-sensitive evidence_id strings from the JSON case registry below. Listed kg-* IDs may be used; unlisted kg-* IDs, joined document locators, numeric aliases and synthesized identifiers may not be used. Do not cite a range or join two IDs into one string. Use separate exact strings, or [] when no source supports the field. Maximum 5 citations per edge or per attribute field. Preserve unresolved factual conflicts and critical knowledge gaps. Use null for unsupported attributes where the contract permits it. Part IDs must be the physical IDs listed for this case, including their punctuation.\nCASE_REGISTRY_SHA256=dda5b2483cedcba0f91a8e68f8383478df16003a653408fffab87b7dca096f59\nALLOWED_EVIDENCE_IDS=[\"D1\"]\nALLOWED_PHYSICAL_IDS={\"part-A\":\"plain block\",\"part-B\":\"plain pin\",\"part-C\":\"plain cap\"}\nPART_INSTANCE_IDS=[\"part-A\",\"part-B\",\"part-C\"]\nUse verbatim exact CAD instance IDs from the case enum. Put physical parts into the skeleton moving and base arrays when grounded. Attribute rows must explicitly repeat those bindings as moving_parts and base_parts. Canonical mapping follows the checked binding; no inferred aliases or post-hoc IDs. Mark unresolved assignments as gaps and leave them empty; do not invent parts for nonassembly operations.\nSkeleton role field schema: {\"base\":{\"type\":\"array\",\"uniqueItems\":true,\"items\":{\"type\":\"string\",\"enum\":[\"part-A\",\"part-B\",\"part-C\"]}},\"moving\":{\"type\":\"array\",\"uniqueItems\":true,\"items\":{\"type\":\"string\",\"enum\":[\"part-A\",\"part-B\",\"part-C\"]}}}\nAttribute role field schema: {\"base_parts\":{\"type\":\"array\",\"uniqueItems\":true,\"items\":{\"type\":\"string\",\"enum\":[\"part-A\",\"part-B\",\"part-C\"]}},\"moving_parts\":{\"type\":\"array\",\"uniqueItems\":true,\"items\":{\"type\":\"string\",\"enum\":[\"part-A\",\"part-B\",\"part-C\"]}}}\nShape only: for a step whose frozen skeleton base is [example-base] and moving is [example-move], echo base_parts and moving_parts in its attribute row. Example strings are documentation and are never valid case IDs.\nVersion aei-segments/v2\nAccepted skeleton: {\"version\":\"aei-segments/v2\",\"steps\":[{\"id\":\"S1\",\"label\":\"Place block\",\"moving\":[\"part-A\"],\"base\":[]},{\"id\":\"S2\",\"label\":\"Insert pin into block\",\"moving\":[\"part-B\"],\"base\":[\"part-A\"]},{\"id\":\"S3\",\"label\":\"Mount cap onto pin\",\"moving\":[\"part-C\"],\"base\":[\"part-A\",\"part-B\"]}],\"edges\":[{\"a\":\"S1\",\"b\":\"S2\",\"strength\":\"hard\",\"relation\":\"process_precedence\",\"rule\":null,\"why\":\"Pin insertion requires block placed first\",\"refs\":[\"D1\"]},{\"a\":\"S2\",\"b\":\"S3\",\"strength\":\"hard\",\"relation\":\"process_precedence\",\"rule\":null,\"why\":\"Cap mounting requires pin inserted first\",\"refs\":[\"D1\"]}],\"gaps\":[]}\nSegment IDs: [\"S1\",\"S2\",\"S3\"]\nProcess primitive enum: [\"loading\",\"unloading\",\"transport\",\"clamping\",\"plasma_cleaning\",\"cleaning\",\"adhesive_application\",\"welding\",\"weld_cleaning\",\"grinding\",\"press_fit\",\"laser_welding\",\"low_voltage_inspection\",\"eol_testing\",\"planar_mating\",\"cylindrical_insertion\",\"shaft_hole_insertion\",\"threaded_fastening\",\"pin_insertion\",\"stacking\",\"cover_closure\",\"snap_or_retention\",\"orientation_alignment\",\"subassembly_merge\",\"process_quality_gate\",\"process_preparation\",\"inspection\",\"unknown\"]"
+      }
+    ],
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "body_sha256": "23305bfb4a7578685ef674547d2f398b9b35f159dec5d9005527820a4c657345",
+  "input_admission_reservation": 9230,
+  "image_blocks": 0,
+  "http_status": 200,
+  "response": {
+    "id": "a028b226-9ae9-4122-be1a-accd856b74cb",
+    "object": "chat.completion",
+    "created": 1797599126,
+    "model": "deepseek-v4-pro",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"version\": \"aei-segments/v2\",\n  \"rows\": [\n    {\n      \"id\": \"S1\",\n      \"prim\": \"loading\",\n      \"operation\": \"Place block\",\n      \"mate\": null,\n      \"direction\": null,\n      \"pose\": null,\n      \"gamma\": null,\n      \"refs\": {\n        \"prim\": [\"D1\"],\n        \"B_M\": [],\n        \"F\": [],\n        \"Theta\": [],\n        \"Gamma\": []\n      },\n      \"base_parts\": [],\n      \"moving_parts\": [\"part-A\"]\n    },\n    {\n      \"id\": \"S2\",\n      \"prim\": \"pin_insertion\",\n      \"operation\": \"Insert pin into block\",\n      \"mate\": \"pin-block\",\n      \"direction\": [0, 0, -1],\n      \"pose\": null,\n      \"gamma\": null,\n      \"refs\": {\n        \"prim\": [\"D1\"],\n        \"B_M\": [],\n        \"F\": [],\n        \"Theta\": [],\n        \"Gamma\": []\n      },\n      \"base_parts\": [\"part-A\"],\n      \"moving_parts\": [\"part-B\"]\n    },\n    {\n      \"id\": \"S3\",\n      \"prim\": \"cover_closure\",\n      \"operation\": \"Mount cap onto pin\",\n      \"mate\": \"cap-pin\",\n      \"direction\": [0, 0, -1],\n      \"pose\": null,\n      \"gamma\": null,\n      \"refs\": {\n        \"prim\": [\"D1\"],\n        \"B_M\": [],\n        \"F\": [],\n        \"Theta\": [],\n        \"Gamma\": []\n      },\n      \"base_parts\": [\"part-A\", \"part-B\"],\n      \"moving_parts\": [\"part-C\"]\n    }\n  ]\n}"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1877,
+      "completion_tokens": 373,
+      "total_tokens": 2250,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 1493
+    },
+    "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "wall_s": 3.9839999999967404
+}

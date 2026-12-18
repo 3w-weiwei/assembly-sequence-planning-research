@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "scripted_provider": true,
+  "rejected": [
+    "unregistered part ID",
+    "unregistered evidence ID"
+  ],
+  "unchanged": [
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/static_fixture/accepted_skeleton.json",
+      "sha256": "c4ad655566ca398d4908a03b8a8967945602c35dad556aa25a50c9c023a2e7c9",
+      "bytes": 35
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/static_fixture/already_passed_segment.json",
+      "sha256": "ab756b6d783047fb60a8960c07844da239647ced2d8c6815f703fe1de66035b4",
+      "bytes": 39
+    }
+  ],
+  "scoped_calls": 2
+}

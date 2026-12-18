@@ -1,0 +1,1026 @@
+{
+  "schema_version": "step-to-process/assembly-plan/v1",
+  "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+  "part_analyses": [
+    {
+      "part_id": "node-10"
+    },
+    {
+      "part_id": "node-11"
+    },
+    {
+      "part_id": "node-12"
+    },
+    {
+      "part_id": "node-13"
+    },
+    {
+      "part_id": "node-14"
+    },
+    {
+      "part_id": "node-15"
+    },
+    {
+      "part_id": "node-16"
+    },
+    {
+      "part_id": "node-2"
+    },
+    {
+      "part_id": "node-3"
+    },
+    {
+      "part_id": "node-4"
+    },
+    {
+      "part_id": "node-5"
+    },
+    {
+      "part_id": "node-6"
+    },
+    {
+      "part_id": "node-7"
+    },
+    {
+      "part_id": "node-8"
+    },
+    {
+      "part_id": "node-9"
+    }
+  ],
+  "sequence_steps": [
+    {
+      "step_id": "S1",
+      "label": "固定钳身作为基座",
+      "operation": "固定钳身作为基座",
+      "process_primitive": "process_preparation",
+      "interface_spec": {
+        "process_primitive": "process_preparation",
+        "base_part_ids": [
+          "node-2"
+        ],
+        "moving_part_ids": [],
+        "expected_contact_or_mate": null,
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S2",
+      "label": "安装螺母",
+      "operation": "安装螺母",
+      "process_primitive": "cylindrical_insertion",
+      "interface_spec": {
+        "process_primitive": "cylindrical_insertion",
+        "base_part_ids": [
+          "node-2"
+        ],
+        "moving_part_ids": [
+          "node-3"
+        ],
+        "expected_contact_or_mate": "coaxial",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png",
+            "kg-63"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "kg-63",
+          "机用虎钳装配图.png"
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            0,
+            -1
+          ],
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S3",
+      "label": "安装活动钳身",
+      "operation": "安装活动钳身",
+      "process_primitive": "planar_mating",
+      "interface_spec": {
+        "process_primitive": "planar_mating",
+        "base_part_ids": [
+          "node-2",
+          "node-3"
+        ],
+        "moving_part_ids": [
+          "node-4"
+        ],
+        "expected_contact_or_mate": "planar",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            0,
+            -1
+          ],
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S4",
+      "label": "安装螺杆",
+      "operation": "安装螺杆",
+      "process_primitive": "shaft_hole_insertion",
+      "interface_spec": {
+        "process_primitive": "shaft_hole_insertion",
+        "base_part_ids": [
+          "node-2",
+          "node-3",
+          "node-4"
+        ],
+        "moving_part_ids": [
+          "node-12"
+        ],
+        "expected_contact_or_mate": "coaxial",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png",
+            "螺杆零件工作图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "机用虎钳装配图.png",
+          "螺杆零件工作图.png"
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            1,
+            0,
+            0
+          ],
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S5",
+      "label": "安装护口板1",
+      "operation": "安装护口板1",
+      "process_primitive": "planar_mating",
+      "interface_spec": {
+        "process_primitive": "planar_mating",
+        "base_part_ids": [
+          "node-4"
+        ],
+        "moving_part_ids": [
+          "node-5"
+        ],
+        "expected_contact_or_mate": "planar",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            0,
+            -1
+          ],
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S6",
+      "label": "安装护口板2",
+      "operation": "安装护口板2",
+      "process_primitive": "planar_mating",
+      "interface_spec": {
+        "process_primitive": "planar_mating",
+        "base_part_ids": [
+          "node-2"
+        ],
+        "moving_part_ids": [
+          "node-8"
+        ],
+        "expected_contact_or_mate": "planar",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            0,
+            -1
+          ],
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S7",
+      "label": "安装螺丝钉1",
+      "operation": "安装螺丝钉1固定护口板1",
+      "process_primitive": "threaded_fastening",
+      "interface_spec": {
+        "process_primitive": "threaded_fastening",
+        "base_part_ids": [
+          "node-4",
+          "node-5"
+        ],
+        "moving_part_ids": [
+          "node-6"
+        ],
+        "expected_contact_or_mate": "螺丝钉1与护口板1及活动钳身螺纹孔配合",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png",
+            "钳口板零件工作图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [
+            "机用虎钳装配图.png",
+            "钳口板零件工作图.png"
+          ],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "机用虎钳装配图.png",
+          "钳口板零件工作图.png"
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            0,
+            -1
+          ],
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S8",
+      "label": "安装螺丝钉2",
+      "operation": "安装螺丝钉2固定护口板1",
+      "process_primitive": "threaded_fastening",
+      "interface_spec": {
+        "process_primitive": "threaded_fastening",
+        "base_part_ids": [
+          "node-4",
+          "node-5"
+        ],
+        "moving_part_ids": [
+          "node-7"
+        ],
+        "expected_contact_or_mate": "螺丝钉2与护口板1及活动钳身螺纹孔配合",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png",
+            "钳口板零件工作图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [
+            "机用虎钳装配图.png",
+            "钳口板零件工作图.png"
+          ],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "机用虎钳装配图.png",
+          "钳口板零件工作图.png"
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            0,
+            -1
+          ],
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S9",
+      "label": "安装螺丝钉3",
+      "operation": "安装螺丝钉3固定护口板2",
+      "process_primitive": "threaded_fastening",
+      "interface_spec": {
+        "process_primitive": "threaded_fastening",
+        "base_part_ids": [
+          "node-2",
+          "node-8"
+        ],
+        "moving_part_ids": [
+          "node-9"
+        ],
+        "expected_contact_or_mate": "螺丝钉3与护口板2及固定钳身螺纹孔配合",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png",
+            "钳口板零件工作图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [
+            "机用虎钳装配图.png",
+            "钳口板零件工作图.png"
+          ],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "机用虎钳装配图.png",
+          "钳口板零件工作图.png"
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            0,
+            -1
+          ],
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S10",
+      "label": "安装螺丝钉4",
+      "operation": "安装螺丝钉4固定护口板2",
+      "process_primitive": "threaded_fastening",
+      "interface_spec": {
+        "process_primitive": "threaded_fastening",
+        "base_part_ids": [
+          "node-2",
+          "node-8"
+        ],
+        "moving_part_ids": [
+          "node-10"
+        ],
+        "expected_contact_or_mate": "螺丝钉4与护口板2及固定钳身螺纹孔配合",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png",
+            "钳口板零件工作图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [
+            "机用虎钳装配图.png",
+            "钳口板零件工作图.png"
+          ],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "机用虎钳装配图.png",
+          "钳口板零件工作图.png"
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            0,
+            -1
+          ],
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S11",
+      "label": "安装螺钉",
+      "operation": "安装螺钉连接螺母和活动钳身",
+      "process_primitive": "threaded_fastening",
+      "interface_spec": {
+        "process_primitive": "threaded_fastening",
+        "base_part_ids": [
+          "node-3",
+          "node-4"
+        ],
+        "moving_part_ids": [
+          "node-11"
+        ],
+        "expected_contact_or_mate": "螺钉与螺母及活动钳身螺纹孔配合",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [
+            "机用虎钳装配图.png"
+          ],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            0,
+            -1
+          ],
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S12",
+      "label": "安装垫圈",
+      "operation": "安装垫圈到螺杆",
+      "process_primitive": "stacking",
+      "interface_spec": {
+        "process_primitive": "stacking",
+        "base_part_ids": [
+          "node-12"
+        ],
+        "moving_part_ids": [
+          "node-13"
+        ],
+        "expected_contact_or_mate": "垫圈套入螺杆端部",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png",
+            "小零件图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [
+            "机用虎钳装配图.png",
+            "小零件图.png"
+          ],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "小零件图.png",
+          "机用虎钳装配图.png"
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            1,
+            0,
+            0
+          ],
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S13",
+      "label": "安装圆环",
+      "operation": "安装圆环到螺杆端部",
+      "process_primitive": "cylindrical_insertion",
+      "interface_spec": {
+        "process_primitive": "cylindrical_insertion",
+        "base_part_ids": [
+          "node-12"
+        ],
+        "moving_part_ids": [
+          "node-14"
+        ],
+        "expected_contact_or_mate": "圆环内孔与螺杆端部圆柱面配合",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png",
+            "小零件图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "小零件图.png",
+          "机用虎钳装配图.png"
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            1,
+            0,
+            0
+          ],
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S14",
+      "label": "安装Backup of 圆杆",
+      "operation": "安装Backup of 圆杆到圆环与螺杆",
+      "process_primitive": "pin_insertion",
+      "interface_spec": {
+        "process_primitive": "pin_insertion",
+        "base_part_ids": [
+          "node-12",
+          "node-14"
+        ],
+        "moving_part_ids": [
+          "node-15"
+        ],
+        "expected_contact_or_mate": "圆杆穿过圆环孔与螺杆横向孔",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png",
+            "小零件图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "小零件图.png",
+          "机用虎钳装配图.png"
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            1,
+            0
+          ],
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S15",
+      "label": "安装垫圈1",
+      "operation": "安装垫圈1到螺杆端部",
+      "process_primitive": "cylindrical_insertion",
+      "interface_spec": {
+        "process_primitive": "cylindrical_insertion",
+        "base_part_ids": [
+          "node-12",
+          "node-14"
+        ],
+        "moving_part_ids": [
+          "node-16"
+        ],
+        "expected_contact_or_mate": "垫圈1内孔与螺杆端部圆柱面配合",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png",
+            "小零件图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "小零件图.png",
+          "机用虎钳装配图.png"
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            1,
+            0,
+            0
+          ],
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    }
+  ],
+  "constraint_dag": {
+    "nodes": [
+      {
+        "node_id": "S1",
+        "label": "固定钳身作为基座"
+      },
+      {
+        "node_id": "S2",
+        "label": "安装螺母"
+      },
+      {
+        "node_id": "S3",
+        "label": "安装活动钳身"
+      },
+      {
+        "node_id": "S4",
+        "label": "安装螺杆"
+      },
+      {
+        "node_id": "S5",
+        "label": "安装护口板1"
+      },
+      {
+        "node_id": "S6",
+        "label": "安装护口板2"
+      },
+      {
+        "node_id": "S7",
+        "label": "安装螺丝钉1"
+      },
+      {
+        "node_id": "S8",
+        "label": "安装螺丝钉2"
+      },
+      {
+        "node_id": "S9",
+        "label": "安装螺丝钉3"
+      },
+      {
+        "node_id": "S10",
+        "label": "安装螺丝钉4"
+      },
+      {
+        "node_id": "S11",
+        "label": "安装螺钉"
+      },
+      {
+        "node_id": "S12",
+        "label": "安装垫圈"
+      },
+      {
+        "node_id": "S13",
+        "label": "安装圆环"
+      },
+      {
+        "node_id": "S14",
+        "label": "安装Backup of 圆杆"
+      },
+      {
+        "node_id": "S15",
+        "label": "安装垫圈1"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "E1",
+        "source": "S1",
+        "target": "S2",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "source_rule": null,
+        "rationale": "固定钳身是基座，螺母需装入其内部",
+        "evidence_ids": [
+          "机用虎钳装配图.png",
+          "kg-63"
+        ]
+      },
+      {
+        "edge_id": "E2",
+        "source": "S2",
+        "target": "S3",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "source_rule": null,
+        "rationale": "活动钳身需在螺母安装后装配",
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ]
+      },
+      {
+        "edge_id": "E3",
+        "source": "S3",
+        "target": "S4",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "source_rule": null,
+        "rationale": "螺杆需穿过活动钳身和螺母",
+        "evidence_ids": [
+          "机用虎钳装配图.png",
+          "螺杆零件工作图.png"
+        ]
+      },
+      {
+        "edge_id": "E4",
+        "source": "S4",
+        "target": "S5",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "soft",
+        "is_hard_constraint": false,
+        "source_rule": null,
+        "rationale": "护口板1安装在活动钳身上，需在活动钳身就位后",
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ]
+      },
+      {
+        "edge_id": "E5",
+        "source": "S4",
+        "target": "S6",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "soft",
+        "is_hard_constraint": false,
+        "source_rule": null,
+        "rationale": "护口板2安装在固定钳身上，需在固定钳身就位后",
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ]
+      },
+      {
+        "edge_id": "E6",
+        "source": "S5",
+        "target": "S7",
+        "dependency_type": "fastener_after",
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "source_rule": null,
+        "rationale": "螺丝钉1固定护口板1",
+        "evidence_ids": [
+          "机用虎钳装配图.png",
+          "钳口板零件工作图.png"
+        ]
+      },
+      {
+        "edge_id": "E7",
+        "source": "S5",
+        "target": "S8",
+        "dependency_type": "fastener_after",
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "source_rule": null,
+        "rationale": "螺丝钉2固定护口板1",
+        "evidence_ids": [
+          "机用虎钳装配图.png",
+          "钳口板零件工作图.png"
+        ]
+      },
+      {
+        "edge_id": "E8",
+        "source": "S6",
+        "target": "S9",
+        "dependency_type": "fastener_after",
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "source_rule": null,
+        "rationale": "螺丝钉3固定护口板2",
+        "evidence_ids": [
+          "机用虎钳装配图.png",
+          "钳口板零件工作图.png"
+        ]
+      },
+      {
+        "edge_id": "E9",
+        "source": "S6",
+        "target": "S10",
+        "dependency_type": "fastener_after",
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "source_rule": null,
+        "rationale": "螺丝钉4固定护口板2",
+        "evidence_ids": [
+          "机用虎钳装配图.png",
+          "钳口板零件工作图.png"
+        ]
+      },
+      {
+        "edge_id": "E10",
+        "source": "S3",
+        "target": "S11",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "soft",
+        "is_hard_constraint": false,
+        "source_rule": null,
+        "rationale": "螺钉连接螺母和活动钳身",
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ]
+      },
+      {
+        "edge_id": "E11",
+        "source": "S4",
+        "target": "S12",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "soft",
+        "is_hard_constraint": false,
+        "source_rule": null,
+        "rationale": "垫圈安装在螺杆上",
+        "evidence_ids": [
+          "机用虎钳装配图.png",
+          "小零件图.png"
+        ]
+      },
+      {
+        "edge_id": "E12",
+        "source": "S4",
+        "target": "S13",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "soft",
+        "is_hard_constraint": false,
+        "source_rule": null,
+        "rationale": "圆环安装在螺杆上",
+        "evidence_ids": [
+          "机用虎钳装配图.png",
+          "小零件图.png"
+        ]
+      },
+      {
+        "edge_id": "E13",
+        "source": "S13",
+        "target": "S14",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "soft",
+        "is_hard_constraint": false,
+        "source_rule": null,
+        "rationale": "Backup of 圆杆与圆环配合",
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ]
+      },
+      {
+        "edge_id": "E14",
+        "source": "S13",
+        "target": "S15",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "soft",
+        "is_hard_constraint": false,
+        "source_rule": null,
+        "rationale": "垫圈1与圆环配合",
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ]
+      }
+    ]
+  },
+  "evidence_trace": [
+    {
+      "evidence_id": "kg-63",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "<local-path>",
+      "source_locator": "<local-path>"
+    },
+    {
+      "evidence_id": "小零件图.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/vise/机用虎钳整套图纸/小零件图.png",
+      "source_locator": "data/raw/vise/机用虎钳整套图纸/小零件图.png",
+      "artifact_path": "data/raw/vise/机用虎钳整套图纸/小零件图.png"
+    },
+    {
+      "evidence_id": "机用虎钳装配图.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/vise/机用虎钳整套图纸/机用虎钳装配图.png",
+      "source_locator": "data/raw/vise/机用虎钳整套图纸/机用虎钳装配图.png",
+      "artifact_path": "data/raw/vise/机用虎钳整套图纸/机用虎钳装配图.png"
+    },
+    {
+      "evidence_id": "螺杆零件工作图.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/vise/机用虎钳整套图纸/螺杆零件工作图.png",
+      "source_locator": "data/raw/vise/机用虎钳整套图纸/螺杆零件工作图.png",
+      "artifact_path": "data/raw/vise/机用虎钳整套图纸/螺杆零件工作图.png"
+    },
+    {
+      "evidence_id": "钳口板零件工作图.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/vise/机用虎钳整套图纸/钳口板零件工作图.png",
+      "source_locator": "data/raw/vise/机用虎钳整套图纸/钳口板零件工作图.png",
+      "artifact_path": "data/raw/vise/机用虎钳整套图纸/钳口板零件工作图.png"
+    }
+  ],
+  "knowledge_gaps": [
+    {
+      "gap_id": "G1",
+      "target": "plan",
+      "reason": "缺少装配顺序的独立确认，部分顺序基于图纸推断"
+    },
+    {
+      "gap_id": "G2",
+      "target": "plan",
+      "reason": "小零件图中垫圈、圆环、Backup of 圆杆、垫圈1的精确装配顺序未明确"
+    },
+    {
+      "gap_id": "G3",
+      "target": "plan",
+      "reason": "螺钉与螺母、活动钳身的连接顺序存在不确定性"
+    },
+    {
+      "gap_id": "G4",
+      "target": "plan",
+      "reason": "护口板与螺丝钉的安装顺序可能受空间可达性影响，未完全确认"
+    }
+  ]
+}

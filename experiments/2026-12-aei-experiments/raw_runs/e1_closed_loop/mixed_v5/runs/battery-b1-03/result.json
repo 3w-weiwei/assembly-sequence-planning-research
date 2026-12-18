@@ -1,0 +1,269 @@
+{
+  "case": "battery",
+  "arm": "B1",
+  "repeat": 3,
+  "status": "Rejected",
+  "iterations": [
+    {
+      "status": "Rejected",
+      "scope": "registered discrete interface and case-specific structural scope",
+      "coverage": {
+        "covered": 19,
+        "denominator": 19,
+        "missing": [],
+        "duplicate": [],
+        "unregistered": [],
+        "steps": 19,
+        "hard_edges": 1,
+        "soft_edges": 0,
+        "dangling_edges": [],
+        "hard_acyclic": true,
+        "duplicate_step_id": false
+      },
+      "evidence_gate": {
+        "valid": false,
+        "wall_s": 0.0,
+        "issues": [
+          {
+            "target": "S1",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S2",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S3",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S4",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S5",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S6",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S7",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S8",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S9",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S10",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S11",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S12",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S13",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S14",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S15",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S16",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S17",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S18",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          },
+          {
+            "target": "S19",
+            "reason": "Step process intent does not meet tau=L2_or_LKG.",
+            "severity": "Medium"
+          }
+        ]
+      },
+      "geometry_gate": {
+        "status": "Rejected",
+        "case": "battery",
+        "step_sha256": "131ec2b6b905e78949f0533cc6f819cfed259f00d5feadc583ac1684a7f5cc8e",
+        "occ": "7.9.0",
+        "kernel_method": "BRepAlgoAPI_Common one Build, parallel, default fuzzy, bbox pruning",
+        "first_collision": {
+          "sample_index": 30,
+          "offset_mm": 0.0,
+          "translation_mm": [
+            -0.0,
+            -0.0,
+            -0.0
+          ],
+          "pairs": [
+            {
+              "static": "node-10",
+              "moving": "node-21",
+              "volume_mm3": 43.30127018922358
+            },
+            {
+              "static": "node-11",
+              "moving": "node-21",
+              "volume_mm3": 43.30127018922371
+            },
+            {
+              "static": "node-12",
+              "moving": "node-21",
+              "volume_mm3": 43.30127018922378
+            },
+            {
+              "static": "node-13",
+              "moving": "node-21",
+              "volume_mm3": 43.3012701892228
+            },
+            {
+              "static": "node-3",
+              "moving": "node-21",
+              "volume_mm3": 43.30127018922256
+            },
+            {
+              "static": "node-4",
+              "moving": "node-21",
+              "volume_mm3": 43.30127018922276
+            },
+            {
+              "static": "node-5",
+              "moving": "node-21",
+              "volume_mm3": 43.301270189222826
+            },
+            {
+              "static": "node-6",
+              "moving": "node-21",
+              "volume_mm3": 43.30127018922288
+            },
+            {
+              "static": "node-7",
+              "moving": "node-21",
+              "volume_mm3": 43.301270189223196
+            },
+            {
+              "static": "node-8",
+              "moving": "node-21",
+              "volume_mm3": 98.64771701794312
+            },
+            {
+              "static": "node-9",
+              "moving": "node-21",
+              "volume_mm3": 43.30127018922351
+            }
+          ]
+        },
+        "peak_observed_mm3": 531.6604189101747,
+        "failed_pairs": 0,
+        "samples_executed": 31,
+        "samples_registered": 31,
+        "complete_grid": true,
+        "wall_s": 0.55079169999226,
+        "cache_hit": false,
+        "wrapper_wall_s": 3.062999999994645,
+        "partial_pairs_retained": false,
+        "scope_sha256": "b7559913713a3e24562bfb6789b7f6941386f0e608317b5c8b89b6f64ddaab5d",
+        "step_id": "S19",
+        "moving": [
+          "node-21"
+        ],
+        "static": [
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19",
+          "node-20",
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9"
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "terminal_pose": "as-authored STEP placement",
+        "threshold_mm3": 1e-06,
+        "raw_pairs": {
+          "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/battery-b1-03/geometry/pairs.jsonl",
+          "sha256": "7f6f721f9fe7e5dfaf39cac25628a7ff86c05317312e25b82faa1589e7c109f4",
+          "bytes": 89809
+        },
+        "called": true
+      },
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/battery-b1-03/candidate.json",
+        "sha256": "74150aedba1dc79a8ee6e6194fb8dfb44a73974e21cc94bd6e3ac81b98c2de98",
+        "bytes": 9384
+      },
+      "geometry_actual": true
+    }
+  ],
+  "schema_arrivals": 1,
+  "evidence_arrivals": 1,
+  "geometry_arrivals": 1,
+  "feedback_updates": 0,
+  "http_attempts": 0,
+  "meters": {},
+  "wall_s": 3.1560000000026776,
+  "input": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/manifest.json",
+    "sha256": "310b8588cbe9e90dab0e39e090e23da3108b78f5dabfa5818c3919d721cfbdcd",
+    "bytes": 2398
+  },
+  "lock": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/lock.json",
+    "sha256": "48b97c17105689e5e536fe9f9d2b8cc81fe384ccebb5e220227142268cbbac63",
+    "bytes": 6329
+  }
+}

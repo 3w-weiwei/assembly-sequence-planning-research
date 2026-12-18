@@ -1,0 +1,221 @@
+{
+  "version": "aei-segments/v2",
+  "rows": [
+    {
+      "id": "S1",
+      "prim": "loading",
+      "operation": "电芯上料：机器人夹取电芯放置到回转工作台",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "作业指导书.html#text=12",
+          "工艺文档.pdf#page=1",
+          "step1.png"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [],
+      "moving_parts": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13"
+      ]
+    },
+    {
+      "id": "S2",
+      "prim": "plasma_cleaning",
+      "operation": "电芯等离子清洗：机器人对正反两面依次清洗",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "作业指导书.html#text=18",
+          "工艺文档.pdf#page=1",
+          "step2.png"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [],
+      "moving_parts": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13"
+      ]
+    },
+    {
+      "id": "S3",
+      "prim": "adhesive_application",
+      "operation": "电芯涂胶：机器人涂胶头沿方形轨迹运动执行涂胶",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "作业指导书.html#text=24",
+          "工艺文档.pdf#page=1",
+          "step3.png"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [],
+      "moving_parts": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13"
+      ]
+    },
+    {
+      "id": "S4",
+      "prim": "stacking",
+      "operation": "电芯堆叠组装：协作机器人抓取涂胶后的电芯堆叠至半成品模组",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "作业指导书.html#text=30",
+          "工艺文档.pdf#page=1",
+          "step4.png"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [],
+      "moving_parts": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13"
+      ]
+    },
+    {
+      "id": "S5",
+      "prim": "stacking",
+      "operation": "端板/绝缘板堆叠：机器人依次夹取绝缘板和端板，清洗涂胶后堆叠组装至模组两端",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "作业指导书.html#text=36",
+          "工艺文档.pdf#page=1",
+          "step5.png"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13"
+      ],
+      "moving_parts": [
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17"
+      ]
+    },
+    {
+      "id": "S6",
+      "prim": "welding",
+      "operation": "端板与侧板焊接：气动推杆夹紧，上料机器人吸取侧板贴合，焊接机器人完成焊接",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "作业指导书.html#text=42",
+          "工艺文档.pdf#page=2",
+          "step6.png"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17"
+      ],
+      "moving_parts": [
+        "node-18",
+        "node-19"
+      ]
+    }
+  ]
+}

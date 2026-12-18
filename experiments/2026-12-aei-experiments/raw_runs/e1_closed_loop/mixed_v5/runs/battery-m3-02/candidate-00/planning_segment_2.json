@@ -1,0 +1,144 @@
+{
+  "version": "aei-segments/v2",
+  "rows": [
+    {
+      "id": "S7",
+      "prim": "weld_cleaning",
+      "operation": "机器人夹持模组，使焊缝通过高速旋转的砂轮表面进行清理",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "作业指导书.html#text=48",
+          "作业指导书.html#text=49",
+          "作业指导书.html#text=50",
+          "工艺文档.pdf#page=2"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [],
+      "moving_parts": []
+    },
+    {
+      "id": "S8",
+      "prim": "low_voltage_inspection",
+      "operation": "检测模组绝缘电阻和强度，机器人将模组侧板朝下放置检测",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "作业指导书.html#text=54",
+          "作业指导书.html#text=55",
+          "作业指导书.html#text=56",
+          "工艺文档.pdf#page=2"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [],
+      "moving_parts": []
+    },
+    {
+      "id": "S9",
+      "prim": "press_fit",
+      "operation": "底板清洗涂胶后放入压合装置，与模组压合组装",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "作业指导书.html#text=60",
+          "作业指导书.html#text=61",
+          "作业指导书.html#text=62",
+          "工艺文档.pdf#page=2",
+          "工艺文档.pdf#page=3"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [],
+      "moving_parts": []
+    },
+    {
+      "id": "S10",
+      "prim": "laser_welding",
+      "operation": "视觉定位，上料机器人放置隔离板，激光焊接机器人完成焊接",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "作业指导书.html#text=66",
+          "作业指导书.html#text=67",
+          "作业指导书.html#text=68",
+          "工艺文档.pdf#page=3"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [],
+      "moving_parts": []
+    },
+    {
+      "id": "S11",
+      "prim": "eol_testing",
+      "operation": "对成品模组进行电气、安全和机械性能的终检",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "作业指导书.html#text=72",
+          "作业指导书.html#text=73",
+          "作业指导书.html#text=74",
+          "工艺文档.pdf#page=3"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [],
+      "moving_parts": []
+    },
+    {
+      "id": "S12",
+      "prim": "unloading",
+      "operation": "成品模组放置到滚筒输送机上完成下料",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "作业指导书.html#text=78",
+          "作业指导书.html#text=79",
+          "作业指导书.html#text=80",
+          "工艺文档.pdf#page=3"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [],
+      "moving_parts": []
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "mapping": [
+    {
+      "id": "S1",
+      "base_part_ids": [],
+      "moving_part_ids": [
+        "node-2"
+      ]
+    },
+    {
+      "id": "S2",
+      "base_part_ids": [
+        "node-2"
+      ],
+      "moving_part_ids": [
+        "node-3"
+      ]
+    },
+    {
+      "id": "S3",
+      "base_part_ids": [
+        "node-2"
+      ],
+      "moving_part_ids": [
+        "node-4"
+      ]
+    },
+    {
+      "id": "S4",
+      "base_part_ids": [
+        "node-2"
+      ],
+      "moving_part_ids": [
+        "node-5"
+      ]
+    },
+    {
+      "id": "S5",
+      "base_part_ids": [
+        "node-4"
+      ],
+      "moving_part_ids": [
+        "node-8"
+      ]
+    },
+    {
+      "id": "S6",
+      "base_part_ids": [
+        "node-2",
+        "node-3"
+      ],
+      "moving_part_ids": [
+        "node-12"
+      ]
+    },
+    {
+      "id": "S7",
+      "base_part_ids": [
+        "node-12"
+      ],
+      "moving_part_ids": [
+        "node-13"
+      ]
+    },
+    {
+      "id": "S8",
+      "base_part_ids": [
+        "node-12"
+      ],
+      "moving_part_ids": [
+        "node-14"
+      ]
+    },
+    {
+      "id": "S9",
+      "base_part_ids": [
+        "node-12",
+        "node-14"
+      ],
+      "moving_part_ids": [
+        "node-15"
+      ]
+    },
+    {
+      "id": "S10",
+      "base_part_ids": [
+        "node-12"
+      ],
+      "moving_part_ids": [
+        "node-16"
+      ]
+    },
+    {
+      "id": "S11",
+      "base_part_ids": [
+        "node-2",
+        "node-5"
+      ],
+      "moving_part_ids": [
+        "node-11"
+      ]
+    },
+    {
+      "id": "S12",
+      "base_part_ids": [
+        "node-4",
+        "node-8"
+      ],
+      "moving_part_ids": [
+        "node-6"
+      ]
+    },
+    {
+      "id": "S13",
+      "base_part_ids": [
+        "node-4",
+        "node-8"
+      ],
+      "moving_part_ids": [
+        "node-7"
+      ]
+    },
+    {
+      "id": "S14",
+      "base_part_ids": [
+        "node-2",
+        "node-5"
+      ],
+      "moving_part_ids": [
+        "node-9"
+      ]
+    },
+    {
+      "id": "S15",
+      "base_part_ids": [
+        "node-2",
+        "node-5"
+      ],
+      "moving_part_ids": [
+        "node-10"
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/vise-m3-02/candidate-02/feedback_skeleton.json",
+      "sha256": "b2617ef1ad34c4dfe8ac9324442520ff45b949a9d4695ccecd088a617d2c6a49",
+      "bytes": 7534
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/vise-m3-02/candidate-02/feedback_segment_1.json",
+      "sha256": "244ad6c3d7caed28ec527b4ad9e2e1eb65a3054a4e5a024e3390808dbf0cd4a1",
+      "bytes": 3707
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/vise-m3-02/candidate-02/feedback_segment_2.json",
+      "sha256": "67565b523be0f8846c4506bdfa81b5a946388a7ded0918ec0036f62780e76322",
+      "bytes": 3212
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/vise-m3-02/candidate-02/feedback_segment_3.json",
+      "sha256": "621cca55e97ca8609164ca2043f76ff0800206ab8e9cf3e99464aca716f55e5a",
+      "bytes": 1671
+    }
+  ]
+}

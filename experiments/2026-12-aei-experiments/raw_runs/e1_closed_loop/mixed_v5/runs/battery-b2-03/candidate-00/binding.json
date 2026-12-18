@@ -1,0 +1,252 @@
+{
+  "mapping": [
+    {
+      "id": "S1",
+      "base_part_ids": [],
+      "moving_part_ids": [
+        "node-3"
+      ]
+    },
+    {
+      "id": "S2",
+      "base_part_ids": [],
+      "moving_part_ids": [
+        "node-3"
+      ]
+    },
+    {
+      "id": "S3",
+      "base_part_ids": [],
+      "moving_part_ids": [
+        "node-3"
+      ]
+    },
+    {
+      "id": "S4",
+      "base_part_ids": [],
+      "moving_part_ids": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13"
+      ]
+    },
+    {
+      "id": "S5",
+      "base_part_ids": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13"
+      ],
+      "moving_part_ids": [
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17"
+      ]
+    },
+    {
+      "id": "S6",
+      "base_part_ids": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17"
+      ],
+      "moving_part_ids": [
+        "node-18",
+        "node-19"
+      ]
+    },
+    {
+      "id": "S7",
+      "base_part_ids": [],
+      "moving_part_ids": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17",
+        "node-18",
+        "node-19"
+      ]
+    },
+    {
+      "id": "S8",
+      "base_part_ids": [],
+      "moving_part_ids": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17",
+        "node-18",
+        "node-19"
+      ]
+    },
+    {
+      "id": "S9",
+      "base_part_ids": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17",
+        "node-18",
+        "node-19"
+      ],
+      "moving_part_ids": [
+        "node-20"
+      ]
+    },
+    {
+      "id": "S10",
+      "base_part_ids": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17",
+        "node-18",
+        "node-19",
+        "node-20"
+      ],
+      "moving_part_ids": [
+        "node-21"
+      ]
+    },
+    {
+      "id": "S11",
+      "base_part_ids": [],
+      "moving_part_ids": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17",
+        "node-18",
+        "node-19",
+        "node-20",
+        "node-21"
+      ]
+    },
+    {
+      "id": "S12",
+      "base_part_ids": [],
+      "moving_part_ids": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17",
+        "node-18",
+        "node-19",
+        "node-20",
+        "node-21"
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/battery-b2-03/candidate-00/planning_skeleton.json",
+      "sha256": "c0ab3f840870a863799ffef1fd93a889dc14a9168c0addf537b90e786c3a1ee5",
+      "bytes": 9695
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/battery-b2-03/candidate-00/planning_segment_1.json",
+      "sha256": "f2726ebf4121ff4e9dd629eb66b87fbf563bdc884afaaf88170c8f9be9a01ac4",
+      "bytes": 4130
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/battery-b2-03/candidate-00/planning_segment_2.json",
+      "sha256": "1dd9b9304d6e18aaa1a350e1f5ce917841c180c6c5e91bc4e66247a71ff453c2",
+      "bytes": 5363
+    }
+  ]
+}

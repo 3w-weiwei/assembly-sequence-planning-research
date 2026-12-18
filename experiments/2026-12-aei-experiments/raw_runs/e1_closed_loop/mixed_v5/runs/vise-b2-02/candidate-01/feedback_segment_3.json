@@ -1,0 +1,37 @@
+{
+  "version": "aei-segments/v2",
+  "rows": [
+    {
+      "id": "S13",
+      "prim": "pin_insertion",
+      "operation": "安装圆杆销",
+      "mate": "node-15 to node-12/node-14",
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "机用虎钳装配图.png",
+          "小零件图.png"
+        ],
+        "B_M": [
+          "机用虎钳装配图.png"
+        ],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "node-12",
+        "node-14"
+      ],
+      "moving_parts": [
+        "node-15"
+      ]
+    }
+  ]
+}

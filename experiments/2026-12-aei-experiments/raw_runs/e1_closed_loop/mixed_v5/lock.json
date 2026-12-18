@@ -1,0 +1,146 @@
+{
+  "files": [
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/protocol.json",
+      "sha256": "879c95edd9d5d25f484f400f548a28667c89740ea59934916d7e62b1897340ea",
+      "bytes": 945
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/prompt.json",
+      "sha256": "ae28ab5859f4a479b926536ac69d97b08f30767557a652415cb3425f91e817d5",
+      "bytes": 3064
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/assets.py",
+      "sha256": "3cab909819e0e3c7b266d4cc38ee6f1542c095be5ff0243ad102d9fee4bb268a",
+      "bytes": 7589
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/gates.py",
+      "sha256": "9fb349e48ba11b7ef322ff156ca5dc01a6324ae3d9c55f52940ffaf0f6f04b3a",
+      "bytes": 8065
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/transport.py",
+      "sha256": "f99116a3219df6024e79ec045cc79d38ed75e27f863d6a591ddc202bc4fc8ac2",
+      "bytes": 6365
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/geometry_engine.py",
+      "sha256": "413f54dbf46d30320c5d3d4b23e7d733c9c5f2e2ae2dd9dba3b19532b751b024",
+      "bytes": 3687
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/batch.py",
+      "sha256": "baa0eb50ea9e398e4ac244376a72c87d49c9afc42ca21225d61fe9ce5e18fff0",
+      "bytes": 9012
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v3/mixed.py",
+      "sha256": "ed5bc00215b2ff3c22f8e07ff6bdaff7a0c3fe8c875503492e177c3da98b39bf",
+      "bytes": 10144
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v3/protocol.json",
+      "sha256": "fd35319c9aae178f2752846af82514a992d22011049b7ecc6f5ff77f6251ccb6",
+      "bytes": 1175
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/segmented_v2/contract.py",
+      "sha256": "56685fadcd8cad8b251425cc39da178025fe9176a34d0190eb5e94afb3cdacc3",
+      "bytes": 5708
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/segmented_v2/segmented.py",
+      "sha256": "12a7d06fb994b390ca5b589aeae47ed1756fb6e83711277901f9111facfbffda",
+      "bytes": 10275
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/segmented_v2/protocol.json",
+      "sha256": "8dc9c0c10cd46c9a35364c5419089db52a4c5f1bffc8d0e5448ef40376857175",
+      "bytes": 1919
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/driver.py",
+      "sha256": "e396a2e609ed326c7fe4f51a824c02f349ad9e44543fd00594df5a96ab931108",
+      "bytes": 10602
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/static_fixture.py",
+      "sha256": "31dd51ab55082404a5285bf134acdf6dc2d0c5163591c037163770f26031cfca",
+      "bytes": 2652
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/synthetic_occ.py",
+      "sha256": "0030f74acc5a0d5edc8650eb3c71f8686bda9c8c9010db6b101815bb1895795d",
+      "bytes": 298
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/protocol.json",
+      "sha256": "16e27311b2163409cf38c3586dc0c678acf5ed40e8d9720a07684a6a13e3b7f2",
+      "bytes": 1525
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/launch.ps1",
+      "sha256": "6980f1a0710e4c3a3398338d8a4673273b4b501ef1e335169e2df62a61cd1949",
+      "bytes": 1090
+    },
+    {
+      "path": "experiments/2026-12-indin-experiments/raw_runs/p3_online/assembly_plan.schema.json",
+      "sha256": "578650bf3eaf11b4bc755c5e9ae187f049aa9e5c4b76befc7535c8d5e27ed2ca",
+      "bytes": 43394
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/registries/battery.json",
+      "sha256": "47cdd27bd196581f4c606f41ec69211e76270ad359f5ad6f5edbf6cedd461e96",
+      "bytes": 45064
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/registries/vise.json",
+      "sha256": "3baaa17d1f20c0c9fcc88e5ba77b17ca6a481fc649f3e0eb29c8e8bd77922241",
+      "bytes": 17918
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/manifest.json",
+      "sha256": "9c57f61911cd81f5f830260ddee8b7c0df3be9b01dac0a77c8acd2a2d53752ea",
+      "bytes": 2365
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/manifest.json",
+      "sha256": "310b8588cbe9e90dab0e39e090e23da3108b78f5dabfa5818c3919d721cfbdcd",
+      "bytes": 2398
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/baseline.py",
+      "sha256": "c4855500e6bfc07e3b41f7df54bc91322bb974d7f3c15ec681584e19de0e38d5",
+      "bytes": 5066
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/final_trial.py",
+      "sha256": "93106da156f1cfec35c12286631242e87e3318339d6c546aa2eab1da11374155",
+      "bytes": 12027
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/geometry_run.py",
+      "sha256": "14840a09fed21d81138ac169ee03c88848a0fc3f9fbc710ea9a0b7f0811c98b1",
+      "bytes": 2244
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/protocol.json",
+      "sha256": "87a30ab4a59a58c54fa95eaf9d23d2e03d9d0a5c5436834336b0865f4eaf64d5",
+      "bytes": 1918
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/registries/vise_instances.json",
+      "sha256": "6cbb86ca2e760618840829652ea6fa466b7af9abba1d9e806e3085682c61e4f5",
+      "bytes": 489
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/registries/battery_instances.json",
+      "sha256": "d0ca6b5615ce6a1e0f2056a6c831d169de714cc215afe20e9d307021990533f9",
+      "bytes": 557
+    }
+  ],
+  "unchanged_native_path_extraction": true,
+  "independent_OCC_directory_per_check": true
+}

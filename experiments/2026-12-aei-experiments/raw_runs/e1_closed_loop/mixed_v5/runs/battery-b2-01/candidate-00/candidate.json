@@ -1,0 +1,1110 @@
+{
+  "schema_version": "step-to-process/assembly-plan/v1",
+  "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+  "part_analyses": [
+    {
+      "part_id": "node-10"
+    },
+    {
+      "part_id": "node-11"
+    },
+    {
+      "part_id": "node-12"
+    },
+    {
+      "part_id": "node-13"
+    },
+    {
+      "part_id": "node-14"
+    },
+    {
+      "part_id": "node-15"
+    },
+    {
+      "part_id": "node-16"
+    },
+    {
+      "part_id": "node-17"
+    },
+    {
+      "part_id": "node-18"
+    },
+    {
+      "part_id": "node-19"
+    },
+    {
+      "part_id": "node-20"
+    },
+    {
+      "part_id": "node-21"
+    },
+    {
+      "part_id": "node-3"
+    },
+    {
+      "part_id": "node-4"
+    },
+    {
+      "part_id": "node-5"
+    },
+    {
+      "part_id": "node-6"
+    },
+    {
+      "part_id": "node-7"
+    },
+    {
+      "part_id": "node-8"
+    },
+    {
+      "part_id": "node-9"
+    }
+  ],
+  "sequence_steps": [
+    {
+      "step_id": "S1",
+      "label": "电芯上料",
+      "operation": "机器人从滚筒输送机夹取电芯并放置到回转工作台",
+      "process_primitive": "loading",
+      "interface_spec": {
+        "process_primitive": "loading",
+        "base_part_ids": [],
+        "moving_part_ids": [
+          "node-3"
+        ],
+        "expected_contact_or_mate": null,
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=12",
+            "工艺文档.pdf#page=1"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "作业指导书.html#text=12",
+          "工艺文档.pdf#page=1"
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S2",
+      "label": "电芯等离子清洗",
+      "operation": "等离子喷头对电芯正反两面依次清洗",
+      "process_primitive": "plasma_cleaning",
+      "interface_spec": {
+        "process_primitive": "plasma_cleaning",
+        "base_part_ids": [],
+        "moving_part_ids": [
+          "node-3"
+        ],
+        "expected_contact_or_mate": null,
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=18",
+            "工艺文档.pdf#page=1"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "作业指导书.html#text=18",
+          "工艺文档.pdf#page=1"
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S3",
+      "label": "电芯涂胶",
+      "operation": "涂胶头沿方形轨迹在电芯表面涂胶",
+      "process_primitive": "adhesive_application",
+      "interface_spec": {
+        "process_primitive": "adhesive_application",
+        "base_part_ids": [],
+        "moving_part_ids": [
+          "node-3"
+        ],
+        "expected_contact_or_mate": null,
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=24",
+            "工艺文档.pdf#page=1"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "作业指导书.html#text=24",
+          "工艺文档.pdf#page=1"
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S4",
+      "label": "电芯堆叠组装",
+      "operation": "协作机器人抓取涂胶电芯堆叠至半成品模组",
+      "process_primitive": "stacking",
+      "interface_spec": {
+        "process_primitive": "stacking",
+        "base_part_ids": [
+          "node-3"
+        ],
+        "moving_part_ids": [
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13"
+        ],
+        "expected_contact_or_mate": null,
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=30",
+            "工艺文档.pdf#page=1"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "作业指导书.html#text=30",
+          "工艺文档.pdf#page=1"
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            0,
+            -1
+          ],
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S5",
+      "label": "端板/绝缘板堆叠",
+      "operation": "机器人依次夹取绝缘板和端板，清洗涂胶后堆叠至模组两端",
+      "process_primitive": "stacking",
+      "interface_spec": {
+        "process_primitive": "stacking",
+        "base_part_ids": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13"
+        ],
+        "moving_part_ids": [
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17"
+        ],
+        "expected_contact_or_mate": null,
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=36",
+            "工艺文档.pdf#page=1"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "作业指导书.html#text=36",
+          "工艺文档.pdf#page=1"
+        ],
+        "pose_requirement": {
+          "approach_direction": [
+            0,
+            0,
+            -1
+          ],
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S6",
+      "label": "端板与侧板焊接",
+      "operation": "气动推杆夹紧，侧板上料机器人贴合侧板，焊接机器人完成焊接",
+      "process_primitive": "welding",
+      "interface_spec": {
+        "process_primitive": "welding",
+        "base_part_ids": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17"
+        ],
+        "moving_part_ids": [
+          "node-18",
+          "node-19"
+        ],
+        "expected_contact_or_mate": null,
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=42",
+            "工艺文档.pdf#page=2"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "作业指导书.html#text=42",
+          "工艺文档.pdf#page=2"
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S7",
+      "label": "焊缝清理",
+      "operation": "机器人夹持模组，使焊缝通过高速旋转的砂轮表面进行清理",
+      "process_primitive": "weld_cleaning",
+      "interface_spec": {
+        "process_primitive": "weld_cleaning",
+        "base_part_ids": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19"
+        ],
+        "moving_part_ids": [],
+        "expected_contact_or_mate": null,
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=47",
+            "作业指导书.html#text=48",
+            "工艺文档.pdf#page=2"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "作业指导书.html#text=47",
+          "作业指导书.html#text=48",
+          "工艺文档.pdf#page=2"
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S8",
+      "label": "模组低压绝缘检测",
+      "operation": "检测模组绝缘电阻和强度，机器人将模组侧板朝下放置检测",
+      "process_primitive": "low_voltage_inspection",
+      "interface_spec": {
+        "process_primitive": "low_voltage_inspection",
+        "base_part_ids": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19"
+        ],
+        "moving_part_ids": [],
+        "expected_contact_or_mate": null,
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=53",
+            "作业指导书.html#text=54",
+            "工艺文档.pdf#page=2"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "作业指导书.html#text=53",
+          "作业指导书.html#text=54",
+          "工艺文档.pdf#page=2"
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S9",
+      "label": "底板组装",
+      "operation": "底板清洗涂胶后放入压合装置，与模组压合组装",
+      "process_primitive": "adhesive_application",
+      "interface_spec": {
+        "process_primitive": "adhesive_application",
+        "base_part_ids": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19"
+        ],
+        "moving_part_ids": [
+          "node-20"
+        ],
+        "expected_contact_or_mate": null,
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=59",
+            "作业指导书.html#text=60",
+            "工艺文档.pdf#page=2"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "作业指导书.html#text=59",
+          "作业指导书.html#text=60",
+          "工艺文档.pdf#page=2"
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S10",
+      "label": "线束隔离板组装",
+      "operation": "视觉定位，上料机器人放置隔离板，激光焊接机器人完成焊接",
+      "process_primitive": "laser_welding",
+      "interface_spec": {
+        "process_primitive": "laser_welding",
+        "base_part_ids": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19",
+          "node-20"
+        ],
+        "moving_part_ids": [
+          "node-21"
+        ],
+        "expected_contact_or_mate": null,
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=65",
+            "作业指导书.html#text=66",
+            "工艺文档.pdf#page=3"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "作业指导书.html#text=65",
+          "作业指导书.html#text=66",
+          "工艺文档.pdf#page=3"
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S11",
+      "label": "模组EOL测试",
+      "operation": "对成品模组进行电气、安全和机械性能的终检",
+      "process_primitive": "eol_testing",
+      "interface_spec": {
+        "process_primitive": "eol_testing",
+        "base_part_ids": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19",
+          "node-20",
+          "node-21"
+        ],
+        "moving_part_ids": [],
+        "expected_contact_or_mate": null,
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=71",
+            "作业指导书.html#text=72",
+            "工艺文档.pdf#page=3"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "作业指导书.html#text=71",
+          "作业指导书.html#text=72",
+          "工艺文档.pdf#page=3"
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    },
+    {
+      "step_id": "S12",
+      "label": "模组下线",
+      "operation": "成品模组放置到滚筒输送机上完成下料",
+      "process_primitive": "unloading",
+      "interface_spec": {
+        "process_primitive": "unloading",
+        "base_part_ids": [
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19",
+          "node-20",
+          "node-21"
+        ],
+        "moving_part_ids": [],
+        "expected_contact_or_mate": null,
+        "field_evidence_ids": {
+          "prim": [
+            "作业指导书.html#text=77",
+            "作业指导书.html#text=78",
+            "工艺文档.pdf#page=3"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "evidence_ids": [
+          "作业指导书.html#text=77",
+          "作业指导书.html#text=78",
+          "工艺文档.pdf#page=3"
+        ],
+        "pose_requirement": {
+          "approach_direction": null,
+          "orientation_constraints": []
+        },
+        "tooling_requirement": {
+          "required_capabilities": []
+        }
+      }
+    }
+  ],
+  "constraint_dag": {
+    "nodes": [
+      {
+        "node_id": "S1",
+        "label": "电芯上料"
+      },
+      {
+        "node_id": "S2",
+        "label": "电芯等离子清洗"
+      },
+      {
+        "node_id": "S3",
+        "label": "电芯涂胶"
+      },
+      {
+        "node_id": "S4",
+        "label": "电芯堆叠组装"
+      },
+      {
+        "node_id": "S5",
+        "label": "端板/绝缘板堆叠"
+      },
+      {
+        "node_id": "S6",
+        "label": "端板与侧板焊接"
+      },
+      {
+        "node_id": "S7",
+        "label": "焊缝清理"
+      },
+      {
+        "node_id": "S8",
+        "label": "模组低压绝缘检测"
+      },
+      {
+        "node_id": "S9",
+        "label": "底板组装"
+      },
+      {
+        "node_id": "S10",
+        "label": "线束隔离板组装"
+      },
+      {
+        "node_id": "S11",
+        "label": "模组EOL测试"
+      },
+      {
+        "node_id": "S12",
+        "label": "模组下线"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "E1",
+        "source": "S1",
+        "target": "S2",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "source_rule": null,
+        "rationale": "工艺文档明确工序1后为工序2",
+        "evidence_ids": [
+          "工艺文档.pdf#page=1",
+          "作业指导书.html#text=11",
+          "作业指导书.html#text=17"
+        ]
+      },
+      {
+        "edge_id": "E2",
+        "source": "S2",
+        "target": "S3",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "source_rule": null,
+        "rationale": "工艺文档明确工序2后为工序3",
+        "evidence_ids": [
+          "工艺文档.pdf#page=1",
+          "作业指导书.html#text=17",
+          "作业指导书.html#text=23"
+        ]
+      },
+      {
+        "edge_id": "E3",
+        "source": "S3",
+        "target": "S4",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "source_rule": null,
+        "rationale": "工艺文档明确工序3后为工序4",
+        "evidence_ids": [
+          "工艺文档.pdf#page=1",
+          "作业指导书.html#text=23",
+          "作业指导书.html#text=29"
+        ]
+      },
+      {
+        "edge_id": "E4",
+        "source": "S4",
+        "target": "S5",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "source_rule": null,
+        "rationale": "工艺文档明确工序4后为工序5",
+        "evidence_ids": [
+          "工艺文档.pdf#page=1",
+          "作业指导书.html#text=29",
+          "作业指导书.html#text=35"
+        ]
+      },
+      {
+        "edge_id": "E5",
+        "source": "S5",
+        "target": "S6",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "source_rule": null,
+        "rationale": "工艺文档明确工序5后为工序6",
+        "evidence_ids": [
+          "工艺文档.pdf#page=1",
+          "作业指导书.html#text=35",
+          "作业指导书.html#text=41"
+        ]
+      },
+      {
+        "edge_id": "E6",
+        "source": "S6",
+        "target": "S7",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "source_rule": null,
+        "rationale": "工艺文档明确工序6后为工序7",
+        "evidence_ids": [
+          "工艺文档.pdf#page=2",
+          "作业指导书.html#text=41",
+          "作业指导书.html#text=47"
+        ]
+      },
+      {
+        "edge_id": "E7",
+        "source": "S7",
+        "target": "S8",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "source_rule": null,
+        "rationale": "工艺文档明确工序7后为工序8",
+        "evidence_ids": [
+          "工艺文档.pdf#page=2",
+          "作业指导书.html#text=47",
+          "作业指导书.html#text=53"
+        ]
+      },
+      {
+        "edge_id": "E8",
+        "source": "S8",
+        "target": "S9",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "source_rule": null,
+        "rationale": "工艺文档明确工序8后为工序9",
+        "evidence_ids": [
+          "工艺文档.pdf#page=2",
+          "作业指导书.html#text=53",
+          "作业指导书.html#text=59"
+        ]
+      },
+      {
+        "edge_id": "E9",
+        "source": "S9",
+        "target": "S10",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "source_rule": null,
+        "rationale": "工艺文档明确工序9后为工序10",
+        "evidence_ids": [
+          "工艺文档.pdf#page=3",
+          "作业指导书.html#text=59",
+          "作业指导书.html#text=65"
+        ]
+      },
+      {
+        "edge_id": "E10",
+        "source": "S10",
+        "target": "S11",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "source_rule": null,
+        "rationale": "工艺文档明确工序10后为工序11",
+        "evidence_ids": [
+          "工艺文档.pdf#page=3",
+          "作业指导书.html#text=65",
+          "作业指导书.html#text=71"
+        ]
+      },
+      {
+        "edge_id": "E11",
+        "source": "S11",
+        "target": "S12",
+        "dependency_type": "process_precedence",
+        "constraint_strength": "hard",
+        "is_hard_constraint": true,
+        "source_rule": null,
+        "rationale": "工艺文档明确工序11后为工序12",
+        "evidence_ids": [
+          "工艺文档.pdf#page=3",
+          "作业指导书.html#text=71",
+          "作业指导书.html#text=77"
+        ]
+      }
+    ]
+  },
+  "evidence_trace": [
+    {
+      "evidence_id": "作业指导书.html#text=11",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=11",
+      "source_locator": "作业指导书.html#text=11"
+    },
+    {
+      "evidence_id": "作业指导书.html#text=12",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=12",
+      "source_locator": "作业指导书.html#text=12"
+    },
+    {
+      "evidence_id": "作业指导书.html#text=17",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=17",
+      "source_locator": "作业指导书.html#text=17"
+    },
+    {
+      "evidence_id": "作业指导书.html#text=18",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=18",
+      "source_locator": "作业指导书.html#text=18"
+    },
+    {
+      "evidence_id": "作业指导书.html#text=23",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=23",
+      "source_locator": "作业指导书.html#text=23"
+    },
+    {
+      "evidence_id": "作业指导书.html#text=24",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=24",
+      "source_locator": "作业指导书.html#text=24"
+    },
+    {
+      "evidence_id": "作业指导书.html#text=29",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=29",
+      "source_locator": "作业指导书.html#text=29"
+    },
+    {
+      "evidence_id": "作业指导书.html#text=30",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=30",
+      "source_locator": "作业指导书.html#text=30"
+    },
+    {
+      "evidence_id": "作业指导书.html#text=35",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=35",
+      "source_locator": "作业指导书.html#text=35"
+    },
+    {
+      "evidence_id": "作业指导书.html#text=36",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=36",
+      "source_locator": "作业指导书.html#text=36"
+    },
+    {
+      "evidence_id": "作业指导书.html#text=41",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=41",
+      "source_locator": "作业指导书.html#text=41"
+    },
+    {
+      "evidence_id": "作业指导书.html#text=42",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=42",
+      "source_locator": "作业指导书.html#text=42"
+    },
+    {
+      "evidence_id": "作业指导书.html#text=47",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=47",
+      "source_locator": "作业指导书.html#text=47"
+    },
+    {
+      "evidence_id": "作业指导书.html#text=48",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=48",
+      "source_locator": "作业指导书.html#text=48"
+    },
+    {
+      "evidence_id": "作业指导书.html#text=53",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=53",
+      "source_locator": "作业指导书.html#text=53"
+    },
+    {
+      "evidence_id": "作业指导书.html#text=54",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=54",
+      "source_locator": "作业指导书.html#text=54"
+    },
+    {
+      "evidence_id": "作业指导书.html#text=59",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=59",
+      "source_locator": "作业指导书.html#text=59"
+    },
+    {
+      "evidence_id": "作业指导书.html#text=60",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=60",
+      "source_locator": "作业指导书.html#text=60"
+    },
+    {
+      "evidence_id": "作业指导书.html#text=65",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=65",
+      "source_locator": "作业指导书.html#text=65"
+    },
+    {
+      "evidence_id": "作业指导书.html#text=66",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=66",
+      "source_locator": "作业指导书.html#text=66"
+    },
+    {
+      "evidence_id": "作业指导书.html#text=71",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=71",
+      "source_locator": "作业指导书.html#text=71"
+    },
+    {
+      "evidence_id": "作业指导书.html#text=72",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=72",
+      "source_locator": "作业指导书.html#text=72"
+    },
+    {
+      "evidence_id": "作业指导书.html#text=77",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=77",
+      "source_locator": "作业指导书.html#text=77"
+    },
+    {
+      "evidence_id": "作业指导书.html#text=78",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "作业指导书.html#text=78",
+      "source_locator": "作业指导书.html#text=78"
+    },
+    {
+      "evidence_id": "工艺文档.pdf#page=1",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "工艺文档.pdf#page=1",
+      "source_locator": "工艺文档.pdf#page=1"
+    },
+    {
+      "evidence_id": "工艺文档.pdf#page=2",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "工艺文档.pdf#page=2",
+      "source_locator": "工艺文档.pdf#page=2"
+    },
+    {
+      "evidence_id": "工艺文档.pdf#page=3",
+      "source_tool": "kra_frozen_source",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "工艺文档.pdf#page=3",
+      "source_locator": "工艺文档.pdf#page=3"
+    }
+  ],
+  "knowledge_gaps": [
+    {
+      "gap_id": "G1",
+      "target": "S1",
+      "reason": "电芯上料仅明确单个电芯实例node-3，其余电芯实例的上料顺序与数量未在证据中明确"
+    },
+    {
+      "gap_id": "G2",
+      "target": "S4",
+      "reason": "电芯堆叠组装中多个电芯实例的堆叠顺序与具体数量未在证据中明确"
+    },
+    {
+      "gap_id": "G3",
+      "target": "S5",
+      "reason": "端板/绝缘板堆叠中绝缘板与端板的具体实例选择及顺序未在证据中明确"
+    },
+    {
+      "gap_id": "G4",
+      "target": "S6",
+      "reason": "侧板焊接中侧板实例与端板实例的对应关系未在证据中明确"
+    },
+    {
+      "gap_id": "G5",
+      "target": "S7",
+      "reason": "焊缝清理步骤未明确移动部件，机器人夹持模组整体运动但未给出具体实例绑定"
+    },
+    {
+      "gap_id": "G6",
+      "target": "S8",
+      "reason": "低压绝缘检测步骤未明确移动部件，机器人夹持模组整体运动但未给出具体实例绑定"
+    },
+    {
+      "gap_id": "G7",
+      "target": "S11",
+      "reason": "EOL测试步骤未明确移动部件，机器人夹持模组整体运动但未给出具体实例绑定"
+    },
+    {
+      "gap_id": "G8",
+      "target": "S12",
+      "reason": "模组下线步骤未明确移动部件，机器人夹持模组整体运动但未给出具体实例绑定"
+    },
+    {
+      "gap_id": "G9",
+      "target": "plan",
+      "reason": "CAD接触关系与工艺文档中部分装配顺序存在潜在冲突，未能在骨架中完全消解"
+    }
+  ]
+}

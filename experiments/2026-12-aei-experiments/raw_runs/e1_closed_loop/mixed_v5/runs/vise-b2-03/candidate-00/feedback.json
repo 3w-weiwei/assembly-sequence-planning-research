@@ -1,0 +1,87 @@
+{
+  "status": "Rejected",
+  "scope": "registered discrete interface and case-specific structural scope",
+  "coverage": {
+    "covered": 15,
+    "denominator": 15,
+    "missing": [],
+    "duplicate": [],
+    "unregistered": [],
+    "steps": 15,
+    "hard_edges": 0,
+    "soft_edges": 14,
+    "dangling_edges": [],
+    "hard_acyclic": true,
+    "duplicate_step_id": false
+  },
+  "evidence_gate": {
+    "valid": true,
+    "wall_s": 0.0,
+    "issues": []
+  },
+  "geometry_gate": {
+    "status": "Rejected",
+    "case": "vise",
+    "step_sha256": "b34293b60f71b9a9109d7fd783d3dc783dc6d238570a29592bbb96f81fe28879",
+    "occ": "7.9.0",
+    "kernel_method": "BRepAlgoAPI_Common one Build, parallel, default fuzzy, bbox pruning",
+    "first_collision": {
+      "sample_index": 103,
+      "offset_mm": 57.0,
+      "translation_mm": [
+        -0.0,
+        -0.0,
+        57.0
+      ],
+      "pairs": [
+        {
+          "static": "node-2",
+          "moving": "node-4",
+          "volume_mm3": 676.4849286704989
+        },
+        {
+          "static": "node-3",
+          "moving": "node-4",
+          "volume_mm3": 824.9767445244545
+        }
+      ]
+    },
+    "peak_observed_mm3": 1501.4616731949534,
+    "failed_pairs": 0,
+    "samples_executed": 104,
+    "samples_registered": 161,
+    "complete_grid": false,
+    "wall_s": 2.320948100008536,
+    "cache_hit": false,
+    "wrapper_wall_s": 4.875,
+    "partial_pairs_retained": false,
+    "scope_sha256": "5e87ae09adedada58056e050e4bce97b04793001f66cf174ace5fcd42120f6fc",
+    "step_id": "S3",
+    "moving": [
+      "node-4"
+    ],
+    "static": [
+      "node-2",
+      "node-3"
+    ],
+    "axis": [
+      -0.0,
+      -0.0,
+      1.0
+    ],
+    "terminal_pose": "as-authored STEP placement",
+    "threshold_mm3": 1e-06,
+    "raw_pairs": {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/vise-b2-03/candidate-00/geometry/pairs.jsonl",
+      "sha256": "9d46985f25bfe2f8ae0f4cd542c4934cb4404dafb95c028af6c21ba78e936ed6",
+      "bytes": 33336
+    },
+    "called": true
+  },
+  "candidate": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/vise-b2-03/candidate-00/candidate.json",
+    "sha256": "6bf554b57f73e24d413b19cd433f4c0015649679fc994b6b14db1062832961f3",
+    "bytes": 27781
+  },
+  "geometry_actual": true
+}

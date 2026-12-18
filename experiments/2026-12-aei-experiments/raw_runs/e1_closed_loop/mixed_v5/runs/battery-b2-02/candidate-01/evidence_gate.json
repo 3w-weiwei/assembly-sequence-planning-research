@@ -1,0 +1,91 @@
+{
+  "schema_version": "step-to-process/evidence-gate-report/v1",
+  "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+  "valid": false,
+  "issues": [
+    {
+      "issue_id": "gap-step-S7-1",
+      "severity": "Medium",
+      "target": "S7",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [
+        "kg-103",
+        "作业指导书.html#text=48",
+        "工艺文档.pdf#page=2"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S8-2",
+      "severity": "Medium",
+      "target": "S8",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [
+        "kg-110",
+        "作业指导书.html#text=54",
+        "工艺文档.pdf#page=2"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S9-3",
+      "severity": "Medium",
+      "target": "S9",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [
+        "kg-117",
+        "作业指导书.html#text=60",
+        "工艺文档.pdf#page=2"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S10-4",
+      "severity": "Medium",
+      "target": "S10",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [
+        "kg-123",
+        "作业指导书.html#text=66",
+        "工艺文档.pdf#page=3"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S11-5",
+      "severity": "Medium",
+      "target": "S11",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [
+        "kg-130",
+        "作业指导书.html#text=72",
+        "工艺文档.pdf#page=3"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S12-6",
+      "severity": "Medium",
+      "target": "S12",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [
+        "kg-135",
+        "作业指导书.html#text=78",
+        "工艺文档.pdf#page=3"
+      ],
+      "action": "knowledge_gap_added"
+    }
+  ],
+  "added_gap_ids": [
+    "gap-step-S7-1",
+    "gap-step-S8-2",
+    "gap-step-S9-3",
+    "gap-step-S10-4",
+    "gap-step-S11-5",
+    "gap-step-S12-6"
+  ],
+  "downgraded_steps": [],
+  "downgraded_edges": [],
+  "candidate_states": {},
+  "wall_s": 0.0
+}

@@ -1,0 +1,119 @@
+{
+  "status": "Rejected",
+  "case": "battery",
+  "step_sha256": "131ec2b6b905e78949f0533cc6f819cfed259f00d5feadc583ac1684a7f5cc8e",
+  "occ": "7.9.0",
+  "kernel_method": "BRepAlgoAPI_Common one Build, parallel, default fuzzy, bbox pruning",
+  "first_collision": {
+    "sample_index": 30,
+    "offset_mm": 0.0,
+    "translation_mm": [
+      -0.0,
+      -0.0,
+      -0.0
+    ],
+    "pairs": [
+      {
+        "static": "node-10",
+        "moving": "node-21",
+        "volume_mm3": 43.30127018922358
+      },
+      {
+        "static": "node-11",
+        "moving": "node-21",
+        "volume_mm3": 43.30127018922371
+      },
+      {
+        "static": "node-12",
+        "moving": "node-21",
+        "volume_mm3": 43.30127018922378
+      },
+      {
+        "static": "node-13",
+        "moving": "node-21",
+        "volume_mm3": 43.3012701892228
+      },
+      {
+        "static": "node-3",
+        "moving": "node-21",
+        "volume_mm3": 43.30127018922256
+      },
+      {
+        "static": "node-4",
+        "moving": "node-21",
+        "volume_mm3": 43.30127018922276
+      },
+      {
+        "static": "node-5",
+        "moving": "node-21",
+        "volume_mm3": 43.301270189222826
+      },
+      {
+        "static": "node-6",
+        "moving": "node-21",
+        "volume_mm3": 43.30127018922288
+      },
+      {
+        "static": "node-7",
+        "moving": "node-21",
+        "volume_mm3": 43.301270189223196
+      },
+      {
+        "static": "node-8",
+        "moving": "node-21",
+        "volume_mm3": 98.64771701794312
+      },
+      {
+        "static": "node-9",
+        "moving": "node-21",
+        "volume_mm3": 43.30127018922351
+      }
+    ]
+  },
+  "peak_observed_mm3": 531.6604189101747,
+  "failed_pairs": 0,
+  "samples_executed": 31,
+  "samples_registered": 31,
+  "complete_grid": true,
+  "wall_s": 0.4533104000001913,
+  "cache_hit": false,
+  "wrapper_wall_s": 3.1710000000020955,
+  "partial_pairs_retained": false,
+  "scope_sha256": "b7559913713a3e24562bfb6789b7f6941386f0e608317b5c8b89b6f64ddaab5d",
+  "step_id": "S10",
+  "moving": [
+    "node-21"
+  ],
+  "static": [
+    "node-10",
+    "node-11",
+    "node-12",
+    "node-13",
+    "node-14",
+    "node-15",
+    "node-16",
+    "node-17",
+    "node-18",
+    "node-19",
+    "node-20",
+    "node-3",
+    "node-4",
+    "node-5",
+    "node-6",
+    "node-7",
+    "node-8",
+    "node-9"
+  ],
+  "axis": [
+    -0.0,
+    -1.0,
+    -0.0
+  ],
+  "terminal_pose": "as-authored STEP placement",
+  "threshold_mm3": 1e-06,
+  "raw_pairs": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/battery-b2-02/candidate-00/geometry/pairs.jsonl",
+    "sha256": "7f6f721f9fe7e5dfaf39cac25628a7ff86c05317312e25b82faa1589e7c109f4",
+    "bytes": 89809
+  }
+}

@@ -1,0 +1,435 @@
+{
+  "version": "aei-segments/v2",
+  "steps": [
+    {
+      "id": "S1",
+      "label": "电芯上料",
+      "moving": [
+        "node-3"
+      ],
+      "base": []
+    },
+    {
+      "id": "S2",
+      "label": "电芯等离子清洗",
+      "moving": [
+        "node-3"
+      ],
+      "base": []
+    },
+    {
+      "id": "S3",
+      "label": "电芯涂胶",
+      "moving": [
+        "node-3"
+      ],
+      "base": []
+    },
+    {
+      "id": "S4",
+      "label": "电芯堆叠组装",
+      "moving": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13"
+      ],
+      "base": []
+    },
+    {
+      "id": "S5",
+      "label": "端板/绝缘板堆叠",
+      "moving": [
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17"
+      ],
+      "base": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13"
+      ]
+    },
+    {
+      "id": "S6",
+      "label": "端板与侧板焊接",
+      "moving": [
+        "node-18",
+        "node-19"
+      ],
+      "base": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17"
+      ]
+    },
+    {
+      "id": "S7",
+      "label": "焊缝清理",
+      "moving": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17",
+        "node-18",
+        "node-19"
+      ],
+      "base": []
+    },
+    {
+      "id": "S8",
+      "label": "模组低压绝缘检测",
+      "moving": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17",
+        "node-18",
+        "node-19"
+      ],
+      "base": []
+    },
+    {
+      "id": "S9",
+      "label": "底板组装",
+      "moving": [
+        "node-20"
+      ],
+      "base": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17",
+        "node-18",
+        "node-19"
+      ]
+    },
+    {
+      "id": "S10",
+      "label": "线束隔离板组装",
+      "moving": [
+        "node-21"
+      ],
+      "base": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17",
+        "node-18",
+        "node-19",
+        "node-20"
+      ]
+    },
+    {
+      "id": "S11",
+      "label": "模组EOL测试",
+      "moving": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17",
+        "node-18",
+        "node-19",
+        "node-20",
+        "node-21"
+      ],
+      "base": []
+    },
+    {
+      "id": "S12",
+      "label": "模组下线",
+      "moving": [
+        "node-3",
+        "node-4",
+        "node-5",
+        "node-6",
+        "node-7",
+        "node-8",
+        "node-9",
+        "node-10",
+        "node-11",
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16",
+        "node-17",
+        "node-18",
+        "node-19",
+        "node-20",
+        "node-21"
+      ],
+      "base": []
+    }
+  ],
+  "edges": [
+    {
+      "a": "S1",
+      "b": "S2",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "工艺文档按工序编号描述顺序，但缺少独立几何或规则确认",
+      "refs": [
+        "工艺文档.pdf#page=1",
+        "作业指导书.html#text=12",
+        "作业指导书.html#text=18"
+      ]
+    },
+    {
+      "a": "S2",
+      "b": "S3",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "清洗后涂胶的顺序来自工艺文档，未获得独立确认",
+      "refs": [
+        "工艺文档.pdf#page=1",
+        "作业指导书.html#text=18",
+        "作业指导书.html#text=24"
+      ]
+    },
+    {
+      "a": "S3",
+      "b": "S4",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "涂胶后堆叠的顺序来自工艺文档，未获得独立确认",
+      "refs": [
+        "工艺文档.pdf#page=1",
+        "作业指导书.html#text=24",
+        "作业指导书.html#text=30"
+      ]
+    },
+    {
+      "a": "S4",
+      "b": "S5",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "电芯堆叠后组装端板和绝缘板的顺序来自工艺文档",
+      "refs": [
+        "工艺文档.pdf#page=1",
+        "作业指导书.html#text=30",
+        "作业指导书.html#text=36"
+      ]
+    },
+    {
+      "a": "S5",
+      "b": "S6",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "端板绝缘板组装后焊接侧板的顺序来自工艺文档",
+      "refs": [
+        "工艺文档.pdf#page=2",
+        "作业指导书.html#text=36",
+        "作业指导书.html#text=42"
+      ]
+    },
+    {
+      "a": "S6",
+      "b": "S7",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "焊接后清理焊缝的顺序来自工艺文档",
+      "refs": [
+        "工艺文档.pdf#page=2",
+        "作业指导书.html#text=42",
+        "作业指导书.html#text=48"
+      ]
+    },
+    {
+      "a": "S7",
+      "b": "S8",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "焊缝清理后进行绝缘检测的顺序来自工艺文档",
+      "refs": [
+        "工艺文档.pdf#page=2",
+        "作业指导书.html#text=48",
+        "作业指导书.html#text=54"
+      ]
+    },
+    {
+      "a": "S8",
+      "b": "S9",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "绝缘检测后组装底板的顺序来自工艺文档",
+      "refs": [
+        "工艺文档.pdf#page=2",
+        "作业指导书.html#text=54",
+        "作业指导书.html#text=60"
+      ]
+    },
+    {
+      "a": "S9",
+      "b": "S10",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "底板组装后组装线束隔离板的顺序来自工艺文档",
+      "refs": [
+        "工艺文档.pdf#page=3",
+        "作业指导书.html#text=60",
+        "作业指导书.html#text=66"
+      ]
+    },
+    {
+      "a": "S10",
+      "b": "S11",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "线束隔离板组装后进行EOL测试的顺序来自工艺文档",
+      "refs": [
+        "工艺文档.pdf#page=3",
+        "作业指导书.html#text=66",
+        "作业指导书.html#text=72"
+      ]
+    },
+    {
+      "a": "S11",
+      "b": "S12",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "EOL测试后模组下线的顺序来自工艺文档",
+      "refs": [
+        "工艺文档.pdf#page=3",
+        "作业指导书.html#text=72",
+        "作业指导书.html#text=78"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "target": "S1",
+      "reason": "电芯上料步骤中回转工作台和输送机等设备未映射到物理零件ID，无法确定base角色"
+    },
+    {
+      "target": "S2",
+      "reason": "等离子清洗步骤中电芯翻转和机器人运动未映射到物理零件ID，无法确定base角色"
+    },
+    {
+      "target": "S3",
+      "reason": "涂胶步骤中电芯翻转和机器人运动未映射到物理零件ID，无法确定base角色"
+    },
+    {
+      "target": "S4",
+      "reason": "电芯堆叠步骤中旋转工作台和半成品模组未映射到物理零件ID，无法确定base角色"
+    },
+    {
+      "target": "S7",
+      "reason": "焊缝清理步骤中砂轮装置和过渡工位未映射到物理零件ID，无法确定base角色"
+    },
+    {
+      "target": "S8",
+      "reason": "绝缘检测步骤中检测装置和过渡工位未映射到物理零件ID，无法确定base角色"
+    },
+    {
+      "target": "S11",
+      "reason": "EOL测试步骤中测试装置和工作台未映射到物理零件ID，无法确定base角色"
+    },
+    {
+      "target": "S12",
+      "reason": "下线步骤中滚筒输送机未映射到物理零件ID，无法确定base角色"
+    },
+    {
+      "target": "plan",
+      "reason": "CAD和图像证据未提供步骤间直接前驱关系的独立确认，仅工艺文档提供顺序依据"
+    },
+    {
+      "target": "S10",
+      "reason": "几何门检测到node-21与多个静态零件碰撞，线束隔离板组装的角色分配存在冲突"
+    }
+  ]
+}

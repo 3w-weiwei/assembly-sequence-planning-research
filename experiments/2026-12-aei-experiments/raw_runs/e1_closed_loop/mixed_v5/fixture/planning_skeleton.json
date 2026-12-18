@@ -1,0 +1,59 @@
+{
+  "version": "aei-segments/v2",
+  "steps": [
+    {
+      "id": "S1",
+      "label": "Place block",
+      "moving": [
+        "part-A"
+      ],
+      "base": []
+    },
+    {
+      "id": "S2",
+      "label": "Insert pin into block",
+      "moving": [
+        "part-B"
+      ],
+      "base": [
+        "part-A"
+      ]
+    },
+    {
+      "id": "S3",
+      "label": "Mount cap onto pin",
+      "moving": [
+        "part-C"
+      ],
+      "base": [
+        "part-A",
+        "part-B"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "a": "S1",
+      "b": "S2",
+      "strength": "hard",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Pin insertion requires block placed first",
+      "refs": [
+        "D1"
+      ]
+    },
+    {
+      "a": "S2",
+      "b": "S3",
+      "strength": "hard",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Cap mounting requires pin inserted first",
+      "refs": [
+        "D1"
+      ]
+    }
+  ],
+  "gaps": []
+}

@@ -1,0 +1,106 @@
+{
+  "version": "aei-segments/v2",
+  "rows": [
+    {
+      "id": "S13",
+      "prim": "cylindrical_insertion",
+      "operation": "安装圆环到螺杆左端",
+      "mate": "圆环内孔与螺杆左端轴颈配合",
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "pose": "圆环同轴套入螺杆左端",
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "机用虎钳装配图.png",
+          "小零件图.png"
+        ],
+        "B_M": [
+          "机用虎钳装配图.png"
+        ],
+        "F": [
+          "机用虎钳装配图.png"
+        ],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "node-12"
+      ],
+      "moving_parts": [
+        "node-14"
+      ]
+    },
+    {
+      "id": "S14",
+      "prim": "pin_insertion",
+      "operation": "安装Backup of 圆杆销入圆环与螺杆",
+      "mate": "圆杆穿过圆环销孔与螺杆横孔",
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "pose": "圆杆沿径向插入销孔",
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "机用虎钳装配图.png",
+          "小零件图.png"
+        ],
+        "B_M": [
+          "机用虎钳装配图.png"
+        ],
+        "F": [
+          "机用虎钳装配图.png"
+        ],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "node-12",
+        "node-14"
+      ],
+      "moving_parts": [
+        "node-15"
+      ]
+    },
+    {
+      "id": "S15",
+      "prim": "cylindrical_insertion",
+      "operation": "安装垫圈1到螺杆左端",
+      "mate": "垫圈1内孔与螺杆左端轴颈配合",
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "pose": "垫圈1同轴套入螺杆左端",
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "机用虎钳装配图.png",
+          "小零件图.png"
+        ],
+        "B_M": [
+          "机用虎钳装配图.png"
+        ],
+        "F": [
+          "机用虎钳装配图.png"
+        ],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "node-12",
+        "node-14"
+      ],
+      "moving_parts": [
+        "node-16"
+      ]
+    }
+  ]
+}

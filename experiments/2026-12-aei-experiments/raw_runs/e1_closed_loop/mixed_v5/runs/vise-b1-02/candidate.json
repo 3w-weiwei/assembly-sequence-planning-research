@@ -1,0 +1,307 @@
+{
+  "schema_version": "step-to-process/assembly-plan/v1",
+  "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+  "part_analyses": [
+    {
+      "part_id": "node-2"
+    },
+    {
+      "part_id": "node-3"
+    },
+    {
+      "part_id": "node-4"
+    },
+    {
+      "part_id": "node-5"
+    },
+    {
+      "part_id": "node-6"
+    },
+    {
+      "part_id": "node-7"
+    },
+    {
+      "part_id": "node-8"
+    },
+    {
+      "part_id": "node-9"
+    },
+    {
+      "part_id": "node-10"
+    },
+    {
+      "part_id": "node-11"
+    },
+    {
+      "part_id": "node-12"
+    },
+    {
+      "part_id": "node-13"
+    },
+    {
+      "part_id": "node-14"
+    },
+    {
+      "part_id": "node-15"
+    },
+    {
+      "part_id": "node-16"
+    }
+  ],
+  "sequence_steps": [
+    {
+      "step_id": "S1",
+      "label": "Place node-2",
+      "operation": "Provisional placement from frozen CAD identity",
+      "process_primitive": "loading",
+      "interface_spec": {
+        "moving_part_ids": [
+          "node-2"
+        ],
+        "base_part_ids": []
+      }
+    },
+    {
+      "step_id": "S2",
+      "label": "Place node-3",
+      "operation": "Provisional placement from frozen CAD identity",
+      "process_primitive": "loading",
+      "interface_spec": {
+        "moving_part_ids": [
+          "node-3"
+        ],
+        "base_part_ids": []
+      }
+    },
+    {
+      "step_id": "S3",
+      "label": "Place node-4",
+      "operation": "Provisional placement from frozen CAD identity",
+      "process_primitive": "loading",
+      "interface_spec": {
+        "moving_part_ids": [
+          "node-4"
+        ],
+        "base_part_ids": []
+      }
+    },
+    {
+      "step_id": "S4",
+      "label": "Place node-5",
+      "operation": "Provisional placement from frozen CAD identity",
+      "process_primitive": "loading",
+      "interface_spec": {
+        "moving_part_ids": [
+          "node-5"
+        ],
+        "base_part_ids": []
+      }
+    },
+    {
+      "step_id": "S5",
+      "label": "Place node-6",
+      "operation": "Provisional placement from frozen CAD identity",
+      "process_primitive": "loading",
+      "interface_spec": {
+        "moving_part_ids": [
+          "node-6"
+        ],
+        "base_part_ids": []
+      }
+    },
+    {
+      "step_id": "S6",
+      "label": "Place node-7",
+      "operation": "Provisional placement from frozen CAD identity",
+      "process_primitive": "loading",
+      "interface_spec": {
+        "moving_part_ids": [
+          "node-7"
+        ],
+        "base_part_ids": []
+      }
+    },
+    {
+      "step_id": "S7",
+      "label": "Place node-8",
+      "operation": "Provisional placement from frozen CAD identity",
+      "process_primitive": "loading",
+      "interface_spec": {
+        "moving_part_ids": [
+          "node-8"
+        ],
+        "base_part_ids": []
+      }
+    },
+    {
+      "step_id": "S8",
+      "label": "Place node-9",
+      "operation": "Provisional placement from frozen CAD identity",
+      "process_primitive": "loading",
+      "interface_spec": {
+        "moving_part_ids": [
+          "node-9"
+        ],
+        "base_part_ids": []
+      }
+    },
+    {
+      "step_id": "S9",
+      "label": "Place node-10",
+      "operation": "Provisional placement from frozen CAD identity",
+      "process_primitive": "loading",
+      "interface_spec": {
+        "moving_part_ids": [
+          "node-10"
+        ],
+        "base_part_ids": []
+      }
+    },
+    {
+      "step_id": "S10",
+      "label": "Place node-11",
+      "operation": "Provisional placement from frozen CAD identity",
+      "process_primitive": "loading",
+      "interface_spec": {
+        "moving_part_ids": [
+          "node-11"
+        ],
+        "base_part_ids": []
+      }
+    },
+    {
+      "step_id": "S11",
+      "label": "Place node-12",
+      "operation": "Provisional placement from frozen CAD identity",
+      "process_primitive": "loading",
+      "interface_spec": {
+        "moving_part_ids": [
+          "node-12"
+        ],
+        "base_part_ids": []
+      }
+    },
+    {
+      "step_id": "S12",
+      "label": "Place node-13",
+      "operation": "Provisional placement from frozen CAD identity",
+      "process_primitive": "loading",
+      "interface_spec": {
+        "moving_part_ids": [
+          "node-13"
+        ],
+        "base_part_ids": []
+      }
+    },
+    {
+      "step_id": "S13",
+      "label": "Place node-14",
+      "operation": "Provisional placement from frozen CAD identity",
+      "process_primitive": "loading",
+      "interface_spec": {
+        "moving_part_ids": [
+          "node-14"
+        ],
+        "base_part_ids": []
+      }
+    },
+    {
+      "step_id": "S14",
+      "label": "Place node-15",
+      "operation": "Provisional placement from frozen CAD identity",
+      "process_primitive": "loading",
+      "interface_spec": {
+        "moving_part_ids": [
+          "node-15"
+        ],
+        "base_part_ids": []
+      }
+    },
+    {
+      "step_id": "S15",
+      "label": "Place node-16",
+      "operation": "Provisional placement from frozen CAD identity",
+      "process_primitive": "loading",
+      "interface_spec": {
+        "moving_part_ids": [
+          "node-16"
+        ],
+        "base_part_ids": []
+      }
+    }
+  ],
+  "evidence_trace": [],
+  "constraint_dag": {
+    "nodes": [
+      {
+        "node_id": "S1",
+        "label": "Place node-2"
+      },
+      {
+        "node_id": "S2",
+        "label": "Place node-3"
+      },
+      {
+        "node_id": "S3",
+        "label": "Place node-4"
+      },
+      {
+        "node_id": "S4",
+        "label": "Place node-5"
+      },
+      {
+        "node_id": "S5",
+        "label": "Place node-6"
+      },
+      {
+        "node_id": "S6",
+        "label": "Place node-7"
+      },
+      {
+        "node_id": "S7",
+        "label": "Place node-8"
+      },
+      {
+        "node_id": "S8",
+        "label": "Place node-9"
+      },
+      {
+        "node_id": "S9",
+        "label": "Place node-10"
+      },
+      {
+        "node_id": "S10",
+        "label": "Place node-11"
+      },
+      {
+        "node_id": "S11",
+        "label": "Place node-12"
+      },
+      {
+        "node_id": "S12",
+        "label": "Place node-13"
+      },
+      {
+        "node_id": "S13",
+        "label": "Place node-14"
+      },
+      {
+        "node_id": "S14",
+        "label": "Place node-15"
+      },
+      {
+        "node_id": "S15",
+        "label": "Place node-16"
+      }
+    ],
+    "edges": [],
+    "unresolved_cycles": []
+  },
+  "knowledge_gaps": [
+    {
+      "gap_id": "B1-G1",
+      "target": "plan",
+      "reason": "CAD identity and station precedence do not establish detailed assembly interfaces."
+    }
+  ]
+}

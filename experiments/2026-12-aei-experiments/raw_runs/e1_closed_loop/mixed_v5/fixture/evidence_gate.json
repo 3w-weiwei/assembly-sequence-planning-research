@@ -1,0 +1,93 @@
+{
+  "schema_version": "step-to-process/evidence-gate-report/v1",
+  "project_id": "synthetic-contract-v4",
+  "valid": false,
+  "issues": [
+    {
+      "issue_id": "gap-step-S1-1",
+      "severity": "Medium",
+      "target": "S1",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [
+        "D1"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S2-2",
+      "severity": "Medium",
+      "target": "S2",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [
+        "D1"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S3-3",
+      "severity": "Medium",
+      "target": "S3",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [
+        "D1"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E1-4",
+      "severity": "Medium",
+      "target": "E1",
+      "reason": "Hard constraint edge is missing source_rule Phi id.",
+      "evidence_ids": [
+        "D1"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E1-5",
+      "severity": "Medium",
+      "target": "E1",
+      "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+      "evidence_ids": [
+        "D1"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E2-6",
+      "severity": "Medium",
+      "target": "E2",
+      "reason": "Hard constraint edge is missing source_rule Phi id.",
+      "evidence_ids": [
+        "D1"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E2-7",
+      "severity": "Medium",
+      "target": "E2",
+      "reason": "Hard constraint edge lacks L1/L2/L_KG support.",
+      "evidence_ids": [
+        "D1"
+      ],
+      "action": "knowledge_gap_added"
+    }
+  ],
+  "added_gap_ids": [
+    "gap-step-S1-1",
+    "gap-step-S2-2",
+    "gap-step-S3-3",
+    "gap-edge-E1-4",
+    "gap-edge-E1-5",
+    "gap-edge-E2-6",
+    "gap-edge-E2-7"
+  ],
+  "downgraded_steps": [],
+  "downgraded_edges": [
+    "E1",
+    "E2"
+  ],
+  "candidate_states": {},
+  "wall_s": 0.01600000000325963
+}

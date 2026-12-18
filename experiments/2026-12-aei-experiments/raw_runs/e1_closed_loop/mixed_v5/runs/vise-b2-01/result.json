@@ -1,0 +1,260 @@
+{
+  "case": "vise",
+  "arm": "B2",
+  "repeat": 1,
+  "status": "Held",
+  "schema_arrivals": 3,
+  "evidence_arrivals": 3,
+  "geometry_arrivals": 0,
+  "feedback_updates": 2,
+  "iterations": [
+    {
+      "status": "Held",
+      "scope": "registered discrete interface and case-specific structural scope",
+      "coverage": {
+        "covered": 14,
+        "denominator": 15,
+        "missing": [
+          "node-2"
+        ],
+        "duplicate": [],
+        "unregistered": [],
+        "steps": 15,
+        "hard_edges": 7,
+        "soft_edges": 7,
+        "dangling_edges": [],
+        "hard_acyclic": true,
+        "duplicate_step_id": false
+      },
+      "evidence_gate": {
+        "valid": false,
+        "wall_s": 0.0,
+        "issues": [
+          {
+            "target": "E1",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E2",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E3",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E6",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E7",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E8",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E9",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          }
+        ]
+      },
+      "geometry_gate": {
+        "status": "Held",
+        "reason": "The candidate lacks registered installed supports for the selected physical interface.",
+        "called": false
+      },
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/vise-b2-01/candidate-00/candidate.json",
+        "sha256": "9596fd8111f5db4b48cbd1dd93c4b2718bf6b172455e0e6f8b9c863363d6d480",
+        "bytes": 27653
+      },
+      "geometry_actual": false
+    },
+    {
+      "status": "Held",
+      "scope": "registered discrete interface and case-specific structural scope",
+      "coverage": {
+        "covered": 14,
+        "denominator": 15,
+        "missing": [
+          "node-2"
+        ],
+        "duplicate": [],
+        "unregistered": [],
+        "steps": 15,
+        "hard_edges": 7,
+        "soft_edges": 7,
+        "dangling_edges": [],
+        "hard_acyclic": true,
+        "duplicate_step_id": false
+      },
+      "evidence_gate": {
+        "valid": false,
+        "wall_s": 0.0,
+        "issues": [
+          {
+            "target": "E1",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E2",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E3",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E6",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E7",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E8",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E9",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          }
+        ]
+      },
+      "geometry_gate": {
+        "status": "Held",
+        "reason": "The candidate lacks registered installed supports for the selected physical interface.",
+        "called": false
+      },
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/vise-b2-01/candidate-01/candidate.json",
+        "sha256": "9596fd8111f5db4b48cbd1dd93c4b2718bf6b172455e0e6f8b9c863363d6d480",
+        "bytes": 27653
+      },
+      "geometry_actual": false
+    },
+    {
+      "status": "Held",
+      "scope": "registered discrete interface and case-specific structural scope",
+      "coverage": {
+        "covered": 14,
+        "denominator": 15,
+        "missing": [
+          "node-2"
+        ],
+        "duplicate": [],
+        "unregistered": [],
+        "steps": 15,
+        "hard_edges": 7,
+        "soft_edges": 7,
+        "dangling_edges": [],
+        "hard_acyclic": true,
+        "duplicate_step_id": false
+      },
+      "evidence_gate": {
+        "valid": false,
+        "wall_s": 0.0,
+        "issues": [
+          {
+            "target": "E1",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E2",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E3",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E6",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E7",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E8",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          },
+          {
+            "target": "E9",
+            "reason": "Hard constraint edge is missing source_rule Phi id.",
+            "severity": "Medium"
+          }
+        ]
+      },
+      "geometry_gate": {
+        "status": "Held",
+        "reason": "The candidate lacks registered installed supports for the selected physical interface.",
+        "called": false
+      },
+      "candidate": {
+        "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/vise-b2-01/candidate-02/candidate.json",
+        "sha256": "9596fd8111f5db4b48cbd1dd93c4b2718bf6b172455e0e6f8b9c863363d6d480",
+        "bytes": 27653
+      },
+      "geometry_actual": false
+    }
+  ],
+  "lock": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/lock.json",
+    "sha256": "48b97c17105689e5e536fe9f9d2b8cc81fe384ccebb5e220227142268cbbac63",
+    "bytes": 6329
+  },
+  "input": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/manifest.json",
+    "sha256": "9c57f61911cd81f5f830260ddee8b7c0df3be9b01dac0a77c8acd2a2d53752ea",
+    "bytes": 2365
+  },
+  "registry": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/registries/vise.json",
+    "sha256": "3baaa17d1f20c0c9fcc88e5ba77b17ca6a481fc649f3e0eb29c8e8bd77922241",
+    "bytes": 17918
+  },
+  "http_attempts": 14,
+  "meters": {
+    "deepseek-flash": {
+      "http_attempts": 1,
+      "input": 4435,
+      "hit": 4224,
+      "miss": 211,
+      "output": 933,
+      "peak_usd": 0.0012082439999999998
+    },
+    "deepseek-v4-pro": {
+      "http_attempts": 13,
+      "input": 615851,
+      "hit": 515200,
+      "miss": 100651,
+      "output": 16194,
+      "peak_usd": 0.21965636
+    }
+  },
+  "wall_s": 121.81200000000536
+}

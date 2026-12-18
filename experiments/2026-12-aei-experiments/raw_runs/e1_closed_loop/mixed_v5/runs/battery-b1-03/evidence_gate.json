@@ -1,0 +1,184 @@
+{
+  "schema_version": "step-to-process/evidence-gate-report/v1",
+  "project_id": "3f85f5b4-84d2-4670-b598-0e143402fcb2",
+  "valid": false,
+  "issues": [
+    {
+      "issue_id": "gap-step-S1-1",
+      "severity": "Medium",
+      "target": "S1",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S2-2",
+      "severity": "Medium",
+      "target": "S2",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S3-3",
+      "severity": "Medium",
+      "target": "S3",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S4-4",
+      "severity": "Medium",
+      "target": "S4",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S5-5",
+      "severity": "Medium",
+      "target": "S5",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S6-6",
+      "severity": "Medium",
+      "target": "S6",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S7-7",
+      "severity": "Medium",
+      "target": "S7",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S8-8",
+      "severity": "Medium",
+      "target": "S8",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S9-9",
+      "severity": "Medium",
+      "target": "S9",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S10-10",
+      "severity": "Medium",
+      "target": "S10",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S11-11",
+      "severity": "Medium",
+      "target": "S11",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S12-12",
+      "severity": "Medium",
+      "target": "S12",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S13-13",
+      "severity": "Medium",
+      "target": "S13",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S14-14",
+      "severity": "Medium",
+      "target": "S14",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S15-15",
+      "severity": "Medium",
+      "target": "S15",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S16-16",
+      "severity": "Medium",
+      "target": "S16",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S17-17",
+      "severity": "Medium",
+      "target": "S17",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S18-18",
+      "severity": "Medium",
+      "target": "S18",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-step-S19-19",
+      "severity": "Medium",
+      "target": "S19",
+      "reason": "Step process intent does not meet tau=L2_or_LKG.",
+      "evidence_ids": [],
+      "action": "knowledge_gap_added"
+    }
+  ],
+  "added_gap_ids": [
+    "gap-step-S1-1",
+    "gap-step-S2-2",
+    "gap-step-S3-3",
+    "gap-step-S4-4",
+    "gap-step-S5-5",
+    "gap-step-S6-6",
+    "gap-step-S7-7",
+    "gap-step-S8-8",
+    "gap-step-S9-9",
+    "gap-step-S10-10",
+    "gap-step-S11-11",
+    "gap-step-S12-12",
+    "gap-step-S13-13",
+    "gap-step-S14-14",
+    "gap-step-S15-15",
+    "gap-step-S16-16",
+    "gap-step-S17-17",
+    "gap-step-S18-18",
+    "gap-step-S19-19"
+  ],
+  "downgraded_steps": [],
+  "downgraded_edges": [],
+  "candidate_states": {},
+  "wall_s": 0.0
+}

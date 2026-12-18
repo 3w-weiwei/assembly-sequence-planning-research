@@ -1,0 +1,9 @@
+{
+  "index": 0,
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"version\": \"aei-segments/v2\",\n  \"rows\": [\n    {\n      \"id\": \"S1\",\n      \"prim\": \"loading\",\n      \"operation\": \"Place block\",\n      \"mate\": null,\n      \"direction\": null,\n      \"pose\": null,\n      \"gamma\": null,\n      \"refs\": {\n        \"prim\": [\"D1\"],\n        \"B_M\": [],\n        \"F\": [],\n        \"Theta\": [],\n        \"Gamma\": []\n      },\n      \"base_parts\": [],\n      \"moving_parts\": [\"part-A\"]\n    },\n    {\n      \"id\": \"S2\",\n      \"prim\": \"pin_insertion\",\n      \"operation\": \"Insert pin into block\",\n      \"mate\": \"pin-block\",\n      \"direction\": [0, 0, -1],\n      \"pose\": null,\n      \"gamma\": null,\n      \"refs\": {\n        \"prim\": [\"D1\"],\n        \"B_M\": [],\n        \"F\": [],\n        \"Theta\": [],\n        \"Gamma\": []\n      },\n      \"base_parts\": [\"part-A\"],\n      \"moving_parts\": [\"part-B\"]\n    },\n    {\n      \"id\": \"S3\",\n      \"prim\": \"cover_closure\",\n      \"operation\": \"Mount cap onto pin\",\n      \"mate\": \"cap-pin\",\n      \"direction\": [0, 0, -1],\n      \"pose\": null,\n      \"gamma\": null,\n      \"refs\": {\n        \"prim\": [\"D1\"],\n        \"B_M\": [],\n        \"F\": [],\n        \"Theta\": [],\n        \"Gamma\": []\n      },\n      \"base_parts\": [\"part-A\", \"part-B\"],\n      \"moving_parts\": [\"part-C\"]\n    }\n  ]\n}"
+  },
+  "logprobs": null,
+  "finish_reason": "stop"
+}

@@ -1,0 +1,190 @@
+{
+  "version": "aei-segments/v2",
+  "rows": [
+    {
+      "id": "S1",
+      "prim": "loading",
+      "operation": "将固定钳身放置到装配工位",
+      "mate": null,
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "机用虎钳装配图.png",
+          "固定钳座零件工作图.png"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [],
+      "moving_parts": [
+        "node-2"
+      ]
+    },
+    {
+      "id": "S2",
+      "prim": "planar_mating",
+      "operation": "将螺母块装入固定钳身内部",
+      "mate": "面贴合",
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "机用虎钳装配图.png",
+          "螺母块零件图.png"
+        ],
+        "B_M": [
+          "机用虎钳装配图.png"
+        ],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "node-2"
+      ],
+      "moving_parts": [
+        "node-3"
+      ]
+    },
+    {
+      "id": "S3",
+      "prim": "planar_mating",
+      "operation": "将活动钳身安装到固定钳身导轨上",
+      "mate": "导轨配合",
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "机用虎钳装配图.png",
+          "活动钳身零件图.PNG"
+        ],
+        "B_M": [
+          "机用虎钳装配图.png"
+        ],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "node-2",
+        "node-3"
+      ],
+      "moving_parts": [
+        "node-4"
+      ]
+    },
+    {
+      "id": "S4",
+      "prim": "cylindrical_insertion",
+      "operation": "将螺杆穿过活动钳身和螺母块",
+      "mate": "螺纹配合",
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "机用虎钳装配图.png",
+          "螺杆零件工作图.png"
+        ],
+        "B_M": [
+          "机用虎钳装配图.png"
+        ],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "node-2",
+        "node-3",
+        "node-4"
+      ],
+      "moving_parts": [
+        "node-12"
+      ]
+    },
+    {
+      "id": "S5",
+      "prim": "planar_mating",
+      "operation": "将固定侧护口板安装到固定钳身",
+      "mate": "面贴合",
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "机用虎钳装配图.png",
+          "钳口板零件工作图.png"
+        ],
+        "B_M": [
+          "机用虎钳装配图.png"
+        ],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "node-2"
+      ],
+      "moving_parts": [
+        "node-5"
+      ]
+    },
+    {
+      "id": "S6",
+      "prim": "planar_mating",
+      "operation": "将活动侧护口板安装到活动钳身",
+      "mate": "面贴合",
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "机用虎钳装配图.png",
+          "钳口板零件工作图.png"
+        ],
+        "B_M": [
+          "机用虎钳装配图.png"
+        ],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "node-4"
+      ],
+      "moving_parts": [
+        "node-8"
+      ]
+    }
+  ]
+}

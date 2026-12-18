@@ -1,0 +1,24 @@
+{
+  "source": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/cad.json",
+    "sha256": "82162b3a1a69e9b85e9f9b83955f17ab7802a6065780095ea5cd258fc98b9a7b",
+    "bytes": 51295
+  },
+  "part_instance_ids": [
+    "node-2",
+    "node-3",
+    "node-4",
+    "node-5",
+    "node-6",
+    "node-7",
+    "node-8",
+    "node-9",
+    "node-10",
+    "node-11",
+    "node-12",
+    "node-13",
+    "node-14",
+    "node-15",
+    "node-16"
+  ]
+}

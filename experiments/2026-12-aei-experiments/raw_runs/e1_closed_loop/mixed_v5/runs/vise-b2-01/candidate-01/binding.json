@@ -1,0 +1,169 @@
+{
+  "mapping": [
+    {
+      "id": "S1",
+      "base_part_ids": [
+        "node-2"
+      ],
+      "moving_part_ids": []
+    },
+    {
+      "id": "S2",
+      "base_part_ids": [
+        "node-2"
+      ],
+      "moving_part_ids": [
+        "node-3"
+      ]
+    },
+    {
+      "id": "S3",
+      "base_part_ids": [
+        "node-2",
+        "node-3"
+      ],
+      "moving_part_ids": [
+        "node-4"
+      ]
+    },
+    {
+      "id": "S4",
+      "base_part_ids": [
+        "node-2",
+        "node-3",
+        "node-4"
+      ],
+      "moving_part_ids": [
+        "node-12"
+      ]
+    },
+    {
+      "id": "S5",
+      "base_part_ids": [
+        "node-4"
+      ],
+      "moving_part_ids": [
+        "node-5"
+      ]
+    },
+    {
+      "id": "S6",
+      "base_part_ids": [
+        "node-2"
+      ],
+      "moving_part_ids": [
+        "node-8"
+      ]
+    },
+    {
+      "id": "S7",
+      "base_part_ids": [
+        "node-4",
+        "node-5"
+      ],
+      "moving_part_ids": [
+        "node-6"
+      ]
+    },
+    {
+      "id": "S8",
+      "base_part_ids": [
+        "node-4",
+        "node-5"
+      ],
+      "moving_part_ids": [
+        "node-7"
+      ]
+    },
+    {
+      "id": "S9",
+      "base_part_ids": [
+        "node-2",
+        "node-8"
+      ],
+      "moving_part_ids": [
+        "node-9"
+      ]
+    },
+    {
+      "id": "S10",
+      "base_part_ids": [
+        "node-2",
+        "node-8"
+      ],
+      "moving_part_ids": [
+        "node-10"
+      ]
+    },
+    {
+      "id": "S11",
+      "base_part_ids": [
+        "node-3",
+        "node-4"
+      ],
+      "moving_part_ids": [
+        "node-11"
+      ]
+    },
+    {
+      "id": "S12",
+      "base_part_ids": [
+        "node-12"
+      ],
+      "moving_part_ids": [
+        "node-13"
+      ]
+    },
+    {
+      "id": "S13",
+      "base_part_ids": [
+        "node-12"
+      ],
+      "moving_part_ids": [
+        "node-14"
+      ]
+    },
+    {
+      "id": "S14",
+      "base_part_ids": [
+        "node-12",
+        "node-14"
+      ],
+      "moving_part_ids": [
+        "node-15"
+      ]
+    },
+    {
+      "id": "S15",
+      "base_part_ids": [
+        "node-12",
+        "node-14"
+      ],
+      "moving_part_ids": [
+        "node-16"
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/vise-b2-01/candidate-01/feedback_skeleton.json",
+      "sha256": "0cbe1bb9dae6edd589293e4411118d976f09aac3c9fa407afb6baf03ad2213d6",
+      "bytes": 7080
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/vise-b2-01/candidate-01/feedback_segment_1.json",
+      "sha256": "2743659e49f359a20cf5e4d2cbd506c7d0acf4110caf7b893683f07076201bce",
+      "bytes": 3509
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/vise-b2-01/candidate-01/feedback_segment_2.json",
+      "sha256": "b545bc51f67e1150216025b707c1c902cc0e77588eaa95f45a015e1adb2e29b3",
+      "bytes": 4646
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/vise-b2-01/candidate-01/feedback_segment_3.json",
+      "sha256": "02cf56f336f6fdc112c8ed410b7d47dc9ffc6fe2603d3d45e4ed23327c58a65e",
+      "bytes": 2080
+    }
+  ]
+}

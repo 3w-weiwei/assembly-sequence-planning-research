@@ -1,0 +1,9 @@
+{
+  "physical": {
+    "fixture-a": "fixture only",
+    "fixture-b": "fixture only"
+  },
+  "evidence": {
+    "fixture-ref": {}
+  }
+}

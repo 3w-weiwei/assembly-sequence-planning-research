@@ -1,0 +1,28 @@
+{
+  "source": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/cad.json",
+    "sha256": "536048769d1b184fefabe30bd912034b386990c661102f1fd1e4deefff6ff6ec",
+    "bytes": 68333
+  },
+  "part_instance_ids": [
+    "node-3",
+    "node-4",
+    "node-5",
+    "node-6",
+    "node-7",
+    "node-8",
+    "node-9",
+    "node-10",
+    "node-11",
+    "node-12",
+    "node-13",
+    "node-14",
+    "node-15",
+    "node-16",
+    "node-17",
+    "node-18",
+    "node-19",
+    "node-20",
+    "node-21"
+  ]
+}

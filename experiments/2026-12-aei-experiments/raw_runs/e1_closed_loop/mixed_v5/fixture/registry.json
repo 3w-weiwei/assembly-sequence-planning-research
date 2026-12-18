@@ -1,0 +1,16 @@
+{
+  "physical": {
+    "part-A": "plain block",
+    "part-B": "plain pin",
+    "part-C": "plain cap"
+  },
+  "evidence": {
+    "D1": {
+      "evidence_id": "D1",
+      "source_tool": "fixture",
+      "evidence_level": "L0_kg_document_fact",
+      "summary": "synthetic instructions line 1",
+      "source_locator": "synthetic instructions line 1"
+    }
+  }
+}

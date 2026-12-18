@@ -1,0 +1,30 @@
+{
+  "target": "planning_segment_2",
+  "kind": "original_structure_credit",
+  "error": "Unexpected or missing fields: prim B_M F Theta Gamma",
+  "retained_prior": [
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/vise-b2-02/candidate-00/planning_skeleton.json",
+      "sha256": "129b07cccc1c7b1e90ec87fba5da597574935482d2ec142dbe2a202222fe68f1",
+      "bytes": 6606
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/vise-b2-02/candidate-00/planning_segment_1.json",
+      "sha256": "0e20cd2adefe7dd7f8742915280c02d92470cb4c5590732c09c3aa07c30af839",
+      "bytes": 3882
+    }
+  ],
+  "passed": true,
+  "unchanged": [
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/vise-b2-02/candidate-00/planning_skeleton.json",
+      "sha256": "129b07cccc1c7b1e90ec87fba5da597574935482d2ec142dbe2a202222fe68f1",
+      "bytes": 6606
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/vise-b2-02/candidate-00/planning_segment_1.json",
+      "sha256": "0e20cd2adefe7dd7f8742915280c02d92470cb4c5590732c09c3aa07c30af839",
+      "bytes": 3882
+    }
+  ]
+}

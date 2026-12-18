@@ -1,0 +1,9 @@
+{
+  "index": 0,
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"version\": \"aei-segments/v2\",\n  \"rows\": [\n    {\n      \"id\": \"S13\",\n      \"prim\": \"threaded_fastening\",\n      \"operation\": \"安装螺丝钉2固定护口板2\",\n      \"mate\": null,\n      \"direction\": null,\n      \"pose\": null,\n      \"gamma\": null,\n      \"refs\": {\n        \"prim\": [\"机用虎钳装配图.png\", \"kg-93\"],\n        \"B_M\": [],\n        \"F\": [],\n        \"Theta\": [],\n        \"Gamma\": []\n      },\n      \"base_parts\": [\"node-4\", \"node-8\"],\n      \"moving_parts\": [\"node-7\"]\n    },\n    {\n      \"id\": \"S14\",\n      \"prim\": \"threaded_fastening\",\n      \"operation\": \"安装螺丝钉3固定护口板1\",\n      \"mate\": null,\n      \"direction\": null,\n      \"pose\": null,\n      \"gamma\": null,\n      \"refs\": {\n        \"prim\": [\"机用虎钳装配图.png\", \"kg-96\"],\n        \"B_M\": [],\n        \"F\": [],\n        \"Theta\": [],\n        \"Gamma\": []\n      },\n      \"base_parts\": [\"node-2\", \"node-5\"],\n      \"moving_parts\": [\"node-9\"]\n    },\n    {\n      \"id\": \"S15\",\n      \"prim\": \"threaded_fastening\",\n      \"operation\": \"安装螺丝钉4固定护口板1\",\n      \"mate\": null,\n      \"direction\": null,\n      \"pose\": null,\n      \"gamma\": null,\n      \"refs\": {\n        \"prim\": [\"机用虎钳装配图.png\", \"kg-99\"],\n        \"B_M\": [],\n        \"F\": [],\n        \"Theta\": [],\n        \"Gamma\": []\n      },\n      \"base_parts\": [\"node-2\", \"node-5\"],\n      \"moving_parts\": [\"node-10\"]\n    }\n  ]\n}"
+  },
+  "logprobs": null,
+  "finish_reason": "stop"
+}

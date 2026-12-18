@@ -1,0 +1,96 @@
+{
+  "schema_version": "step-to-process/evidence-gate-report/v1",
+  "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+  "valid": false,
+  "issues": [
+    {
+      "issue_id": "gap-edge-E1-1",
+      "severity": "Medium",
+      "target": "E1",
+      "reason": "Hard constraint edge is missing source_rule Phi id.",
+      "evidence_ids": [
+        "机用虎钳装配图.png",
+        "kg-63"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E2-2",
+      "severity": "Medium",
+      "target": "E2",
+      "reason": "Hard constraint edge is missing source_rule Phi id.",
+      "evidence_ids": [
+        "机用虎钳装配图.png"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E3-3",
+      "severity": "Medium",
+      "target": "E3",
+      "reason": "Hard constraint edge is missing source_rule Phi id.",
+      "evidence_ids": [
+        "机用虎钳装配图.png",
+        "螺杆零件工作图.png"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E6-4",
+      "severity": "Medium",
+      "target": "E6",
+      "reason": "Hard constraint edge is missing source_rule Phi id.",
+      "evidence_ids": [
+        "机用虎钳装配图.png",
+        "钳口板零件工作图.png"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E7-5",
+      "severity": "Medium",
+      "target": "E7",
+      "reason": "Hard constraint edge is missing source_rule Phi id.",
+      "evidence_ids": [
+        "机用虎钳装配图.png",
+        "钳口板零件工作图.png"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E8-6",
+      "severity": "Medium",
+      "target": "E8",
+      "reason": "Hard constraint edge is missing source_rule Phi id.",
+      "evidence_ids": [
+        "机用虎钳装配图.png",
+        "钳口板零件工作图.png"
+      ],
+      "action": "knowledge_gap_added"
+    },
+    {
+      "issue_id": "gap-edge-E9-7",
+      "severity": "Medium",
+      "target": "E9",
+      "reason": "Hard constraint edge is missing source_rule Phi id.",
+      "evidence_ids": [
+        "机用虎钳装配图.png",
+        "钳口板零件工作图.png"
+      ],
+      "action": "knowledge_gap_added"
+    }
+  ],
+  "added_gap_ids": [
+    "gap-edge-E1-1",
+    "gap-edge-E2-2",
+    "gap-edge-E3-3",
+    "gap-edge-E6-4",
+    "gap-edge-E7-5",
+    "gap-edge-E8-6",
+    "gap-edge-E9-7"
+  ],
+  "downgraded_steps": [],
+  "downgraded_edges": [],
+  "candidate_states": {},
+  "wall_s": 0.0
+}

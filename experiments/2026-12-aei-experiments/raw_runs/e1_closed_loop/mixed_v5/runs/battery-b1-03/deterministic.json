@@ -1,0 +1,48 @@
+{
+  "unique_kg_aliases": {
+    "kg-1": "node-9",
+    "kg-2": "node-10",
+    "kg-11": "node-20",
+    "kg-13": "node-21",
+    "kg-151": "node-3",
+    "kg-153": "node-4",
+    "kg-154": "node-5",
+    "kg-155": "node-3",
+    "kg-156": "node-4",
+    "kg-157": "node-5",
+    "kg-158": "node-6",
+    "kg-159": "node-7",
+    "kg-160": "node-8"
+  },
+  "explicit_part_edges": 1,
+  "cycle_or_downstream_unplaced": [],
+  "tie_break": "ascending numeric physical instance ID among currently ready parts",
+  "immutable_inputs": [
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/manifest.json",
+      "sha256": "310b8588cbe9e90dab0e39e090e23da3108b78f5dabfa5818c3919d721cfbdcd",
+      "bytes": 2398
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/cad.json",
+      "sha256": "536048769d1b184fefabe30bd912034b386990c661102f1fd1e4deefff6ff6ec",
+      "bytes": 68333
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/kg_projection.json",
+      "sha256": "1cb85f70a46cca7a390563a25b29ed1779fab5e924bcfea313c186db11d52459",
+      "bytes": 125083
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/battery/source_text.json",
+      "sha256": "8a4b630abaac7faabfc967247025d229d6dd516f353420e6dd53da81c8a8dbff",
+      "bytes": 16402
+    }
+  ],
+  "formal_rule": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/baseline.py",
+    "sha256": "c4855500e6bfc07e3b41f7df54bc91322bb974d7f3c15ec681584e19de0e38d5",
+    "bytes": 5066
+  },
+  "llm_calls": 0
+}

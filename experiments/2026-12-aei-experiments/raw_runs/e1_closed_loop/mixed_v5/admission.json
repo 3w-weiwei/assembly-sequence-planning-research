@@ -1,0 +1,10 @@
+{
+  "complete_native_chain_cases": [
+    "vise",
+    "battery"
+  ],
+  "pilot_max_peak_usd": 0.30306408799999995,
+  "projected_12_peak_usd": 3.6367690559999994,
+  "continue": true,
+  "cost_cap_usd": 10
+}

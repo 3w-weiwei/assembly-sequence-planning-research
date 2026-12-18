@@ -1,0 +1,55 @@
+{
+  "unique_kg_aliases": {
+    "kg-1": "node-3",
+    "kg-2": "node-4",
+    "kg-3": "node-5",
+    "kg-4": "node-6",
+    "kg-5": "node-7",
+    "kg-6": "node-8",
+    "kg-7": "node-9",
+    "kg-8": "node-10",
+    "kg-9": "node-11",
+    "kg-10": "node-12",
+    "kg-11": "node-13",
+    "kg-12": "node-14",
+    "kg-13": "node-15",
+    "kg-14": "node-16",
+    "kg-49": "node-11",
+    "kg-51": "node-3",
+    "kg-115": "node-4",
+    "kg-128": "node-12",
+    "kg-133": "node-14",
+    "kg-142": "node-2"
+  },
+  "explicit_part_edges": 0,
+  "cycle_or_downstream_unplaced": [],
+  "tie_break": "ascending numeric physical instance ID among currently ready parts",
+  "immutable_inputs": [
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/manifest.json",
+      "sha256": "9c57f61911cd81f5f830260ddee8b7c0df3be9b01dac0a77c8acd2a2d53752ea",
+      "bytes": 2365
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/cad.json",
+      "sha256": "82162b3a1a69e9b85e9f9b83955f17ab7802a6065780095ea5cd258fc98b9a7b",
+      "bytes": 51295
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/kg_projection.json",
+      "sha256": "57a36d742b883124c36680820dca469a1eed3e7dd64edefaf6c3a28c696f7ddc",
+      "bytes": 77172
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/frozen/vise/source_text.json",
+      "sha256": "8aa0a1d824984df29ed87706c749093378d05e76b2f3d56a702de4b29e360c48",
+      "bytes": 54119
+    }
+  ],
+  "formal_rule": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v4/baseline.py",
+    "sha256": "c4855500e6bfc07e3b41f7df54bc91322bb974d7f3c15ec681584e19de0e38d5",
+    "bytes": 5066
+  },
+  "llm_calls": 0
+}

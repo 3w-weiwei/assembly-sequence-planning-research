@@ -1,0 +1,71 @@
+{
+  "status": "Held",
+  "scope": "registered discrete interface and case-specific structural scope",
+  "coverage": {
+    "covered": 14,
+    "denominator": 15,
+    "missing": [
+      "node-2"
+    ],
+    "duplicate": [],
+    "unregistered": [],
+    "steps": 15,
+    "hard_edges": 7,
+    "soft_edges": 7,
+    "dangling_edges": [],
+    "hard_acyclic": true,
+    "duplicate_step_id": false
+  },
+  "evidence_gate": {
+    "valid": false,
+    "wall_s": 0.0,
+    "issues": [
+      {
+        "target": "E1",
+        "reason": "Hard constraint edge is missing source_rule Phi id.",
+        "severity": "Medium"
+      },
+      {
+        "target": "E2",
+        "reason": "Hard constraint edge is missing source_rule Phi id.",
+        "severity": "Medium"
+      },
+      {
+        "target": "E3",
+        "reason": "Hard constraint edge is missing source_rule Phi id.",
+        "severity": "Medium"
+      },
+      {
+        "target": "E6",
+        "reason": "Hard constraint edge is missing source_rule Phi id.",
+        "severity": "Medium"
+      },
+      {
+        "target": "E7",
+        "reason": "Hard constraint edge is missing source_rule Phi id.",
+        "severity": "Medium"
+      },
+      {
+        "target": "E8",
+        "reason": "Hard constraint edge is missing source_rule Phi id.",
+        "severity": "Medium"
+      },
+      {
+        "target": "E9",
+        "reason": "Hard constraint edge is missing source_rule Phi id.",
+        "severity": "Medium"
+      }
+    ]
+  },
+  "geometry_gate": {
+    "status": "Held",
+    "reason": "The candidate lacks registered installed supports for the selected physical interface.",
+    "called": false
+  },
+  "candidate": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/vise-b2-01/candidate-02/candidate.json",
+    "sha256": "9596fd8111f5db4b48cbd1dd93c4b2718bf6b172455e0e6f8b9c863363d6d480",
+    "bytes": 27653
+  },
+  "geometry_actual": false
+}

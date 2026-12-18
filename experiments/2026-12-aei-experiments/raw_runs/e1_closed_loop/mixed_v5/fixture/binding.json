@@ -1,0 +1,42 @@
+{
+  "mapping": [
+    {
+      "id": "S1",
+      "base_part_ids": [],
+      "moving_part_ids": [
+        "part-A"
+      ]
+    },
+    {
+      "id": "S2",
+      "base_part_ids": [
+        "part-A"
+      ],
+      "moving_part_ids": [
+        "part-B"
+      ]
+    },
+    {
+      "id": "S3",
+      "base_part_ids": [
+        "part-A",
+        "part-B"
+      ],
+      "moving_part_ids": [
+        "part-C"
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/fixture/planning_skeleton.json",
+      "sha256": "7d8821d8521453750b87aca538cadeb5a9e03d8e9651438dff594683f477302f",
+      "bytes": 1046
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/fixture/planning_segment_1.json",
+      "sha256": "2def87fd1f4d8ba0411a326b01cc44d13d4e8ca02cfe20cb823b9f2fd84e71c3",
+      "bytes": 1503
+    }
+  ]
+}

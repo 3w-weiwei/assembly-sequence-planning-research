@@ -1,0 +1,307 @@
+{
+  "version": "aei-segments/v2",
+  "steps": [
+    {
+      "id": "S1",
+      "label": "固定钳身就位",
+      "moving": [
+        "node-2"
+      ],
+      "base": []
+    },
+    {
+      "id": "S2",
+      "label": "安装螺母块",
+      "moving": [
+        "node-3"
+      ],
+      "base": [
+        "node-2"
+      ]
+    },
+    {
+      "id": "S3",
+      "label": "安装活动钳身",
+      "moving": [
+        "node-4"
+      ],
+      "base": [
+        "node-2",
+        "node-3"
+      ]
+    },
+    {
+      "id": "S4",
+      "label": "安装螺杆",
+      "moving": [
+        "node-12"
+      ],
+      "base": [
+        "node-2",
+        "node-3",
+        "node-4"
+      ]
+    },
+    {
+      "id": "S5",
+      "label": "安装固定侧护口板",
+      "moving": [
+        "node-5"
+      ],
+      "base": [
+        "node-2"
+      ]
+    },
+    {
+      "id": "S6",
+      "label": "安装活动侧护口板",
+      "moving": [
+        "node-8"
+      ],
+      "base": [
+        "node-4"
+      ]
+    },
+    {
+      "id": "S7",
+      "label": "紧固固定侧护口板",
+      "moving": [
+        "node-6",
+        "node-7"
+      ],
+      "base": [
+        "node-2",
+        "node-5"
+      ]
+    },
+    {
+      "id": "S8",
+      "label": "紧固活动侧护口板",
+      "moving": [
+        "node-9",
+        "node-10"
+      ],
+      "base": [
+        "node-4",
+        "node-8"
+      ]
+    },
+    {
+      "id": "S9",
+      "label": "安装专用螺钉",
+      "moving": [
+        "node-11"
+      ],
+      "base": [
+        "node-2",
+        "node-3"
+      ]
+    },
+    {
+      "id": "S10",
+      "label": "安装右端垫圈",
+      "moving": [
+        "node-13"
+      ],
+      "base": [
+        "node-12"
+      ]
+    },
+    {
+      "id": "S11",
+      "label": "安装左端圆环",
+      "moving": [
+        "node-14"
+      ],
+      "base": [
+        "node-12"
+      ]
+    },
+    {
+      "id": "S12",
+      "label": "安装左端垫圈",
+      "moving": [
+        "node-16"
+      ],
+      "base": [
+        "node-12",
+        "node-14"
+      ]
+    },
+    {
+      "id": "S13",
+      "label": "安装圆杆销",
+      "moving": [
+        "node-15"
+      ],
+      "base": [
+        "node-12",
+        "node-14"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "a": "S1",
+      "b": "S2",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "螺母块需装入固定钳身内部，固定钳身应先就位。",
+      "refs": [
+        "机用虎钳装配图.png",
+        "螺母块零件图.png"
+      ]
+    },
+    {
+      "a": "S2",
+      "b": "S3",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "活动钳身与螺母块配合，需先安装螺母块。",
+      "refs": [
+        "机用虎钳装配图.png",
+        "活动钳身零件图.PNG"
+      ]
+    },
+    {
+      "a": "S3",
+      "b": "S4",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "螺杆穿过活动钳身和螺母块，需在两者就位后安装。",
+      "refs": [
+        "机用虎钳装配图.png",
+        "螺杆零件工作图.png"
+      ]
+    },
+    {
+      "a": "S1",
+      "b": "S5",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "固定侧护口板安装在固定钳身上。",
+      "refs": [
+        "机用虎钳装配图.png",
+        "钳口板零件工作图.png"
+      ]
+    },
+    {
+      "a": "S3",
+      "b": "S6",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "活动侧护口板安装在活动钳身上。",
+      "refs": [
+        "机用虎钳装配图.png",
+        "钳口板零件工作图.png"
+      ]
+    },
+    {
+      "a": "S5",
+      "b": "S7",
+      "strength": "soft",
+      "relation": "fastener_after",
+      "rule": null,
+      "why": "护口板就位后用螺丝钉紧固。",
+      "refs": [
+        "机用虎钳装配图.png",
+        "小零件图.png"
+      ]
+    },
+    {
+      "a": "S6",
+      "b": "S8",
+      "strength": "soft",
+      "relation": "fastener_after",
+      "rule": null,
+      "why": "护口板就位后用螺丝钉紧固。",
+      "refs": [
+        "机用虎钳装配图.png",
+        "小零件图.png"
+      ]
+    },
+    {
+      "a": "S2",
+      "b": "S9",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "专用螺钉用于固定螺母块，需在螺母块安装后进行。",
+      "refs": [
+        "机用虎钳装配图.png",
+        "小零件图.png"
+      ]
+    },
+    {
+      "a": "S4",
+      "b": "S10",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "右端垫圈套在螺杆上，需螺杆就位。",
+      "refs": [
+        "机用虎钳装配图.png",
+        "小零件图.png"
+      ]
+    },
+    {
+      "a": "S4",
+      "b": "S11",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "左端圆环套在螺杆上，需螺杆就位。",
+      "refs": [
+        "机用虎钳装配图.png",
+        "小零件图.png"
+      ]
+    },
+    {
+      "a": "S11",
+      "b": "S12",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "左端垫圈位于圆环外侧，需先装圆环。",
+      "refs": [
+        "机用虎钳装配图.png",
+        "小零件图.png"
+      ]
+    },
+    {
+      "a": "S11",
+      "b": "S13",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "圆杆销穿过圆环和螺杆，需圆环就位。",
+      "refs": [
+        "机用虎钳装配图.png",
+        "小零件图.png"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "target": "plan",
+      "reason": "缺少明确的装配顺序说明，所有顺序均为软约束。"
+    },
+    {
+      "target": "plan",
+      "reason": "node-15 圆杆与 node-14 圆环、node-16 垫圈1 的精确安装关系未完全确认。"
+    },
+    {
+      "target": "plan",
+      "reason": "node-11 专用螺钉的安装位置和顺序存在不确定性。"
+    },
+    {
+      "target": "plan",
+      "reason": "护口板螺丝钉与具体孔位的对应关系未完全确认。"
+    }
+  ]
+}

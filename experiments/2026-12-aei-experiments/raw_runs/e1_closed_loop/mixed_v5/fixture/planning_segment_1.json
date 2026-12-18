@@ -1,0 +1,84 @@
+{
+  "version": "aei-segments/v2",
+  "rows": [
+    {
+      "id": "S1",
+      "prim": "loading",
+      "operation": "Place block",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "D1"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [],
+      "moving_parts": [
+        "part-A"
+      ]
+    },
+    {
+      "id": "S2",
+      "prim": "pin_insertion",
+      "operation": "Insert pin into block",
+      "mate": "pin-block",
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "D1"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "part-A"
+      ],
+      "moving_parts": [
+        "part-B"
+      ]
+    },
+    {
+      "id": "S3",
+      "prim": "cover_closure",
+      "operation": "Mount cap onto pin",
+      "mate": "cap-pin",
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "D1"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "part-A",
+        "part-B"
+      ],
+      "moving_parts": [
+        "part-C"
+      ]
+    }
+  ]
+}

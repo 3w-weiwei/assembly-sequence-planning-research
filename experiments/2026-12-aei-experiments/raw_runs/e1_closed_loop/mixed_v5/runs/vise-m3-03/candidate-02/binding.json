@@ -1,0 +1,133 @@
+{
+  "mapping": [
+    {
+      "id": "S1",
+      "base_part_ids": [],
+      "moving_part_ids": [
+        "node-2"
+      ]
+    },
+    {
+      "id": "S2",
+      "base_part_ids": [
+        "node-2"
+      ],
+      "moving_part_ids": [
+        "node-3"
+      ]
+    },
+    {
+      "id": "S3",
+      "base_part_ids": [
+        "node-2"
+      ],
+      "moving_part_ids": [
+        "node-4"
+      ]
+    },
+    {
+      "id": "S4",
+      "base_part_ids": [
+        "node-2",
+        "node-3"
+      ],
+      "moving_part_ids": [
+        "node-12"
+      ]
+    },
+    {
+      "id": "S5",
+      "base_part_ids": [
+        "node-12"
+      ],
+      "moving_part_ids": [
+        "node-13",
+        "node-14"
+      ]
+    },
+    {
+      "id": "S6",
+      "base_part_ids": [
+        "node-2"
+      ],
+      "moving_part_ids": [
+        "node-5"
+      ]
+    },
+    {
+      "id": "S7",
+      "base_part_ids": [
+        "node-4"
+      ],
+      "moving_part_ids": [
+        "node-8"
+      ]
+    },
+    {
+      "id": "S8",
+      "base_part_ids": [
+        "node-5",
+        "node-2"
+      ],
+      "moving_part_ids": [
+        "node-6",
+        "node-7"
+      ]
+    },
+    {
+      "id": "S9",
+      "base_part_ids": [
+        "node-8",
+        "node-4"
+      ],
+      "moving_part_ids": [
+        "node-9",
+        "node-10"
+      ]
+    },
+    {
+      "id": "S10",
+      "base_part_ids": [
+        "node-2"
+      ],
+      "moving_part_ids": [
+        "node-11"
+      ]
+    },
+    {
+      "id": "S11",
+      "base_part_ids": [
+        "node-12"
+      ],
+      "moving_part_ids": [
+        "node-16"
+      ]
+    },
+    {
+      "id": "S12",
+      "base_part_ids": [
+        "node-12"
+      ],
+      "moving_part_ids": [
+        "node-15"
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/vise-m3-03/candidate-02/feedback_skeleton.json",
+      "sha256": "e9ff83dca2fe512395bafbe66a33fddf2c7ed8a5de28797a21596a052668715f",
+      "bytes": 6259
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/vise-m3-03/candidate-02/feedback_segment_1.json",
+      "sha256": "7afa599456ab8f496b19a9fc980487cd58a83f5be1ea8caabbac69b4d2b26abb",
+      "bytes": 3831
+    },
+    {
+      "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/vise-m3-03/candidate-02/feedback_segment_2.json",
+      "sha256": "9875332740ec74c5e827ea20e0c634a6983b8252b4560b20463b057f944e6734",
+      "bytes": 3929
+    }
+  ]
+}

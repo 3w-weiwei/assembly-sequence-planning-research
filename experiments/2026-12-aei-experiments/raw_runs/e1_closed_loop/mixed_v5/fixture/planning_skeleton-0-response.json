@@ -1,0 +1,9 @@
+{
+  "index": 0,
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"version\": \"aei-segments/v2\",\n  \"steps\": [\n    {\"id\": \"S1\", \"label\": \"Place block\", \"moving\": [\"part-A\"], \"base\": []},\n    {\"id\": \"S2\", \"label\": \"Insert pin into block\", \"moving\": [\"part-B\"], \"base\": [\"part-A\"]},\n    {\"id\": \"S3\", \"label\": \"Mount cap onto pin\", \"moving\": [\"part-C\"], \"base\": [\"part-A\", \"part-B\"]}\n  ],\n  \"edges\": [\n    {\n      \"a\": \"S1\",\n      \"b\": \"S2\",\n      \"strength\": \"hard\",\n      \"relation\": \"process_precedence\",\n      \"rule\": null,\n      \"why\": \"Pin insertion requires block placed first\",\n      \"refs\": [\"D1\"]\n    },\n    {\n      \"a\": \"S2\",\n      \"b\": \"S3\",\n      \"strength\": \"hard\",\n      \"relation\": \"process_precedence\",\n      \"rule\": null,\n      \"why\": \"Cap mounting requires pin inserted first\",\n      \"refs\": [\"D1\"]\n    }\n  ],\n  \"gaps\": []\n}"
+  },
+  "logprobs": null,
+  "finish_reason": "stop"
+}

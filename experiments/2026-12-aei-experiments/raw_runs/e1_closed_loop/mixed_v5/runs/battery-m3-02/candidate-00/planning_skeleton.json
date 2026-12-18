@@ -1,0 +1,232 @@
+{
+  "version": "aei-segments/v2",
+  "steps": [
+    {
+      "id": "S1",
+      "label": "电芯上料",
+      "moving": [],
+      "base": []
+    },
+    {
+      "id": "S2",
+      "label": "电芯等离子清洗",
+      "moving": [],
+      "base": []
+    },
+    {
+      "id": "S3",
+      "label": "电芯涂胶",
+      "moving": [],
+      "base": []
+    },
+    {
+      "id": "S4",
+      "label": "电芯堆叠组装",
+      "moving": [],
+      "base": []
+    },
+    {
+      "id": "S5",
+      "label": "端板/绝缘板堆叠",
+      "moving": [],
+      "base": []
+    },
+    {
+      "id": "S6",
+      "label": "端板与侧板焊接",
+      "moving": [],
+      "base": []
+    },
+    {
+      "id": "S7",
+      "label": "焊缝清理",
+      "moving": [],
+      "base": []
+    },
+    {
+      "id": "S8",
+      "label": "模组低压绝缘检测",
+      "moving": [],
+      "base": []
+    },
+    {
+      "id": "S9",
+      "label": "底板组装",
+      "moving": [],
+      "base": []
+    },
+    {
+      "id": "S10",
+      "label": "线束隔离板组装",
+      "moving": [],
+      "base": []
+    },
+    {
+      "id": "S11",
+      "label": "模组EOL测试",
+      "moving": [],
+      "base": []
+    },
+    {
+      "id": "S12",
+      "label": "模组下线",
+      "moving": [],
+      "base": []
+    }
+  ],
+  "edges": [
+    {
+      "a": "S1",
+      "b": "S2",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Order needs independent confirmation",
+      "refs": []
+    },
+    {
+      "a": "S2",
+      "b": "S3",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Order needs independent confirmation",
+      "refs": []
+    },
+    {
+      "a": "S3",
+      "b": "S4",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Order needs independent confirmation",
+      "refs": []
+    },
+    {
+      "a": "S4",
+      "b": "S5",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Order needs independent confirmation",
+      "refs": []
+    },
+    {
+      "a": "S5",
+      "b": "S6",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Order needs independent confirmation",
+      "refs": []
+    },
+    {
+      "a": "S6",
+      "b": "S7",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Order needs independent confirmation",
+      "refs": []
+    },
+    {
+      "a": "S7",
+      "b": "S8",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Order needs independent confirmation",
+      "refs": []
+    },
+    {
+      "a": "S8",
+      "b": "S9",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Order needs independent confirmation",
+      "refs": []
+    },
+    {
+      "a": "S9",
+      "b": "S10",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Order needs independent confirmation",
+      "refs": []
+    },
+    {
+      "a": "S10",
+      "b": "S11",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Order needs independent confirmation",
+      "refs": []
+    },
+    {
+      "a": "S11",
+      "b": "S12",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Order needs independent confirmation",
+      "refs": []
+    }
+  ],
+  "gaps": [
+    {
+      "target": "plan",
+      "reason": "Missing support for the proposed relation"
+    },
+    {
+      "target": "S1",
+      "reason": "Physical part IDs for moving and base parts are not explicitly stated in the source documents"
+    },
+    {
+      "target": "S2",
+      "reason": "Physical part IDs for moving and base parts are not explicitly stated in the source documents"
+    },
+    {
+      "target": "S3",
+      "reason": "Physical part IDs for moving and base parts are not explicitly stated in the source documents"
+    },
+    {
+      "target": "S4",
+      "reason": "Physical part IDs for moving and base parts are not explicitly stated in the source documents"
+    },
+    {
+      "target": "S5",
+      "reason": "Physical part IDs for moving and base parts are not explicitly stated in the source documents"
+    },
+    {
+      "target": "S6",
+      "reason": "Physical part IDs for moving and base parts are not explicitly stated in the source documents"
+    },
+    {
+      "target": "S7",
+      "reason": "Physical part IDs for moving and base parts are not explicitly stated in the source documents"
+    },
+    {
+      "target": "S8",
+      "reason": "Physical part IDs for moving and base parts are not explicitly stated in the source documents"
+    },
+    {
+      "target": "S9",
+      "reason": "Physical part IDs for moving and base parts are not explicitly stated in the source documents"
+    },
+    {
+      "target": "S10",
+      "reason": "Physical part IDs for moving and base parts are not explicitly stated in the source documents"
+    },
+    {
+      "target": "S11",
+      "reason": "Physical part IDs for moving and base parts are not explicitly stated in the source documents"
+    },
+    {
+      "target": "S12",
+      "reason": "Physical part IDs for moving and base parts are not explicitly stated in the source documents"
+    }
+  ]
+}

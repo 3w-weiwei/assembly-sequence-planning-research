@@ -1,0 +1,4 @@
+{
+  "error": "S2.moving_parts: unregistered physical ID incorrect-id",
+  "exception": "InvalidIdentifier"
+}

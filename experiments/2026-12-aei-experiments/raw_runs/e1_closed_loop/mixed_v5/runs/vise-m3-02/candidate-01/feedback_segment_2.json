@@ -1,0 +1,158 @@
+{
+  "version": "aei-segments/v2",
+  "rows": [
+    {
+      "id": "S7",
+      "prim": "cylindrical_insertion",
+      "operation": "安装垫圈到螺杆端部",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "机用虎钳装配图.png",
+          "kg-76"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "node-12"
+      ],
+      "moving_parts": [
+        "node-13"
+      ]
+    },
+    {
+      "id": "S8",
+      "prim": "cylindrical_insertion",
+      "operation": "安装圆环到螺杆端部",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "机用虎钳装配图.png",
+          "kg-78"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "node-12"
+      ],
+      "moving_parts": [
+        "node-14"
+      ]
+    },
+    {
+      "id": "S9",
+      "prim": "pin_insertion",
+      "operation": "安装销固定圆环",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "机用虎钳装配图.png",
+          "kg-81"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "node-12",
+        "node-14"
+      ],
+      "moving_parts": [
+        "node-15"
+      ]
+    },
+    {
+      "id": "S10",
+      "prim": "cylindrical_insertion",
+      "operation": "安装垫圈1到螺杆另一端",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "机用虎钳装配图.png",
+          "kg-84"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "node-12"
+      ],
+      "moving_parts": [
+        "node-16"
+      ]
+    },
+    {
+      "id": "S11",
+      "prim": "threaded_fastening",
+      "operation": "安装螺钉固定护口板1",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "机用虎钳装配图.png",
+          "kg-87"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "node-2",
+        "node-5"
+      ],
+      "moving_parts": [
+        "node-11"
+      ]
+    },
+    {
+      "id": "S12",
+      "prim": "threaded_fastening",
+      "operation": "安装螺丝钉1固定护口板2",
+      "mate": null,
+      "direction": null,
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "机用虎钳装配图.png",
+          "kg-90"
+        ],
+        "B_M": [],
+        "F": [],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "node-4",
+        "node-8"
+      ],
+      "moving_parts": [
+        "node-6"
+      ]
+    }
+  ]
+}

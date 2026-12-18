@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "captured_invalid": [
+    "Edge count",
+    "Unknown or repeated registered reference",
+    "Unexpected or missing fields: id prim operation mate direction pose gamma refs",
+    "Segment coverage or ordering mismatch"
+  ],
+  "issues": 7,
+  "meters": {
+    "deepseek-v4-pro": {
+      "http_attempts": 2,
+      "input": 3532,
+      "hit": 768,
+      "miss": 2764,
+      "output": 632,
+      "peak_usd": 0.006184992
+    }
+  }
+}

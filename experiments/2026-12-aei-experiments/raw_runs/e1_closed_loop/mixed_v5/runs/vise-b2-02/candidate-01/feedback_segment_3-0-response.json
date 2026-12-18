@@ -1,0 +1,9 @@
+{
+  "index": 0,
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"version\": \"aei-segments/v2\",\n  \"rows\": [\n    {\n      \"id\": \"S13\",\n      \"prim\": \"pin_insertion\",\n      \"operation\": \"安装圆杆销\",\n      \"mate\": \"node-15 to node-12/node-14\",\n      \"direction\": [1, 0, 0],\n      \"pose\": null,\n      \"gamma\": null,\n      \"refs\": {\n        \"prim\": [\"机用虎钳装配图.png\", \"小零件图.png\"],\n        \"B_M\": [\"机用虎钳装配图.png\"],\n        \"F\": [],\n        \"Theta\": [],\n        \"Gamma\": []\n      },\n      \"base_parts\": [\"node-12\", \"node-14\"],\n      \"moving_parts\": [\"node-15\"]\n    }\n  ]\n}"
+  },
+  "logprobs": null,
+  "finish_reason": "stop"
+}

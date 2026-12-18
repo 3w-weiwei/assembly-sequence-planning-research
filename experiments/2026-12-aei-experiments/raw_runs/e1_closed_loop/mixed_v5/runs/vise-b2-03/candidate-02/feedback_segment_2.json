@@ -1,0 +1,202 @@
+{
+  "version": "aei-segments/v2",
+  "rows": [
+    {
+      "id": "S7",
+      "prim": "threaded_fastening",
+      "operation": "安装螺丝钉2固定护口板1",
+      "mate": "螺纹连接",
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "机用虎钳装配图.png"
+        ],
+        "B_M": [
+          "机用虎钳装配图.png"
+        ],
+        "F": [
+          "机用虎钳装配图.png"
+        ],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "node-4",
+        "node-5"
+      ],
+      "moving_parts": [
+        "node-7"
+      ]
+    },
+    {
+      "id": "S8",
+      "prim": "threaded_fastening",
+      "operation": "安装螺丝钉3固定护口板2",
+      "mate": "螺纹连接",
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "机用虎钳装配图.png"
+        ],
+        "B_M": [
+          "机用虎钳装配图.png"
+        ],
+        "F": [
+          "机用虎钳装配图.png"
+        ],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "node-2",
+        "node-8"
+      ],
+      "moving_parts": [
+        "node-9"
+      ]
+    },
+    {
+      "id": "S9",
+      "prim": "threaded_fastening",
+      "operation": "安装螺丝钉4固定护口板2",
+      "mate": "螺纹连接",
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "机用虎钳装配图.png"
+        ],
+        "B_M": [
+          "机用虎钳装配图.png"
+        ],
+        "F": [
+          "机用虎钳装配图.png"
+        ],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "node-2",
+        "node-8"
+      ],
+      "moving_parts": [
+        "node-10"
+      ]
+    },
+    {
+      "id": "S10",
+      "prim": "threaded_fastening",
+      "operation": "安装螺钉连接螺母与活动钳身",
+      "mate": "螺纹连接",
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "机用虎钳装配图.png"
+        ],
+        "B_M": [
+          "机用虎钳装配图.png"
+        ],
+        "F": [
+          "机用虎钳装配图.png"
+        ],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "node-3",
+        "node-4"
+      ],
+      "moving_parts": [
+        "node-11"
+      ]
+    },
+    {
+      "id": "S11",
+      "prim": "cylindrical_insertion",
+      "operation": "安装螺杆穿过螺母",
+      "mate": "螺纹传动配合",
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "机用虎钳装配图.png"
+        ],
+        "B_M": [
+          "机用虎钳装配图.png"
+        ],
+        "F": [
+          "机用虎钳装配图.png"
+        ],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "node-2",
+        "node-3"
+      ],
+      "moving_parts": [
+        "node-12"
+      ]
+    },
+    {
+      "id": "S12",
+      "prim": "stacking",
+      "operation": "安装垫圈套在螺杆上",
+      "mate": "轴向套合",
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "pose": null,
+      "gamma": null,
+      "refs": {
+        "prim": [
+          "机用虎钳装配图.png"
+        ],
+        "B_M": [
+          "机用虎钳装配图.png"
+        ],
+        "F": [
+          "机用虎钳装配图.png"
+        ],
+        "Theta": [],
+        "Gamma": []
+      },
+      "base_parts": [
+        "node-12"
+      ],
+      "moving_parts": [
+        "node-13"
+      ]
+    }
+  ]
+}

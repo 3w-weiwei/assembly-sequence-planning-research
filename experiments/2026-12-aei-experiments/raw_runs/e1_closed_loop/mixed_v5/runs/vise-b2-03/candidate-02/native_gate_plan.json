@@ -1,0 +1,2298 @@
+{
+  "schema_version": "step-to-process/assembly-plan/v1",
+  "project_id": "084e4a89-a29d-4bff-a3ab-1e34c640e3f7",
+  "model_summary": "",
+  "part_analyses": [
+    {
+      "part_id": "node-10",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-11",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-12",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-13",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-14",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-15",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-16",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-2",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-3",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-4",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-5",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-6",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-7",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-8",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    },
+    {
+      "part_id": "node-9",
+      "name": null,
+      "basic_features": [],
+      "geometry_summary": "",
+      "contact_relations": [],
+      "removal_directions": [],
+      "install_directions": [],
+      "clamping_category": null,
+      "candidate_grasp_surfaces": [],
+      "process_accessibility": "unknown",
+      "evidence_ids": [],
+      "assumptions": [],
+      "confidence": "Unknown"
+    }
+  ],
+  "evidence_trace": [
+    {
+      "evidence_id": "CAD",
+      "source_tool": "pfa_frozen_cad",
+      "evidence_level": "L1_geometry_fact",
+      "summary": "Frozen CAD model and part inventory",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": null,
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": "Frozen CAD model and part inventory",
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "小零件图.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/vise/机用虎钳整套图纸/小零件图.png",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": "data/raw/vise/机用虎钳整套图纸/小零件图.png",
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": "data/raw/vise/机用虎钳整套图纸/小零件图.png",
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "机用虎钳装配图.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/vise/机用虎钳整套图纸/机用虎钳装配图.png",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": "data/raw/vise/机用虎钳整套图纸/机用虎钳装配图.png",
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": "data/raw/vise/机用虎钳整套图纸/机用虎钳装配图.png",
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "活动钳身零件图.PNG",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/vise/机用虎钳整套图纸/活动钳身零件图.PNG",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": "data/raw/vise/机用虎钳整套图纸/活动钳身零件图.PNG",
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": "data/raw/vise/机用虎钳整套图纸/活动钳身零件图.PNG",
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "螺母块零件图.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/vise/机用虎钳整套图纸/螺母块零件图.png",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": "data/raw/vise/机用虎钳整套图纸/螺母块零件图.png",
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": "data/raw/vise/机用虎钳整套图纸/螺母块零件图.png",
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    },
+    {
+      "evidence_id": "钳口板零件工作图.png",
+      "source_tool": "ves_frozen_cad",
+      "evidence_level": "L2_visual_artifact",
+      "summary": "data/raw/vise/机用虎钳整套图纸/钳口板零件工作图.png",
+      "project_id": null,
+      "part_ids": [],
+      "face_ids": [],
+      "pair_ids": [],
+      "artifact_path": "data/raw/vise/机用虎钳整套图纸/钳口板零件工作图.png",
+      "raw_ref": null,
+      "source_label": null,
+      "source_locator": "data/raw/vise/机用虎钳整套图纸/钳口板零件工作图.png",
+      "cypher_query_id": null,
+      "confidence": "Unknown",
+      "method": null,
+      "limitations": []
+    }
+  ],
+  "knowledge_retrievals": [],
+  "constraint_dag": {
+    "nodes": [
+      {
+        "node_id": "S1",
+        "label": "固定钳身就位",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S2",
+        "label": "安装螺母",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S3",
+        "label": "安装活动钳身",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S4",
+        "label": "安装护口板1",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S5",
+        "label": "安装护口板2",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S6",
+        "label": "安装螺丝钉1",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S7",
+        "label": "安装螺丝钉2",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S8",
+        "label": "安装螺丝钉3",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S9",
+        "label": "安装螺丝钉4",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S10",
+        "label": "安装螺钉",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S11",
+        "label": "安装螺杆",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S12",
+        "label": "安装垫圈",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S13",
+        "label": "安装圆环",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S14",
+        "label": "安装Backup of 圆杆",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      },
+      {
+        "node_id": "S15",
+        "label": "安装垫圈1",
+        "parts": [],
+        "subassembly_id": null,
+        "assembly_type": "unknown",
+        "interface_spec": {
+          "process_primitive": "unknown",
+          "field_evidence_ids": {},
+          "base_part_ids": [],
+          "moving_part_ids": [],
+          "role_assignments": [],
+          "assembly_surfaces": [],
+          "pose_requirement": {
+            "approach_direction": null,
+            "insertion_axis": null,
+            "rotation_axis": null,
+            "required_rotation": null,
+            "orientation_constraints": [],
+            "pose_confidence": "Unknown",
+            "evidence_ids": []
+          },
+          "tooling_requirement": {
+            "gripper_type": "unknown",
+            "fixture_type": null,
+            "grasp_surfaces": [],
+            "keep_clear_surfaces": [],
+            "required_capabilities": [],
+            "missing_inputs": [],
+            "confidence": "Unknown"
+          },
+          "expected_contact_or_mate": null,
+          "verification_need": [],
+          "evidence_ids": [],
+          "confidence": "Unknown"
+        },
+        "evidence_ids": [],
+        "confidence": "Unknown"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "E1",
+        "source": "S1",
+        "target": "S2",
+        "dependency_type": "process_precedence",
+        "rationale": "螺母安装在固定钳身内，需先有固定钳身",
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "E2",
+        "source": "S2",
+        "target": "S3",
+        "dependency_type": "process_precedence",
+        "rationale": "活动钳身与螺母配合，需先安装螺母",
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "E3",
+        "source": "S3",
+        "target": "S4",
+        "dependency_type": "process_precedence",
+        "rationale": "护口板1安装在活动钳身上",
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "E4",
+        "source": "S1",
+        "target": "S5",
+        "dependency_type": "process_precedence",
+        "rationale": "护口板2安装在固定钳身上",
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "E5",
+        "source": "S4",
+        "target": "S6",
+        "dependency_type": "fastener_after",
+        "rationale": "螺丝钉1固定护口板1",
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "E6",
+        "source": "S4",
+        "target": "S7",
+        "dependency_type": "fastener_after",
+        "rationale": "螺丝钉2固定护口板1",
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "E7",
+        "source": "S5",
+        "target": "S8",
+        "dependency_type": "fastener_after",
+        "rationale": "螺丝钉3固定护口板2",
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "E8",
+        "source": "S5",
+        "target": "S9",
+        "dependency_type": "fastener_after",
+        "rationale": "螺丝钉4固定护口板2",
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "E9",
+        "source": "S3",
+        "target": "S10",
+        "dependency_type": "fastener_after",
+        "rationale": "螺钉连接螺母与活动钳身",
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "E10",
+        "source": "S2",
+        "target": "S11",
+        "dependency_type": "process_precedence",
+        "rationale": "螺杆穿过螺母，需先有螺母",
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "E11",
+        "source": "S11",
+        "target": "S12",
+        "dependency_type": "process_precedence",
+        "rationale": "垫圈套在螺杆上",
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "E12",
+        "source": "S11",
+        "target": "S13",
+        "dependency_type": "process_precedence",
+        "rationale": "圆环套在螺杆上",
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "E13",
+        "source": "S13",
+        "target": "S14",
+        "dependency_type": "process_precedence",
+        "rationale": "Backup of 圆杆与圆环配合",
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      },
+      {
+        "edge_id": "E14",
+        "source": "S13",
+        "target": "S15",
+        "dependency_type": "process_precedence",
+        "rationale": "垫圈1与圆环配合",
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "source_rule": null,
+        "constraint_strength": "soft",
+        "evidence_levels": [],
+        "is_hard_constraint": false,
+        "confidence": "Unknown"
+      }
+    ],
+    "unresolved_cycles": []
+  },
+  "sequence_steps": [
+    {
+      "step_id": "S1",
+      "label": "固定钳身就位",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "loading",
+      "operation": "将固定钳身放置到装配工位",
+      "interface_spec": {
+        "process_primitive": "loading",
+        "field_evidence_ids": {
+          "prim": [
+            "CAD",
+            "机用虎钳装配图.png"
+          ],
+          "B_M": [],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [],
+        "moving_part_ids": [
+          "node-2"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": null,
+        "verification_need": [],
+        "evidence_ids": [
+          "CAD",
+          "机用虎钳装配图.png"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "Unknown",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S2",
+      "label": "安装螺母",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "cylindrical_insertion",
+      "operation": "将螺母插入固定钳身导向槽",
+      "interface_spec": {
+        "process_primitive": "cylindrical_insertion",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png",
+            "螺母块零件图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "node-2"
+        ],
+        "moving_part_ids": [
+          "node-3"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "螺母与固定钳身导向槽配合",
+        "verification_need": [],
+        "evidence_ids": [
+          "机用虎钳装配图.png",
+          "螺母块零件图.png"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "Unknown",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S3",
+      "label": "安装活动钳身",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "planar_mating",
+      "operation": "将活动钳身安装到固定钳身导轨上",
+      "interface_spec": {
+        "process_primitive": "planar_mating",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png",
+            "活动钳身零件图.PNG"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "node-2",
+          "node-3"
+        ],
+        "moving_part_ids": [
+          "node-4"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "活动钳身底面与固定钳身导轨面贴合",
+        "verification_need": [],
+        "evidence_ids": [
+          "机用虎钳装配图.png",
+          "活动钳身零件图.PNG"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "Unknown",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S4",
+      "label": "安装护口板1",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "planar_mating",
+      "operation": "将护口板1贴合到活动钳身钳口面",
+      "interface_spec": {
+        "process_primitive": "planar_mating",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png",
+            "钳口板零件工作图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "node-4"
+        ],
+        "moving_part_ids": [
+          "node-5"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "护口板1背面与活动钳身钳口面贴合",
+        "verification_need": [],
+        "evidence_ids": [
+          "机用虎钳装配图.png",
+          "钳口板零件工作图.png"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "Unknown",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S5",
+      "label": "安装护口板2",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "planar_mating",
+      "operation": "将护口板2贴合到固定钳身钳口面",
+      "interface_spec": {
+        "process_primitive": "planar_mating",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png",
+            "钳口板零件工作图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "node-2"
+        ],
+        "moving_part_ids": [
+          "node-8"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "护口板2背面与固定钳身钳口面贴合",
+        "verification_need": [],
+        "evidence_ids": [
+          "机用虎钳装配图.png",
+          "钳口板零件工作图.png"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "Unknown",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S6",
+      "label": "安装螺丝钉1",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "threaded_fastening",
+      "operation": "用螺丝钉1将护口板1紧固到活动钳身",
+      "interface_spec": {
+        "process_primitive": "threaded_fastening",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png",
+            "小零件图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "node-4",
+          "node-5"
+        ],
+        "moving_part_ids": [
+          "node-6"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "螺丝钉1穿过护口板1旋入活动钳身螺纹孔",
+        "verification_need": [],
+        "evidence_ids": [
+          "小零件图.png",
+          "机用虎钳装配图.png"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "Unknown",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S7",
+      "label": "安装螺丝钉2",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "threaded_fastening",
+      "operation": "安装螺丝钉2固定护口板1",
+      "interface_spec": {
+        "process_primitive": "threaded_fastening",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [
+            "机用虎钳装配图.png"
+          ],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "node-4",
+          "node-5"
+        ],
+        "moving_part_ids": [
+          "node-7"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "螺纹连接",
+        "verification_need": [],
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "Unknown",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S8",
+      "label": "安装螺丝钉3",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "threaded_fastening",
+      "operation": "安装螺丝钉3固定护口板2",
+      "interface_spec": {
+        "process_primitive": "threaded_fastening",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [
+            "机用虎钳装配图.png"
+          ],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "node-2",
+          "node-8"
+        ],
+        "moving_part_ids": [
+          "node-9"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "螺纹连接",
+        "verification_need": [],
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "Unknown",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S9",
+      "label": "安装螺丝钉4",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "threaded_fastening",
+      "operation": "安装螺丝钉4固定护口板2",
+      "interface_spec": {
+        "process_primitive": "threaded_fastening",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [
+            "机用虎钳装配图.png"
+          ],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "node-2",
+          "node-8"
+        ],
+        "moving_part_ids": [
+          "node-10"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "螺纹连接",
+        "verification_need": [],
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "Unknown",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S10",
+      "label": "安装螺钉",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "threaded_fastening",
+      "operation": "安装螺钉连接螺母与活动钳身",
+      "interface_spec": {
+        "process_primitive": "threaded_fastening",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [
+            "机用虎钳装配图.png"
+          ],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "node-3",
+          "node-4"
+        ],
+        "moving_part_ids": [
+          "node-11"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "螺纹连接",
+        "verification_need": [],
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "Unknown",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S11",
+      "label": "安装螺杆",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "cylindrical_insertion",
+      "operation": "安装螺杆穿过螺母",
+      "interface_spec": {
+        "process_primitive": "cylindrical_insertion",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [
+            "机用虎钳装配图.png"
+          ],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "node-2",
+          "node-3"
+        ],
+        "moving_part_ids": [
+          "node-12"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "螺纹传动配合",
+        "verification_need": [],
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "Unknown",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S12",
+      "label": "安装垫圈",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "stacking",
+      "operation": "安装垫圈套在螺杆上",
+      "interface_spec": {
+        "process_primitive": "stacking",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [
+            "机用虎钳装配图.png"
+          ],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "node-12"
+        ],
+        "moving_part_ids": [
+          "node-13"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "轴向套合",
+        "verification_need": [],
+        "evidence_ids": [
+          "机用虎钳装配图.png"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "Unknown",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S13",
+      "label": "安装圆环",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "cylindrical_insertion",
+      "operation": "安装圆环到螺杆左端",
+      "interface_spec": {
+        "process_primitive": "cylindrical_insertion",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png",
+            "小零件图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [
+            "机用虎钳装配图.png"
+          ],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "node-12"
+        ],
+        "moving_part_ids": [
+          "node-14"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [
+            "圆环同轴套入螺杆左端"
+          ],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "圆环内孔与螺杆左端轴颈配合",
+        "verification_need": [],
+        "evidence_ids": [
+          "小零件图.png",
+          "机用虎钳装配图.png"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "Unknown",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S14",
+      "label": "安装Backup of 圆杆",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "pin_insertion",
+      "operation": "安装Backup of 圆杆销入圆环与螺杆",
+      "interface_spec": {
+        "process_primitive": "pin_insertion",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png",
+            "小零件图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [
+            "机用虎钳装配图.png"
+          ],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "node-12",
+          "node-14"
+        ],
+        "moving_part_ids": [
+          "node-15"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [
+            "圆杆沿径向插入销孔"
+          ],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "圆杆穿过圆环销孔与螺杆横孔",
+        "verification_need": [],
+        "evidence_ids": [
+          "小零件图.png",
+          "机用虎钳装配图.png"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "Unknown",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    },
+    {
+      "step_id": "S15",
+      "label": "安装垫圈1",
+      "parts": [],
+      "subassembly_id": null,
+      "assembly_type": "unknown",
+      "process_primitive": "cylindrical_insertion",
+      "operation": "安装垫圈1到螺杆左端",
+      "interface_spec": {
+        "process_primitive": "cylindrical_insertion",
+        "field_evidence_ids": {
+          "prim": [
+            "机用虎钳装配图.png",
+            "小零件图.png"
+          ],
+          "B_M": [
+            "机用虎钳装配图.png"
+          ],
+          "F": [
+            "机用虎钳装配图.png"
+          ],
+          "Theta": [],
+          "Gamma": []
+        },
+        "base_part_ids": [
+          "node-12",
+          "node-14"
+        ],
+        "moving_part_ids": [
+          "node-16"
+        ],
+        "role_assignments": [],
+        "assembly_surfaces": [],
+        "pose_requirement": {
+          "approach_direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "insertion_axis": null,
+          "rotation_axis": null,
+          "required_rotation": null,
+          "orientation_constraints": [
+            "垫圈1同轴套入螺杆左端"
+          ],
+          "pose_confidence": "Unknown",
+          "evidence_ids": []
+        },
+        "tooling_requirement": {
+          "gripper_type": "unknown",
+          "fixture_type": null,
+          "grasp_surfaces": [],
+          "keep_clear_surfaces": [],
+          "required_capabilities": [],
+          "missing_inputs": [],
+          "confidence": "Unknown"
+        },
+        "expected_contact_or_mate": "垫圈1内孔与螺杆左端轴颈配合",
+        "verification_need": [],
+        "evidence_ids": [
+          "小零件图.png",
+          "机用虎钳装配图.png"
+        ],
+        "confidence": "Unknown"
+      },
+      "direction": null,
+      "prerequisites": [],
+      "blockers_resolved": [],
+      "data_evidence_ids": [],
+      "visual_evidence_ids": [],
+      "best_visual_evidence_id": null,
+      "assumptions": [],
+      "risks": [],
+      "confidence": "Unknown",
+      "requires_geometric_validation": false,
+      "geometric_feasibility": null
+    }
+  ],
+  "subassemblies": [],
+  "open_risks": [],
+  "knowledge_gaps": [
+    {
+      "gap_id": "G1",
+      "target": "plan",
+      "reason": "CAD视图和图纸未建立每个CAD实例ID与图纸编号零件之间的唯一映射",
+      "current_best_level": null,
+      "evidence_ids": [],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "G2",
+      "target": "plan",
+      "reason": "视觉证据未建立完整、独立确认的装配或制造顺序",
+      "current_best_level": null,
+      "evidence_ids": [],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    },
+    {
+      "gap_id": "G3",
+      "target": "plan",
+      "reason": "小等轴测视图和剖面图未解决所有内部间隙、螺纹啮合细节或紧固件分配",
+      "current_best_level": null,
+      "evidence_ids": [],
+      "affected_parts": [],
+      "affected_steps": [],
+      "missing_evidence": [],
+      "max_evidence_rounds_exhausted": false,
+      "recommended_action": "human_review",
+      "human_review_required": true
+    }
+  ],
+  "global_assumptions": [],
+  "human_review_items": [],
+  "metadata": {
+    "evidence_gate": {
+      "tau": "L2_or_LKG",
+      "Kmax": 2,
+      "q_min": 0.65,
+      "valid": true,
+      "issue_count": 0
+    }
+  }
+}

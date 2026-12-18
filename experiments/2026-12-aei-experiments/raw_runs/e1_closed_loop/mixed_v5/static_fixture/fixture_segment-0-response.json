@@ -1,0 +1,6 @@
+{
+  "finish_reason": "stop",
+  "message": {
+    "content": "{\"version\": \"aei-segments/v2\", \"rows\": [{\"id\": \"S2\", \"prim\": \"pin_insertion\", \"operation\": \"Place synthetic pin\", \"mate\": null, \"direction\": null, \"pose\": null, \"gamma\": null, \"refs\": {\"prim\": [\"fixture-ref\"], \"B_M\": [], \"F\": [], \"Theta\": [], \"Gamma\": []}, \"base_parts\": [\"fixture-a\"], \"moving_parts\": [\"incorrect-id\"]}]}"
+  }
+}

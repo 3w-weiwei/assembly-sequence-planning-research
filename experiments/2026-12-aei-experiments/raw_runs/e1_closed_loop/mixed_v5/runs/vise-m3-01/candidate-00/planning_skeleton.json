@@ -1,0 +1,281 @@
+{
+  "version": "aei-segments/v2",
+  "steps": [
+    {
+      "id": "S1",
+      "label": "固定钳身作为基座",
+      "moving": [
+        "node-2"
+      ],
+      "base": []
+    },
+    {
+      "id": "S2",
+      "label": "安装螺母块到固定钳身",
+      "moving": [
+        "node-3"
+      ],
+      "base": [
+        "node-2"
+      ]
+    },
+    {
+      "id": "S3",
+      "label": "安装活动钳身到固定钳身",
+      "moving": [
+        "node-4"
+      ],
+      "base": [
+        "node-2"
+      ]
+    },
+    {
+      "id": "S4",
+      "label": "安装螺杆",
+      "moving": [
+        "node-12"
+      ],
+      "base": [
+        "node-2",
+        "node-3"
+      ]
+    },
+    {
+      "id": "S5",
+      "label": "安装垫圈和圆环到螺杆",
+      "moving": [
+        "node-13",
+        "node-14"
+      ],
+      "base": [
+        "node-12"
+      ]
+    },
+    {
+      "id": "S6",
+      "label": "安装护口板1到固定钳身",
+      "moving": [
+        "node-5"
+      ],
+      "base": [
+        "node-2"
+      ]
+    },
+    {
+      "id": "S7",
+      "label": "安装护口板2到活动钳身",
+      "moving": [
+        "node-8"
+      ],
+      "base": [
+        "node-4"
+      ]
+    },
+    {
+      "id": "S8",
+      "label": "安装螺丝钉1和螺丝钉2固定护口板1",
+      "moving": [
+        "node-6",
+        "node-7"
+      ],
+      "base": [
+        "node-5",
+        "node-2"
+      ]
+    },
+    {
+      "id": "S9",
+      "label": "安装螺丝钉3和螺丝钉4固定护口板2",
+      "moving": [
+        "node-9",
+        "node-10"
+      ],
+      "base": [
+        "node-8",
+        "node-4"
+      ]
+    },
+    {
+      "id": "S10",
+      "label": "安装螺钉",
+      "moving": [
+        "node-11"
+      ],
+      "base": [
+        "node-2"
+      ]
+    },
+    {
+      "id": "S11",
+      "label": "安装Backup of 圆杆",
+      "moving": [
+        "node-15"
+      ],
+      "base": [
+        "node-12"
+      ]
+    },
+    {
+      "id": "S12",
+      "label": "安装垫圈1",
+      "moving": [
+        "node-16"
+      ],
+      "base": [
+        "node-12"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "a": "S1",
+      "b": "S2",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "螺母块需安装在固定钳身内，固定钳身应先就位。",
+      "refs": [
+        "机用虎钳装配图.png"
+      ]
+    },
+    {
+      "a": "S1",
+      "b": "S3",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "活动钳身需在固定钳身导轨上滑动，固定钳身应先就位。",
+      "refs": [
+        "机用虎钳装配图.png"
+      ]
+    },
+    {
+      "a": "S2",
+      "b": "S4",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "螺杆需穿过螺母块，螺母块应先安装。",
+      "refs": [
+        "机用虎钳装配图.png"
+      ]
+    },
+    {
+      "a": "S3",
+      "b": "S4",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "螺杆需穿过活动钳身，活动钳身应先安装。",
+      "refs": [
+        "机用虎钳装配图.png"
+      ]
+    },
+    {
+      "a": "S4",
+      "b": "S5",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "垫圈和圆环安装在螺杆端部，螺杆应先安装。",
+      "refs": [
+        "机用虎钳装配图.png"
+      ]
+    },
+    {
+      "a": "S1",
+      "b": "S6",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "护口板1固定在固定钳身上，固定钳身应先就位。",
+      "refs": [
+        "机用虎钳装配图.png"
+      ]
+    },
+    {
+      "a": "S3",
+      "b": "S7",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "护口板2固定在活动钳身上，活动钳身应先安装。",
+      "refs": [
+        "机用虎钳装配图.png"
+      ]
+    },
+    {
+      "a": "S6",
+      "b": "S8",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "螺丝钉用于固定护口板1，护口板1应先就位。",
+      "refs": [
+        "机用虎钳装配图.png"
+      ]
+    },
+    {
+      "a": "S7",
+      "b": "S9",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "螺丝钉用于固定护口板2，护口板2应先就位。",
+      "refs": [
+        "机用虎钳装配图.png"
+      ]
+    },
+    {
+      "a": "S1",
+      "b": "S10",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "螺钉固定在固定钳身上，固定钳身应先就位。",
+      "refs": [
+        "机用虎钳装配图.png"
+      ]
+    },
+    {
+      "a": "S4",
+      "b": "S11",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "Backup of 圆杆安装在螺杆上，螺杆应先安装。",
+      "refs": [
+        "机用虎钳装配图.png"
+      ]
+    },
+    {
+      "a": "S4",
+      "b": "S12",
+      "strength": "soft",
+      "relation": "process_precedence",
+      "rule": null,
+      "why": "垫圈1安装在螺杆上，螺杆应先安装。",
+      "refs": [
+        "机用虎钳装配图.png"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "target": "plan",
+      "reason": "缺少明确的装配顺序文档，所有顺序均为基于装配关系的推断。"
+    },
+    {
+      "target": "plan",
+      "reason": "缺少工具和紧固力矩等工艺参数。"
+    },
+    {
+      "target": "plan",
+      "reason": "部分零件（如Backup of 圆杆）功能不明确，可能为冗余或辅助件。"
+    },
+    {
+      "target": "plan",
+      "reason": "Missing support for the proposed relation"
+    }
+  ]
+}

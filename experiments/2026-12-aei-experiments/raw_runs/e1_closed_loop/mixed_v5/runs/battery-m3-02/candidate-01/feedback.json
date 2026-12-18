@@ -1,0 +1,114 @@
+{
+  "status": "Held",
+  "scope": "registered discrete interface and case-specific structural scope",
+  "coverage": {
+    "covered": 0,
+    "denominator": 19,
+    "missing": [
+      "node-10",
+      "node-11",
+      "node-12",
+      "node-13",
+      "node-14",
+      "node-15",
+      "node-16",
+      "node-17",
+      "node-18",
+      "node-19",
+      "node-20",
+      "node-21",
+      "node-3",
+      "node-4",
+      "node-5",
+      "node-6",
+      "node-7",
+      "node-8",
+      "node-9"
+    ],
+    "duplicate": [],
+    "unregistered": [],
+    "steps": 12,
+    "hard_edges": 0,
+    "soft_edges": 11,
+    "dangling_edges": [],
+    "hard_acyclic": true,
+    "duplicate_step_id": false
+  },
+  "evidence_gate": {
+    "valid": false,
+    "wall_s": 0.0,
+    "issues": [
+      {
+        "target": "S1",
+        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+        "severity": "Medium"
+      },
+      {
+        "target": "S2",
+        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+        "severity": "Medium"
+      },
+      {
+        "target": "S3",
+        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+        "severity": "Medium"
+      },
+      {
+        "target": "S4",
+        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+        "severity": "Medium"
+      },
+      {
+        "target": "S5",
+        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+        "severity": "Medium"
+      },
+      {
+        "target": "S6",
+        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+        "severity": "Medium"
+      },
+      {
+        "target": "S7",
+        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+        "severity": "Medium"
+      },
+      {
+        "target": "S8",
+        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+        "severity": "Medium"
+      },
+      {
+        "target": "S9",
+        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+        "severity": "Medium"
+      },
+      {
+        "target": "S10",
+        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+        "severity": "Medium"
+      },
+      {
+        "target": "S11",
+        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+        "severity": "Medium"
+      },
+      {
+        "target": "S12",
+        "reason": "Step process intent does not meet tau=L2_or_LKG.",
+        "severity": "Medium"
+      }
+    ]
+  },
+  "geometry_gate": {
+    "status": "Held",
+    "reason": "No candidate step moves the registered interface occurrence.",
+    "called": false
+  },
+  "candidate": {
+    "path": "experiments/2026-12-aei-experiments/raw_runs/e1_closed_loop/mixed_v5/runs/battery-m3-02/candidate-01/candidate.json",
+    "sha256": "6fd19c2add53919fe1ffc8d2ee8458ce36759717bac239ab591f0cbcf1a60568",
+    "bytes": 27287
+  },
+  "geometry_actual": false
+}

@@ -1,0 +1,9 @@
+{
+  "version": "aei-mixed/v5",
+  "baseline_commit": "b8dbfa94764d6f9603be7cdd1f28ebf0f55d03c6",
+  "parents": ["../mixed_v4/protocol.json", "../mixed_v3/protocol.json", "../segmented_v2/protocol.json", "../protocol.json"],
+  "binding": "Use verbatim exact CAD instance IDs from the case enum. Put physical parts into the skeleton moving and base arrays when grounded. Attribute rows must explicitly repeat those bindings as moving_parts and base_parts. Canonical mapping follows the checked binding; no inferred aliases or post-hoc IDs. Mark unresolved assignments as gaps and leave them empty; do not invent parts for nonassembly operations.",
+  "example": "Shape only: for a step whose frozen skeleton base is [example-base] and moving is [example-move], echo base_parts and moving_parts in its attribute row. Example strings are documentation and are never valid case IDs.",
+  "targeted_recovery": "On a physical or evidence ID outside the allowlist in an attribute segment, regenerate only that segment at most once. Preserve the accepted skeleton and other segments byte-for-byte. Length, type, duplicate/reference-count and other failures keep the inherited shared recovery credit. Stage, total HTTP, token, wall and cost caps always take precedence.",
+  "admission": "At least one M3 first trial actually reaches Schema, EvidenceGate and new OCC GeoGate. Projected 12 online trials at the maximum measured pilot peak fee must be at most US$10. The runtime batch cap at peak rates includes controls and all attempts."
+}
